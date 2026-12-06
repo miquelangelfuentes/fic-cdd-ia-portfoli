@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Portfoli CDD-IA</title>
+  <rect width="64" height="64" rx="8" fill="#111111"/>
+  <rect x="7" y="12" width="50" height="40" fill="#FFFFFF"/>
+  <path d="M13 20h28v5H13z" fill="#111111"/>
+  <path d="M13 32h8v14h-8z" fill="#0277B5"/>
+  <path d="M23 32h8v14h-8z" fill="#6D28D9"/>
+  <path d="M33 32h8v14h-8z" fill="#C2410C"/>
+  <path d="M43 32h8v14h-8z" fill="#15803D"/>
+</svg>

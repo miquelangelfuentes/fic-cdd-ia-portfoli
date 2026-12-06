@@ -1,0 +1,38 @@
+# Registre de verificació
+
+Data: 6 de desembre de 2026. **Registre històric de les dues revisions anteriors a la publicació del codi.** Abast: prototip HTML, no les presentacions de Google Slides. Entorn: Chromium amb Playwright, amb la petició de Google Fonts blocada per provar el funcionament sense connexió externa. La font Inter és disponible a l'entorn de prova.
+
+| Prova | Resultat | Evidència / limitació |
+|---|---|---|
+| Abast | Correcte | 13 seccions de mòdul, 44 mostres (39 de mòdul i 5 del catàleg), 34 accents. |
+| Redistribució | Correcte en les dimensions provades | 320, 390, 768, 1024 i 1440 px CSS; sense desplaçament horitzontal del document ni elements textuals fora dels límits del llenç detectats per la prova geomètrica. |
+| Panoràmica gran | Correcte | Vista de 1120 × 630 px en pantalla de 1440 px; comprovació geomètrica de capçalera, contingut i font sense solapaments detectats en els elements mesurats. |
+| Lectura lineal | Correcte en la prova funcional | Selecció manual i activació automàtica a pantalla estreta; comprovació de la mostra M1. |
+| Filtratge | Correcte en la prova funcional | Família 3.A mostra M6, M7 i M8; restauració de totes les seccions. M9 es pot trobar a 1.A i 4.A. |
+| Enllaços interns i identificadors | Correcte | 0 destinacions internes inexistents; 0 identificadors duplicats. |
+| Teclat | Prova parcial correcta | Primer element amb Tab: enllaç de salt al contingut. Recorregut complet i tecnologia d'assistència real pendents. |
+| Errors JavaScript | Correcte | 0 errors de pàgina durant les proves executades. |
+| Contrast | Càlcul de paleta complet | 34 accents calculats contra blanc; #EA580C i #D97706 no aptes per a text normal. El contrast efectiu de tota la renderització i l'auditoria axe-core no s'han verificat. |
+| Revisió visual | Parcial | Inspecció de la mostra del M1 i de la lectura a pantalla estreta; no s'han auditat visualment una per una les 44 mostres. |
+| Recursos i llicències | Pendent | Recuperar logotip, segell, fotografies i captures originals, comprovar atribucions i enllaços externs, decidir llicències per a la publicació. |
+| Correspondència bloc-indicador | Pendent de validació | M1 segons el llibre d'estil. La resta són propostes basades en els codis del tancament de cada presentació. 1.A.3.3 apareix al M3 però no té color a la paleta v4.3; s'utilitza gris provisional. |
+| Publicació | Pendent | La connexió GitHub disponible no permet crear repositoris nous ni activar Pages. No s'ha publicat el prototip. |
+
+No s'assigna cap puntuació VCER ni es declara conformitat WCAG completa. Les proves de navegador s'han fet amb el contingut HTML carregat directament a Chromium, no sobre un desplegament públic.
+
+## Segona revisió editorial i d'interfície
+
+Proves repetides en Chromium amb el document carregat directament, sense connexió a Google Fonts:
+
+- Mode automàtic a 320, 390, 768, 1024 i 1440 px: amplada del document igual a la finestra; cap element textual fora del llenç detectat en les 44 mostres.
+- Modes panoràmic gran i lineal a 390 i 1440 px: cap desbordament detectat per la mateixa prova.
+- Filtre 3.A: tres presentacions; selecció M7: una; enllaç directe M6: tres presentacions de la família i navegació a M6. Canviar a una família incompatible restableix la selecció a tots els mòduls compatibles.
+- 0 errors de JavaScript, 0 destinacions internes inexistents i 0 identificadors duplicats.
+- Comparació amb el prototip anterior: 44 mostres i 34 accents conservats; mateix conjunt d'enllaços externs; mateix text de les mostres llevat del peu provisional de portada, que identifica els recursos pendents.
+- Inspecció visual directa de capçalera, M1 i paleta en escriptori; capçalera i M1 en mòbil. L'auditoria visual individual de les 44 mostres, el lector de pantalla i la conformitat WCAG completa continuen pendents.
+
+La connexió GitHub no ha publicat aquesta revisió. No s'han modificat les presentacions originals.
+
+## Consolidació cromàtica i pujada del codi
+
+Comprovacions estructurals sobre el fitxer HTML del repositori: 13 seccions de mòdul; 44 mostres; 35 accents; 13 desplegables de correspondència; 26 espais de logotip/segell (dos per portada). El nou #075985 dona 7,56:1 sobre blanc. Els dos taronges amb contrast inferior a 4,5:1 mantenen les restriccions. S’han conservat els espais per a fotografia i captura. Les verificacions de navegador documentades a les seccions anteriors són precedents, no una nova auditoria visual del commit. Per indicació de l’autor, es deixen per a més endavant l’auditoria visual exhaustiva, axe-core, la prova amb lector de pantalla i les llicències definitives. El codi s’ha pujat al repositori; l’activació de Pages requereix la configuració del repositori.

@@ -21,3 +21,8 @@ En aquella revisió no es van introduir nous accents, imatges, llicències ni as
 ## Consolidació posterior
 
 S’ha substituït el gris provisional de 1.A.3.3 pel blau #075985 i s’han adoptat les correspondències de bloc documentades a `DECISIONS.md` i a la interfície. Els espais reservats per als originals es mantenen. L’auditoria visual exhaustiva i les llicències queden ajornades per decisió de l’autor. La versió del llibre d’estil continua essent la v4.3; aquestes decisions són un complement del portfoli i no una modificació del document original.
+
+
+## Criteris de disseny il·lustrats
+
+La vista de criteris incorpora deu esquemes SVG en línia, un per criteri. Les referències al llibre d’estil es mantenen. Les mostres fan visibles la paleta semàntica, l’escala tipogràfica, la graella proporcional i les funcions didàctiques de les composicions. Els esquemes d’accessibilitat, imatges, traçabilitat i navegació concreten les decisions del portfoli. Es mantenen els textos HTML i les descripcions accessibles dels SVG. La maquetació és de dues columnes en pantalles grans i una en pantalles estretes. S’ha verificat l’estructura del fitxer i la sintaxi JavaScript; la nova renderització i l’auditoria d’accessibilitat no s’han comprovat amb navegador.

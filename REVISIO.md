@@ -31,3 +31,8 @@ La vista de criteris incorpora deu esquemes SVG en línia, un per criteri. Les r
 ## Revisió del mostrari de criteris
 
 La guia conserva vuit criteris. S’han eliminat els dos apartats que descrivien la maquetació i la navegació del portfoli. Les mostres de color, tipografia, contrast, imatges i traçabilitat utilitzen HTML i CSS adaptables; es mantenen els SVG per a la graella, la composició didàctica i els organitzadors gràfics. Les referències normatives i els 35 accents es conserven. S’ha normalitzat la denominació «Presentacions de Google». La revisió ha comprovat l’estructura del fitxer i la sintaxi JavaScript; la nova renderització en navegador i l’auditoria exhaustiva d’accessibilitat continuen pendents.
+
+
+## Ampliació del catàleg i numeració
+
+S’han incorporat 27 mostres de les 13 famílies del llibre d’estil (66 mostres HTML en total) i un selector agrupat per seccions. Les numeracions de bloc i procediment segueixen el format 1., 2., 3., sense zeros inicials. Vegeu `COMPOSICIONS.md` per a les mesures i els precedents. La verificació ha estat estructural, sense una nova auditoria visual en navegador.

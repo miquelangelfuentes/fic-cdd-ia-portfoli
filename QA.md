@@ -36,3 +36,8 @@ La connexió GitHub no ha publicat aquesta revisió. No s'han modificat les pres
 ## Consolidació cromàtica i pujada del codi
 
 Comprovacions estructurals sobre el fitxer HTML del repositori: 13 seccions de mòdul; 44 mostres; 35 accents; 13 desplegables de correspondència; 26 espais de logotip/segell (dos per portada). El nou #075985 dona 7,56:1 sobre blanc. Els dos taronges amb contrast inferior a 4,5:1 mantenen les restriccions. S’han conservat els espais per a fotografia i captura. Les verificacions de navegador documentades a les seccions anteriors són precedents, no una nova auditoria visual del commit. Per indicació de l’autor, es deixen per a més endavant l’auditoria visual exhaustiva, axe-core, la prova amb lector de pantalla i les llicències definitives. El codi s’ha pujat al repositori; l’activació de Pages requereix la configuració del repositori.
+
+
+## Ampliació del catàleg i numeració
+
+S’han incorporat 27 mostres de les 13 famílies del llibre d’estil (66 mostres HTML en total) i un selector agrupat per seccions. Les numeracions de bloc i procediment segueixen el format 1., 2., 3., sense zeros inicials. Vegeu `COMPOSICIONS.md` per a les mesures i els precedents. La verificació ha estat estructural, sense una nova auditoria visual en navegador.

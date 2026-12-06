@@ -1,0 +1,133 @@
+# Decisions cromàtiques del portfoli
+
+6 de desembre de 2026. Referència: llibre d’estil v4.3, §§3.1–3.3, 8 i 10. Les associacions següents es basen en els blocs i els indicadors dels tancaments de les presentacions de referència. El color identifica l’indicador principal de cada bloc. Si un bloc abasta altres indicadors, s’indiquen com a complementaris; no s’introdueixen accents arbitraris per distingir blocs que comparteixen indicador. La numeració i els títols dels blocs també els identifiquen.
+
+## Nou accent 1.A.3.3
+
+Mesures de seguretat i privacitat: **`#075985`**, blau fosc de la família 1.A, 7,56:1 sobre blanc. El to es diferencia de l’índigo #4338CA i del cian #0E7490. Es conserva la resta de la paleta v4.3. L’accent s’aplica a la mostra del bloc de protecció de dades del M3, en coherència amb les mesures pràctiques d’anonimització i configuració. Les associacions del M1 es mantenen intactes.
+
+## Correspondència per mòdul
+
+### M1
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. IA i eines digitals | 1.A.1.3 · #0277B5 | Distinció entre eines amb IA i tecnologies convencionals. |
+| 02. Models d’IA | 1.A.1.1 · #0F766E | Conceptes d’entrenament, model i inferència. |
+| 03. Paradigmes de la IA | 1.A.1.2 · #3730A3 | Classificació dels sistemes i models. |
+| Banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+### M2A
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. Introducció d’indicacions | 1.A.2.2 · #2563EB | Interacció elemental amb el model. |
+| 02. Tria de models | 1.A.2.1 · #1D4ED8 | Selecció de l’eina segons la tasca. |
+| 03. Disseny d’indicacions | 1.A.2.2 · #2563EB | Concreció del resultat esperat. |
+| 04. El cicle de millora | 1.A.2.3 · #0369A1 | Refinament a partir de la resposta. |
+| Encàrrec de feina / banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+### M2B
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. Models de conversa | 1.A.2.1 · #1D4ED8 | Tria de models segons la necessitat. |
+| 02. Cerca amb fonts | 1.A.2.1 · #1D4ED8 | Recerca i processament d’informació. |
+| 03. Context propi i Quaderns | 1.A.2.1 · #1D4ED8 | Consulta de documents seleccionats. |
+| 04. Aprenentatge guiat | 1.A.2.3 · #0369A1 | Adaptació de la interacció al procés de comprensió. |
+| Encàrrec de feina / banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+### M2C
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. Entrada oral | 1.A.2.2 · #2563EB | Dictat i conversa com a formes d’interacció elemental. |
+| 02. Imatge com a entrada | 1.A.2.3 · #0369A1 | Adaptació de la interacció a l’entrada visual. |
+| 03. Resultats visuals i sonors | 1.A.2.3 · #0369A1 | Adaptació de la indicació al format de sortida. |
+| 04. Resultat editable i interactiu | 1.A.2.3 · #0369A1 | Prova i refinament del recurs; 1.A.2.1 complementari per a la tria de l’eina. |
+| Encàrrec de feina / banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+### M3
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. Protecció de dades | 1.A.3.3 · #075985 | Mesures concretes: minimització, anonimització i configuració. 1.A.3.1 complementari per identificar riscos. |
+| 02. Revisió de materials creats amb IA | 1.A.3.1 · #4338CA | Valoració de riscos dels materials; associació transversal, no equivalència exclusiva amb l’indicador de privacitat. |
+| 03. Riscos i garanties d’ús | 1.A.3.2 · #0E7490 | Autorització institucional i garanties de les eines; 1.A.3.1 complementari per valorar riscos. |
+| Banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+### M4A
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. La delegació cognitiva | 2.A.1.2 · #6D28D9 | Riscos de dependència excessiva. |
+| 02. Els interessos comercials | 2.A.1.1 · #7E22CE | Biaixos i interessos de les organitzacions. |
+| 03. La relació entre la IA i les persones usuàries | 2.A.2.2 · #BE185D | Antropomorfització i atribució de qualitats humanes. |
+| Banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+### M4B
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. Errors de la IA | 2.A.2.1 · #A21CAF | Lectura crítica dels resultats i limitacions. |
+| 02. Biaixos de la IA | 2.A.2.1 · #A21CAF | Lectura crítica dels resultats; 2.A.2.3 complementari per comprendre decisions de disseny i transparència. |
+| 03. Verificació de continguts | 2.A.2.4 · #9D174D | Contrast amb fonts fiables i criteri professional; 2.A.2.3 complementari. |
+| Banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+### M5
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. Petjada mediambiental | 2.A.3.2 · #C026D3 | Consum de recursos i ús justificat. |
+| 02. Conseqüències socials | 2.A.3.1 · #9333EA | Valors ètics i equitat. |
+| 03. Drets d’autoria | 2.A.3.4 · #881337 | Propietat intel·lectual i llicències. |
+| Banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+### M6
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. Disseny i selecció | 3.A.1.1 · #C2410C | Selecció segons els objectius d’aprenentatge. |
+| 02. Fonts curriculars i IA | 3.A.1.3 · #9A3412 | Preparació d’un assistent curricular amb fonts. |
+| 03. Cocreació didàctica | 3.A.1.2 · #EA580C | Creació i millora dels recursos i activitats. |
+| Banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+### M7
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. Personalització i inclusió | 3.A.2.1 · #D97706 | Avantatges i limitacions de personalitzar amb IA. |
+| 02. Bastides de suport | 3.A.2.2 · #B45309 | Creació i adaptació d’ajudes. |
+| 03. Recursos multinivell accessibles | 3.A.2.2 · #B45309 | Adaptació de materials amb criteris d’accessibilitat. |
+| Banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+### M8
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. Detecció i autoria | 3.A.3.3 · #991B1B | Detecció i revisió d’historial. |
+| 02. Ús permès de la IA | 3.A.3.2 · #B91C1C | Criteris d’ús permès segons l’aprenentatge. |
+| 03. Instruments d’avaluació | 3.A.3.1 · #DC2626 | Disseny d’instruments amb suport d’IA. |
+| Banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+### M9
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. Criteri professional | 4.A.2.1 · #065F46 | Reflexió crítica sobre l’ús professional de la IA. |
+| 02. Processament de la informació | 1.A.2.1 · #1D4ED8 | Processament de dades i informació amb eines generals. |
+| 03. Automatització supervisada | 1.A.2.1 · #1D4ED8 | Ús d’eines per gestionar tasques; 4.A.2.1 complementari per a la supervisió. |
+| Banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+### M10
+
+| Bloc | Indicador principal i accent | Justificació |
+|---|---|---|
+| 01. Prioritats professionals | 4.A.1.3 · #3F6212 | Autoavaluació i detecció de necessitats; 4.A.1.1 complementari per prioritzar l’itinerari. |
+| 02. Formació contínua amb IA | 4.A.1.1 · #15803D | Disseny de l’itinerari; 4.A.1.2 complementari per a la participació en formació. |
+| 03. Aprenentatge professional en xarxa | 4.A.1.5 · #166534 | Comunitats d’aprenentatge; 4.A.2.2 complementari per compartir la pràctica docent. |
+| Banc del centre | Neutres · #666666 | Producció i compartició; sense accent competencial propi. |
+
+## Tractament dels recursos pendents
+
+Les fotografies i captures tenen marcs gris #D4D4D4 sense ombres. Els espais del logotip i el segell CC no tenen marc. No s’hi insereixen substituts ni s’assignen llicències. L’auditoria visual exhaustiva, axe-core i lector de pantalla s’ajornen. Les mostres HTML no substitueixen les presentacions originals ni n’alteren el contingut o la configuració.

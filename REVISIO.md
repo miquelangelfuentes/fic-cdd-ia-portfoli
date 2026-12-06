@@ -1,0 +1,23 @@
+# Revisió editorial i visual del portfoli
+
+Referència normativa: llibre d'estil v4.3, 5 de desembre de 2026. La revisió aplica els criteris de Declauding (redacció i disseny) i Gemini Frontend Design (jerarquia, composició, navegació i comprovació visual), subordinats a les especificacions de la formació.
+
+| Àmbit | Canvi aplicat | Motiu |
+|---|---|---|
+| Capçalera | Reducció d'alçada i navegació superior en una línia a escriptori | El lector accedeix abans a les mostres; la identitat negra es conserva. |
+| Comptadors | Eliminació de les tres estadístiques destacades | Les quantitats descriuen l'abast, però no justifiquen ocupar la primera pantalla. Es mantenen en text. |
+| Galeria | Portada i separador en una columna; mostra de contingut més gran a la dreta | La mida respon a la densitat del contingut; les mostres segueixen la mateixa proporció i el mateix ordre lineal en pantalles estretes. |
+| Títols | Encapçalaments descriptius breus al catàleg | Faciliten la consulta; els títols llargs originals es mantenen dins de les portades. |
+| Justificacions | Reformulació de frases repetitives i agrupació de notes comunes | Evita repetir les mateixes advertències en 13 seccions i facilita trobar les decisions particulars. |
+| Navegació | Selector per presentació, compatible amb el filtre de família | Permet inspeccionar un mòdul sense recórrer tota la galeria. |
+| Tipografia | Escala exterior simplificada, Inter i pesos del llibre conservats | Diferencia el text del portfoli del llenç de diapositiva. |
+| Paleta | Codis i contrastos mantinguts, decimals amb coma | Conserva els 34 accents i les restriccions de contrast. |
+| Recursos | Peu provisional de portada explícit | No simula un logotip ni un segell absent. |
+
+## Estat al final de la revisió anterior
+
+En aquella revisió no es van introduir nous accents, imatges, llicències ni associacions aprovades entre bloc i indicador. Es conservava el gris provisional per a 1.A.3.3, absent de la paleta. Les composicions HTML continuen sent mostres, no versions finals de les presentacions. Cal recuperar els recursos originals i comprovar els drets i els enllaços abans de publicar els materials. L'auditoria d'accessibilitat completa i la publicació a GitHub Pages queden pendents.
+
+## Consolidació posterior
+
+S’ha substituït el gris provisional de 1.A.3.3 pel blau #075985 i s’han adoptat les correspondències de bloc documentades a `DECISIONS.md` i a la interfície. Els espais reservats per als originals es mantenen. L’auditoria visual exhaustiva i les llicències queden ajornades per decisió de l’autor. La versió del llibre d’estil continua essent la v4.3; aquestes decisions són un complement del portfoli i no una modificació del document original.

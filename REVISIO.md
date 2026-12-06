@@ -26,3 +26,8 @@ S’ha substituït el gris provisional de 1.A.3.3 pel blau #075985 i s’han ado
 ## Criteris de disseny il·lustrats
 
 La vista de criteris incorpora deu esquemes SVG en línia, un per criteri. Les referències al llibre d’estil es mantenen. Les mostres fan visibles la paleta semàntica, l’escala tipogràfica, la graella proporcional i les funcions didàctiques de les composicions. Els esquemes d’accessibilitat, imatges, traçabilitat i navegació concreten les decisions del portfoli. Es mantenen els textos HTML i les descripcions accessibles dels SVG. La maquetació és de dues columnes en pantalles grans i una en pantalles estretes. S’ha verificat l’estructura del fitxer i la sintaxi JavaScript; la nova renderització i l’auditoria d’accessibilitat no s’han comprovat amb navegador.
+
+
+## Revisió del mostrari de criteris
+
+La guia conserva vuit criteris. S’han eliminat els dos apartats que descrivien la maquetació i la navegació del portfoli. Les mostres de color, tipografia, contrast, imatges i traçabilitat utilitzen HTML i CSS adaptables; es mantenen els SVG per a la graella, la composició didàctica i els organitzadors gràfics. Les referències normatives i els 35 accents es conserven. S’ha normalitzat la denominació «Presentacions de Google». La revisió ha comprovat l’estructura del fitxer i la sintaxi JavaScript; la nova renderització en navegador i l’auditoria exhaustiva d’accessibilitat continuen pendents.

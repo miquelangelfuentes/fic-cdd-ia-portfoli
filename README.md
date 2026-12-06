@@ -4,7 +4,7 @@ Prototip web estàtic basat en el llibre d’estil v4.3 (5 de desembre de 2026).
 
 ## Visualització
 
-Obriu `index.html` al navegador. No cal instal·lar dependències ni executar un servidor. Inter es carrega localment si és disponible o des de Google Fonts; si no es pot carregar, es fa servir Arial. No s’inclouen fitxers de fonts. La vista automàtica mostra les diapositives en format panoràmic en pantalles grans i les redistribueix en lectura lineal en pantalles estretes. El selector permet ampliar-les o llegir-les en una columna.
+Obriu `index.html` al navegador. No cal instal·lar dependències ni executar un servidor. Inter es carrega localment si és disponible o des de Google Fonts; si no es pot carregar, es fa servir Arial. No s’inclouen fitxers de fonts. El visor mostra un mòdul i una mostra alhora. El menú lateral i el selector permeten canviar de mòdul; la vista general permet comparar les portades. Les miniatures i els controls anterior/següent permeten triar la mostra. La vista automàtica redistribueix el contingut en lectura lineal en pantalles estretes; els modes ampliat i lectura lineal permeten inspeccionar-lo. Les composicions, els criteris, la paleta i la verificació tenen vistes independents amb enllaços directes.
 
 ## Publicació a GitHub Pages
 

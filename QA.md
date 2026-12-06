@@ -1,6 +1,6 @@
 # Registre de verificació
 
-Data: 6 de desembre de 2026. **Registre històric de les dues revisions anteriors a la publicació del codi.** Abast: prototip HTML, no les presentacions de Google Slides. Entorn: Chromium amb Playwright, amb la petició de Google Fonts blocada per provar el funcionament sense connexió externa. La font Inter és disponible a l'entorn de prova.
+Data: 6 de desembre de 2026. **Registre històric de les dues revisions anteriors a la publicació del codi.** Abast: prototip HTML, no les presentacions de Presentacions de Google. Entorn: Chromium amb Playwright, amb la petició de Google Fonts blocada per provar el funcionament sense connexió externa. La font Inter és disponible a l'entorn de prova.
 
 | Prova | Resultat | Evidència / limitació |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Portfoli de disseny CDD-IA
 
-Prototip web estàtic basat en el llibre d’estil v4.3 (5 de desembre de 2026). Inclou 13 presentacions de 10 mòduls troncals, 39 mostres de mòdul i 5 composicions complementàries i 35 accents cromàtics.
+Prototip web estàtic basat en el llibre d’estil v4.3 (5 de desembre de 2026). Inclou 13 presentacions de 10 mòduls troncals, 39 mostres de mòdul, 27 composicions de catàleg i 35 accents cromàtics.
 
 ## Visualització
 
@@ -17,3 +17,5 @@ La portada, els separadors i els extractes són simulacions HTML. Les associacio
 ## Revisió del portfoli
 
 La interfície s'ha revisat amb Declauding i Gemini Frontend Design. La capçalera és més compacta; les mostres de contingut tenen més espai que les portades i els separadors en pantalles grans. Es pot filtrar també per presentació. Els encapçalaments del catàleg són abreujats; els títols originals i el contingut de les mostres es mantenen. La justificació de les adaptacions web consta a l'apartat de criteris de disseny i a `REVISIO.md`.
+
+El [catàleg de composicions](COMPOSICIONS.md) cobreix les 13 famílies de la secció 10 i les variants significatives. La numeració visible no porta zeros inicials.

@@ -41,3 +41,8 @@ Comprovacions estructurals sobre el fitxer HTML del repositori: 13 seccions de m
 ## Ampliació del catàleg i numeració
 
 S’han incorporat 27 mostres de les 13 famílies del llibre d’estil (66 mostres HTML en total) i un selector agrupat per seccions. Les numeracions de bloc i procediment segueixen el format 1., 2., 3., sense zeros inicials. Vegeu `COMPOSICIONS.md` per a les mesures i els precedents. La verificació ha estat estructural, sense una nova auditoria visual en navegador.
+
+
+## Actualització v4.4 (7 de desembre de 2026)
+
+Prevalen les seccions 3.4 i 16 del [llibre d’estil v4.4](llibre_d_estil_formacio_modular_cdd_ia_v4_4.md) i la [paleta didàctica](PALETA_OBJECTIUS.md). Els 37 objectius de les 13 presentacions tenen accents locals diferents dins de cada mòdul; els 35 accents d’indicadors es conserven com a referència competencial. El portfoli té 91 mostres (64 de mòdul, 27 de catàleg). Els accents locals donen contrast calculat de 4,71:1 a 10,88:1 sobre blanc. La revisió és estructural i documental; no s’han modificat les presentacions originals ni executat l’auditoria visual en navegador o en projecció.

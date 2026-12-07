@@ -39,3 +39,8 @@ Els separadors, els passos, els índexs de bloc i els tutorials utilitzen `1.`, 
 ## Verificació
 
 66 mostres HTML (39 de mòdul i 27 del catàleg), 35 accents, 13 seccions de composició cobertes, cap número visible amb zero inicial en els elements numerats, sintaxi JavaScript vàlida, cap ID duplicat ni enllaç intern estàtic sense destinació. No s’ha fet una nova comprovació visual en navegador ni una auditoria WCAG.
+
+
+## Actualització v4.4 (7 de desembre de 2026)
+
+Prevalen les seccions 3.4 i 16 del [llibre d’estil v4.4](llibre_d_estil_formacio_modular_cdd_ia_v4_4.md) i la [paleta didàctica](PALETA_OBJECTIUS.md). Els 37 objectius de les 13 presentacions tenen accents locals diferents dins de cada mòdul; els 35 accents d’indicadors es conserven com a referència competencial. El portfoli té 91 mostres (64 de mòdul, 27 de catàleg). Els accents locals donen contrast calculat de 4,71:1 a 10,88:1 sobre blanc. La revisió és estructural i documental; no s’han modificat les presentacions originals ni executat l’auditoria visual en navegador o en projecció.

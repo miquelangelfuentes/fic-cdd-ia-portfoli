@@ -1,3 +1,12 @@
+## Actualització v4.4 (7 de desembre de 2026)
+
+Prevalen les seccions 3.4 i 16 del [llibre d’estil v4.4](llibre_d_estil_formacio_modular_cdd_ia_v4_4.md) i la [paleta didàctica](PALETA_OBJECTIUS.md). Els 37 objectius de les 13 presentacions tenen accents locals diferents dins de cada mòdul; els 35 accents d’indicadors es conserven com a referència competencial. El portfoli té 91 mostres (64 de mòdul, 27 de catàleg). Els accents locals donen contrast calculat de 4,71:1 a 10,88:1 sobre blanc. La revisió és estructural i documental; no s’han modificat les presentacions originals ni executat l’auditoria visual en navegador o en projecció.
+
+
+---
+
+## Registre històric de la v4.3
+
 # Decisions cromàtiques del portfoli
 
 6 de desembre de 2026. Referència: llibre d’estil v4.3, §§3.1–3.3, 8 i 10. Les associacions següents es basen en els blocs i els indicadors dels tancaments de les presentacions de referència. El color identifica l’indicador principal de cada bloc. Si un bloc abasta altres indicadors, s’indiquen com a complementaris; no s’introdueixen accents arbitraris per distingir blocs que comparteixen indicador. La numeració i els títols dels blocs també els identifiquen.

@@ -112,7 +112,7 @@ Cada família d'indicadors té assignada una gamma cromàtica de referència. Aq
 
 ### 3.3. Ús accessible dels colors
 
-Els colors de la secció 3.2 identifiquen indicadors; els accents de les seccions 3.4 i 16 identifiquen objectius locals. El seu ús com a text o fons de text queda condicionat al contrast amb la superfície real. El blau `#0277B5` substitueix `#0284C7` en totes les aplicacions pròpies de l'indicador 1.A.1.3; s'aplica també als filets, nodes, contorns i connectors associats per mantenir la coherència. Els colors de les fotografies, captures i marques externes no es modifiquen automàticament.
+Els colors de la secció 3.2 identifiquen indicadors; els accents de les seccions 3.4 i 16 identifiquen objectius locals. El seu ús com a text o fons de text queda condicionat al contrast amb la superfície real. En la v4.3, el blau `#0277B5` va substituir `#0284C7` com a referència de l'indicador 1.A.1.3 i accent del bloc corresponent del M1. En la v4.4 es conserva aquest precedent, mentre que els accents de cada objectiu es determinen per les seccions 3.4 i 16. Els colors de les fotografies, captures i marques externes no es modifiquen automàticament.
 
 | Funció | Color vigent | Fons o text adjacent | Contrast |
 |---|---|---|---:|

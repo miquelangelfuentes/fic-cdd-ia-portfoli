@@ -1,6 +1,13 @@
+## Actualització v4.4 (7 de desembre de 2026)
+
+Prevalen les seccions 3.4 i 16 del [llibre d’estil v4.4](llibre_d_estil_formacio_modular_cdd_ia_v4_4.md) i la [paleta didàctica](PALETA_OBJECTIUS.md). Els 37 objectius de les 13 presentacions tenen accents locals diferents dins de cada mòdul; els 35 accents d’indicadors es conserven com a referència competencial. El portfoli té 91 mostres (64 de mòdul, 27 de catàleg). Els accents locals donen contrast calculat de 4,71:1 a 10,88:1 sobre blanc. La revisió és estructural i documental; no s’han modificat les presentacions originals ni executat l’auditoria visual en navegador o en projecció.
+
+
+---
+
 # Portfoli de disseny CDD-IA
 
-Prototip web estàtic basat en el llibre d’estil v4.3 (5 de desembre de 2026). Inclou 13 presentacions de 10 mòduls troncals, 39 mostres de mòdul, 27 composicions de catàleg i 35 accents cromàtics.
+Prototip web estàtic basat en el llibre d’estil v4.4 (5 de desembre de 2026). Inclou 13 presentacions de 10 mòduls troncals, 64 mostres de mòdul, 27 composicions de catàleg, 37 objectius i 35 accents de referència.
 
 ## Visualització
 

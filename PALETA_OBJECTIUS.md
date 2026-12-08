@@ -1,6 +1,6 @@
-# Paleta didàctica v4.4
+# Paleta didàctica v4.5
 
-Les associacions cromàtiques de la v4.3 són precedents històrics. Per a la producció nova prevalen les seccions 3.4 i 16 del [llibre d’estil v4.4](llibre_d_estil_formacio_modular_cdd_ia_v4_4.md) i la [matriu JSON](objectius-v4.4.json). Cada objectiu té un accent diferent dins del seu mòdul; els indicadors conserven la seva identitat competencial. Les relacions entre objectius, indicadors i blocs són decisions didàctiques derivades de les presentacions consultades, no noves definicions oficials.
+Referència vigent: [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_ia_v4_5.md), seccions 3.4 i 16; [matriu JSON](objectius-v4.5.json). Cada objectiu té un accent diferent dins de la presentació. Els vincles objectiu-indicador i bloc-objectiu són decisions de disseny, no una modificació del marc CDD-IA.
 
 ## M1
 
@@ -103,3 +103,16 @@ Les associacions cromàtiques de la v4.3 són precedents històrics. Per a la pr
 | 1. Prioritats professionals | `#3F6212` | 4.A.1.3, 4.A.1.1 | 7,08:1 |
 | 2. Itinerari de formació | `#15803D` | 4.A.1.1, 4.A.1.2 | 5,02:1 |
 | 3. Aprenentatge en xarxa | `#065F46` | 4.A.1.5, 4.A.2.2 | 7,68:1 |
+
+## M11
+
+| Objectiu | Accent | Indicadors relacionats | Contrast sobre blanc |
+|---|---|---|---|
+| 1. Ètica i responsabilitat humana | `#6D28D9` | 2.A.1.3, 2.A.3.1 | 7,10:1 |
+| 2. Transparència en l’ús de la IA | `#C026D3` | 2.A.3.5 | 4,71:1 |
+| 3. Criteris compartits de centre | `#881337` | 2.A.1.3, 2.A.3.1, 2.A.3.5 | 9,57:1 |
+
+
+## Actualització v4.5 (8 de desembre de 2026)
+
+El [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_ia_v4_5.md) i la [matriu v4.5](objectius-v4.5.json) són les referències vigents. Incorporen el M11, darrer mòdul: 14 presentacions d’11 mòduls, 40 objectius, 35 accents de referència. El portfoli té 109 mostres (74 de mòdul i 35 de catàleg, en 19 famílies). Els tres accents nous en el M11 es trien dins la gamma 2.A; no s’altera la paleta de referència ni els accents de M1–M10. La declaració MMM de la diapositiva 46 és provisional i no constitueix una declaració validada del portfoli. Les composicions 10.14–10.19 són propostes basades en l’estructura textual del M11; la geometria original i la renderització en navegador no s’han verificat. No s’han modificat les presentacions originals.

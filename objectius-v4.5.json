@@ -1,0 +1,772 @@
+{
+  "version": "4.5",
+  "date": "2026-12-08",
+  "order": [
+    "1",
+    "2A",
+    "2B",
+    "2C",
+    "3",
+    "4A",
+    "4B",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+  ],
+  "modules": {
+    "1": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Conceptes fonamentals",
+          "text": "Comprendre els conceptes bàsics que expliquen el funcionament dels sistemes d'IA.",
+          "color": "#0F766E",
+          "indicators": [
+            "1.A.1.1"
+          ],
+          "contrast": 5.47
+        },
+        {
+          "number": 2,
+          "label": "Paradigmes de la IA",
+          "text": "Identificar els principals tipus de sistemes d'IA i les diferències entre ells.",
+          "color": "#3730A3",
+          "indicators": [
+            "1.A.1.2"
+          ],
+          "contrast": 9.93
+        },
+        {
+          "number": 3,
+          "label": "IA i tecnologies digitals",
+          "text": "Reconèixer quines funcions de les eines digitals incorporen IA i quines segueixen regles fixes.",
+          "color": "#0277B5",
+          "indicators": [
+            "1.A.1.3"
+          ],
+          "contrast": 4.87
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "IA i eines digitals",
+          "objective": 3
+        },
+        {
+          "number": 2,
+          "label": "Models d’IA",
+          "objective": 1
+        },
+        {
+          "number": 3,
+          "label": "Paradigmes de la IA",
+          "objective": 2
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/1_ypIO63D7-ZcyuJfN3ZD2W0Qg7BSNs8vwHEVaAyrSao/edit"
+    },
+    "3": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Protecció de dades",
+          "text": "Identificar dades personals en tasques docents i preparar alternatives segures.",
+          "color": "#075985",
+          "indicators": [
+            "1.A.3.1",
+            "1.A.3.3"
+          ],
+          "contrast": 7.56
+        },
+        {
+          "number": 2,
+          "label": "Errors i biaixos dels materials",
+          "text": "Reconèixer errors i biaixos en materials docents generats amb IA.",
+          "color": "#4338CA",
+          "indicators": [
+            "1.A.3.1"
+          ],
+          "contrast": 7.9,
+          "note": "Relació transversal amb l'avaluació de riscos; no és una equivalència literal. La lectura crítica 2.A.2.1 és afí, però no figura al tancament del M3."
+        },
+        {
+          "number": 3,
+          "label": "Riscos d’incorporació d’eines",
+          "text": "Valorar els riscos que cal considerar abans d'incorporar una eina d'IA al centre.",
+          "color": "#0E7490",
+          "indicators": [
+            "1.A.3.1",
+            "1.A.3.2",
+            "1.A.3.3"
+          ],
+          "contrast": 5.36
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "Protecció de dades",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Revisió de materials creats amb IA",
+          "objective": 2
+        },
+        {
+          "number": 3,
+          "label": "Riscos i garanties d’ús",
+          "objective": 3
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/11NkdvmCmdGo-vfo1vf5pB_ijjZZSOTww_5_89l78mNw/edit"
+    },
+    "5": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Petjada mediambiental",
+          "text": "Comprendre la petjada mediambiental de la IA i justificar quan limitar-ne l'ús.",
+          "color": "#C026D3",
+          "indicators": [
+            "2.A.3.2"
+          ],
+          "contrast": 4.71
+        },
+        {
+          "number": 2,
+          "label": "Valors ètics",
+          "text": "Identificar els valors ètics implicats en l'ús educatiu i social de la IA.",
+          "color": "#6D28D9",
+          "indicators": [
+            "2.A.3.1"
+          ],
+          "contrast": 7.1
+        },
+        {
+          "number": 3,
+          "label": "Drets d’autoria",
+          "text": "Respectar els drets d'autoria dels materials facilitats a la IA i llicenciar els recursos compartits.",
+          "color": "#881337",
+          "indicators": [
+            "2.A.3.4"
+          ],
+          "contrast": 9.57
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "Petjada mediambiental",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Conseqüències socials",
+          "objective": 2
+        },
+        {
+          "number": 3,
+          "label": "Drets d’autoria",
+          "objective": 3
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/16_r8D7ZK_wVjnf8DmF0Djjcb16nfbMRv5xBe0BJrx2g/edit"
+    },
+    "6": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Selecció de recursos",
+          "text": "Explorar eines amb IA i seleccionar-les segons l'objectiu d'aprenentatge.",
+          "color": "#B45309",
+          "indicators": [
+            "3.A.1.1"
+          ],
+          "contrast": 5.02
+        },
+        {
+          "number": 2,
+          "label": "Fonts curriculars",
+          "text": "Explorar l'ús de fonts curriculars per al disseny didàctic amb IA.",
+          "color": "#9A3412",
+          "indicators": [
+            "3.A.1.3",
+            "3.A.1.1"
+          ],
+          "contrast": 7.31
+        },
+        {
+          "number": 3,
+          "label": "Cocreació i revisió",
+          "text": "Cocrear una activitat i revisar-ne els biaixos pedagògics.",
+          "color": "#BE123C",
+          "indicators": [
+            "3.A.1.2"
+          ],
+          "contrast": 6.29
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "Disseny i selecció",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Fonts curriculars i IA",
+          "objective": 2
+        },
+        {
+          "number": 3,
+          "label": "Cocreació didàctica",
+          "objective": 3
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/1nZgklDie1SuxARtS5Z50KbIKAeCfLbGBbKwt0m14Zh0/edit"
+    },
+    "7": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Personalització",
+          "text": "Comprendre els avantatges i les limitacions de la IA per personalitzar l'aprenentatge.",
+          "color": "#B35B05",
+          "indicators": [
+            "3.A.2.1"
+          ],
+          "contrast": 4.76
+        },
+        {
+          "number": 2,
+          "label": "Bastides de suport",
+          "text": "Crear i adaptar bastides de suport amb IA per afavorir l'autonomia de l'alumnat.",
+          "color": "#C2410C",
+          "indicators": [
+            "3.A.2.2"
+          ],
+          "contrast": 5.18
+        },
+        {
+          "number": 3,
+          "label": "Recursos multinivell accessibles",
+          "text": "Elaborar recursos multinivell amb IA incorporant criteris d'accessibilitat digital.",
+          "color": "#9F1239",
+          "indicators": [
+            "3.A.2.2"
+          ],
+          "contrast": 8.02
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "Personalització i inclusió",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Bastides de suport",
+          "objective": 2
+        },
+        {
+          "number": 3,
+          "label": "Recursos multinivell accessibles",
+          "objective": 3
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/1QYMn6odeX_50gpOYL3O57GkMWGyQQ-XY5VYf0Cm5KmY/edit"
+    },
+    "8": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Detecció i autoria",
+          "text": "Valorar les característiques dels textos d'IA i la fiabilitat i privacitat de les eines de detecció i revisió d'historial.",
+          "color": "#991B1B",
+          "indicators": [
+            "3.A.3.3"
+          ],
+          "contrast": 8.31
+        },
+        {
+          "number": 2,
+          "label": "Criteris d’ús permès",
+          "text": "Establir criteris d'ús permès de la IA en activitats d'aprenentatge i avaluació.",
+          "color": "#B45309",
+          "indicators": [
+            "3.A.3.2"
+          ],
+          "contrast": 5.02
+        },
+        {
+          "number": 3,
+          "label": "Instruments d’avaluació",
+          "text": "Dissenyar instruments d'avaluació amb IA per afavorir la regulació dels aprenentatges.",
+          "color": "#DC2626",
+          "indicators": [
+            "3.A.3.1"
+          ],
+          "contrast": 4.83
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "Detecció i autoria",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Ús permès de la IA",
+          "objective": 2
+        },
+        {
+          "number": 3,
+          "label": "Instruments d’avaluació",
+          "objective": 3
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/1c5_A3vcthFc99URgcmIuozZTZ16vLPdChE_CyOx1sR0/edit"
+    },
+    "9": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Criteri professional",
+          "text": "Avaluar els beneficis i els riscos de la IA en la càrrega de treball i l'autonomia professional docent.",
+          "color": "#065F46",
+          "indicators": [
+            "4.A.2.1"
+          ],
+          "contrast": 7.68
+        },
+        {
+          "number": 2,
+          "label": "Processament d’informació",
+          "text": "Aplicar eines d'IA al processament i l'organització de la informació professional docent.",
+          "color": "#1D4ED8",
+          "indicators": [
+            "1.A.2.1"
+          ],
+          "contrast": 6.7
+        },
+        {
+          "number": 3,
+          "label": "Automatització supervisada",
+          "text": "Experimentar amb l'automatització supervisada de tasques de gestió i organització docent mitjançant agents d'IA.",
+          "color": "#0E7490",
+          "indicators": [
+            "1.A.2.1",
+            "4.A.2.1"
+          ],
+          "contrast": 5.36
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "Criteri professional",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Processament de la informació",
+          "objective": 2
+        },
+        {
+          "number": 3,
+          "label": "Automatització supervisada",
+          "objective": 3
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/1f8q4lhbL__7Z2orgY7c1BhkJ9S4O76V583Aeo0xgfCc/edit"
+    },
+    "10": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Prioritats professionals",
+          "text": "Prioritzar els àmbits de desenvolupament professional en IA a partir de les necessitats competencials detectades.",
+          "color": "#3F6212",
+          "indicators": [
+            "4.A.1.3",
+            "4.A.1.1"
+          ],
+          "contrast": 7.08
+        },
+        {
+          "number": 2,
+          "label": "Itinerari de formació",
+          "text": "Dissenyar un itinerari personal de formació contínua en IA.",
+          "color": "#15803D",
+          "indicators": [
+            "4.A.1.1",
+            "4.A.1.2"
+          ],
+          "contrast": 5.02
+        },
+        {
+          "number": 3,
+          "label": "Aprenentatge en xarxa",
+          "text": "Explorar comunitats d'aprenentatge i xarxes professionals vinculades a la IA per a la formació contínua i la millora de la pràctica educativa.",
+          "color": "#065F46",
+          "indicators": [
+            "4.A.1.5",
+            "4.A.2.2"
+          ],
+          "contrast": 7.68
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "Prioritats professionals",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Formació contínua amb IA",
+          "objective": 2
+        },
+        {
+          "number": 3,
+          "label": "Aprenentatge professional en xarxa",
+          "objective": 3
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/1Mjc1BFHYKoRhfv_MduGjAT5_J2ecPS3AfrYxirr-DPk/edit"
+    },
+    "11": {
+      "source": "https://docs.google.com/presentation/d/1pImm4pMPPFwQ-6x4HGeJm9iJr5_NyqF4WT-YaYevcSE/edit",
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Ètica i responsabilitat humana",
+          "text": "Analitzar les implicacions ètiques de la IA i la responsabilitat humana en les decisions educatives.",
+          "color": "#6D28D9",
+          "indicators": [
+            "2.A.1.3",
+            "2.A.3.1"
+          ],
+          "contrast": 7.1
+        },
+        {
+          "number": 2,
+          "label": "Transparència en l’ús de la IA",
+          "text": "Reflexionar sobre la participació pròpia en la creació amb IA i comunicar-ne l'ús de manera transparent.",
+          "color": "#C026D3",
+          "indicators": [
+            "2.A.3.5"
+          ],
+          "contrast": 4.71
+        },
+        {
+          "number": 3,
+          "label": "Criteris compartits de centre",
+          "text": "Formular una proposta de criteris compartits d'ús de la IA al centre a partir dels aprenentatges de la formació.",
+          "color": "#881337",
+          "indicators": [
+            "2.A.1.3",
+            "2.A.3.1",
+            "2.A.3.5"
+          ],
+          "contrast": 9.57,
+          "note": "Objectiu integrador: recupera els tres indicadors del tancament per formular una proposta de centre; no és un indicador nou ni implica aprovació institucional."
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "Ètica i responsabilitat humana",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Transparència en l’ús de la IA",
+          "objective": 2
+        },
+        {
+          "number": 3,
+          "label": "Criteris compartits de centre",
+          "objective": 3
+        }
+      ],
+      "sourceRevision": "UX-08WZBv1P-kw",
+      "sourceSlides": 46,
+      "referenceIndicators": [
+        "2.A.1.3",
+        "2.A.3.1",
+        "2.A.3.5"
+      ]
+    },
+    "2A": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Formulació d’indicacions",
+          "text": "Formular indicacions a partir d’un model.",
+          "color": "#2563EB",
+          "indicators": [
+            "1.A.2.2"
+          ],
+          "contrast": 5.17
+        },
+        {
+          "number": 2,
+          "label": "Refinament d’indicacions",
+          "text": "Refinar indicacions a partir de les respostes obtingudes.",
+          "color": "#0F766E",
+          "indicators": [
+            "1.A.2.3"
+          ],
+          "contrast": 5.47
+        },
+        {
+          "number": 3,
+          "label": "Selecció del suport",
+          "text": "Seleccionar el tipus de suport d’IA segons la tasca professional i la informació que es necessita.",
+          "color": "#3730A3",
+          "indicators": [
+            "1.A.2.1",
+            "1.A.2.3"
+          ],
+          "contrast": 9.93
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "Introducció d’indicacions",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Tria de models",
+          "objective": 3
+        },
+        {
+          "number": 3,
+          "label": "Disseny d’indicacions",
+          "objective": 1
+        },
+        {
+          "number": 4,
+          "label": "El cicle de millora",
+          "objective": 2
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/1BfPckC4KNJ5F0hhK2T5AV-pNA8-4-7Sw0AfmTgAgigc/edit"
+    },
+    "2B": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Funcions i aportacions",
+          "text": "Reconèixer diferents funcions d’IA i entendre què aporta cadascuna a una tasca docent.",
+          "color": "#1D4ED8",
+          "indicators": [
+            "1.A.2.1"
+          ],
+          "contrast": 6.7
+        },
+        {
+          "number": 2,
+          "label": "Selecció i experimentació",
+          "text": "Triar una funció segons la necessitat i valorar què modifica en el procés després de provar-la.",
+          "color": "#0F766E",
+          "indicators": [
+            "1.A.2.1",
+            "1.A.2.2",
+            "1.A.2.3"
+          ],
+          "contrast": 5.47
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "Models de conversa",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Cerca amb fonts",
+          "objective": 1
+        },
+        {
+          "number": 3,
+          "label": "Context propi i Quaderns",
+          "objective": 2
+        },
+        {
+          "number": 4,
+          "label": "Aprenentatge guiat",
+          "objective": 2
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/1nSrhsCVkHfuNkkc6AHVj4cfDfQt3WWRimbHzw82yyuI/edit"
+    },
+    "2C": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Modalitats d’entrada",
+          "text": "Distingir modalitats d’entrada oral i visual i triar-les segons la informació que necessita la tasca.",
+          "color": "#0369A1",
+          "indicators": [
+            "1.A.2.2",
+            "1.A.2.3"
+          ],
+          "contrast": 5.93
+        },
+        {
+          "number": 2,
+          "label": "Formats de resultat",
+          "text": "Seleccionar el format de resultat segons la funció prevista. Després, adaptar-hi la indicació i revisar-ne l’adequació amb una prova.",
+          "color": "#3730A3",
+          "indicators": [
+            "1.A.2.1",
+            "1.A.2.3"
+          ],
+          "contrast": 9.93
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "Entrada oral",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Imatge com a entrada",
+          "objective": 1
+        },
+        {
+          "number": 3,
+          "label": "Resultats visuals i sonors",
+          "objective": 2
+        },
+        {
+          "number": 4,
+          "label": "Resultat editable i interactiu",
+          "objective": 2
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/15OZf6gPcu5RlkiVwrbgWhBwbmGQ1NwAl_shRRE1ppM4/edit"
+    },
+    "4A": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Delegació cognitiva",
+          "text": "Comprendre la delegació cognitiva i els riscos de dependència excessiva de la IA.",
+          "color": "#6D28D9",
+          "indicators": [
+            "2.A.1.2"
+          ],
+          "contrast": 7.1
+        },
+        {
+          "number": 2,
+          "label": "Interessos comercials",
+          "text": "Reconèixer com els biaixos i els interessos comercials poden condicionar els sistemes d'IA.",
+          "color": "#A21CAF",
+          "indicators": [
+            "2.A.1.1"
+          ],
+          "contrast": 6.32
+        },
+        {
+          "number": 3,
+          "label": "Antropomorfització",
+          "text": "Identificar l'antropomorfització i evitar atribuir qualitats humanes a la IA.",
+          "color": "#BE185D",
+          "indicators": [
+            "2.A.2.2"
+          ],
+          "contrast": 6.04
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "La delegació cognitiva",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Els interessos comercials",
+          "objective": 2
+        },
+        {
+          "number": 3,
+          "label": "La relació entre la IA i les persones usuàries",
+          "objective": 3
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/1n5hEuNZ4KrESeo4v61i2SQEuC3krUzDPEyFkciPunkM/edit"
+    },
+    "4B": {
+      "objectives": [
+        {
+          "number": 1,
+          "label": "Errors i limitacions",
+          "text": "Reconèixer errors i limitacions en respostes generades per IA.",
+          "color": "#A21CAF",
+          "indicators": [
+            "2.A.2.1"
+          ],
+          "contrast": 6.32
+        },
+        {
+          "number": 2,
+          "label": "Biaixos de dades i disseny",
+          "text": "Identificar biaixos relacionats amb les dades i les decisions de disseny.",
+          "color": "#581C87",
+          "indicators": [
+            "2.A.2.1",
+            "2.A.2.3"
+          ],
+          "contrast": 10.88
+        },
+        {
+          "number": 3,
+          "label": "Verificació i transparència",
+          "text": "Aplicar una verificació amb fonts fiables i valorar la transparència dels sistemes.",
+          "color": "#9D174D",
+          "indicators": [
+            "2.A.2.3",
+            "2.A.2.4"
+          ],
+          "contrast": 7.88
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "label": "Errors de la IA",
+          "objective": 1
+        },
+        {
+          "number": 2,
+          "label": "Biaixos de la IA",
+          "objective": 2
+        },
+        {
+          "number": 3,
+          "label": "Verificació de continguts",
+          "objective": 3
+        }
+      ],
+      "source": "https://docs.google.com/presentation/d/14Z3qOhfT_vKlqNPMsi28ZfebbAogzVXgsgPUouTeVPk/edit"
+    }
+  }
+}

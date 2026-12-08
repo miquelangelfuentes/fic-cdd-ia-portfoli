@@ -41,3 +41,8 @@ S’han incorporat 27 mostres de les 13 famílies del llibre d’estil (66 mostr
 ## Actualització v4.4 (7 de desembre de 2026)
 
 Prevalen les seccions 3.4 i 16 del [llibre d’estil v4.4](llibre_d_estil_formacio_modular_cdd_ia_v4_4.md) i la [paleta didàctica](PALETA_OBJECTIUS.md). Els 37 objectius de les 13 presentacions tenen accents locals diferents dins de cada mòdul; els 35 accents d’indicadors es conserven com a referència competencial. El portfoli té 91 mostres (64 de mòdul, 27 de catàleg). Els accents locals donen contrast calculat de 4,71:1 a 10,88:1 sobre blanc. La revisió és estructural i documental; no s’han modificat les presentacions originals ni executat l’auditoria visual en navegador o en projecció.
+
+
+## Actualització v4.5 (8 de desembre de 2026)
+
+El [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_ia_v4_5.md) i la [matriu v4.5](objectius-v4.5.json) són les referències vigents. Incorporen el M11, darrer mòdul: 14 presentacions d’11 mòduls, 40 objectius, 35 accents de referència. El portfoli té 109 mostres (74 de mòdul i 35 de catàleg, en 19 famílies). Els tres accents nous en el M11 es trien dins la gamma 2.A; no s’altera la paleta de referència ni els accents de M1–M10. La declaració MMM de la diapositiva 46 és provisional i no constitueix una declaració validada del portfoli. Les composicions 10.14–10.19 són propostes basades en l’estructura textual del M11; la geometria original i la renderització en navegador no s’han verificat. No s’han modificat les presentacions originals.

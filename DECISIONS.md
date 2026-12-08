@@ -140,3 +140,8 @@ Mesures de seguretat i privacitat: **`#075985`**, blau fosc de la família 1.A, 
 ## Tractament dels recursos pendents
 
 Les fotografies i captures tenen marcs gris #D4D4D4 sense ombres. Els espais del logotip i el segell CC no tenen marc. No s’hi insereixen substituts ni s’assignen llicències. L’auditoria visual exhaustiva, axe-core i lector de pantalla s’ajornen. Les mostres HTML no substitueixen les presentacions originals ni n’alteren el contingut o la configuració.
+
+
+## Actualització v4.5 (8 de desembre de 2026)
+
+El [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_ia_v4_5.md) i la [matriu v4.5](objectius-v4.5.json) són les referències vigents. Incorporen el M11, darrer mòdul: 14 presentacions d’11 mòduls, 40 objectius, 35 accents de referència. El portfoli té 109 mostres (74 de mòdul i 35 de catàleg, en 19 famílies). Els tres accents nous en el M11 es trien dins la gamma 2.A; no s’altera la paleta de referència ni els accents de M1–M10. La declaració MMM de la diapositiva 46 és provisional i no constitueix una declaració validada del portfoli. Les composicions 10.14–10.19 són propostes basades en l’estructura textual del M11; la geometria original i la renderització en navegador no s’han verificat. No s’han modificat les presentacions originals.

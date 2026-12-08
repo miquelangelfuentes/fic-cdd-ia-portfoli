@@ -46,3 +46,25 @@ Prevalen les seccions 3.4 i 16 del [llibre d’estil v4.4](llibre_d_estil_formac
 ## Actualització v4.5 (8 de desembre de 2026)
 
 El [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_ia_v4_5.md) i la [matriu v4.5](objectius-v4.5.json) són les referències vigents. Incorporen el M11, darrer mòdul: 14 presentacions d’11 mòduls, 40 objectius, 35 accents de referència. El portfoli té 109 mostres (74 de mòdul i 35 de catàleg, en 19 famílies). Els tres accents nous en el M11 es trien dins la gamma 2.A; no s’altera la paleta de referència ni els accents de M1–M10. La declaració MMM de la diapositiva 46 és provisional i no constitueix una declaració validada del portfoli. Les composicions 10.14–10.19 són propostes basades en l’estructura textual del M11; la geometria original i la renderització en navegador no s’han verificat. No s’han modificat les presentacions originals.
+
+
+## Ampliació de les mostres per presentació (8 de desembre de 2026)
+
+Totes les 14 presentacions tenen exactament 10 mostres, 140 en total, més 35 composicions del catàleg (175 mostres HTML). Es mantenen les paletes i el llibre d’estil v4.5. Els mòduls amb tres blocs segueixen habitualment portada, índex, objectius, separador i contingut de cada bloc, i una tasca del Banc del centre. El M11 conserva la declaració provisional final; M2A, M2B i M2C prioritzen la diversitat de funcions i pràctiques. Les mostres són reconstruccions abreujades basades en els textos consultats, amb els recursos originals reservats. Verificació estructural: 10 mostres i 10 números de diapositiva diferents per presentació; 175 en total; 35 accents de referència, 40 objectius; sintaxi JavaScript vàlida, cap ID duplicat ni enllaç intern sense destinació. No s’ha fet una auditoria visual en navegador ni s’han modificat les presentacions originals.
+
+| Presentació | Diapositives de referència |
+|---|---|
+| M1 | 1, 2, 3, 5, 8, 15, 19, 31, 32, 41 |
+| M2A | 1, 2, 3, 4, 8, 12, 17, 26, 27, 36 |
+| M2B | 1, 2, 3, 4, 8, 11, 18, 23, 24, 25 |
+| M2C | 1, 2, 3, 6, 10, 14, 18, 22, 27, 28 |
+| M3 | 1, 2, 3, 4, 19, 20, 22, 28, 41, 53 |
+| M4A | 1, 2, 3, 5, 8, 14, 18, 23, 28, 33 |
+| M4B | 1, 2, 3, 5, 14, 17, 24, 26, 34, 37 |
+| M5 | 1, 2, 3, 4, 11, 17, 20, 22, 24, 37 |
+| M6 | 1, 2, 3, 5, 12, 15, 23, 25, 34, 40 |
+| M7 | 1, 2, 3, 5, 9, 15, 18, 27, 33, 39 |
+| M8 | 1, 2, 3, 5, 14, 23, 25, 32, 37, 47 |
+| M9 | 1, 2, 3, 5, 10, 12, 21, 26, 31, 45 |
+| M10 | 1, 2, 3, 5, 11, 13, 24, 37, 39, 47 |
+| M11 | 1, 2, 3, 5, 11, 18, 21, 34, 36, 46 |

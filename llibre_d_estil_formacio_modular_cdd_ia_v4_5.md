@@ -458,23 +458,23 @@ Els títols i cossos de les composicions amb text esquerre tenen una amplada de 
 
 **Proposta de reproducció v4.5, derivada del contingut de la presentació consultada.** Títol i consigna; primera columna amb els àmbits i una escala ordinal de quatre nivells amb denominacions completes. En projecció, mantenir les columnes de resposta alineades i els espais de selecció sense emplenar; en HTML, taula semàntica amb capçaleres de fila i columna. L'activitat inicial és transversal: filets i text neutres. No suggerir respostes ni convertir l'escala en una valoració automàtica.
 
-### 10.15. Inventari de conceptes o àmbits (M11, diapositives 6 i 35)
+### 10.15. Inventari de conceptes o àmbits (M11, diapositives 6 i 39)
 
 Quan hi ha set o vuit àmbits equivalents, disposar-los en dues files de fins a quatre columnes a la graella útil de 1120 px. Un sol accent local per als filets o les etiquetes; text negre i ordre de lectura per files. No assignar colors diferents a categories que no siguin objectius. Deixar espai per a la font; no completar artificialment una fila incompleta.
 
-### 10.16. Procés de responsabilitat i cicle de millora (M11, diapositives 11 i 36)
+### 10.16. Procés de responsabilitat i cicle de millora (M11, diapositives 11 i 42)
 
 El procés lineal relaciona fases, responsables i funcions; fletxes funcionals indiquen l'ordre. El cicle de millora relaciona orientacions, aprenentatge organitzatiu i avaluació, amb el Banc del centre com a recurs compartit, no com una quarta fase. Reconstruir els esquemes amb formes natives agrupades a Presentacions de Google; mantenir una alternativa textual ordenada. En HTML, els nodes i els connectors han de representar relacions, sense dependre únicament del color.
 
-### 10.17. Escala de participació de la IA (M11, diapositives 21 i 30)
+### 10.17. Escala de participació de la IA (M11, diapositives 25–30)
 
 Cinc posicions en ordre de menys a més mediació de la IA. Mostrar les denominacions formals i informals de la font MMM, amb l'original anglès quan correspongui. No confondre els graus amb percentatges, nivells de qualitat o els colors dels objectius. Reservar espai per a les etiquetes originals i conservar-ne l'ordre i l'atribució; el portfoli no en reprodueix els pictogrames. En lectura estreta, disposició vertical ordenada. L'accent de l'objectiu només s'utilitza per orientar la lectura de la diapositiva.
 
-### 10.18. Declaració de transparència per tasques (M11, diapositives 29 i 46)
+### 10.18. Declaració de transparència per tasques (M11, diapositiva 33)
 
-Relacionar cada tasca o grup de tasques amb el grau de participació i, si escau, la justificació de les decisions humanes. Repetir una etiqueta quan diferents tasques comparteixen el mateix grau; no inventar una distribució percentual. La mostra de la diapositiva 29 és fictícia. La declaració de la diapositiva 46 és provisional i pendent de validació de l'equip autor: conservar aquesta advertència en qualsevol reproducció. La declaració final és transversal i usa neutres, sense atribuir-li un objectiu exclusiu. Els recursos gràfics MMM són independents de la paleta didàctica.
+Relacionar cada tasca o grup de tasques amb el grau de participació i, si escau, la justificació de les decisions humanes. Repetir una etiqueta quan diferents tasques comparteixen el mateix grau; no inventar una distribució percentual. La diapositiva 33 mostra un exemple fictici, no una declaració sobre com es va elaborar el mòdul o el portfoli. El catàleg en presenta dues maquetacions: una amb l’accent de l’objectiu i una de neutra a partir de la mateixa font. Els recursos gràfics MMM són independents de la paleta didàctica.
 
-### 10.19. Fitxa de treball amb camps oberts (M11, diapositiva 31)
+### 10.19. Fitxa de treball amb camps oberts (M11, diapositiva 35)
 
 Consigna, camp d'identificació del producte i taula de tres columnes (tasca, etiqueta MMM, justificació i decisions humanes). Distingir l'exemple emplenat dels camps buits; deixar espai per a la reflexió final. No convertir una fitxa de mostra en un formulari que aparenti desar dades. Mantenir l'ordre semàntic i una presentació lineal llegible en mòbil.
 

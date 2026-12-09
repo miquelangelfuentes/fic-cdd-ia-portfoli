@@ -48,15 +48,15 @@ Prevalen les seccions 3.4 i 16 del [llibre d’estil v4.4](llibre_d_estil_formac
 
 ## Actualització v4.5 (8 de desembre de 2026)
 
-El [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_ia_v4_5.md) i la [matriu v4.5](objectius-v4.5.json) són les referències vigents. Incorporen el M11, darrer mòdul: 14 presentacions d’11 mòduls, 40 objectius, 35 accents de referència. El portfoli té 109 mostres (74 de mòdul i 35 de catàleg, en 19 famílies). Els tres accents nous en el M11 es trien dins la gamma 2.A; no s’altera la paleta de referència ni els accents de M1–M10. La declaració MMM de la diapositiva 46 és provisional i no constitueix una declaració validada del portfoli. Les composicions 10.14–10.19 són propostes basades en l’estructura textual del M11; la geometria original i la renderització en navegador no s’han verificat. No s’han modificat les presentacions originals.
+El [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_ia_v4_5.md) i la [matriu v4.5](objectius-v4.5.json) són les referències vigents. Incorporen el M11, darrer mòdul: 14 presentacions d’11 mòduls, 40 objectius, 35 accents de referència. El portfoli té 175 mostres (140 de mòdul i 35 de catàleg, en 19 famílies). Els tres accents nous en el M11 es trien dins la gamma 2.A; no s’altera la paleta de referència ni els accents de M1–M10. La declaració d’ús de la IA per tasques de la diapositiva 33 de l’M11 és un exemple fictici; no descriu l’elaboració del mòdul ni del portfoli. Les composicions 10.14–10.19 són propostes basades en l’estructura textual del M11; la geometria original i la renderització en navegador no s’han verificat. No s’han modificat les presentacions originals.
 
 | Secció | Composició | Criteri i referència |
 |---|---|---|
 | 10.14 | Matriu d’autovaloració o acord | Activitat transversal amb escala ordinal i espais de resposta sense emplenar. Secció 10.14 · M11, diap. 4. |
-| 10.15 | Inventari de vuit àmbits | Dues files de quatre conceptes amb el mateix accent. Secció 10.15 · M11, diap. 35. |
+| 10.15 | Inventari de vuit àmbits | Dues files de quatre conceptes amb el mateix accent. Secció 10.15 · M11, diap. 39. |
 | 10.16 | Procés lineal de responsabilitat | Fases, responsables i funcions; connectors funcionals. Secció 10.16 · M11, diap. 11. |
-| 10.16 | Cicle de millora i recurs compartit | Tres fases de millora; el Banc del centre no és una quarta fase. Secció 10.16 · M11, diap. 36. |
-| 10.17 | Escala de participació de la IA | Cinc graus en ordre; els noms es mantenen i es reserven els espais dels pictogrames. Secció 10.17 · M11, diap. 21. |
-| 10.18 | Declaració de transparència fictícia | Grau de participació i tasca; no representa percentatges. Secció 10.18 · M11, diap. 29. |
-| 10.18 | Declaració de transparència final | Declaració provisional del M11, pendent de validació; composició transversal neutra. Secció 10.18 · M11, diap. 46. |
-| 10.19 | Fitxa d’anàlisi del procés de creació | Exemple emplenat i camps oberts; mostra estàtica, no formulari. Secció 10.19 · M11, diap. 31. |
+| 10.16 | Cicle de millora i recurs compartit | Tres fases de millora; el Banc del centre no és una quarta fase. Secció 10.16 · M11, diap. 42. |
+| 10.17 | Escala de participació de la IA | Cinc graus en ordre; els noms es mantenen i es reserven els espais dels pictogrames. Secció 10.17 · M11, diap. 25. |
+| 10.18 | Declaració fictícia amb accent d’objectiu | Grau de participació i tasca; no representa percentatges. Secció 10.18 · M11, diap. 33. |
+| 10.18 | Declaració fictícia amb estil neutre | Variant editorial de la mateixa font, amb filets neutres. No és una declaració del portfoli. Secció 10.18 · M11, diap. 33. |
+| 10.19 | Fitxa d’anàlisi del procés de creació | Exemple emplenat i camps oberts; mostra estàtica, no formulari. Secció 10.19 · M11, diap. 35. |

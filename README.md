@@ -2,7 +2,7 @@
 
 ## Actualització v4.5 (8 de desembre de 2026)
 
-El [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_ia_v4_5.md) i la [matriu v4.5](objectius-v4.5.json) són les referències vigents. Incorporen el M11, darrer mòdul: 14 presentacions d’11 mòduls, 40 objectius, 35 accents de referència. El portfoli té 175 mostres (140 de mòdul, 10 per presentació, i 35 de catàleg, en 19 famílies). Els tres accents nous en el M11 es trien dins la gamma 2.A; no s’altera la paleta de referència ni els accents de M1–M10. La declaració MMM de la diapositiva 46 és provisional i no constitueix una declaració validada del portfoli. Les composicions 10.14–10.19 són propostes basades en l’estructura textual del M11; la geometria original i la renderització en navegador no s’han verificat. No s’han modificat les presentacions originals.
+El [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_ia_v4_5.md) i la [matriu v4.5](objectius-v4.5.json) són les referències vigents. Incorporen el M11, darrer mòdul: 14 presentacions d’11 mòduls, 40 objectius, 35 accents de referència. El portfoli té 175 mostres (140 de mòdul, 10 per presentació, i 35 de catàleg, en 19 famílies). Els tres accents nous en el M11 es trien dins la gamma 2.A; no s’altera la paleta de referència ni els accents de M1–M10. La declaració d’ús de la IA per tasques de la diapositiva 33 de l’M11 és un exemple fictici; no descriu l’elaboració del mòdul ni del portfoli. Les composicions 10.14–10.19 són propostes basades en l’estructura textual del M11; la geometria original i la renderització en navegador no s’han verificat. No s’han modificat les presentacions originals.
 
 
 ## Consulta
@@ -49,7 +49,7 @@ El [catàleg de composicions](COMPOSICIONS.md) cobreix les 13 famílies de la se
 
 ## Ampliació de les mostres per presentació (8 de desembre de 2026)
 
-Totes les 14 presentacions tenen exactament 10 mostres, 140 en total, més 35 composicions del catàleg (175 mostres HTML). Es mantenen les paletes i el llibre d’estil v4.5. Els mòduls amb tres blocs segueixen habitualment portada, índex, objectius, separador i contingut de cada bloc, i una tasca del Banc del centre. El M11 conserva la declaració provisional final; M2A, M2B i M2C prioritzen la diversitat de funcions i pràctiques. Les mostres són reconstruccions abreujades basades en els textos consultats, amb els recursos originals reservats. Verificació estructural: 10 mostres i 10 números de diapositiva diferents per presentació; 175 en total; 35 accents de referència, 40 objectius; sintaxi JavaScript vàlida, cap ID duplicat ni enllaç intern sense destinació. No s’ha fet una auditoria visual en navegador ni s’han modificat les presentacions originals.
+Totes les 14 presentacions tenen exactament 10 mostres, 140 en total, més 35 composicions del catàleg (175 mostres HTML). Es mantenen les paletes i el llibre d’estil v4.5. Els mòduls amb tres blocs segueixen habitualment portada, índex, objectius, separador i contingut de cada bloc, i una tasca del Banc del centre. El M11 inclou l’exemple fictici de la diapositiva 33; M2A, M2B i M2C prioritzen la diversitat de funcions i pràctiques. Les mostres són reconstruccions abreujades basades en els textos consultats, amb els recursos originals reservats. Verificació estructural: 10 mostres i 10 números de diapositiva diferents per presentació; 175 en total; 35 accents de referència, 40 objectius; sintaxi JavaScript vàlida, cap ID duplicat ni enllaç intern sense destinació. No s’ha fet una auditoria visual en navegador ni s’han modificat les presentacions originals.
 
 | Presentació | Diapositives de referència |
 |---|---|
@@ -66,4 +66,4 @@ Totes les 14 presentacions tenen exactament 10 mostres, 140 en total, més 35 co
 | M8 | 1, 2, 3, 5, 14, 23, 25, 32, 37, 47 |
 | M9 | 1, 2, 3, 5, 10, 12, 21, 26, 31, 45 |
 | M10 | 1, 2, 3, 5, 11, 13, 24, 37, 39, 47 |
-| M11 | 1, 2, 3, 5, 11, 18, 21, 34, 36, 46 |
+| M11 | 1, 2, 3, 5, 11, 20, 25, 33, 38, 42 |

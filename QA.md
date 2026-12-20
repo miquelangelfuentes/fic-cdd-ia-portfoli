@@ -94,3 +94,8 @@ S'han recuperat les deu icones originals Lucide de D7 i D12. A la mostra web de 
 ## Selecció del portfoli M8 v2 (20 de desembre de 2026)
 
 Es recupera el límit de deu mostres per presentació. S'han substituït les 43 reconstruccions per deu mostres editorials netes (D1, D2, D3, D4, D5, D9, D14, D30, D39 i D52), amb enllaços a les diapositives originals. Es conserven els precedents del llibre d'estil, sense necessitat de reproduir-los tots al portfoli. Les noves imatges utilitzen SVG de geometria explícita i text SVG natiu, sense foreignObject; la declaració conserva els cinc pictogrames MMM de la variant adaptada. El portfoli torna a tenir 140 mostres de mòdul i 37 de catàleg (177 totals). La verificació visual en navegador queda pendent.
+
+
+### Selecció definitiva de les deu mostres del M8 v2 (20 de desembre de 2026)
+
+La declaració fixa d'ús de la IA queda exclosa del mostrari de cada mòdul: és una diapositiva comuna i no aporta varietat a la selecció. Se substitueix D2 per D42 (taula amb icones Lucide originals: cerca, brúixola, gràfic de columnes i llista de verificació). Selecció vigent: D1, D3, D4, D5, D9, D14, D30, D39, D42 i D52. Es mantenen deu mostres per presentació (140 de mòdul i 37 de catàleg). La declaració de la presentació nativa no s'ha modificat. La mostra de D42 es representa amb SVG de text i geometria explícits, sense capes superposades, i taula HTML en la versió de lectura. Pendent de comprovació visual en el web desplegat.

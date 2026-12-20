@@ -19,7 +19,7 @@ La versió 4.5 conserva el sistema cromàtic de la v4.4 i incorpora el M11, darr
 
 ---
 
-La v4.6 introdueix les disposicions verticals de quatre unitats, la variant ascendent de tres fases, la selecció prèvia d'infografies, etiquetes més visibles i índex enllaçat. Les noves normes de l'apartat 17 prevalen sobre les mesures històriques; l'auditoria VCER es reserva al tancament global.
+La v4.6 introdueix les disposicions verticals de quatre unitats, la variant ascendent de tres fases, la selecció prèvia d'infografies, etiquetes més visibles i índex enllaçat. Les normes de l'apartat 17 van actualitzar les mesures històriques; la v4.7 (apartat 18) en resol les discrepàncies; l'auditoria VCER es reserva al tancament global.
 
 La v4.7 consolida les decisions del M8 v2. La nova portada, la declaració fixa en segona posició, l'índex horitzontal, la carpeta personal i els criteris d'infografies i icones es defineixen a l'apartat 18, que preval sobre les normes incompatibles anteriors.
 
@@ -350,7 +350,7 @@ El disseny inicial descrivia Inter Light, SemiBold i ExtraBold per al prototip w
 | Subtítol de concepte (variant 8) | 14,25 | 19 | 700 |
 | Cos i numeració habitual de passos | 13,5 | 18 | 400 / 700 respectivament |
 | Taules | 12,75 | 17 | 400 / 700 |
-| Identificació del mòdul (v4.6) | 18 | 24 | 700 |
+| Identificació del mòdul (v4.7) | 33 | 44 | 700 |
 | Nom de la formació i número de pàgina | 12 | 16 | 400 / 700 segons funció |
 | Enllaç de tancament | 12 | 16 | 700 |
 | Etiqueta de categoria (v4.6) | 15 | 20 | 700 |
@@ -372,13 +372,13 @@ Les capses es donen en `(x,y,w,h)` en px de referència. Les dimensions textuals
 
 ### 10.1. Portada (1)
 
-- Fons #111111. Identificació del mòdul `(80,56,350,34)` en 18 pt 700 gris clar (v4.6); nom de la formació `(1000,56,250,19)` en 12 pt 400 gris clar.
+- Fons #111111. Identificació del mòdul `(80,56,360,53)` en 33 pt 700 blanc (v4.7); nom de la formació `(1000,56,250,19)` en 12 pt 400 blanc. Vegeu 18.1.
 - Pregunta o títol principal `(80,272,1123,179)`, 33 pt 700, blanc. Fer créixer o centrar verticalment la capsa segons la longitud sense perdre aire.
 - Filet inferior `(80,603,1120,1)` #333333; logotip blanc institucional `(80,624,227,46)` amb proporció original (4,95:1). No redibuixar ni estirar el logotip.
 
 ### 10.2. Índex i objectius (2-3)
 
-**Índex (precedent històric):** en la v4.6, quatre blocs es disposen en quatre files verticals amb enllaços als separadors (10.20 i 17.5). Títol `(80,56,1120,44)`. Graella de quatre columnes a `y=300`, filet d'accent de 2 px. Dins de cada columna: número `y=322` en 21 pt; títol `y=370` en 15,75 pt (alçada 29 px); descripció `y=407` en 13,5 pt (alçada 25-47 px). Les tres capses tenen 259 px d'amplada. Amplada nominal 259 px, separació 28 px. Si el mòdul té una quantitat diferent de blocs, escollir una graella equivalent, no eliminar blocs per encaixar en quatre.
+**Índex (norma v4.7; vegeu 18.2):** quatre blocs en quatre columnes horitzontals amb enllaços als separadors. Títol `(80,56,1120,56)`. Graella a `y=300`, filet d'accent de 3 px. Dins de cada columna: número `y=323` en 18 pt; títol `y=371` en 15,75 pt (capsa de 65 px); descripció `y=440` en 13,5 pt, amb els inicis alineats. Amplada nominal 259 px, separació 28 px. Si el mòdul té una quantitat diferent de blocs, escollir una graella equivalent, no eliminar blocs per encaixar en quatre.
 
 **Objectius:** capçalera estàndard; numeració `(80,280/362/444,78,29)` en 18 pt i color vinculat a l'objectiu local; text a `x=160`, `y=282/364/446`, en 16,5 pt, amplada 1040 px i alçada 29 px en els tres objectius actuals. Pas vertical observat: 82 px; si un objectiu necessita més línies, adaptar el pas sense alterar la tipografia.
 
@@ -1003,7 +1003,7 @@ Quan tres elements constitueixin un procés amb progressió (no una comparació 
 
 ### 17.4. Etiquetes funcionals més visibles
 
-Inter 700, 15 pt (20 px) per a les etiquetes funcionals de contingut (Idea clau, Activitat, Marc conceptual i equivalents), amb el color de l'objectiu o gris funcional #666666 quan correspongui. Identificació de portada «Mòdul N»: Inter 700, 18 pt (24 px), gris clar #A3A3A3 sobre #111111. El nom institucional/de la formació es manté a 12 pt i la numeració de diapositiva a 12 pt. El missatge principal d'una Idea clau continua a 24–25 pt. Referència de capçalera: etiqueta (80,56,1120,27), títol y=92, introducció y=145 per a una línia de títol; recalcular segons mètrica, no fixar salts artificials. Portada: ampliar la capsa d'identificació a (80,56,350,34), mantenint l'equilibri amb el nom de formació. En idees clau, recentrar el conjunt etiqueta + missatge en relació amb la fotografia. No recuperar etiquetes redundants ni augmentar indiscriminadament totes les mides.
+Inter 700, 15 pt (20 px) per a les etiquetes funcionals de contingut (Idea clau, Activitat, Marc conceptual i equivalents), amb el color de l'objectiu o gris funcional #666666 quan correspongui. Identificació de portada «Mòdul N»: Inter 700, 33 pt (44 px), blanc #FFFFFF sobre #111111 (v4.7, apartat 18.1; substitueix els 18 pt de la v4.6). El nom institucional/de la formació es manté a 12 pt i la numeració de diapositiva a 12 pt. El missatge principal d'una Idea clau continua a 24–25 pt. Referència de capçalera: etiqueta (80,56,1120,27), títol y=92, introducció y=145 per a una línia de títol; recalcular segons mètrica, no fixar salts artificials. Portada: capsa d'identificació (80,56,360,53) en el precedent del M8 v2, mantenint l'equilibri amb el nom de formació. En idees clau, recentrar el conjunt etiqueta + missatge en relació amb la fotografia. No recuperar etiquetes redundants ni augmentar indiscriminadament totes les mides.
 
 ### 17.5. Llenguatge i enllaços de l'índex
 

@@ -1,6 +1,6 @@
 # Paleta didàctica v4.5
 
-Referència vigent: [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_ia_v4_5.md), seccions 3.4 i 16; [matriu JSON](objectius-v4.5.json). Cada objectiu té un accent diferent dins de la presentació. Els vincles objectiu-indicador i bloc-objectiu són decisions de disseny, no una modificació del marc CDD-IA.
+Paleta cromàtica v4.5, conservada sense canvis a la v4.7. Referència vigent: [llibre d’estil v4.7](llibre_d_estil_formacio_modular_cdd_ia_v4_7.md), seccions 3.4, 16 i 18; [matriu JSON](objectius-v4.5.json). Cada objectiu té un accent diferent dins de la presentació. Els vincles objectiu-indicador i bloc-objectiu són decisions de disseny, no una modificació del marc CDD-IA.
 
 ## M1
 
@@ -116,3 +116,6 @@ Referència vigent: [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_
 ## Actualització v4.5 (8 de desembre de 2026)
 
 El [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_ia_v4_5.md) i la [matriu v4.5](objectius-v4.5.json) són les referències vigents. Incorporen el M11, darrer mòdul: 14 presentacions d’11 mòduls, 40 objectius, 35 accents de referència. El portfoli té 175 mostres (140 de mòdul, 10 per presentació, i 35 de catàleg, en 19 famílies). Els tres accents nous en el M11 es trien dins la gamma 2.A; no s’altera la paleta de referència ni els accents de M1–M10. La declaració d’ús de la IA per tasques de la diapositiva 33 de l’M11 és un exemple fictici; no descriu l’elaboració del mòdul ni del portfoli. Les composicions 10.14–10.19 són propostes basades en l’estructura textual del M11; la geometria original i la renderització en navegador no s’han verificat. No s’han modificat les presentacions originals.
+
+
+M8 v2: els tres accents es mantenen. El bloc «Usos permissibles de la IA» correspon a l'objectiu 2; la carpeta d'aprenentatge personal és neutra.

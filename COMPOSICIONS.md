@@ -109,3 +109,8 @@ Referència vigent: [llibre d'estil v4.7](llibre_d_estil_formacio_modular_cdd_ia
 
 
 Mostres vectorials i equivalents de lectura al [M8 del portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8). No s'incrementa artificialment el recompte de famílies del catàleg anterior; l'apartat 18.5 documenta els nous precedents.
+
+
+## Selecció del portfoli M8 v2 (20 de desembre de 2026)
+
+Es recupera el límit de deu mostres per presentació. S'han substituït les 43 reconstruccions per deu mostres editorials netes (D1, D2, D3, D4, D5, D9, D14, D30, D39 i D52), amb enllaços a les diapositives originals. Es conserven els precedents del llibre d'estil, sense necessitat de reproduir-los tots al portfoli. Les noves imatges utilitzen SVG de geometria explícita i text SVG natiu, sense foreignObject; la declaració conserva els cinc pictogrames MMM de la variant adaptada. El portfoli torna a tenir 140 mostres de mòdul i 37 de catàleg (177 totals). La verificació visual en navegador queda pendent.

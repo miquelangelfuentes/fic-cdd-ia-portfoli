@@ -34,3 +34,6 @@ Quan s'hagin transformat les 14 presentacions, fer una revisió transversal de c
 ## Protecció de les diapositives comunes
 
 La diapositiva 2 és una còpia íntegra de la declaració del [M8 v2](https://docs.google.com/presentation/d/1EZPQtFn7lrMr917lhFo0t_GZfLidwuLzp4TchXyEDa4/edit#slide=id.h30ea631d1091362d_0_112). Excloure-la de substitucions globals. Verificar que la portada i l'índex segueixin els criteris de la v4.7 i que els encapçalaments i el separador de la carpeta personal coincideixin. No eliminar notes d'altres mòduls sense autorització; al M8 es van suprimir per petició expressa.
+
+
+**Portfoli (criteri de selecció).** Mantenir deu mostres representatives per presentació, no reproduir totes les diapositives. Prioritzar la portada, la declaració fixa, l'índex, els objectius i una selecció de composicions didàctiques diferenciades. Substituir les mostres anteriors quan es revisa un mòdul, en comptes d'acumular-ne de noves. Les mostres web han de ser netes i llegibles, sense capes superposades ni reconstruccions automàtiques defectuoses. Quan calgui, simplificar la representació, conservar les dades, els textos essencials i les fonts, i enllaçar la diapositiva original. No confondre les mostres web amb la declaració fixa nativa, que es conserva íntegra. Comprovar la renderització abans de donar-la per validada.

@@ -89,3 +89,8 @@ Referència vigent: [llibre d'estil v4.7](llibre_d_estil_formacio_modular_cdd_ia
 S'han contrastat els títols i les mesures de portada i índex amb l'apartat 18, els enllaços interns del M8 i les 43 referències SVG del portfoli. En la reconstrucció de la declaració s'ha corregit la fletxa horitzontal. El favicon s'adapta al tema clar o fosc del navegador. La visualització i el desplegament de Pages no s'han pogut comprovar amb navegador en aquesta sessió.
 
 S'han recuperat les deu icones originals Lucide de D7 i D12. A la mostra web de D2 s'han incorporat cinc recursos MMM de la variant color-transparent amb atribució CC BY 4.0, sense afirmar que siguin binàriament idèntics als de la diapositiva. S'han ajustat 4 formes de fletxa/triangle de les mostres D40, D44 i D45. Els recursos originals no recuperats tenen espais reservats. Pendent de comprovació visual.
+
+
+## Selecció del portfoli M8 v2 (20 de desembre de 2026)
+
+Es recupera el límit de deu mostres per presentació. S'han substituït les 43 reconstruccions per deu mostres editorials netes (D1, D2, D3, D4, D5, D9, D14, D30, D39 i D52), amb enllaços a les diapositives originals. Es conserven els precedents del llibre d'estil, sense necessitat de reproduir-los tots al portfoli. Les noves imatges utilitzen SVG de geometria explícita i text SVG natiu, sense foreignObject; la declaració conserva els cinc pictogrames MMM de la variant adaptada. El portfoli torna a tenir 140 mostres de mòdul i 37 de catàleg (177 totals). La verificació visual en navegador queda pendent.

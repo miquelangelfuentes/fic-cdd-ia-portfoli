@@ -1,5 +1,11 @@
 # Portfoli de disseny de la formació modular CDD-IA
 
+## Referència vigent: v4.7
+
+[Portfoli web](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/) | [Llibre d'estil v4.7](llibre_d_estil_formacio_modular_cdd_ia_v4_7.md) | [M8 v2](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8) | [Flux de treball](FLUX_TREBALL.md)
+
+43 mostres vectorials del M8 v2; 173 mostres de mòdul i 37 de catàleg. Reconstruccions estructurals, no captures de Google Slides. El favicon és la icona original Presentation de Lucide (llicència a LUCIDE-LICENSE.txt).
+
 ## Actualització v4.5 (8 de desembre de 2026)
 
 El [llibre d’estil v4.5](llibre_d_estil_formacio_modular_cdd_ia_v4_5.md) i la [matriu v4.5](objectius-v4.5.json) eren les referències de la v4.5. Incorporen el M11, darrer mòdul: 14 presentacions d’11 mòduls, 40 objectius, 35 accents de referència. El portfoli té 175 mostres (140 de mòdul, 10 per presentació, i 35 de catàleg, en 19 famílies). Els tres accents nous en el M11 es trien dins la gamma 2.A; no s’altera la paleta de referència ni els accents de M1–M10. La declaració d’ús de la IA per tasques de la diapositiva 33 de l’M11 és un exemple fictici; no descriu l’elaboració del mòdul ni del portfoli. Les composicions 10.14–10.19 són propostes basades en l’estructura textual del M11; la geometria original i la renderització en navegador no s’han verificat. No s’han modificat les presentacions originals.
@@ -72,3 +78,8 @@ Totes les 14 presentacions tenen exactament 10 mostres, 140 en total, més 35 co
 ## Actualització v4.6 (14 de desembre de 2026)
 
 Referència vigent: [llibre d'estil v4.6](llibre_d_estil_formacio_modular_cdd_ia_v4_6.md) i [flux de treball](FLUX_TREBALL.md). S'hi estableix una fase de selecció de candidates a infografia abans de maquetar, quatre unitats en files verticals, tres fases ascendents quan expressen una progressió, etiquetes de contingut de 15 pt i identificació de mòdul de 18 pt, consignes concretes i enllaços interns de l'índex als separadors. La paleta v4.5 es conserva. L'auditoria VCER queda reservada al tancament global. El portfoli incorpora dues variants noves (10.20 i 10.21): 177 mostres totals, 140 de mòdul i 37 de catàleg en 21 famílies. Les mesures anteriors de quatre columnes són precedents històrics. No s'han modificat les presentacions originals; pendent de prova de navegador, projecció i implementació dels enllaços natius. Els enllaços de demostració de l'índex del M1 utilitzen els identificadors documentats al llibre d'estil.
+
+
+## Actualització v4.7 (20 de desembre de 2026)
+
+Referència vigent: [llibre d'estil v4.7](llibre_d_estil_formacio_modular_cdd_ia_v4_7.md), apartat 18; [M8 v2](https://docs.google.com/presentation/d/1EZPQtFn7lrMr917lhFo0t_GZfLidwuLzp4TchXyEDa4/edit). Nova portada (identificació del mòdul blanca de 33 pt), declaració d'ús de la IA fixa i íntegra en la diapositiva 2, índex de quatre columnes horitzontals amb enllaços, objectius a la 4, carpeta d'aprenentatge personal quan es documenta la formació dels participants, registre més expositiu i infografies diferenciades, prototipades en SVG i implementades amb elements natius editables. Icones originals Lucide funcionals amb l'accent del bloc; contenidors lleugerament arrodonits. Sense imatges generades amb IA tret de petició expressa. El M8 no exigeix lliurament ni PDF i no té notes d'orador de contingut segons la decisió específica del mòdul. La paleta didàctica v4.5 es manté. La numeració del M8 a partir de la posició 36 està desalineada i queda pendent de correcció; la validació visual, proves de navegador i VCER global no s'han executat en aquesta consolidació.

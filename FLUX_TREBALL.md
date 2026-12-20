@@ -1,6 +1,6 @@
-# Flux de treball per transformar les presentacions CDD-IA (v4.6)
+# Flux de treball per transformar les presentacions CDD-IA (v4.7)
 
-14 de desembre de 2026. Aplicable a les 14 presentacions dels 11 mòduls. Referència normativa: [llibre d'estil v4.6](llibre_d_estil_formacio_modular_cdd_ia_v4_6.md); paleta vigent: [matriu d'objectius v4.5](objectius-v4.5.json), sense canvis cromàtics. Treballar sobre una còpia i conservar l'original.
+20 de desembre de 2026. Aplicable a les 14 presentacions dels 11 mòduls. Referència normativa: [llibre d'estil v4.7](llibre_d_estil_formacio_modular_cdd_ia_v4_7.md); paleta vigent: [matriu d'objectius v4.5](objectius-v4.5.json), sense canvis cromàtics. Treballar sobre una còpia i conservar l'original.
 
 ## Lots per presentació
 
@@ -8,15 +8,15 @@
 |---|---|---|
 | 1 | 1. Inventari | Llegir la presentació original: objectius, indicadors, seqüència didàctica, notes, imatges, gràfics, enllaços i llicències. |
 | 1 | 2. Revisió editorial | Revisar amb Declauding quan correspongui i amb el TERMCAT; evitar «hipòtesi» en consignes genèriques, reformular amb verbs concrets i mantenir el significat. |
-| 1 | 3. Planificació visual | Assignar l'accent de cada objectiu i una composició a cada diapositiva. Prioritzar quatre unitats en vertical; valorar tres fases ascendents quan hi ha un procés. |
+| 1 | 3. Planificació visual | Assignar l'accent de cada objectiu i una composició a cada diapositiva. Mantenir l'índex de quatre blocs horitzontal; prioritzar quatre unitats de contingut en vertical quan sigui útil; valorar tres fases ascendents quan hi ha un procés. |
 | 1 | 4. Selecció de candidates a infografia | Inventariar les diapositives que guanyarien comprensió amb una infografia. Lliurar una taula amb número/ID, contingut, motiu, tipus d'infografia, proposta i prioritat. Distingir candidates, aprovades i descartades. No convertir automàticament totes les diapositives en infografies. |
-| 2 | 5. Transformació visual | Maquetar en Presentacions de Google segons v4.6, reforçant les etiquetes funcionals, i crear els enllaços interns de l'índex als separadors dels blocs. |
+| 2 | 5. Transformació visual | Maquetar en Presentacions de Google segons v4.7, reforçant les etiquetes funcionals, amb portada de 33 pt i declaració fixa a la diapositiva 2, i crear els enllaços interns de l'índex horitzontal als separadors dels blocs. |
 | 2 | 6. Recuperació de recursos | Incorporar fotografies, captures, atribucions, fonts, notes i hipervincles originals; conservar les proporcions i llicències. |
-| 3 | 7. Infografies i organitzadors | Desenvolupar les infografies aprovades i reconstruir els organitzadors amb formes, línies i textos natius, agrupats per unitat. Conservar les fonts i els equivalents textuals. |
+| 3 | 7. Infografies i organitzadors | Prototipar en SVG, validar les opcions en context i desenvolupar les infografies aprovades; no generar imatges amb IA sense petició expressa. Reconstruir els organitzadors amb formes, línies i textos natius, agrupats per unitat. Conservar les fonts i els equivalents textuals. |
 | 3 | 8. Ajust geomètric | Recalcular capses, espais, alineacions i ordre de lectura; comprovar que les composicions verticals i ascendents són llegibles i aprofiten el llenç. |
 | 4 | 9. Accessibilitat | Revisar contrast, alternatives textuals, unitat de paràgraf, teclat, ordre de lectura, ampliació, pantalla estreta i format distribuït. Registrar proves no executades. |
-| 4 | 10. Revisió didàctica i documental | Verificar contingut, índex, notes d'orador, fonts, llicències, activitats, Banc del centre (identificar contribucions, sense exigir signatura del PDF) i declaració de transparència. |
-| 5 | 11. Validació del mòdul | Revisió visual de totes les diapositives i comprovacions estructurals i funcionals, inclosos tots els enllaços de l'índex; registrar resultats, incidències i límits. |
+| 4 | 10. Revisió didàctica i documental | Verificar contingut, índex, notes d'orador, fonts, llicències, activitats, carpeta personal o banc del centre segons la finalitat, sense imposar lliurament o PDF quan no correspongui, i declarar la transparència amb la diapositiva 2 intacta. |
+| 5 | 11. Validació del mòdul | Revisió visual de totes les diapositives i comprovacions estructurals i funcionals, inclosos la numeració, la identitat de la declaració fixa, els grups d'infografia, les icones i tots els enllaços de l'índex; registrar resultats, incidències i límits. |
 | 5 | 12. Consolidació | Si apareix una composició o una norma generalitzable, actualitzar el llibre d'estil i el portfoli; documentar les excepcions sense generalitzar-les. |
 
 ## Registre de candidates a infografia
@@ -30,3 +30,7 @@ Prioritzar relacions, processos, cicles, jerarquies, comparatives o dades que re
 ## Tancament global (fora dels lots per presentació)
 
 Quan s'hagin transformat les 14 presentacions, fer una revisió transversal de coherència visual, terminològica, didàctica i d'accessibilitat. Aplicar llavors la rúbrica VCER a tot el lot, corregir les incidències i reavaluar. No fer auditoria ni assignar puntuacions VCER per mòdul durant els cinc lots; les comprovacions tècniques i d'accessibilitat continuen essent obligatòries. Una verificació estructural no substitueix la visual ni les proves reals amb tecnologia d'assistència.
+
+## Protecció de les diapositives comunes
+
+La diapositiva 2 és una còpia íntegra de la declaració del [M8 v2](https://docs.google.com/presentation/d/1EZPQtFn7lrMr917lhFo0t_GZfLidwuLzp4TchXyEDa4/edit#slide=id.h30ea631d1091362d_0_112). Excloure-la de substitucions globals. Verificar que la portada i l'índex segueixin els criteris de la v4.7 i que els encapçalaments i el separador de la carpeta personal coincideixin. No eliminar notes d'altres mòduls sense autorització; al M8 es van suprimir per petició expressa.

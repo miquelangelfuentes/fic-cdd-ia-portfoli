@@ -70,3 +70,42 @@ Referència vigent: [llibre d'estil v4.6](llibre_d_estil_formacio_modular_cdd_ia
 |---|---|---|
 | 10.20 | Quatre files verticals | Unitats de dalt a baix; títol i cos alineats; numeració si hi ha seqüència. |
 | 10.21 | Tres fases ascendents | Només si el procés presenta una progressió significativa; ordre 1–3 explícit. |
+
+
+## Actualització v4.7 (20 de desembre de 2026)
+
+Referència vigent: [llibre d'estil v4.7](llibre_d_estil_formacio_modular_cdd_ia_v4_7.md), apartat 18; [M8 v2](https://docs.google.com/presentation/d/1EZPQtFn7lrMr917lhFo0t_GZfLidwuLzp4TchXyEDa4/edit). Nova portada (identificació del mòdul blanca de 33 pt), declaració d'ús de la IA fixa i íntegra en la diapositiva 2, índex de quatre columnes horitzontals amb enllaços, objectius a la 4, carpeta d'aprenentatge personal quan es documenta la formació dels participants, registre més expositiu i infografies diferenciades, prototipades en SVG i implementades amb elements natius editables. Icones originals Lucide funcionals amb l'accent del bloc; contenidors lleugerament arrodonits. Sense imatges generades amb IA tret de petició expressa. El M8 no exigeix lliurament ni PDF i no té notes d'orador de contingut segons la decisió específica del mòdul. La paleta didàctica v4.5 es manté. La numeració del M8 a partir de la posició 36 està desalineada i queda pendent de correcció; la validació visual, proves de navegador i VCER global no s'han executat en aquesta consolidació.
+
+## Precedents del M8 v2
+
+| Diap. | Precedent | Funció |
+|---:|---|---|
+| 1–5 | Portada, declaració fixa, índex horitzontal, objectius, matriu d'autoavaluació | Seqüència inicial comuna i diagnòstic opcional |
+| 7, 12 | Files amb icones Lucide | Identificació visual funcional de categories |
+| 8 | Dos contextos amb salt inferencial | Distingir lectura crítica d'acusació |
+| 9 | Barres apilades al 100% en dos panells | Comparar encerts i errors dins de cada estudi |
+| 10 | Comparativa de dos mecanismes d'anàlisi | Mesures estadístiques i model entrenat |
+| 13 | Flux de transformació i límit d'observació | Humanitzador i detector |
+| 14 | Matriu 2 × 2 | Origen real i classificació del detector |
+| 15–16 | Preparació docent i comparativa de privacitat | Distingir notes per a formadors i informació d'eines |
+| 17–19, 23–24 | Demostracions amb captures reals numerades | Separar passos i resultats; no inventar dades de captures |
+| 20, 25, 49 | Exploracions pràctiques seqüenciades | Consignes concretes, exemples i contrast |
+| 21–22 | Indici, interpretacions possibles, inferència limitada | No atribuir autoria a partir d'historials |
+| 26–27 | Riscos i contrast d'evidències | Equitat i decisions fonamentades |
+| 30 | Gràfic divergent de dues files | Rendiment amb IA i aprenentatge posterior |
+| 31–32, 35 | Taules editables | Modalitats ESIA i condicions d'ús per fase |
+| 33–34 | Nivells niats i mapa radial | Marc de centre/aula/activitat i criteris |
+| 38 | Bifurcació d'un aprenentatge en dues finalitats | Exemple comú d'evaporació, regulació i assoliment |
+| 39 | Convergència de dues perspectives | Avaluació formativa/formadora, finalitat compartida |
+| 40 | Comparativa abans/després | Adaptacions accessibles, mateix criteri |
+| 41 | Fonaments i progressió de tasques | Coneixements bàsics i tasques complexes |
+| 42 | Taula editable amb icones | Instrument adequat a la finalitat |
+| 43 | Línia temporal de sessions | Diari d'aula i tiquet de sortida |
+| 44 | Comparativa de dues carpetes | Recull vs selecció justificada d'evidències |
+| 45 | Seqüència d'observació i intervenció | Registre d'observació durant la tasca |
+| 46 | Radial al voltant d'un aspecte observable | Presència, freqüència, qualitat i millora |
+| 47–48 | Files amb icones i exemples | Indicació per crear un instrument i criteris de revisió |
+| 51–53 | Carpeta d'aprenentatge personal | Transferència i documentació del procés dels participants |
+
+
+Mostres vectorials i equivalents de lectura al [M8 del portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8). No s'incrementa artificialment el recompte de famílies del catàleg anterior; l'apartat 18.5 documenta els nous precedents.

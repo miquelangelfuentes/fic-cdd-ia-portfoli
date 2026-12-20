@@ -87,3 +87,5 @@ Referència vigent: [llibre d'estil v4.7](llibre_d_estil_formacio_modular_cdd_ia
 ### Verificació posterior de la v4.7
 
 S'han contrastat els títols i les mesures de portada i índex amb l'apartat 18, els enllaços interns del M8 i les 43 referències SVG del portfoli. En la reconstrucció de la declaració s'ha corregit la fletxa horitzontal. El favicon s'adapta al tema clar o fosc del navegador. La visualització i el desplegament de Pages no s'han pogut comprovar amb navegador en aquesta sessió.
+
+S'han recuperat les deu icones originals Lucide de D7 i D12. A la mostra web de D2 s'han incorporat cinc recursos MMM de la variant color-transparent amb atribució CC BY 4.0, sense afirmar que siguin binàriament idèntics als de la diapositiva. S'han ajustat 4 formes de fletxa/triangle de les mostres D40, D44 i D45. Els recursos originals no recuperats tenen espais reservats. Pendent de comprovació visual.

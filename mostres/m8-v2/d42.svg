@@ -2,8 +2,7 @@
   <path d="m21 21-4.34-4.34" />
   <circle cx="11" cy="11" r="8" />
 </g><text x="143" y="310" font-size="21" fill="#111111" font-weight="700">Conèixer el punt de partida</text><text x="518" y="310" font-size="19" fill="#525252" font-weight="400">KPSI, qüestionari inicial o mapa conceptual.</text><path d="M80 344H1200" fill="none" stroke="#d4d4d4" stroke-width="1"/><g transform="translate(88 368) scale(1.33)" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-  <circle cx="12" cy="12" r="10" />
-  <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" />
+  <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" /><circle cx="18" cy="19" r="3" /><circle cx="6" cy="5" r="3" />
 </g><text x="143" y="391" font-size="21" fill="#111111" font-weight="700">Orientar la tasca</text><text x="518" y="391" font-size="19" fill="#525252" font-weight="400">Base d’orientació, llista de verificació o rúbrica.</text><path d="M80 425H1200" fill="none" stroke="#d4d4d4" stroke-width="1"/><g transform="translate(88 449) scale(1.33)" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
   <path d="M3 3v16a2 2 0 0 0 2 2h16" />
   <path d="M18 17V9" />

@@ -1,5 +1,5 @@
 {
-  "version": "4.11",
+  "version": "4.12",
   "source": "https://github.com/lucide-icons/lucide/tree/main/icons",
   "license": "../LUCIDE-LICENSE.txt",
   "icons": [
@@ -50,6 +50,33 @@
       "slug": "notebook-pen",
       "description": "Transferència dels aprenentatges a la pràctica docent.",
       "file": "notebook-pen.svg"
+    }
+  ],
+  "exclusive": true,
+  "allowedUses": [
+    "functional-heading",
+    "common-legend"
+  ],
+  "headerSize": {
+    "pt": 24,
+    "referencePx": 32,
+    "inches": 0.3333333333333333
+  },
+  "legendSize": {
+    "pt": 25.92,
+    "referencePx": 34.56,
+    "inches": 0.36
+  },
+  "minimumHeaderGap": {
+    "pt": 12,
+    "referencePx": 16
+  },
+  "replacements": [
+    {
+      "file": "mostres/m8-v2/d42.svg",
+      "function": "Orientar la tasca",
+      "from": "compass",
+      "to": "route"
     }
   ]
 }

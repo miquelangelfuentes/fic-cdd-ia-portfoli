@@ -191,3 +191,25 @@ El quart bloc es denomina «Carpeta d'aprenentatge personal», amb la descripci�
 En les noves transformacions, el bloc final d'activitats s'anomena **Pràctiques del mòdul**, amb la descripció d'índex **Transferència dels aprenentatges a la pràctica docent**. Utilitzar el mateix títol al separador i a les etiquetes de les activitats; conservar el tractament neutre, la navegació interna i la intencionalitat didàctica. La carpeta d'aprenentatge personal pot continuar sent l'espai on es documenten les pràctiques, però no és el títol del bloc. No imposar nous lliuraments, formats ni requisits de compartició. Els exemplars històrics es mantenen com a documentació de les versions anteriors.
 
 Aplicació al M10: índex (D3), separador (D47), etiquetes de D48–49 i notes de l'orador; descripció de l'índex ampliada verticalment per donar cabuda al text. Es conserven els enunciats actuals de les activitats, inclosa la indicació d'incorporar la proposta a la carpeta d'aprenentatge. La paleta v4.8 i el tractament de captures v4.9 es mantenen. La presentació M10 i les seves mostres HTML s'han actualitzat; els altres mòduls no s'han modificat en aquesta operació. Pendent de verificació visual en mode presentació i del desplegament web.
+
+
+## Actualització v4.11 (21 de desembre de 2026)
+
+Els peus de text de síntesi, matís o instrucció es fusionen amb la introducció en una única unitat textual, sense repetir el mateix missatge. Si el contingut ja és a la introducció, eliminar-ne la repetició; si hi aporta un matís, integrar-lo amb una redacció fluida. Es conserva tota la informació didàctica rellevant i els hipervincles, i es reajusten les capses. No confondre els peus de síntesi amb les fonts, atribucions, llicències, dates de captura, numeració, llegendes necessàries de gràfics o camps d'una activitat: aquests es mantenen.
+
+Les etiquetes funcionals de text sobre el títol se substitueixen per icones originals de [Lucide](https://lucide.dev/) del pack comú. La icona precedeix el títol a l'esquerra i s'alinea amb la primera línia; usa l'accent local de l'objectiu, o `#111111` a les diapositives transversals i de pràctiques. No duplicar la funció amb una etiqueta textual visible. A la graella de 1280 × 720 px, mida de la icona 32 × 32 px (24 pt), separació de 16 px (12 pt), traç original Lucide de 2 unitats sobre `viewBox 0 0 24 24`, sense contenidor ni ombra. Capçalera habitual: icona x=80, y=62; títol x=128, y=56, amb amplada útil 1072 px, i introducció ajustada segons alçada real. Quan el missatge és el títol (idea clau), la icona acompanya la primera línia del missatge. Mantenir l'accessibilitat amb el nom de la funció com a text alternatiu de la icona; al web, recurs SVG amb `role="img"` i `aria-label`. El color no identifica per si sol la funció.
+
+Incloure una diapositiva comuna «Icones de les diapositives» després dels objectius i abans de la primera activitat o bloc. La portada, la declaració fixa de la diapositiva 2 i l'índex mantenen la seva posició. Llegenda en dues columnes de quatre entrades: icones negres `#000000`, nom i descripció de cada funció. És una composició genèrica que es pot duplicar sense alterar-la en cada mòdul; recalcular només la numeració i conservar els enllaços interns. El pack es conserva a `icones-funcionals/`; utilitzar els SVG originals al web i, si cal, exportar PNG transparents d'alta resolució a Presentacions de Google, mantenint el traçat de Lucide i el text alternatiu. Llicència ISC i llicència MIT de les contribucions originals segons `LUCIDE-LICENSE.txt`.
+
+| Funció | Icona Lucide | Significat |
+|---|---|---|
+| Objectius | `target` | Capacitats que es treballaran durant el mòdul. |
+| Marc conceptual | `book-open` | Conceptes, criteris i coneixements de referència. |
+| Activitat | `clipboard-list` | Tasques de reflexió, interacció o aplicació. |
+| Exploració pràctica | `compass` | Exploració de recursos, eines i possibilitats. |
+| Pràctica guiada | `list-ordered` | Demostració o procediment pautat pas a pas. |
+| Idea clau | `lightbulb` | Missatge essencial per comprendre el contingut. |
+| Per a les persones formadores | `presentation` | Orientacions per conduir o modelar la sessió. |
+| Pràctiques del mòdul | `notebook-pen` | Transferència dels aprenentatges a la pràctica docent. |
+
+Aplicació al [M10](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit): 42 etiquetes substituïdes per icones, 16 peus de síntesi integrats, nova llegenda D5 i numeració ajustada a 51 diapositives. Els recursos informatius i les fonts es conserven; la icona és una imatge PNG transparent exportada del traçat SVG original, amb text alternatiu. Mostres HTML del portfoli harmonitzades, sense modificar els fitxers SVG històrics del M8. Les altres presentacions natives queden pendents d'adaptar a la nova norma. Pendent de comprovació visual, ordre de lectura assistida i desplegament web.

@@ -128,4 +128,9 @@ Les captures de pantalla tenen cantonades subtilment arrodonides i contorn conti
 
 ## Denominació del bloc final (v4.10)
 
-En les noves transformacions, el bloc final d'activitats s'anomena **Pràctiques del mòdul**, amb la descripció d'índex **Transferència dels aprenentatges a la pràctica docent**. Utilitzar el mateix títol al separador i a les etiquetes de les activitats; conservar el tractament neutre, la navegació interna i la intencionalitat didàctica. La carpeta d'aprenentatge personal pot continuar sent l'espai on es documenten les pràctiques, però no és el títol del bloc. No imposar nous lliuraments, formats ni requisits de compartició. Els exemplars històrics es mantenen com a documentació de les versions anteriors. [Llibre d'estil v4.10](llibre_d_estil_formacio_modular_cdd_ia_v4_10.md), apartat 21.
+En les noves transformacions, el bloc final d'activitats s'anomena **Pràctiques del mòdul**, amb la descripció d'índex **Transferència dels aprenentatges a la pràctica docent**. Utilitzar el mateix títol al separador i a les etiquetes de les activitats; conservar el tractament neutre, la navegació interna i la intencionalitat didàctica. La carpeta d'aprenentatge personal pot continuar sent l'espai on es documenten les pràctiques, però no és el títol del bloc. No imposar nous lliuraments, formats ni requisits de compartició. Els exemplars històrics es mantenen com a documentació de les versions anteriors. [Llibre d'estil v4.10](llibre_d_estil_formacio_modular_cdd_ia_v4_11.md), apartat 21.
+
+
+## Icones funcionals i síntesi (v4.11)
+
+Vegeu l'apartat 22 del [llibre d'estil v4.11](llibre_d_estil_formacio_modular_cdd_ia_v4_11.md). Icones Lucide de 32 × 32 px a l'esquerra del títol, separació de 16 px i color de l'accent. Sense etiqueta superior de text duplicada. La síntesi s'integra a la introducció; es conserven les fonts i atribucions. [Diapositiva de llegenda comuna](mostres/comunes/llegenda-icones.svg) i [pack](icones-funcionals/pack.json).

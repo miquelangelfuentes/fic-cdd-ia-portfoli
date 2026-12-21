@@ -1,0 +1,1134 @@
+# Llibre d'estil detallat: Formació modular CDD-IA
+
+**Versió 4.10 - denominació del bloc de pràctiques, 21 de desembre de 2026**
+
+Aquest document recull de manera exhaustiva totes les decisions estètiques, tipogràfiques, cromàtiques, estructurals, editorials i tècniques preses durant l'adaptació del **Mòdul 1** (*Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals que utilitzem habitualment al centre?*) al sistema modular minimalista, pensat per estandarditzar la producció i revisió de la resta de mòduls de formació docent en competència digital en intel·ligència artificial.
+
+La revisió incorpora les decisions posteriors de la conversa *Passa imatges i enllaços*, incloent-hi la recuperació dels recursos originals, la revisió amb Declauding i la diversificació de les composicions i dels títols. En cas de discrepància amb una primera proposta de maquetació, prevalen les decisions finals recollides aquí. Els apartats 9-12 incorporen una auditoria dimensional de la presentació nativa de 43 diapositives: per a la reproducció a Presentacions de Google, prevalen les especificacions natives mesurades, sense convertir automàticament les discrepàncies editorials detectades en normes noves.
+
+La versió 4.1 incorpora la reconstrucció dels 13 gràfics de nou diapositives del Mòdul 1 amb formes, línies i textos natius de Presentacions de Google. A partir d'aquesta revisió, els organitzadors gràfics editables substitueixen els SVG importats com a imatges en les presentacions. Els SVG es poden conservar com a codi de referència o per a recursos web. Els apartats 5, 7, 8, 10, 11 i 12 recullen aquesta actualització, i l'apartat 13 en documenta les especificacions tècniques i els precedents. La verificació estructural s'ha completat i la revisió visual de la nova renderització ha estat confirmada com a satisfactòria pel responsable del projecte el 4 de desembre de 2026.
+
+
+La versió 4.2 incorpora la revisió de coherència entre les capses de text i els elements adjacents després de les reformulacions editorials. S'han aplicat 324 ajustos geomètrics en 42 de les 43 diapositives, amb la portada intacta. Les amplades, alçades i posicions dels exemplars actualitzats es recullen als apartats 9 i 10; l'apartat 14 estableix el procediment per recalcular-les en els mòduls següents. La verificació estructural de l'ajust s'ha completat; la revisió visual posterior a aquests canvis encara està pendent. La validació visual anterior dels 13 gràfics natius es conserva com a precedent, però no valida automàticament la nova composició de les diapositives.
+
+
+La versió 4.3 incorpora les correccions derivades de l'auditoria d'accessibilitat VCER del Mòdul 1 (44 diapositives, 5 de desembre de 2026). Actualitza el blau de l'indicador 1.A.1.3, el gris funcional sobre blanc, els textos alternatius i l'ordre de lectura. Estableix la unitat de paràgraf com a criteri de maquetació i un protocol de verificació aplicable a tots els mòduls (apartat 15). Els resultats estructurals de la revisió s'han comprovat; les proves visuals, amb lector de pantalla i la reavaluació VCER de la versió corregida continuen pendents. Les mesures històriques de les versions 4.1 i 4.2 es conserven com a precedents, no com a auditoria de la versió actual. La revisió consolidada de la v4.3 unifica els títols i les descripcions alternatives de les 26 imatges, situa els marcs de les icones MMM darrere de les imatges i estableix el gris `#D4D4D4` per a tots els marcs visibles de fotografies, captures i icones, amb gruix d'1 px. Les excepcions de portada i l'estat de verificació es documenten als apartats 6 i 15.
+
+
+La versió 4.5 conserva el sistema cromàtic de la v4.4 i incorpora el M11, darrer mòdul de la formació: 40 objectius de 14 presentacions corresponents a 11 mòduls (seccions 3.4 i 16). Amplia el catàleg amb les composicions derivades del M11 (seccions 10.14 a 10.19). Les mesures del M1 continuen essent precedents de reproducció; aquesta versió no modifica les presentacions originals ni acredita una auditoria visual o d'accessibilitat completa.
+
+---
+
+La v4.6 introdueix les disposicions verticals de quatre unitats, la variant ascendent de tres fases, la selecció prèvia d'infografies, etiquetes més visibles i índex enllaçat. Les normes de l'apartat 17 van actualitzar les mesures històriques; la v4.7 (apartat 18) en resol les discrepàncies; l'auditoria VCER es reserva al tancament global.
+
+La v4.7 consolida les decisions del M8 v2. La nova portada, la declaració fixa en segona posició, l'índex horitzontal, la carpeta personal i els criteris d'infografies i icones es defineixen a l'apartat 18, que preval sobre les normes incompatibles anteriors.
+
+## 1. Filosofia visual i principis de composició
+
+* **Claredat executiva i aire visual:** cada diapositiva s'estructura en format panoràmic `1280 x 720` px (`16:9`) amb marges perimetrals amplis (`56px` verticals i `80px` horitzontals) i espais en blanc generosos per evitar la saturació visual i facilitar una lectura ràpida durant la formació.
+* **Fons neutre i composició oberta:** les diapositives de contingut i separadors utilitzen blanc pur (`#FFFFFF`) com a superfície base per mantenir un alt contrast i una estètica editorial neta.
+* **Funció semàntica del color d'accent ("L'accent assenyala, no decora"):**
+  * El color d'accent no es fa servir per adornar ni per omplir superfícies de manera gratuïta.
+  * S'evita l'ús alternatiu o arbitrari del color en elements paral·lels o comparatius: quan dos conceptes o columnes estan al mateix nivell comparatiu (per exemple, *Model d'IA discriminativa* i *Model d'IA generativa*, o *Basada en regles* i *Basada en dades*), tots dos es tracten amb la mateixa jerarquia neutra perquè el color no suggereixi una prioritat injustificada entre opcions simètriques.
+  * El color d'accent es reserva per a elements amb sentit estructural o informatiu: etiquetes de categoria/secció, números de bloc o separadors, índex, objectius, xifres focals clau (com `700.000` o `78%`), numeració de passos seqüencials (`1.` a `4.`) i marques de classificació específiques en taules (com `"Obert (pesos)"`).
+* **Absència d'icones decoratives com a criteri general:** no s'incorporen glifs ni símbols iconogràfics per ornamentar les diapositives. Es poden conservar, excepcionalment, les icones originals que formen part d'una composició expressament validada, com les quatre icones de la diapositiva 8 del Mòdul 1. Aquesta excepció no comporta recuperar les icones de manera sistemàtica a la resta de mòduls.
+* **Coherència entre text i geometria:** després de qualsevol reformulació, revisar l'amplada i l'alçada de les capses, les distàncies respecte dels elements adjacents i la composició del conjunt. No mantenir una capsa de dues línies si el text només n'ocupa una. Els marges i la graella delimiten les amplades; l'alçada respon al contingut actual. Vegeu l'apartat 14.
+* **Accessibilitat integrada en la composició:** preservar les unitats de significat, mantenir el text editable, definir un ordre de lectura coherent i comprovar el contrast real. La composició panoràmica es conserva quan té funció didàctica; es proporciona una alternativa de lectura lineal quan la densitat del contingut impedeix una lectura còmoda en pantalla estreta (apartat 15).
+* **Varietat compositiva amb intenció didàctica:** no es força una mateixa plantilla a totes les diapositives. Es combinen composicions obertes amb fotografia, esquemes, columnes paral·leles i missatges tipogràfics autònoms segons la naturalesa del contingut.
+* **Composicions de quatre unitats:** disposar-les preferentment en quatre files verticals (apartats 10.20 i 17.2). Les quatre columnes de M1 són precedents històrics, no el patró de producció vigent. En tres fases de procés, valorar la diagonal ascendent (10.21).
+* **Rebuig de patrons visuals artificials o genèrics d'IA:**
+  * S'eliminen les anomenades *callout boxes* o targetes grises amb barra lateral de color que encapsulen cada bloc de text.
+  * S'eviten punts volats (`·`) mecànics utilitzats com a separadors genèrics, prefixos repetitius artificials en llistes i l'ús de cites (`<blockquote>`) per presentar idees clau pròpies.
+* **Acabat net dels espais reservats per a imatges (fase provisional):** en lloc de requadres amb vora discontínua (`dashed`) que semblen esborranys inacabats, els espais per a captures o fotografies utilitzen un fons gris molt suau (`#F5F5F5`) amb vora contínua subtil (`1px solid #E5E5E5`) i el text descriptiu alineat discretament a la part inferior esquerra (o adaptat a fosc `#1A1A1A` amb vora `#333333` i text centrat quan el contenidor va sobre fons negre).
+
+---
+
+## 2. Normes tipogràfiques i d'ortografia/puntuació
+
+* **Família tipogràfica:** `Inter`. La presentació nativa validada utilitza predominantment els pesos `400` (Regular) i `700` (Bold). Els pesos `300`, `600` i `800` corresponien al sistema web inicial; per a Presentacions de Google, s’aplica la jerarquia nativa de l’apartat 9.5. Els organitzadors gràfics reconstruïts constitueixen una excepció funcional: s'hi conserven els pesos de referència `400`, `600` i `800` (vegeu l'apartat 13), sense traslladar-los automàticament a la resta de textos de la diapositiva.
+* **Etiquetes funcionals visibles:** Inter 700, 15 pt per a etiquetes de contingut i 18 pt per a la identificació del mòdul a la portada; reajustar les capses segons l'apartat 17.4.
+* **Jerarquia per contrast de pes i cos:** titulars en `700` (`h1` a `44px` / 33 pt, `h2` a `36px` / 27 pt, `h3` a `21px` / 15,75 pt), introduccions en `400` (`20px` / 15 pt) i cossos en `400` (`18px` / 13,5 pt). S’eviten ombres paral·leles i degradats tipogràfics. Les variants mesurades es recullen a l’apartat 9.5.
+* **Prohibició de majúscules sostingudes (`ALL CAPS`):** no s'escriuen textos, etiquetes, encapçalaments de taula ni paràgrafs en majúscules sostingudes.
+* **Guions:** s'utilitza sempre el guió curt `-` en lloc del guió llarg (`—`).
+* **Cometes:** s'utilitzen cometes rectes o tipogràfiques estàndard (`"..."`) i s'eviten les cometes angulars (`«»`).
+* **Numeració de diapositives:** es conserva la numeració nativa en tipografia Inter, situada a la cantonada inferior dreta. Color `#666666` sobre blanc i `#888888` sobre `#111111`; no aplicar un mateix gris a tots els fons sense verificar-ne el contrast.
+* **Unitat de paràgraf:** cada paràgraf de text continu ha de correspondre a una única capsa editable, amb ajust automàtic de línia. No dividir una frase o paràgraf en capses separades ni inserir salts manuals per simular la maquetació. Les llistes i els títols poden ser unitats independents quan ho exigeixi la seva funció (apartats 14 i 15).
+* **Hipervincles:** sobre fons clar, els textos amb enllaç es mostren en negre i subratllats, sense el blau predeterminat de Presentacions de Google. Sobre fons fosc, s'ha de mantenir un contrast llegible.
+* **Peus de fotografia:** Inter Regular (pes 400), 10,5 pt a Presentacions de Google, sota la imatge; se segueix el format d'atribució definit a l'apartat 6.
+
+---
+
+## 3. Paleta cromàtica, famílies d'indicadors i zones especials
+
+### 3.1. Portada, secció de banc del centre i tancament
+* **Portada i banc del centre:** es regeixen per una estètica estricta en **negre i escala de grisos**, utilitzant els neutres definits al sistema:
+  * Negres i grisos foscos: `#111111`, `#262626`, `#404040`, `#525252`, `#666666` (gris funcional de text i numeració sobre blanc).
+  * Grisos mitjans i clars: `#737373`, `#888888`, `#A3A3A3`, `#D4D4D4`, `#E5E5E5`, `#F7F7F7`.
+  * Blanc pur: `#FFFFFF`.
+* **Diapositiva final ("Per saber-ne més"):** es presenta sobre fons fosc (`#111111`) amb línies superiors en variants clares d'alt contrast per assegurar una bona lectura sobre superfície negra.
+
+### 3.2. Paleta de referència per famílies d'indicadors CDD-IA
+Cada família d'indicadors té assignada una gamma cromàtica de referència. Aquesta paleta identifica els indicadors, no obliga a assignar un únic color a totes les diapositives que treballin un mateix indicador. Al M1 es mantenen els accents dels tres objectius i blocs ja establerts. Per a la resta, preval la matriu didàctica de les seccions 3.4 i 16:
+
+* **Família 1.A - Comprensió i ús bàsic (Gamma de blaus):**
+  * **1.A.1.3 - Eines d'IA i tecnologies digitals** (Bloc 01 - Eines digitals): blau cel profund `#0277B5` (variant clara sobre fons fosc: `#38BDF8`).
+  * **1.A.1.1 - Conceptes fonamentals** (Bloc 02 - Models d'IA): blau petroli `#0F766E` (variant clara sobre fons fosc: `#2DD4BF`).
+  * **1.A.1.2 - Paradigmes de la IA** (Bloc 03 - Tipus de sistemes d'IA): blau marí índigo `#3730A3` (variant clara sobre fons fosc: `#818CF8`).
+  * Resta d'indicadors `1.A` recollits a la paleta:
+    * `1.A.1.4`: `#1E3A8A`
+    * `1.A.2.1`: `#1D4ED8`
+    * `1.A.2.2`: `#2563EB`
+    * `1.A.2.3`: `#0369A1`
+    * `1.A.3.1`: `#4338CA`
+    * `1.A.3.2`: `#0E7490`
+    * `1.A.3.3` (mesures de seguretat i privacitat): `#075985` (7,56:1 sobre blanc).
+
+* **Família 2.A - Ètica, crítica i sostenibilitat (Gamma de violetes, magentes i granats):**
+  * `2.A.1.1`: `#7E22CE`
+  * `2.A.1.2`: `#6D28D9`
+  * `2.A.1.3`: `#581C87`
+  * `2.A.2.1`: `#A21CAF`
+  * `2.A.2.2`: `#BE185D`
+  * `2.A.2.3`: `#86198F`
+  * `2.A.2.4`: `#9D174D`
+  * `2.A.3.1`: `#9333EA`
+  * `2.A.3.2`: `#C026D3`
+  * `2.A.3.4`: `#881337`
+  * `2.A.3.5`: `#701A75`
+
+* **Família 3.A - Aplicació pedagògica i avaluació (Gamma de terracotes, taronges i vermells):**
+  * `3.A.1.1`: `#C2410C`
+  * `3.A.1.2`: `#EA580C`
+  * `3.A.1.3`: `#9A3412`
+  * `3.A.2.1`: `#D97706`
+  * `3.A.2.2`: `#B45309`
+  * `3.A.3.1`: `#DC2626`
+  * `3.A.3.2`: `#B91C1C`
+  * `3.A.3.3`: `#991B1B`
+
+* **Família 4.A - Desenvolupament professional (Gamma de verds i olives):**
+  * `4.A.1.1`: `#15803D`
+  * `4.A.1.2`: `#047857`
+  * `4.A.1.3`: `#3F6212`
+  * `4.A.1.5`: `#166534`
+  * `4.A.2.1`: `#065F46`
+  * `4.A.2.2`: `#4D7C0F`
+
+
+### 3.3. Ús accessible dels colors
+
+Els colors de la secció 3.2 identifiquen indicadors; els accents de les seccions 3.4 i 16 identifiquen objectius locals. El seu ús com a text o fons de text queda condicionat al contrast amb la superfície real. En la v4.3, el blau `#0277B5` va substituir `#0284C7` com a referència de l'indicador 1.A.1.3 i accent del bloc corresponent del M1. En la v4.4 es conserva aquest precedent, mentre que els accents de cada objectiu es determinen per les seccions 3.4 i 16. Els colors de les fotografies, captures i marques externes no es modifiquen automàticament.
+
+| Funció | Color vigent | Fons o text adjacent | Contrast |
+|---|---|---|---:|
+| Blau 1.A.1.3 | `#0277B5` | `#FFFFFF` | 4,87:1 |
+| Etiquetes neutres, peus de captura i numeració sobre blanc | `#666666` | `#FFFFFF` | 5,74:1 |
+| Numeració sobre fons fosc | `#888888` | `#111111` | 5,33:1 |
+| Text secundari sobre fons fosc | `#A3A3A3` | `#111111` | 7,49:1 |
+| Blau clar de tancament 1.A.1.3 | `#38BDF8` | `#111111` | 8,81:1 |
+| Turquesa de tancament 1.A.1.1 | `#2DD4BF` | `#111111` | 10,14:1 |
+| Índigo clar de tancament 1.A.1.2 | `#818CF8` | `#111111` | 6,33:1 |
+
+S'han calculat les relacions de contrast de els 35 accents de referència de l'apartat 3.2 contra blanc. Hi ha dues excepcions que no arriben a 4,5:1: `#EA580C` (3.A.1.2, 3,56:1) i `#D97706` (3.A.2.1, 3,19:1). Es mantenen com a colors identificatius, però no s'han d'utilitzar per a text de mida normal sobre blanc ni com a fons de text blanc de mida normal. Es pot emprar text neutre d'alt contrast o una variant més fosca del mateix accent. Les variants `#C74A0A` (4,76:1) i `#B35B05` (4,76:1), respectivament, es mantenen com a variants de contrast, no com a substitucions dels codis de la paleta d'indicadors. La v4.4 adopta `#B35B05` per a l'objectiu 1 del M7. La resta d'accents locals es documenten a la secció 16. Vegeu l'apartat 15.2.
+
+
+### 3.4. Paleta didàctica per objectius (norma v4.4)
+
+La unitat cromàtica de navegació i composició és l'**objectiu d'aprenentatge de cada presentació**, no necessàriament un indicador CDD-IA. La correspondència és de molts a molts: un objectiu pot integrar diversos indicadors i un mateix indicador pot desplegar-se en diversos objectius. Els indicadors es mantenen com a referència competencial, amb la paleta històrica de la secció 3.2, però aquesta no determina automàticament el color de les diapositives.
+
+- Definir un accent diferent per a cada objectiu de la presentació abans de maquetar. El mateix accent es manté a l'índex, la diapositiva d'objectius, els separadors i els continguts corresponents. L'ordre dels objectius és el de la diapositiva d'objectius, que pot diferir de l'ordre dels blocs (M1 i M2A).
+- Triar dins de la gamma cromàtica de la dimensió relacionada: blaus, cian, turquesa i índigo per a 1.A; violetes, magentes i bordeus per a 2.A; ocres, taronges i vermells per a 3.A; verds, oliva i verds blavosos per a 4.A. En un mòdul amb més d'una dimensió, es poden combinar gammes segons l'objectiu (M9). Es poden reutilitzar colors entre mòduls, però no entre objectius diferents del mateix mòdul.
+- Si dos objectius desdoblen un indicador, assignar-los accents diferents (M7, M9, M4B). Si un objectiu aglutina indicadors, assignar-li un sol accent (M2B, M2C, M10 i M11). No inventar nous indicadors ni canviar-ne el text per justificar un color.
+- Si un bloc contribueix a diversos objectius, adoptar un accent principal segons la funció didàctica predominant; una diapositiva concreta pot emprar l'accent d'un altre objectiu quan aquest sigui el que treballa. Al M2B i M2C els blocs es poden subdividir en explicació, modelatge i pràctica sense inventar objectius. No alternar accents per ornamentar comparatives o elements equivalents. Si no hi ha objectiu predominant, emprar neutres.
+- Portades, banc del centre i superfícies generals continuen neutres. Al tancament es mostren els indicadors amb els seus codis i variants clares de la paleta de referència, amb contrast verificat; no s'han de crear recursos duplicats per cada objectiu que comparteixi indicador. Si s'hi recuperen objectius, usar-ne els accents locals amb una variant clara adequada.
+- Cada color didàctic s'ha de comprovar sobre la superfície real. Tots els accents de la matriu 4.8 superen 4,5:1 sobre blanc (mínim calculat 4,66:1); el contrast per parelles entre accents no és una garantia de diferenciació perceptiva. Cal contrastar la projecció i les variants de visió del color; mantenir números i títols, no només el color.
+- La matriu de la secció 16 és la decisió de maquetació adoptada per a les 14 presentacions actuals. Els vincles objectiu-indicador i bloc-objectiu són interpretacions didàctiques de les fonts consultades, no una modificació del marc CDD-IA. Davant d'una revisió dels objectius, actualitzar la matriu i totes les aplicacions associades.
+
+**Numeració:** blocs, objectius, passos i tutorials: `1.`, `2.`, `3.`… sense zeros inicials. La numeració nativa de diapositives conserva el format de marcador de Presentacions de Google.
+
+---
+
+## 4. Tractament del contingut, estructura i neteja editorial
+
+* **Respecte al contingut original:** en una transformació estrictament visual es conserven els textos, enunciats, exemples, activitats, apartats per a les persones formadores i mencions de font. Quan també s'autoritza una revisió editorial, es poden reformular o suprimir títols redundants i simplificar la redacció sense alterar els objectius, el contingut conceptual ni la intencionalitat didàctica. No s'afegeixen subtítols o comentaris externs no sol·licitats.
+* **Títols amb funció comunicativa:** no totes les diapositives necessiten títol. Es prioritzen els títols descriptius breus quan serveixen per situar el contingut; les preguntes es reserven per a l'activació, la reflexió o altres situacions en què tenen una funció didàctica. S'evita convertir sistemàticament tots els títols en interrogacions.
+* **Diapositives sense títol:** quan el missatge principal té prou força i autonomia, pot assumir tot el protagonisme tipogràfic, sense un encapçalament que el repeteixi.
+* **Tutorials i procediments amb captures:** si una seqüència es distribueix en diverses diapositives, es presenta una instrucció numerada per diapositiva amb la captura corresponent, sense un títol genèric repetit que dupliqui la instrucció.
+* **Coherència i navegació de l'índex:** revisar els títols dels blocs i enllaçar cada entrada amb la diapositiva de títol corresponent (apartat 17.5); comprovar les destinacions en mode presentació.
+* **Consignes concretes:** evitar «hipòtesi» en activitats genèriques; reformular segons l'acció que es demana, sense alterar un concepte científic ni una citació imprescindible.
+* **Estructura accessible:** mantenir l'ordre lògic de títols, definicions, instruccions i fonts. Les diapositives sense títol visible poden identificar-se amb el missatge principal o amb un encapçalament descriptiu en el recurs de lectura complementari; no s'hi afegeix un títol visible redundant només per complir una plantilla.
+* **Revisió editorial amb Declauding:** quan se sol·licita, s'aplica al text per reduir els patrons de redacció artificials i millorar-ne la naturalitat. Les reformulacions han de respectar la terminologia, la intenció didàctica i la versió vigent del contingut. La revisió no justifica per si mateixa canviar una composició validada, eliminar recursos ni alterar la tipografia o la paleta.
+* **Eliminació d'*eyebrows* superflus:** es treuen les etiquetes redundants o decoratives a la portada, l'índex i els separadors de bloc perquè el títol i la numeració parlin per si sols.
+* **Síntesi i alleugeriment de diapositives:** s'eliminen preguntes o línies de reflexió inferiors no imprescindibles que allarguen o sobrecarreguen la lectura, i es mantenen únicament les notes clau necessàries per entendre el concepte (com que una consulta nova no implica reentrenar el model, que una confiança alta no garanteix l'encert o el significat d'"Obert (pesos)").
+* **Recuperació dels recursos originals:** els espais reservats per a captures i fotografies són provisionals durant la transformació. La presentació final ha d'incorporar els recursos originals, o les substitucions expressament aprovades, i els seus enllaços. Els enllaços es poden transferir de manera automatitzada entre presentacions de Presentacions de Google mitjançant l'script `recuperar_enllacos.gs` (que cerca coincidències per número de diapositiva i text, i informa dels casos que requereixen revisió manual). Vegeu l'apartat 6.
+
+---
+
+## 5. Organitzadors gràfics i esquemes visuals incorporats
+
+Per facilitar la comprensió de processos i arquitectures d'IA sense recórrer a icones, s'han incorporat organitzadors gràfics construïts amb contenidors, línies, connectors i textos. **A Presentacions de Google es construeixen amb elements natius i editables, agrupats per organitzador.** El codi SVG original serveix de referència de composició, geometria, color i text; no s'insereix com una imatge plana quan l'esquema és reproduïble amb formes natives. Vegeu l'apartat 13 per a la conversió tècnica i les excepcions.
+
+1. **Flux causal de construcció d'un model:** `Algoritme` + `Dades d'entrenament` -> `Entrenament` -> `Model`.
+2. **Comparativa de lògica de decisió:** flux lineal de `Regles programades` (`Mitjana` -> `Si mitjana >= 5` -> `"Assolit"`) enfront de convergència d'exemples cap a `Patrons apresos` i classificació (`Deures / Horaris`).
+3. **Inclusió jeràrquica de tecnologies:** contenidors niats de major a menor abast (`Intel·ligència artificial` -> `Aprenentatge automàtic` -> `Aprenentatge profund` -> `IA generativa`).
+4. **Diferenciació entre entrenament i inferència:** separació en dues fases (`Fase 1 - Entrenament` amb retorn iteratiu sobre l'ajust de paràmetres i `Fase 2 - Inferència` com a pas directe d'entrada nova a predicció sobre el model fix).
+5. **Funcionament intern d'una xarxa neuronal:** `Entrada` (`8`) -> connexions i nodes de capes internes (`Traços i corbes` i `Formes complexes`) -> barres comparatives de predicció final (`"8"` i `"3"`).
+6. **Generació seqüencial de text:** encadenament de `Context disponible` -> `Segment 1` -> `Segment 2` -> `Nou segment` -> continuació (`...`).
+7. **IA discriminativa vs. IA generativa:** estructura convergent (`Entrada` -> `Categoria`) enfront d'estructura divergent (`Indicació` -> `Contingut nou`).
+8. **IA basada en regles vs. IA basada en dades:** esquema d'arbre de decisió binari enfront d'un espai de punts separats en dos grups de patrons.
+9. **Models oberts vs. tancats:** contenidor obert amb les capes visibles (`Codi`, `Pesos`, `Informació de l'entrenament`) enfront d'un bloc fosc opac (`Funcionament intern` no publicat).
+
+---
+
+## 6. Fotografies, captures, atribucions i enllaços a Presentacions de Google
+
+### 6.1. Fotografies i captures
+
+**Criteri vigent v4.9.** Les captures de pantalla tenen cantonades subtilment arrodonides i contorn continu gris `#D4D4D4` d'1 px del llenç de referència de 1280 × 720 px (0,75 pt; 9.525 EMU), sense ombra. En HTML s'adopta un radi de 8 px a escala del llenç. Es manté la proporció, el retall útil, la llegibilitat, el text alternatiu i els enllaços originals. Fotografies i icones MMM: marc existent, sense arrodoniment obligatori. Logotips i segell CC: sense marc. No modificar la declaració fixa.
+
+* **Recuperació d'imatges:** es transfereixen les fotografies i captures originals a la presentació transformada, respectant la composició de destinació. No es considera acabada una diapositiva amb un espai provisional d'imatge quan es disposa del recurs original.
+* **Marc d'imatges:** les fotografies i captures tenen una vora contínua gris `#D4D4D4` d'1 px del llenç de referència (0,75 pt; 9.525 EMU), sense ombra ni color heretat del tema. S'aplica el mateix marc a les icones MMM. El logotip institucional i el segell Creative Commons de portada es mantenen sense marc. Els marcs independents de les icones se situen darrere de la imatge, sense impedir-ne la selecció. Vegeu els apartats 9.6, 11.1 i 15.3.
+* **Ajust al contenidor:** les fotografies s'insereixen amb retall d'emplenament (*crop to fill*), mantenint les proporcions originals i omplint el marc sense deformacions ni bandes buides. Es revisa l'enquadrament perquè el motiu rellevant no quedi tallat.
+* **Captures de pantalla:** es prioritza el format panoràmic quan correspon al recurs i a la composició, com en les diapositives 20-26 del Mòdul 1. La llegibilitat de la interfície i de la informació que s'explica té prioritat sobre l'emplenament del marc; no es retallen elements imprescindibles.
+* **Substitució de fotografies:** si se sol·licita, es prioritzen fotografies gratuïtes d'Unsplash amb una relació significativa amb el contingut. Es conserva o s'actualitza l'atribució i l'enllaç corresponent. No es fan substitucions arbitràries durant una simple transformació d'estil. El braç robòtic jugant a escacs seleccionat per a la diapositiva 27 del Mòdul 1 n'és un exemple aprovat.
+
+### 6.2. Peus de fotografia i fonts
+
+* **Format editorial anterior:** `Fotografia de [nom de l'autor o autora] via Unsplash`. La presentació nativa utilitza `[Autor/a] via Unsplash. Llicència Unsplash`. Vegeu l’apartat 11.2: es conserva el format observat en una còpia fidel mentre no es validi una norma definitiva.
+* **Enllaç d'atribució:** tot el peu de fotografia segueix el mateix criteri d'hipervincle a la fotografia original, en negre i subratllat sobre fons blanc. No s'alternen atribucions enllaçades i atribucions sense enllaç.
+* **Tipografia i posició:** Inter Regular, 10,5 pt, sota la fotografia, amb una posició coherent amb la composició. L'atribució queda visualment subordinada al contingut principal.
+* **Informació redundant:** es prescindeix de fórmules genèriques com `Imatge il·lustrativa` quan l'atribució ja identifica el recurs.
+* **Altres fonts:** es mantenen les mencions i els enllaços originals, també quan corresponen a recursos terminològics, eines digitals o captures de pantalla. Quan una captura està datada, es conserva la data; no s'actualitza sense haver comprovat o renovat el recurs.
+
+### 6.3. Hipervincles i verificació
+
+* Es recuperen els enllaços del text i de les atribucions, no només els textos visibles. Es comproven les destinacions i es revisen els casos que l'automatització no pot resoldre.
+* Els hipervincles sobre fons clar es mostren en negre i subratllats, d'acord amb les normes tipogràfiques. No es confon el color semàntic del bloc amb el color del text enllaçat.
+* Si un recurs o enllaç no es pot recuperar o verificar, es registra com a pendent de revisió en lloc d'inventar-ne una destinació o atribució.
+
+
+### 6.4. Text alternatiu i llicències
+
+Cada imatge informativa ha de tenir els dos camps de text alternatiu de Presentacions de Google emplenats: un **títol breu i identificatiu** i una **descripció contextualitzada en català** que transmeti la seva funció en la diapositiva. No utilitzar noms de fitxer ni títols genèrics com `Fotografia il·lustrativa`; l'atribució tampoc substitueix la descripció. El títol identifica el recurs (per exemple, `Treball col·laboratiu amb ordinadors`); la descripció n'explica el contingut pertinent (per exemple, `Un equip de persones treballa conjuntament amb ordinadors portàtils.`). En revisar una imatge, preservar les descripcions vàlides i completar o substituir els títols absents, genèrics o tècnics. Les captures complexes i les figures han de disposar d'una explicació textual equivalent quan la informació no es pugui resumir breument. Les imatges purament decoratives s'han de marcar com a tals si l'eina ho permet; si no, cal evitar que generin lectures redundants i documentar la limitació.
+
+Les cinc icones de l'escala MMM tenen com a títol la denominació del grau (`Amb suport de la IA`, `Cocreació`, `Majoritàriament IA`, `Gairebé íntegrament IA`, `Sense IA`) i com a descripció una explicació breu del significat d'aquell grau. Assignar el text alternatiu a l'objecte d'imatge, no al rectangle decoratiu que l'emmarca. Situar els marcs independents darrere de les imatges per permetre seleccionar-les i consultar-ne el text alternatiu directament a l'editor. Conservar l'ordre lògic de lectura i evitar que els marcs decoratius interrompin la lectura.
+
+El segell CC de portada ha d'identificar la llicència en text alternatiu i enllaçar a la pàgina corresponent, sense substituir el text complet de llicència a les notes d'orador. Per al Mòdul 1: «Llicència Creative Commons Reconeixement-NoComercial-CompartirIgual 4.0 Internacional», amb l'enllaç [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca). En altres mòduls cal respectar la llicència que els correspongui.
+
+---
+
+## 7. Precedents de composició validats al Mòdul 1
+
+La taula documenta les decisions finals de la conversa *Passa imatges i enllaços* del 3 de desembre de 2026 i la reconstrucció dels organitzadors del 4 de desembre. Són exemples d'aplicació dels criteris, no una distribució obligatòria de diapositives per als altres mòduls.
+
+| Diapositives | Decisió final |
+|---|---|
+| 2 | Índex adaptat als nous títols de les seccions. |
+| 4, 11 i 13 | Preguntes mantingudes per la seva funció didàctica. |
+| 5, 8-10, 12, 15, 18-20, 28-31, 34-37, 40 i 42 | Títols descriptius més breus. |
+| 7 | Títol simplificat. |
+| 8, 17, 41 i 42 | Retorn a la composició anterior de quatre columnes en lloc de la graella de 2 × 2. A la 8 es van recuperar les quatre icones originals en la revisió del 3 de desembre; la reconstrucció posterior substitueix la imatge de l'organitzador per un flux de formes natives segons el SVG de referència. La composició resultant ha rebut la conformitat visual del responsable del projecte; no es pressuposa la presència d'icones independents. |
+| 14, 27 i 39 | Sense títol independent; protagonisme tipogràfic del missatge principal. |
+| 20-26 | Captures amb composició panoràmica. |
+| 21-24 | Una instrucció numerada per diapositiva amb la captura corresponent. |
+| 27 | Nova fotografia d'Unsplash d'un braç robòtic jugant a escacs, amb atribució enllaçada. |
+| 4, 6, 7, 14, 18, 27, 35 i 39 | Unificació dels peus de les vuit fotografies; eliminació del text `Imatge il·lustrativa` a la 35. |
+| 8, 9, 16, 19, 28, 29, 32, 33 i 34 | 13 gràfics reconstruïts amb 162 elements natius, en grups independents per gràfic. Substitució estructural verificada i resultat visual validat pel responsable del projecte el 4 de desembre de 2026. |
+
+També es va recuperar l'enllaç de TERMCAT i es va datar la captura de Duck.ai el 3 de desembre de 2026. La referència d'aplicació és la [presentació del Mòdul 1 revisada](https://docs.google.com/presentation/d/1_ypIO63D7-ZcyuJfN3ZD2W0Qg7BSNs8vwHEVaAyrSao/edit).
+
+---
+
+## 8. Pauta de transformació i control de qualitat dels altres mòduls
+
+### 8.1. Lots per presentació
+
+| Lot | Fase | Tasca i lliurable |
+|---|---|---|
+| 1 | 1. Inventari | Llegir la presentació original: objectius, indicadors, seqüència didàctica, notes, imatges, gràfics, enllaços i llicències. |
+| 1 | 2. Revisió editorial | Revisar amb Declauding quan correspongui i amb el TERMCAT; evitar «hipòtesi» en consignes genèriques, reformular amb verbs concrets i mantenir el significat. |
+| 1 | 3. Planificació visual | Assignar l'accent de cada objectiu i una composició a cada diapositiva. Prioritzar quatre unitats en vertical; valorar tres fases ascendents quan hi ha un procés. |
+| 1 | 4. Selecció de candidates a infografia | Inventariar les diapositives que guanyarien comprensió amb una infografia. Lliurar una taula amb número/ID, contingut, motiu, tipus d'infografia, proposta i prioritat. Distingir candidates, aprovades i descartades. No convertir automàticament totes les diapositives en infografies. |
+| 2 | 5. Transformació visual | Maquetar en Presentacions de Google segons v4.6, reforçant les etiquetes funcionals, i crear els enllaços interns de l'índex als separadors dels blocs. |
+| 2 | 6. Recuperació de recursos | Incorporar fotografies, captures, atribucions, fonts, notes i hipervincles originals; conservar les proporcions i llicències. |
+| 3 | 7. Infografies i organitzadors | Desenvolupar les infografies aprovades i reconstruir els organitzadors amb formes, línies i textos natius, agrupats per unitat. Conservar les fonts i els equivalents textuals. |
+| 3 | 8. Ajust geomètric | Recalcular capses, espais, alineacions i ordre de lectura; comprovar que les composicions verticals i ascendents són llegibles i aprofiten el llenç. |
+| 4 | 9. Accessibilitat | Revisar contrast, alternatives textuals, unitat de paràgraf, teclat, ordre de lectura, ampliació, pantalla estreta i format distribuït. Registrar proves no executades. |
+| 4 | 10. Revisió didàctica i documental | Verificar contingut, índex, notes d'orador, fonts, llicències, activitats, Banc del centre (identificar contribucions, sense exigir signatura del PDF) i declaració de transparència. |
+| 5 | 11. Validació del mòdul | Revisió visual de totes les diapositives i comprovacions estructurals i funcionals, inclosos tots els enllaços de l'índex; registrar resultats, incidències i límits. |
+| 5 | 12. Consolidació | Si apareix una composició o una norma generalitzable, actualitzar el llibre d'estil i el portfoli; documentar les excepcions sense generalitzar-les. |
+
+
+### 8.2. Tancament global
+
+Quan s'hagin transformat les 14 presentacions, fer una revisió transversal de coherència visual, terminològica, didàctica i d'accessibilitat. Aplicar llavors la rúbrica VCER a tot el lot, corregir les incidències i reavaluar. No fer auditoria ni assignar puntuacions VCER per mòdul durant els cinc lots; les comprovacions tècniques i d'accessibilitat continuen essent obligatòries. Una verificació estructural no substitueix la visual ni les proves reals amb tecnologia d'assistència.
+
+El [flux de treball independent](FLUX_TREBALL.md) inclou el registre de candidates a infografia. Les excepcions i les incidències no resoltes s'han de documentar.
+
+---
+
+## 9. Sistema dimensional de Presentacions de Google (mesures estructurals de la presentació de referència)
+
+### 9.1. Font i metodologia
+
+Referència: [Prova d'estil 01 - Mòdul 1](https://docs.google.com/presentation/d/1_ypIO63D7-ZcyuJfN3ZD2W0Qg7BSNs8vwHEVaAyrSao/edit), 43 diapositives, revisió `TiYlv_OVgC4QQQ`, consultada el 3 de desembre de 2026. S'han analitzat els elements natius, les transformacions, els estils de text, els fons, els retalls d'imatge i els elements heretats del patró. Les mesures d'aquest apartat són dades estructurals de la presentació, no estimacions a partir d'una captura. No s'ha fet una comprovació visual renderitzada de totes les diapositives en aquesta auditoria.
+
+Actualització del 4 de desembre de 2026: revisió `L-OWErmUPJ-bXA` després de la conversió dels organitzadors gràfics. Les geometries de la v4 es mantenen per als elements que no s'han modificat; les antigues caixes d'imatges dels organitzadors es documenten com a històriques als apartats 10 i 11. Els marcs de construcció de la versió nativa i els recomptes verificats es recullen a l'apartat 13. La verificació visual d'aquesta conversió ha estat confirmada com a satisfactòria pel responsable del projecte el 4 de desembre de 2026.
+
+Actualització v4.2 del 4 de desembre de 2026: els 324 ajustos de la maquetació textual es van aplicar fins a la revisió `Tq52bTGUVVym5Q`; la lectura estructural posterior per actualitzar aquest llibre d'estil correspon a la revisió `BZ1ls2Sk98Fdaw`. Es mantenen les 43 diapositives i els 13 grups natius (162 elements interns). Les dimensions de capsa actualitzades dels apartats 9-10 són geometries llegides de la presentació, arrodonides al píxel de referència; les alçades es van calcular mitjançant una estimació de la mètrica tipogràfica, no mitjançant una mesura visual del text renderitzat. La revisió visual final de la maquetació v4.2 està pendent.
+
+La taula de composicions és un catàleg d'exemplars, no una obligació de replicar totes les seves irregularitats. Les dimensions s'arrodoneixen al píxel de referència més proper; si cal precisió subpíxel, cal duplicar l'exemplar original o consultar la seva transformació nativa.
+
+### 9.2. Unitats, llenç i coordenades
+
+| Paràmetre | Llenç de referència (px) | Presentacions de Google (pt) | API (EMU) |
+|---|---:|---:|---:|
+| Amplada | 1280 | 960 | 12.192.000 |
+| Alçada | 720 | 540 | 6.858.000 |
+| Marge esquerre i dret de contingut | 80 | 60 | 762.000 |
+| Amplada útil | 1120 | 840 | 10.668.000 |
+| Marge superior habitual | 56 | 42 | 533.400 |
+| Línia fina de separació | 1 | 0,75 | 9.525 |
+| Línia de separació reforçada | 2 | 1,5 | 19.050 |
+| Línia de tancament cromàtica | 3 | 2,25 | 28.575 |
+| Filet de separador | 4 | 3 | 38.100 |
+
+- Origen `(0,0)` a la cantonada superior esquerra; `x` creix cap a la dreta i `y` cap avall. Totes les coordenades dels apartats 9-11 es donen en píxels de referència, amb el format **(x, y, amplada, alçada)**.
+- Conversió: `pt = px × 0,75`; `EMU = px × 9.525`; `1 pt = 12.700 EMU`. La mida nativa correspon a 13⅓ × 7,5 polzades. No s'ha de canviar el llenç a 1280 × 720 punts.
+- Per llegir les capses natives sense rotació: `x = translateX / 9525`, `y = translateY / 9525`, `w = size.width.magnitude × scaleX / 9525`, `h = size.height.magnitude × scaleY / 9525` quan les unitats són EMU. Cal respectar la unitat i aplicar la transformació completa si hi ha rotació o cisallament. En taules natives, cal consultar també les mides de files/columnes; el camp `size` pot no reflectir l'extensió real.
+- En crear una capsa amb API es pot indicar directament `size` en PT i transformació unitària, amb translació en PT. No s'han de copiar els factors d'escala arbitraris dels objectes importats sobre noves mides base.
+- El límit nominal dret de contingut és `x=1200`; no confondre'l amb el límit del llenç (`1280`). Les capses ordinàries han d'acabar dins del marge útil, fins i tot si el text visible és curt. La portada i els elements institucionals o del patró que tenen una geometria expressament pròpia en queden exceptuats.
+
+### 9.3. Graelles horitzontals
+
+| Composició | Posicions x | Amplades | Separació |
+|---|---|---|---|
+| Una columna | 80 | 1120 | - |
+| Dues columnes (comparativa) | 80, 664 | 536, 536 | 48 |
+| Dues columnes (variant amb esquemes) | 80, 668 | 532, 532 | 56 |
+| Tres columnes | 80, 465, 851 | 349, 349, 349 | 36-37 |
+| Quatre columnes | 80, 367, 654, 941 | 259 cadascuna | 28 |
+| Foto de cas a l'esquerra | 80, 576 | 464, 624 | 32 |
+| Text a l'esquerra i captura a la dreta | 80, 597 | 471 (text), 603 (imatge) | 46 |
+| Idea clau amb fotografia | 80, 619 | 517, 581 | 22 |
+| Captura a l'esquerra i text a la dreta | 80, 717 | 581, 483 (àrea nominal) | 56 |
+
+En les graelles de tres i quatre columnes, els rectangles transparents i els filets horitzontals delimiten la columna real. La v4.2 ajusta les capses de numeració, títol i cos a l'amplada nominal de la columna: 259 px (194,25 pt) en quatre columnes i 349,33 px (262 pt) en tres columnes. Les antigues amplades de 324-340 px i 437-458 px eren artefactes de la importació i queden descartades com a especificacions de reproducció. Quan el títol més llarg necessita dues línies, alinear els inicis dels cossos sota la capsa més alta del grup; ajustar també els rectangles transparents al contingut real. No canviar el nombre de columnes per resoldre un problema de capses sobredimensionades.
+
+### 9.4. Capçalera, fonts i numeració
+
+| Element recurrent | Capsa (x, y, w, h) | Estil natiu |
+|---|---|---|
+| Etiqueta de categoria (v4.6) | (80, 56, 1120, 27) | Inter 15 pt, 700, accent o gris #666666 |
+| Títol habitual | (80, 92, 1120, 44-47) | Inter 27 pt, 700, #111111 |
+| Introducció | (80, 145, 1120, 24) | Inter 15 pt, 400, #525252 |
+| Introducció de dues línies (41-42) | (80, 135, 1120, 48-49) | Inter 15 pt, 400 |
+| Font o recurs al peu | (80, 647, variable, 17) | Inter 10,5 pt, 400, enllaç negre subratllat si correspon |
+| Número de diapositiva | (1187, 677, 67, 32) | Inter 12 pt, 400, #666666 sobre blanc / #888888 sobre fosc, alineació dreta i vertical centrada |
+
+- La numeració és un marcador natiu de tipus `SLIDE_NUMBER`, heretat del patró, present a les 43 diapositives; no és text escrit manualment. El seu marge dret és de 26 px i l'inferior de 11 px aproximadament. Cal conservar el marcador o recrear-ne la funció.
+- La franja ordinària de contingut acaba abans del peu de fonts (`y=647`); no s'ha d'utilitzar per afegir més paràgrafs. La numeració queda encara més a baix.
+- Amb títol llarg, adaptar l'alçada i desplaçar el subtítol només quan el nombre de línies ho exigeixi. A la diapositiva 7, el títol escurçat ocupa ara una capsa `(80,85,1120,47)` i el subtítol torna a `y=138`, com a la resta de casos contextualitzats. Comprovar que no es trepitgin a la projecció.
+- Si no hi ha etiqueta, el títol pot començar a `y=56` (índex i tancament). Si no cal títol, fer servir la composició d'idea clau.
+
+### 9.5. Tipografia nativa: valors que prevalen en Presentacions de Google
+
+El disseny inicial descrivia Inter Light, SemiBold i ExtraBold per al prototip web. A la presentació validada, els textos principals utilitzen Inter 400 i 700. No s'han de substituir automàticament per 300, 600 o 800 ni introduir Arial a les parts visibles. Els salts de línia tècnics poden tenir altres atributs sense contingut visible. L'excepció funcional dels gràfics natius es documenta a l'apartat 13.3.
+
+| Funció | Punts natius | Equivalent px | Pes |
+|---|---:|---:|---:|
+| Títol de portada | 33 | 44 | 700 |
+| Número de bloc | 72 | 96 | 700 |
+| Títol de separador | 36 | 48 | 700 |
+| Títol habitual | 27 | 36 | 700 |
+| Idea clau | 24-25 | 32-33,33 | 700 o 400 amb negreta selectiva (27) |
+| Instrucció de tutorial | 23 | 30,67 | 700 |
+| Número de l'índex | 21 | 28 | 700 |
+| Número d'objectiu | 18 | 24 | 700 |
+| Text d'objectiu | 16,5 | 22 | 400 |
+| Subtítol intern de columna | 15,75 | 21 | 700 |
+| Introducció | 15 | 20 | 400 |
+| Numeració de passos (variant 13) | 15 | 20 | 700 |
+| Subtítol de concepte (variant 8) | 14,25 | 19 | 700 |
+| Cos i numeració habitual de passos | 13,5 | 18 | 400 / 700 respectivament |
+| Taules | 12,75 | 17 | 400 / 700 |
+| Identificació del mòdul (v4.7) | 33 | 44 | 700 |
+| Nom de la formació i número de pàgina | 12 | 16 | 400 / 700 segons funció |
+| Enllaç de tancament | 12 | 16 | 700 |
+| Etiqueta de categoria (v4.6) | 15 | 20 | 700 |
+| Fonts, atribucions i peus de captures | 10,5 | 14 | 400 |
+
+Interlineat natiu: s'han trobat 100%, 110%, 118% i aproximadament 125%. La portada i els titulars de tutorial verificats tenen 118%; els peus de fotografia de la família de casos verificats, 110%; el cos de les quatre columnes de la 8 i la idea clau 27, 100%. Conservar l'interlineat concret quan es dupliqui un exemplar. Les capses habituals no tenen fons ni contorn visibles ni ombra. Es troben tant `SHAPE_AUTOFIT` com `NONE`: no dependre de l'ajust automàtic per reduir text o permetre desbordaments. L'alineació ordinària és esquerra i a dalt, amb excepcions funcionals com el número de pàgina.
+
+### 9.6. Colors funcionals i separadors
+
+- Títols i missatges principals `#111111`; cos principal `#262626`; textos secundaris `#525252`; etiquetes neutres i peus de captura `#666666`; numeració `#666666` sobre blanc i `#888888` sobre `#111111`; textos secundaris en fosc `#A3A3A3`. La v4.3 preval sobre les especificacions cromàtiques anteriors; comprovar el color heretat dels marcadors natius de numeració i les variants sobre fons diferents.
+- Marc visible de fotografies, captures i icones MMM: `#D4D4D4`, 1 px (0,75 pt), traç continu i color RGB explícit; no utilitzar el color de tema `DARK2` (`#1F497D`) ni altres grisos per a aquests marcs. El logotip institucional i el segell CC de portada no tenen marc. Quan una icona ja té un marc independent, no activar una segona vora a la imatge.
+- Filet habitual de graella `#D4D4D4`, 1 px, sense línies verticals ni contorn al voltant del text. Notes de síntesi i files de taula `#E5E5E5`, 1 px. El banc del centre marca la columna de producte final amb filet `#111111`, 2 px.
+- Portada i tancament `#111111`, text blanc i filet inferior `#333333`, 1 px. Separadors de bloc blancs amb número i filet en l'accent. El tancament utilitza els accents clars ja definits a l'apartat 3.
+- El tema natiu confirma `HYPERLINK` i `FOLLOWED_HYPERLINK` negres. Sobre fosc, el recurs final té `LIGHT1` (blanc), subratllat. No aplicar el negre automàticament als enllaços sobre fons fosc.
+
+## 10. Catàleg de composicions reproduïbles
+
+Les capses es donen en `(x,y,w,h)` en px de referència. Les dimensions textuals s'han actualitzat a la v4.2 quan s'han modificat; els marcs d'imatge, els esquemes i els altres elements no alterats mantenen les seves mesures. Conservar les graelles, els filets i la jerarquia; l'alçada dels textos i les posicions dependents s'han de recalcular quan canvia el contingut. Les mides dels exemplars són dades estructurals, no una certificació de l'ajust visual. Els números entre parèntesis del títol de cada arquetip són diapositives del Mòdul 1 que es poden duplicar com a referència.
+
+### 10.1. Portada (1)
+
+- Fons #111111. Identificació del mòdul `(80,56,360,53)` en 33 pt 700 blanc (v4.7); nom de la formació `(1000,56,250,19)` en 12 pt 400 blanc. Vegeu 18.1.
+- Pregunta o títol principal `(80,272,1123,179)`, 33 pt 700, blanc. Fer créixer o centrar verticalment la capsa segons la longitud sense perdre aire.
+- Filet inferior `(80,603,1120,1)` #333333; logotip blanc institucional `(80,624,227,46)` amb proporció original (4,95:1). No redibuixar ni estirar el logotip.
+
+### 10.2. Índex i objectius (2-3)
+
+**Índex (norma v4.7; vegeu 18.2):** quatre blocs en quatre columnes horitzontals amb enllaços als separadors. Títol `(80,56,1120,56)`. Graella a `y=300`, filet d'accent de 3 px. Dins de cada columna: número `y=323` en 18 pt; títol `y=371` en 15,75 pt (capsa de 65 px); descripció `y=440` en 13,5 pt, amb els inicis alineats. Amplada nominal 259 px, separació 28 px. Si el mòdul té una quantitat diferent de blocs, escollir una graella equivalent, no eliminar blocs per encaixar en quatre.
+
+**Objectius:** capçalera estàndard; numeració `(80,280/362/444,78,29)` en 18 pt i color vinculat a l'objectiu local; text a `x=160`, `y=282/364/446`, en 16,5 pt, amplada 1040 px i alçada 29 px en els tres objectius actuals. Pas vertical observat: 82 px; si un objectiu necessita més línies, adaptar el pas sense alterar la tipografia.
+
+### 10.3. Separador de bloc (5, 15, 31, 40)
+
+- Fons blanc, número de bloc `(80,254,1120,116)` en 72 pt 700; títol `(80,374,1120,61)` en 36 pt 700; filet `(80,462,64,4)`. Els quatre separadors del Mòdul 1 comparteixen aquestes coordenades després de l'ajust dels títols a una sola línia.
+- Si un títol nou necessita dues línies, adaptar la capsa i la posició del filet com a conjunt, preservant la jerarquia i l'equilibri visual. No reservar l'alçada d'una segona línia si no és necessària.
+- Número i filet en accent de l'objectiu principal del bloc; el 4. del banc de recursos és negre. Títol sempre #111111.
+
+### 10.4. Cas contextualitzat amb fotografia a l'esquerra (4, 6, 7, 18, 35)
+
+Capçalera estàndard. Fotografia `(80,235,464,325)` (relació 1,428:1), peu enllaçat `(80,565,464,20)`. Àrea de text dreta: `x=576` a `1200`.
+
+- Variant de dos blocs (6, 7, 18, 35): filets `(576,235,624,1)` i `(576,409,624,1)`. Títols `(597,252,580,29)` i `(597,427,580,29)`, cos `(597,291,580,47-91)` i `(597,465,580,69-91)`. Pas vertical 174-175 px. El marge intern esquerre respecte del filet és 21 px.
+- Variant de quatre opcions (4): contenidors a `y=192,300,408,516`, alçada 100, amplada 624. Separacions fines a partir de la segona opció. Títols a `x=597`, `y=204,312,420,528`; cos a `y=240,348,456,564`, alçada 25 px en els quatre exemples actuals; títols de 29 px. Pas vertical 108 px.
+- Font externa opcional a `(80,647,w,17)`. No barrejar-la amb l'atribució fotogràfica.
+
+### 10.5. Quatre columnes conceptuals o de procediment (precedents històrics: 8, 11, 17, 41, 42)
+
+**V4.6:** substituir per quatre files verticals segons 10.20 i 17.2 en les noves transformacions. Les mesures següents es mantenen com a documentació del precedent.
+
+Filets de 259 × 1 px a `x=80,367,654,941`. El conjunt es desplaça verticalment segons si hi ha esquema o introducció:
+
+| Exemplar | y del filet | y de número | y del títol | y del cos | Particularitat |
+|---|---:|---:|---:|---:|---|
+| 8 | 401 | - | 418 | 453 | Organitzador superior; títol intern 14,25 pt |
+| 11 | 330 | 351 | 382 | 446 | Passos 1-4 |
+| 17 | 307 | - | 328 | 392 | Definicions paral·leles |
+| 41 | 330 | 351 | 382 | 446 | Banc del centre; últim filet negre 2 px |
+| 42 | 320 | 341 | 372 | 436 | Banc del centre; últim filet negre 2 px |
+
+Alçades de capsa dels cossos després de l'ajust: 47-135 px segons el contingut. Títol 15,75 pt (excepte 8); cos 13,5 pt. Amplada comuna de numeració, títol i cos: 259 px. Les capses de títol de 15,75 pt fan 29 px o 56 px quan s'ha estimat que necessiten dues línies; els cossos comencen tots a la mateixa altura, amb una separació mínima de referència de 8 px respecte de la capsa de títol més alta. No imposar una alçada igual a tots els cossos. No afegir fons a les columnes ni convertir-les en graella 2 × 2 per defecte. El blanc entre capçalera i contingut forma part de la composició. A la 8, l'antiga imatge de llenç complet s'ha substituït per un grup de formes i línies natius situat a la zona superior útil; vegeu l'apartat 13. No és un permís general per introduir icones decoratives.
+
+### 10.6. Tres columnes de procediment o reflexió (13, 38)
+
+Quan el contingut descrigui tres fases amb progressió real, valorar la composició ascendent de 10.21; mantenir aquesta graella per a categories equivalents.
+
+Graella de tres columnes, filets d'1 px. A la 13: filet `y=338`, número `y=359`, títol `y=395`, cos `y=432`. A la 38: filet `y=329`, número `y=350`, títol `y=381`, cos `y=418`. Número 13,5-15 pt, títol 15,75 pt, cos 13,5 pt. Amplada comuna de capses 349,33 px (262 pt); alçades de cos observades 25-69 px. Ajustar el text sense perdre el ritme horitzontal.
+
+### 10.7. Comparativa de dos conceptes amb esquemes (9, 19, 28, 29, 32, 34)
+
+Capçalera habitual i dos camps de lectura simètrics, amb un filet gris per camp. Mides de les dues famílies de graella: 532 + 56 + 532 o 536 + 48 + 536. No fer servir un accent diferent a cada concepte equivalent. Els títols i els cossos tenen l'amplada de la columna (532 o 536 px); a la v4.2 els títols estan alineats i fan 29 px d'alçada, i els cossos fan entre 47 i 112 px.
+
+| Diap. | Imatge(es) natives abans de la conversió (històric) | y del filet | y títol intern | y cos |
+|---|---|---:|---:|---:|
+| 9 | (80,269,532,251); (668,269,532,272) | 421 | 442 | 479 |
+| 19 | (0,0,1280,720) | 382 | 399 | 436 |
+| 28 | (0,0,1280,720) | 452 | 469 | 506 |
+| 29 | (0,0,1280,720) | 379 | 396 | 433 |
+| 32 | (80,258,532,293); (668,258,532,272) | 410 | 431 | 468 |
+| 34 | (80,243,532,306); (668,243,532,305) | 407-408 | 429 | 466 |
+
+Les antigues imatges dels esquemes tenien àrees transparents o espais destinats a coexistir amb text en capes superposades; les dimensions del fitxer no equivalien necessàriament a la zona de traços visibles. Aquestes caixes es mantenen a la taula com a registre de la v4, no com a marcs de construcció vigents. En reconstruir l'organitzador amb formes natives, cal ocupar només la zona útil, mantenir l'ordre de capes i preservar l'espai de lectura dels textos. Vegeu els marcs de construcció de l'apartat 13.4. A la 19, nota de síntesi amb filet `(80,545,1120,1)` i text `(80,562,1120,22)` de 13,5 pt 700. Si escau, font a `y=647`.
+
+### 10.8. Captura lateral i text explicatiu (10, 12, 25, 26, 30, 36)
+
+| Diap. | Marc d'imatge | Text / disposició | Peu de captura |
+|---|---|---|---|
+| 10 | (597,216,603,360) | Capçalera habitual; títol intern (80,334,471,29), cos (80,374,471,91) | Font a (80,647) |
+| 12 | (80,120,581,480) | Amplada textual 483; etiqueta y=225, títol (717,255,483,47), introducció y=314, cos (717,383,483,112) | (80,607,536,17) |
+| 25 | (597,120,603,480) | Amplada textual 471; etiqueta y=208, títol y=239, introducció y=297, cos y=367; filet y=448 i nota y=465 | (597,607,469,17) |
+| 26 | (597,120,603,480) | Amplada textual 471; etiqueta y=246, títol y=277, introducció y=335, cos y=405 | (597,607,462,17) |
+| 30 | (597,215,603,380) | Capçalera habitual; títol intern y=305; cos y=341; filet y=445 i nota y=462; amplada textual 471 | (597,601,603,20) |
+| 36 | (597,189,603,400) | Capçalera habitual; dos subtítols y=259/378 i cossos y=293/412; nota y=476 | (597,595,349,17) |
+
+Els títols i cossos de les composicions amb text esquerre tenen una amplada de 471 px; les antigues capses de títol importades de 605 px no s'han de reproduir. En composicions sense capçalera superior, centrar el conjunt textual (etiqueta, títol, introducció, cos i nota si escau) respecte del centre vertical de la captura, amb les alçades recalculades. No centrar cada capsa de manera independent. Les notes tenen filet gris clar d'1 px, no un requadre.
+
+### 10.9. Captura panoràmica i tutorial (20-24)
+
+- Diapositiva 20: capçalera estàndard, captura `(80,205,1120,400)`, peu `(80,611,439,17)` en 10,5 pt gris.
+- Diapositives 21-24: etiqueta `(80,56,1120,19)`; instrucció única `(80,88,1120,40)` per als quatre textos actuals d’una sola línia, 23 pt 700, interlineat 118%, número inicial `1.` a `4.` en l'accent de l'objectiu i resta del text #111111 dins de la mateixa capsa, amb estils per rang.
+- Captura `(219,184,843,400)` centrada horitzontalment, proporció aproximada 2,11:1; peu `(219,592,843,20)` alineat amb la captura. El fitxer conserva escala X/Y igual en l'exemplar 21.
+- La geometria de la captura és un exemple adequat per a aquestes imatges, no una relació obligatòria per a captures diferents. Conservar la proporció intrínseca i la llegibilitat. No crear una quadrícula de quatre passos si cada pas necessita una captura gran.
+
+### 10.10. Idea clau sense títol redundant (14, 27, 39)
+
+- Foto `(619,76,581,480)` (1,21:1); peu enllaçat `(619,563,581,20)`. Capses de l'esquerra de 517 px d'amplada. A la 14: etiqueta `(80,178,517,21)` i missatge `(80,218,517,236)`; a la 27 i la 39: etiqueta `(80,173,517,21)` i missatge `(80,213,517,245)`. El conjunt es recalcula i se centra verticalment respecte de la fotografia en lloc de conservar una capsa fixa de 347 px.
+- Missatge de 24 pt 700 a la 14; 25 pt 400 amb termes selectius en 700 a la 27; 25 pt 700 a la 39. La negreta selectiva és una variant vàlida quan el missatge és més extens; no aplicar-la indiscriminadament.
+- Aquesta composició utilitza el missatge mateix com a titular. No afegir un títol que el repeteixi. Mantenir el marge generós inferior.
+
+### 10.11. Esquemes amb repartiment asimètric (16, 33)
+
+- 16: capçalera habitual, antiga imatge de l'organitzador `(80,239,1120,331)`, títol intern `(80,294,494,29)` i cossos esquerres de 494 px d'amplada a `y=336,394,473`. La imatge s'ha substituït per un grup natiu situat a la dreta; vegeu l'apartat 13.4. Preservar l'espai de lectura dels textos.
+- 33: etiqueta `(80,202,367,21)`, títol `(80,233,367,135)`, introducció `(80,386,367,76)`; antigues imatges dels esquemes `(513,180,687,118)` i `(513,330,687,151)`. Els grups natius substitueixen aquestes imatges a la zona útil dels dibuixos (apartat 13.4). Els títols drets comencen a `x=711`, `y=180/363`; cos de 489 px a `y=214/398`. Font al peu. No imposar una capçalera comuna quan el relat es beneficia de l'asimetria.
+
+### 10.12. Taula editorial (37)
+
+- Taula nativa 7 files × 4 columnes, inici `x=80`, `y≈202`; alçada de fila mesurada 45,14 px (33,86 pt), set files aproximadament 316 px. El valor base `size` de l'objecte no és fiable per deduir l'amplada total; la geometria dels filets superposats indica amplada de disseny 1120 px, amb columnes de 288, 244, 225 i 363 px (`x=80,368,612,837`).
+- Filet negre superior reforçat de 2 px a `y=245`; filets de fila #E5E5E5 d'1 px a `y=291,336,381,426,471,516`. Confirmar l'alineació dels filets amb les files quan es modifica el nombre de files o l'alçada de la taula. Evitar quadrícula de vores verticals.
+- Fons blanc, text Inter 12,75 pt; capçalera i primera columna en 700, dades en 400, alineació vertical centrada. Accent de l'objectiu només a les classificacions que ho requereixen (a l'exemplar: `Obert (pesos)` en #3730A3, 700).
+- Nota de lectura `(80,537,1120,47)` en 13,5 pt #525252; font `(80,647,w,17)`. No traslladar les dades concretes del Mòdul 1 als altres mòduls.
+
+### 10.13. Tancament i recursos (43)
+
+- Fons #111111. Títol `(80,56,1120,44)` en 27 pt blanc; introducció `(80,108,1120,24)` en 15 pt gris #A3A3A3.
+- Graella de tres columnes, filets de 349 × 3 px a `y=286` amb variants clares de cada indicador. Títols blancs a `y=311`, 15,75 pt 700, capses de 29-56 px d'alçada; cos gris alineat a `y=376` en totes tres columnes, capses de 69-112 px; enllaços blancs subratllats en 12 pt 700 alineats a `y=499`, amb capses de 23 px. Amplada de totes les capses: 349,33 px. La posició dels enllaços es recalcula segons el cos més llarg, no segons la longitud de cada columna per separat.
+- Filet inferior `(80,628,1120,1)` #333333; peu institucional `(80,647,213,17)` en 10,5 pt gris. Mantenir el nombre de columnes d'acord amb els indicadors reals del mòdul.
+
+### 10.14. Matriu d'autovaloració o acord (M11, diapositiva 4)
+
+**Proposta de reproducció v4.5, derivada del contingut de la presentació consultada.** Títol i consigna; primera columna amb els àmbits i una escala ordinal de quatre nivells amb denominacions completes. En projecció, mantenir les columnes de resposta alineades i els espais de selecció sense emplenar; en HTML, taula semàntica amb capçaleres de fila i columna. L'activitat inicial és transversal: filets i text neutres. No suggerir respostes ni convertir l'escala en una valoració automàtica.
+
+### 10.15. Inventari de conceptes o àmbits (M11, diapositives 6 i 39)
+
+Quan hi ha set o vuit àmbits equivalents, disposar-los en dues files de fins a quatre columnes a la graella útil de 1120 px. Un sol accent local per als filets o les etiquetes; text negre i ordre de lectura per files. No assignar colors diferents a categories que no siguin objectius. Deixar espai per a la font; no completar artificialment una fila incompleta.
+
+### 10.16. Procés de responsabilitat i cicle de millora (M11, diapositives 11 i 42)
+
+El procés lineal relaciona fases, responsables i funcions; fletxes funcionals indiquen l'ordre. El cicle de millora relaciona orientacions, aprenentatge organitzatiu i avaluació, amb el Banc del centre com a recurs compartit, no com una quarta fase. Reconstruir els esquemes amb formes natives agrupades a Presentacions de Google; mantenir una alternativa textual ordenada. En HTML, els nodes i els connectors han de representar relacions, sense dependre únicament del color.
+
+### 10.17. Escala de participació de la IA (M11, diapositives 25–30)
+
+Cinc posicions en ordre de menys a més mediació de la IA. Mostrar les denominacions formals i informals de la font MMM, amb l'original anglès quan correspongui. No confondre els graus amb percentatges, nivells de qualitat o els colors dels objectius. Reservar espai per a les etiquetes originals i conservar-ne l'ordre i l'atribució; el portfoli no en reprodueix els pictogrames. En lectura estreta, disposició vertical ordenada. L'accent de l'objectiu només s'utilitza per orientar la lectura de la diapositiva.
+
+### 10.18. Declaració de transparència per tasques (M11, diapositiva 33)
+
+Relacionar cada tasca o grup de tasques amb el grau de participació i, si escau, la justificació de les decisions humanes. Repetir una etiqueta quan diferents tasques comparteixen el mateix grau; no inventar una distribució percentual. La diapositiva 33 mostra un exemple fictici, no una declaració sobre com es va elaborar el mòdul o el portfoli. El catàleg en presenta dues maquetacions: una amb l’accent de l’objectiu i una de neutra a partir de la mateixa font. Els recursos gràfics MMM són independents de la paleta didàctica.
+
+### 10.19. Fitxa de treball amb camps oberts (M11, diapositiva 35)
+
+Consigna, camp d'identificació del producte i taula de tres columnes (tasca, etiqueta MMM, justificació i decisions humanes). Distingir l'exemple emplenat dels camps buits; deixar espai per a la reflexió final. No convertir una fitxa de mostra en un formulari que aparenti desar dades. Mantenir l'ordre semàntic i una presentació lineal llegible en mòbil.
+
+Les seccions 10.14 a 10.19 són propostes de maquetació derivades del contingut i de l'estructura textual del M11, no mesures extretes de la geometria original. Apliquen la graella, la tipografia i els marges de la secció 9; les dimensions concretes s'han de validar quan es revisin les diapositives en projecció.
+
+### 10.20. Quatre unitats en vertical (v4.6)
+
+Quatre files amb títol i cos, numeració quan sigui necessària i filets fins. Vegeu les mesures i excepcions de 17.2.
+
+### 10.21. Tres fases en diagonal ascendent (v4.6)
+
+Tres unitats esglaonades en ordre 1–3 de baix a l'esquerra cap a dalt a la dreta. Vegeu 17.3. No utilitzar per a comparatives simètriques.
+
+## 11. Tractament tècnic dels recursos i catàleg d'exemplars
+
+### 11.1. Mesures de fotografies i captures
+
+**Acabat de captures (v4.9).** A Presentacions de Google, prioritzar una màscara arrodonida o una imatge preparada amb el contorn integrat, sense modificar el contingut informatiu. Si l'API no permet aplicar la màscara nativa, reproduir el patró del M9 amb quatre peces decoratives de cantonada de 10 × 10 px (7,5 pt; 95.250 EMU), situades a sobre del contorn original amb 1 px de marge exterior. Han de conservar el fons real, el contorn gris i la transparència necessària, sense duplicar el traç; no afegir descripcions informatives repetides. Aquesta alternativa només és adequada si el fons és uniforme i no es tapa informació. Revisar l'ordre de superposició, les quatre cantonades i l'absència d'artefactes en mode presentació; la verificació estructural no substitueix la visual ni la del lector de pantalla.
+
+| Recurs | Marc de referència (px) | Diapositives | Ajust |
+|---|---|---|---|
+| Logotip institucional | 227 × 46 | 1 | Proporció original |
+| Fotografia contextual | 464 × 325 | 4, 6, 7, 18, 35 | Retall d'emplenament |
+| Fotografia d'idea clau | 581 × 480 | 14, 27, 39 | Retall d'emplenament |
+| Captura lateral esquerra | 581 × 480 | 12 | Preservar contingut |
+| Captura lateral dreta | 603 × 360/380/400/480 | 10, 30, 36, 25-26 | Preservar contingut |
+| Captura panoràmica | 1120 × 400 | 20 | Preservar contingut |
+| Captura tutorial centrada | 843 × 400 | 21-24 | Preservar proporció |
+| Esquema de llenç complet (històric, substituït) | 1280 × 720 | 8, 19, 28, 29 | Reconstrucció nativa a la zona útil; vegeu l'apartat 13 |
+
+Retalls natius verificats a la presentació: 4, esquerra 2,43% i dreta 2,42%; 14 i 39, esquerra 9,65% i dreta 9,66%; 27, esquerra 4,59% i dreta 4,60%. Són retalls de les imatges actuals, no paràmetres universals. En substituir una foto, calcular de nou el retall per a la seva proporció i el motiu rellevant. Les captures no s'han d'estirar per encaixar en capses de mida fixa. Les relacions entre els factors d'escala d'una foto retallada i les mides base no s'han d'interpretar sense tenir en compte `cropProperties`.
+
+Fórmules recomanades per construir una composició nova (no són mesures extretes): si la imatge té dimensions `iw, ih` i el marc `W,H`, amb retall d'emplenament usar `s=max(W/iw,H/ih)` i retallar l'excés; amb ajust complet usar `s=min(W/iw,H/ih)` i centrar-la en el marc. Conservar i revisar el text alternatiu descriptiu i el títol de la imatge; completar els dos camps quan faltin en imatges informatives. Vegeu els apartats 6.4 i 15.3.
+
+**Marc natiu:** per a fotografies i captures, configurar `imageProperties.outline` amb `propertyState: RENDERED`, `outlineFill.solidFill.color.rgbColor` corresponent a `#D4D4D4` (els tres canals a `212/255`), `alpha: 1`, `weight: {magnitude: 0.75, unit: "PT"}` i `dashStyle: SOLID`. Per als marcs independents de les icones MMM, aplicar els mateixos valors a `shapeProperties.outline` i situar el rectangle immediatament darrere de la imatge (`updatePageElementsZOrder`, `SEND_BACKWARD` si està immediatament al davant). Mantenir la vora pròpia de la icona desactivada (`NOT_RENDERED`) per evitar un doble marc; el logotip i el segell de portada també mantenen la vora desactivada. No canviar el color general del tema per resoldre el marc d'una imatge. Verificar el color efectiu dels marcs visibles, no el color intern d'una vora desactivada.
+
+### 11.2. Peus de foto: discrepància editorial detectada
+
+Les vuit fotografies de la presentació actual tenen un peu amb el format visible `[Autor/a] via Unsplash. Llicència Unsplash`, no `Fotografia de [Autor/a] via Unsplash` com establia l'apartat 6.2. El format observat és homogeni; a la 4 el text complet està enllaçat a la fotografia original, subratllat i en negre per tema. Les altres set capses també presenten un hipervincle al seu estil de text.
+
+Per a reproducció fidel de la presentació actual, conservar provisionalment el format observat i registrar aquesta diferència perquè es pugui validar una norma editorial definitiva. No eliminar la menció de llicència ni reescriure atribucions originals sense autorització. La norma inequívoca que comparteixen totes dues versions és la tipografia Inter Regular 10,5 pt, l'atribució amb enllaç i la posició sota la fotografia. No s'ha comprovat la resposta HTTP ni la llicència de cadascuna de les destinacions durant aquesta auditoria geomètrica.
+
+### 11.3. Índex exhaustiu d'exemplars
+
+En cas de transformació automatitzada, triar la diapositiva més pròxima per funció i densitat, no per número d'ordre. Els identificadors de diapositiva es corresponen amb la revisió consultada; si es copia la presentació, cal recuperar els identificadors de la còpia.
+
+| Diap. | Arquetip | ID de referència |
+|---:|---|---|
+| 1 | Portada | `h1c370ec94915a944_1_1550` |
+| 2 | Índex | `h1c370ec94915a944_1_1560` |
+| 3 | Objectius | `h1c370ec94915a944_1_1585` |
+| 4 | Foto + quatre opcions | `h1c370ec94915a944_1_1597` |
+| 5 | Separador 1. | `h1c370ec94915a944_1_1621` |
+| 6 | Foto + dos blocs | `h1c370ec94915a944_1_1628` |
+| 7 | Foto + dos blocs, títol ajustat a una línia | `h1c370ec94915a944_1_1646` |
+| 8 | Esquema natiu + quatre conceptes | `h1c370ec94915a944_1_1664` |
+| 9 | Comparativa amb dos esquemes natius | `h1c370ec94915a944_1_1688` |
+| 10 | Captura dreta i text | `h1c370ec94915a944_1_1705` |
+| 11 | Quatre passos | `h1c370ec94915a944_1_1716` |
+| 12 | Captura esquerra i text | `h1c370ec94915a944_1_1743` |
+| 13 | Tres passos | `h1c370ec94915a944_1_1753` |
+| 14 | Idea clau amb foto | `h1c370ec94915a944_1_1775` |
+| 15 | Separador 2. | `h1c370ec94915a944_1_1784` |
+| 16 | Esquema natiu asimètric | `h1c370ec94915a944_1_1791` |
+| 17 | Quatre conceptes | `h1c370ec94915a944_1_1803` |
+| 18 | Foto + dos blocs | `h1c370ec94915a944_1_1825` |
+| 19 | Esquema natiu + comparativa + nota | `h1c370ec94915a944_1_1843` |
+| 20 | Captura panoràmica | `h1c370ec94915a944_1_1863` |
+| 21 | Tutorial 01 | `h1c370ec94915a944_1_1872` |
+| 22 | Tutorial 02 | `h1c370ec94915a944_1_1881` |
+| 23 | Tutorial 03 | `h1c370ec94915a944_1_1890` |
+| 24 | Tutorial 04 | `h1c370ec94915a944_1_1899` |
+| 25 | Captura dreta + nota | `h1c370ec94915a944_1_1909` |
+| 26 | Captura dreta | `h1c370ec94915a944_1_1922` |
+| 27 | Idea clau amb foto | `h1c370ec94915a944_1_1932` |
+| 28 | Esquema natiu + comparativa | `h1c370ec94915a944_1_1941` |
+| 29 | Esquema natiu + comparativa | `h1c370ec94915a944_1_1958` |
+| 30 | Captura dreta + nota | `h1c370ec94915a944_1_1974` |
+| 31 | Separador 3. | `h1c370ec94915a944_1_1988` |
+| 32 | Comparativa amb dos esquemes natius | `h1c370ec94915a944_1_1995` |
+| 33 | Dos esquemes natius asimètrics | `h1c370ec94915a944_1_2012` |
+| 34 | Comparativa amb dos esquemes natius | `h1c370ec94915a944_1_2026` |
+| 35 | Foto + dos blocs | `h1c370ec94915a944_1_2044` |
+| 36 | Captura dreta + dos conceptes | `h1c370ec94915a944_1_2060` |
+| 37 | Taula | `h1c370ec94915a944_1_2073` |
+| 38 | Tres passos | `h1c370ec94915a944_1_2110` |
+| 39 | Idea clau amb foto | `h1c370ec94915a944_1_2132` |
+| 40 | Separador 4. | `h1c370ec94915a944_1_2141` |
+| 41 | Banc del centre, quatre passos | `h1c370ec94915a944_1_2148` |
+| 42 | Banc del centre, quatre passos | `h1c370ec94915a944_1_2175` |
+| 43 | Tancament, tres recursos | `h1c370ec94915a944_1_2202` |
+
+## 12. Protocol de reproducció fidel i verificació
+
+1. Fer una lectura de la presentació original i identificar la seqüència didàctica, els indicadors i els recursos existents. No alterar les activitats ni les notes de formació sense permís.
+2. Assignar un arquetip de l'apartat 10 a cada diapositiva. Prioritzar la duplicació de l'exemplar natiu de referència quan té una geometria especial, una taula o estils mixtos; per a una composició nova, usar la graella i la jerarquia dels apartats 9-10. No adoptar les dimensions de capsa sobredimensionades si el text nou interfereix amb altres elements.
+3. Adaptar el color segons l'objectiu principal de la diapositiva i la matriu de la secció 16. Preservar les superfícies i colors neutres; no copiar l'accent de l'exemplar si la funció didàctica és diferent.
+4. Substituir el text dins de capses natives i preservar els rangs de negreta i els enllaços. Recuperar cada fotografia, captura i atribució original; respectar la proporció intrínseca. Per als esquemes conceptuals, reutilitzar els grups de formes natives quan corresponguin o reconstruir-los segons l'apartat 13, mantenint el significat i els textos de l'original.
+5. Comprovar la geometria de llenç, els filets, les capçaleres, la numeració nativa, l'alineació dels peus i les proporcions de les imatges. Recalcular les capses segons el text definitiu i revisar els elements dependents (apartat 14). Verificar que tots els elements amb contingut visible queden dins de la zona prevista; les capses transparents sobredimensionades són una excepció tècnica, no un motiu per permetre desbordaments de text. En els esquemes, comprovar també els tipus d'objectes, les agrupacions, les connexions, l'ordre de capes i l'absència d'imatges antigues duplicades.
+6. Renderitzar el conjunt i revisar cada diapositiva en ordre: desbordament, solapament, retalls significatius, contrast, llegibilitat dels esquemes i coherència entre diapositives de la mateixa família. Fer servir la lectura estructural com a complement, no com a substitut de la revisió visual.
+7. Verificar enllaços i atribucions, els dos camps de text alternatiu de les imatges informatives, el color i gruix dels marcs visibles i l'ordre de capes dels marcs independents; comparar la versió final amb el contingut original i registrar qualsevol canvi editorial o incidència no resolta. No donar la verificació visual o d'enllaços per feta si no s'ha executat.
+8. Completar el protocol d'accessibilitat de l'apartat 15, incloent-hi les proves de lectura real i del format efectivament distribuït. Les comprovacions automatitzades complementen les manuals.
+9. Verificar les candidates a infografia, les composicions de l'apartat 17, les etiquetes funcionals i tots els enllaços interns de l'índex. Reservar l'avaluació VCER per al tancament global del lot.
+
+**Proposta de tolerància operativa (pendent de validació):** per als elements recurrents fixos, mantenir coordenades i dimensions dins de ±2 px del patró de referència, excepte quan el contingut exigeixi una adaptació explícita. Per als elements flexibles, conservar les alineacions, separacions i jerarquies, no una alçada exacta. La tolerància és una proposta d'implementació, no una dada mesurada ni una decisió prèviament aprovada.
+
+---
+
+## 13. Organitzadors gràfics natius de Presentacions de Google (actualització v4.1)
+
+### 13.1. Criteri d'editabilitat i abast
+
+* **Construcció nativa per defecte:** els diagrames conceptuals, fluxos, comparatives, jerarquies, xarxes, arbres, núvols de punts esquemàtics i barres il·lustratives es construeixen amb formes geomètriques, línies i text editable de Presentacions de Google. No s'aplanen com a SVG, PNG ni captures de pantalla de tot el gràfic quan es poden reproduir de manera nativa.
+* **Un grup per organitzador:** agrupar els elements que formen una unitat semàntica; en una comparativa amb dos gràfics, mantenir dos grups independents. Els grups han de permetre moure el conjunt i desagrupar-lo per editar-ne els components. No agrupar-hi la resta de la diapositiva.
+* **Fidelitat semàntica:** preservar les etiquetes, la seqüència, la direcció de les fletxes, les relacions d'inclusió o convergència, la proporció relativa de les barres i les agrupacions de punts. No convertir una representació il·lustrativa en un gràfic de dades quantitatives ni afegir dades no presents a l'original.
+* **Ús de l'SVG com a referència:** conservar el codi font quan estigui disponible per reproduir la geometria, els colors, els pesos i les posicions relatives. Aquesta norma s'aplica a les presentacions de Presentacions de Google, no modifica els criteris tècnics dels artefactes web de Moodle o Odissea.
+* **Excepcions:** les fotografies, captures, logotips institucionals i figures externes que cal conservar fidelment continuen sent imatges. Si una forma o figura complexa no es pot reproduir amb primitives natives sense perdre informació, documentar l'excepció i conservar el recurs original o acordar una aproximació. No redibuixar logotips.
+
+### 13.2. Traducció de les primitives SVG
+
+| Element del codi de referència | Equivalent natiu | Criteri de construcció |
+|---|---|---|
+| `rect` | `RECTANGLE` / `ROUND_RECTANGLE` | Fons i contorn independents; radi aproximat segons la forma disponible |
+| `circle`, `ellipse` | `ELLIPSE` | Preservar diàmetre o proporció i posició del centre |
+| `line` | Línia recta (`STRAIGHT`) | Color i gruix segons el significat; conservar els extrems |
+| `polyline` i trams rectes de `path` | Diverses línies natives | Unir els vèrtexs visualment; preservar l'ordre i els bucles |
+| Punta de fletxa | Línies natives o terminació de fletxa | Mantenir el sentit; prioritzar connectors units quan hagin de seguir els nodes durant l'edició |
+| `polygon` trapezoïdal | `TRAPEZOID` amb rotació | Aproximació de la geometria original; revisar orientació i proporcions |
+| `text` | Text dins d'una forma o `TEXT_BOX` | Inter; centrat o alineat a l'esquerra segons el codi, editable |
+| `stroke-dasharray` | Contorn o línia discontínua (`DASH`) | Reservat per a relacions que ho requereixen: iteració, continuació o delimitació semàntica |
+| `g` / unitat de diagrama | Grup natiu | Conservar l'ordre de les capes i agrupar al final |
+
+Les cantonades arrodonides, els trapezis i els patrons de discontinuïtat disponibles a Presentacions de Google poden diferir lleument de l'SVG. Cal comprovar que l'aproximació no altera la interpretació. La conversió del Mòdul 1 fa servir línies rectes independents per a les connexions i puntes obertes de fletxa; no s'ha de donar per fet que aquestes línies estan ancorades dinàmicament als nodes.
+
+### 13.3. Estil gràfic, escala i tipografia
+
+* **Color:** respectar els neutres i l'accent de l'objectiu de les seccions 3.4 i 16. Els tres accents dels exemples del Mòdul 1 són `#0277B5`, `#0F766E` i `#3730A3`. En els diagrames, l'accent pot assenyalar una sortida, una classificació, una fase d'ús o una relació concreta; no s'ha d'utilitzar per decorar formes paral·leles. En reconstruccions de referències concretes, conservar també els matisos derivats presents a l'SVG, com `#FAFAFA`, `#F4F4F5`, `#EEF2FF` i `#CCFBF1`.
+* **Contorns i connexions:** conservar els valors de gruix i els contrastos originals, escalats amb el conjunt. En els SVG del Mòdul 1 s'utilitzen gruixos de referència entre 1 i 2,5 unitats; no convertir-los automàticament en gruixos en punts sense aplicar el factor d'escala. Absència de contorn quan l'original no en té.
+* **Tipografia:** Inter amb els pesos 400, 600 i 800 previstos als SVG. Aquesta excepció afecta les etiquetes internes dels organitzadors i no la tipografia ordinària dels títols i cossos, regulada per l'apartat 9.5. Conservar el cos relatiu, els contrastos de pes i els colors de text, inclòs el blanc sobre farciment fosc. Centrar el text horitzontalment i verticalment als nodes; fer servir alineació esquerra per a etiquetes jeràrquiques o de fase. Comprovar la llegibilitat, els marges interiors i les paraules que es parteixen en dues línies.
+* **Proporció:** establir un rectangle de construcció que encaixi a la zona útil de la composició. Per a un SVG de dimensions `vw × vh` i un marc disponible de `W × H` en punts, calcular `s=min(W/vw,H/vh)` i escalar uniformement coordenades, amplades, alçades, cossos tipogràfics i gruixos. Amb origen del `viewBox` `(vx,vy)`, aplicar `x_pt=X+(x-vx)×s` i `y_pt=Y+(y-vy)×s`. Si es defineix l'amplada directament, `s=W/vw`, i cal confirmar que `vh×s` cap dins del marc. No confondre les unitats de l'SVG amb els píxels de referència ni amb els punts de Presentacions de Google.
+* **Ordre de capes:** posar els fons, els contenidors i les connexions darrere del text i dels nodes que han de quedar visibles. En una jerarquia niada, crear de fora cap a dins; en una xarxa, situar les connexions darrere dels nodes. No afegir superfícies opaques al voltant del gràfic complet.
+
+### 13.4. Precedents i marcs de construcció del Mòdul 1
+
+Font geomètrica: `codi_svg_dels_gr_fics_m_dul_1.md`. La referència d'aplicació és la presentació nativa del Mòdul 1, revisió `L-OWErmUPJ-bXA` del 4 de desembre de 2026. Els marcs següents es calculen a partir dels paràmetres emprats en la reconstrucció, no de la caixa d'agrupació retornada per l'API ni d'una captura renderitzada. La caixa real de traços visibles pot ser més petita, i algunes etiquetes poden sobresortir lleument del `viewBox`. Les coordenades es donen en píxels del llenç de referència `(x,y,w,h)`; per a Presentacions de Google, multiplicar per 0,75.
+
+| Diap. | Organitzador | `viewBox` (amplada × alçada) | Marc nominal de construcció (px, arrodonit) | Accent | ID del grup | Elements |
+|---|---|---|---|---|---|---:|
+| 8 | Flux causal | 1060 × 80 | (80,233,1120,85) | #0277B5 | `fic_native08_1_group` | 12 |
+| 9a | Regles programades | 532 × 130 | (80,227,532,130) | neutre | `fic_native09_1_group` | 9 |
+| 9b | Model entrenat amb dades | 532 × 130 | (668,227,532,130) | #0277B5 | `fic_native09_2_group` | 11 |
+| 16 | Inclusió jeràrquica | 600 × 370 | (613,213,587,362) | #0F766E | `fic_native16_1_group` | 9 |
+| 19 | Entrenament i inferència | 1120 × 135 | (80,204,1120,135) | #0F766E | `fic_native19_1_group` | 26 |
+| 28 | Xarxa neuronal | 1120 × 180 | (80,207,1120,180) | #0F766E | `fic_native28_1_group` | 32 |
+| 29 | Generació seqüencial | 1120 × 80 | (80,232,1120,80) | #0F766E | `fic_native29_1_group` | 15 |
+| 32a | IA discriminativa | 532 × 100 | (80,260,532,100) | neutre | `fic_native32_1_group` | 6 |
+| 32b | IA generativa | 532 × 100 | (668,260,532,100) | #3730A3 | `fic_native32_2_group` | 6 |
+| 33a | Arbre de decisió | 170 × 110 | (513,180,173,112) | neutre | `fic_native33_1_group` | 5 |
+| 33b | Núvol de punts | 170 × 110 | (513,331,173,112) | #3730A3 | `fic_native33_2_group` | 12 |
+| 34a | Caixa oberta | 532 × 156 | (80,235,532,156) | #3730A3 | `fic_native34_1_group` | 10 |
+| 34b | Caixa tancada | 532 × 156 | (668,235,532,156) | neutre | `fic_native34_2_group` | 9 |
+
+El recompte estructural confirma 13 grups natius amb 162 elements interns de tipus forma o línia i l'eliminació de les 13 imatges substituïdes. Els elements de text formen part de les formes o de capses de text natives. Aquests identificadors pertanyen a la presentació de referència; en una còpia cal consultar els identificadors nous.
+
+Les mides i posicions d'aquesta taula són un precedent de construcció per als esquemes concrets, no una graella universal. En particular, el fet que un dibuix anterior ocupés tot el llenç transparent no implica que el grup natiu hagi de fer 1280 × 720 px. En adaptar altres mòduls, escollir el marc en funció de la composició, de la longitud dels textos i de l'espai que requereix l'esquema.
+
+### 13.5. Procediment d'implementació i verificació
+
+1. Identificar l'esquema original, la seva funció didàctica, les etiquetes i els colors semàntics. Si hi ha codi SVG, llegir el `viewBox` i les primitives; si només hi ha una imatge, documentar les aproximacions necessàries.
+2. Identificar la zona útil de destinació, els textos adjacents i els elements que s'han de conservar. Calcular un factor d'escala uniforme i convertir les unitats a punts abans de crear les formes.
+3. Crear elements natius amb mides i transformacions explícites. En automatitzacions amb l'API de Presentacions de Google, usar `createShape` o `createLine`, `updateShapeProperties` o `updateLineProperties` i aplicar `insertText`, `updateTextStyle` i `updateParagraphStyle` quan calgui. Els pesos de línia i les mides de font es defineixen en punts. En les formes, el color del contorn s'especifica a `outline.outlineFill`; en les línies, a `lineFill`. Cal revisar les propietats admeses abans d'automatitzar les operacions.
+4. Agrupar les formes i les línies de cada organitzador amb `groupObjects`, després d'haver-ne establert l'ordre visual. Assignar identificadors únics als elements si s'utilitza l'API. Substituir exclusivament la imatge de l'organitzador corresponent, no les fotos, les captures ni els textos de la resta de la diapositiva.
+5. Tornar a llegir l'estructura nativa: comprovar que hi ha el nombre esperat de grups, que els fills són formes o línies editables, que el text s'ha conservat i que l'antiga imatge ja no hi és. Comprovar els extrems i la direcció de les línies i l'espai de lectura de les etiquetes.
+6. Renderitzar i revisar visualment el resultat a escala de projecció: alineació, orientació dels trapezis, contrast, gruix dels contorns, marges interiors, proporcions i possibles solapaments. Comparar amb la referència SVG i registrar qualsevol diferència que alteri el significat. No donar la fidelitat visual per verificada si només s'ha pogut comprovar l'estructura.
+
+**Estat de validació del precedent:** la conversió dels 13 gràfics i l'editabilitat dels 162 components s'han verificat estructuralment el 4 de desembre de 2026. El responsable del projecte ha confirmat que la verificació visual de les nou diapositives és satisfactòria el 4 de desembre de 2026. Els organitzadors reconstruïts constitueixen, per tant, un precedent visual validat per als mòduls següents, sense que això impliqui validar automàticament les geometries de nous gràfics ni dispensar-los de la seva pròpia revisió visual.
+
+
+---
+
+## 14. Ajust de les capses de text i coherència entre elements
+
+### 14.1. Principi normatiu
+
+El text definitiu determina l'alçada necessària de la capsa; la graella determina l'amplada màxima. La geometria ha de respondre a la versió vigent del contingut, no a la versió anterior a una reformulació editorial. Tant un text que creix com un text que s'escurça exigeixen revisar l'espai disponible i els elements que en depenen. Un títol reduït a una línia no ha de continuar desplaçant la introducció com si n'ocupés dues.
+
+* **Amplada funcional:** ajustar les capses als marges i a les columnes reals. Conservar una amplada comuna dins d'una família de composicions; no reduir arbitràriament cada capsa a l'amplada de l'última paraula. Els títols, números, cossos i enllaços d'una columna han de compartir el seu límit horitzontal, llevat d'una excepció funcional documentada.
+* **Unitat semàntica i salts de línia:** una capsa de text per paràgraf continu, amb ajust de línia segons l'amplada disponible. No fragmentar el paràgraf en línies disposades en objectes independents. Reconstruir els fragments antics en el seu ordre lògic, amb espais entre paraules i sense salts de línia artificials, preservant els salts de paràgraf significatius i els estils per rang. Si el paràgraf no hi cap, augmentar l'alçada o revisar la composició abans de reduir el cos.
+* **Alçada ajustada al contingut:** calcular l'espai que requereixen totes les línies i paràgrafs, incloent-hi l'interlineat i els marges interiors. Eliminar l'espai sobrant que condiciona la col·locació dels elements següents; mantenir prou marge perquè el text no quedi retallat. Les capses no necessiten una alçada idèntica si els textos són diferents.
+* **Coherència vertical:** recalcular les posicions dels elements dependents quan es modifica una capsa. Les separacions entre títol, introducció, cos i nota han de reflectir la jerarquia. Evitar tant els buits produïts per una capsa sobredimensionada com l'encavalcament de les capses.
+* **Preservació editorial i visual:** en una revisió estrictament geomètrica, mantenir el text i els salts de paràgraf, la família, el cos i el pes de la tipografia, els colors, els enllaços, les notes, les imatges i els gràfics natius ja validats. No desplaçar una fotografia o un esquema només per compensar una capsa de text mal dimensionada. No reduir la lletra per fer encaixar un text si es pot resoldre amb una millor geometria.
+
+### 14.2. Aplicació a les famílies de composicions
+
+| Família | Criteri d'amplada | Criteri d'alçada i alineació |
+|---|---|---|
+| Capçalera estàndard | 1120 px (840 pt), de x=80 a x=1200 | Títol a y=85; introducció habitual a y=133-138 quan el títol ocupa una línia. Desplaçar-la només si el títol necessita més espai. |
+| Objectius | Text de 1040 px des de x=160 | Recalcular el cos i el pas vertical si un objectiu té més línies; conservar la correspondència amb el número. |
+| Graella de quatre columnes | 259 px (194,25 pt) | Números i títols a la mateixa altura; els cossos comencen sota el títol més alt. |
+| Graella de tres columnes | 349,33 px (262 pt) | Mateix criteri. En el tancament, els enllaços s'alineen sota el cos més llarg. |
+| Comparativa de dues columnes | 532 o 536 px segons la graella | Igualar l'inici de títols i cossos, preservant la simetria conceptual i la zona dels esquemes. |
+| Cas amb fotografia a l'esquerra | Text de 580 px dins de la zona dreta; peu de 464 px | Ajustar cada capsa i conservar l'alineació dels filets i la fotografia. |
+| Captura lateral | 471 px de text a l'esquerra o 483 px a la dreta | Centrar el conjunt textual respecte de la captura en composicions sense capçalera general. |
+| Idea clau amb fotografia | 517 px de text i 581 px de peu | Centrar l'etiqueta i el missatge com un bloc respecte de la fotografia; no centrar-los per separat. |
+| Tutorial | Instrucció de 1120 px; peu de la mateixa amplada que la captura | Una sola línia: capsa de referència de 40 px amb Inter 23 pt. Si el text creix, revisar la capçalera abans de moure la captura. |
+| Separador | Número i títol de 1120 px | Mateix patró vertical per als separadors d'una línia; recalcular el conjunt quan calen dues línies. |
+
+Els rectangles transparents que delimiten els blocs també s'ajusten a la geometria actual. Els filets, els peus i els elements que formen una unitat han de mantenir la relació amb el contingut, no amb una capsa antiga. Les mesures concretes de l'apartat 10 són exemplars del Mòdul 1, no alçades obligatòries per als textos futurs.
+
+### 14.3. Procediment tècnic de càlcul i remaquetació
+
+1. Llegir la geometria efectiva de cada element de la diapositiva i la versió definitiva del seu text. Detectar les frases o paràgrafs fragmentats en objectes consecutius; unificar-los abans de calcular l'alçada. Identificar els paràgrafs, els estils per rang, el cos, el pes, l'interlineat, els marges interns, l'alineació i l'ajust automàtic de la forma. Tractar el número de pàgina, els logotips i la portada com a elements protegits quan no formen part de la revisió.
+2. Determinar l'amplada útil `W` segons la graella i restar els marges interiors per obtenir l'amplada disponible per al text. Estimar els salts de línia a partir de l'amplada dels caràcters amb la font i el pes corresponents, respectant els salts de paràgraf explícits. Un recompte de caràcters sense tenir en compte la tipografia i l'amplada de capsa no és suficient.
+3. Estimar l'alçada de cada capsa a partir de les línies i de l'interlineat. Quan no es disposa de mètriques de renderització, fer servir una estimació conservadora, documentar-la i comprovar-la visualment. A la intervenció v4.2 es va utilitzar un model aproximat d'amplades de glif d'Inter, 7 pt de marge horitzontal total i, per a text de cos uniforme, `H = ceil(N × f × max(1,21, interlineat/100) + 2 pt)`, on `N` és el nombre estimat de línies (incloent-hi els paràgrafs buits explícits) i `f` el cos de font en pt. En capses amb pesos o cossos mixtos es va aplicar una estimació conservadora. Aquesta fórmula documenta l'heurística aplicada, no és una mètrica oficial de Presentacions de Google ni substitueix la mesura del text renderitzat. En una implementació més precisa, mesurar els rangs de text i els espaiats de cada paràgraf individualment.
+4. Recalcular les posicions dependents. En una graella de títols equivalents, usar com a referència `y_cos = y_títol + max(H_títols) + separació`; si l'alineació original del cos deixa més espai i és coherent amb l'arquetip, conservar-la. En la revisió v4.2 es va usar una separació mínima de 6 pt (8 px) en aquest càlcul. Per centrar un conjunt textual de diverses capses, calcular `H_conjunt = suma(H_capses) + suma(separacions)` i `y_inici = y_centre - H_conjunt/2`. Adaptar els filets i els rectangles transparents associats al nou conjunt.
+5. En una automatització de Presentacions de Google, modificar les transformacions dels objectes existents sense recrear el text ni perdre els estils per rang o els enllaços. Per a una capsa sense rotació ni cisallament, expressant totes les mides base en punts, `scaleX = W / amplada_base` i `scaleY = H / alçada_base`; usar `updatePageElementTransform` amb `applyMode: ABSOLUTE` i `translateX`, `translateY` en PT. Si hi ha rotació, cisallament o grups, conservar i compondre la transformació adequada en lloc de substituir-la per una escala simple. No aplicar aquest procediment a les fotografies, captures, taules o grups de gràfics validats. No confondre el canvi de la transformació de la capsa amb una reducció del cos tipogràfic.
+6. Tornar a llegir la presentació i comprovar els límits horitzontals, l'alçada estimada, les alineacions i els elements protegits. Si es treballa amb l'API, comprovar la revisió del document abans d'escriure per evitar sobreescriure canvis concurrents. Fer una revisió visual de les diapositives renderitzades a escala de projecció i corregir els casos en què el càlcul de línies no coincideixi amb el text visible. En particular, comprovar títols de dues línies, salts de paraules, marges interiors, enllaços i possibles encavalcaments entre elements.
+
+### 14.4. Precedents verificats estructuralment al Mòdul 1
+
+Les dimensions següents es donen en píxels de referència, amb arrodoniment. Són exemples de l'efecte de la correcció, no mides universals per a textos diferents.
+
+| Diapositiva | Abans (v4.1) | Després (v4.2) |
+|---|---|---|
+| 7 | Títol de 85 px d'alçada; introducció a y=170 | Títol de 47 px; introducció a y=138 |
+| 12 | Títol de 95 px d'alçada | Títol de 47 px; conjunt textual recentrat respecte de la captura |
+| 15 i 40 | Títol de 127 px d'alçada, malgrat el text escurçat | Títol de 61 px; número, títol i filet alineats amb els altres separadors |
+| 17 | Títols de fins a 340 px d'amplada, cossos de 269 px | Totes les capses de 259 px; cossos alineats a y=392 |
+| 21-24 | Instrucció de 77 px d'alçada i peu de 867 × 32 px | Instrucció de 40 px i peu de 843 × 20 px; captures intactes |
+| 27 i 39 | Capsa del missatge de 347 px d'alçada | Capsa de 245 px; etiqueta i missatge recentrats com un conjunt |
+| 42 | Títols i numeració amb amplades que superaven la columna | Capses de 259 px i cossos alineats a y=436 |
+| 43 | Cossos i enllaços a altures diferents segons la columna | Cossos a y=376 i enllaços a y=499, amb amplades de 349,33 px |
+
+### 14.5. Estat de verificació
+
+El 4 de desembre de 2026 s'han revisat les 43 diapositives i s'han aplicat 324 ajustos de transformació en les diapositives 2-43. La portada no s'ha modificat. La lectura estructural posterior confirma la conservació dels 13 grups d'organitzadors natius i els seus 162 components; els canvis s'han limitat a les transformacions dels elements textuals i els elements compositius relacionats. Les capses ordinàries revisades respecten el marge útil, amb les excepcions de portada documentades a l'apartat 9.2.
+
+**Verificació visual posterior a l'ajust geomètric: pendent.** L'aprovació visual anterior dels organitzadors reconstruïts (apartat 13.5) correspon a la v4.1. Cal revisar les diapositives actualitzades de la v4.2 abans de considerar les noves posicions un precedent visual validat. Si es detecta un problema de salt de línia, desbordament o composició, preval l'ajust visual que conservi la jerarquia i el contingut, i cal registrar-ne les mesures definitives.
+
+
+---
+
+## 15. Accessibilitat de les presentacions i dels recursos complementaris (actualització v4.3)
+
+### 15.1. Abast i referències
+
+**V4.6:** les proves tècniques es mantenen en cada mòdul; l'auditoria i puntuació VCER es fan únicament al tancament global de les 14 presentacions.
+
+L'accessibilitat és un requisit del procés de disseny i revisió, no una comprovació opcional al final. S'aplica tant a la presentació nativa com als recursos complementaris que es distribueixin a les persones participants. Les WCAG 2.2 constitueixen la referència tècnica per a les comprovacions pertinents; els objectius de qualitat interns poden ser més exigents. No s'equipara una comprovació parcial amb la conformitat completa WCAG, ni es confon aquesta conformitat amb la puntuació del criteri 5 de la rúbrica VCER.
+
+Referències oficials consultades el 5 de desembre de 2026:
+
+- [WCAG 2.2, W3C](https://www.w3.org/TR/WCAG22/): criteris 1.1.1 (contingut no textual), 1.3.1 (informació i relacions), 1.3.2 (seqüència significativa), 1.4.1 (ús del color), 1.4.3 (contrast mínim), 1.4.4 (redimensionament del text), 1.4.10 (redistribució), 1.4.11 (contrast no textual), 2.1.1 (teclat), 2.1.2 (absència de trampes de teclat), 2.4.3 (ordre del focus), 2.4.4 (propòsit dels enllaços), 2.4.7 (focus visible), 2.4.11 (focus no ocult, mínim).
+- [Contrast mínim](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) i [contrast no textual](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast), W3C.
+- [Redistribució del contingut](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) i [ús del color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color), W3C.
+- [Fer més accessibles els documents i les presentacions](https://support.google.com/docs/answer/6199477) i [Utilitzar Presentacions de Google amb un lector de pantalla](https://support.google.com/docs/answer/1634140), ajuda de Google.
+
+### 15.2. Contrast, llegibilitat i ús del color
+
+- **Text:** mínim 4,5:1 per al text de mida normal i 3:1 per al text gran segons WCAG (18 pt regular o 14 pt en negreta, o mida equivalent). Com a criteri intern, prioritzar 4,5:1 també en títols i xifres grans quan el disseny ho permeti. No arrodonir una relació inferior al mínim per donar-la per vàlida.
+- **Elements gràfics funcionals:** mínim 3:1 respecte dels colors adjacents quan el traç, la vora, el símbol o la forma siguin necessaris per entendre el contingut o identificar un control. Els filets editorials i els marcs d'imatges merament decoratius poden mantenir els grisos clars del llibre d'estil. El marc `#D4D4D4` no s'ha d'utilitzar com a únic recurs per comunicar un límit funcional sobre blanc; si un límit és informatiu, cal verificar el contrast que li correspon. Una línia prima de baix contrast que transmet una relació no és decorativa.
+- **Color amb suport textual o formal:** afegir etiquetes, contorns, patrons, símbols o numeració segons el contingut; no confiar exclusivament en el color per distingir categories, estats, trams o respostes. Comprovar les captures i els esquemes en escala de grisos. Quan no es pugui modificar una captura externa, oferir una transcripció o un esquema equivalent que identifiqui les parts rellevants.
+- **Mesura efectiva:** calcular el contrast entre el color del text o traç i el fons real, tenint en compte la transparència, el tema heretat, les capes superposades, els farciments dels nodes i els estils per rang. No confondre un farciment no renderitzat amb el fons visible. Verificar també el text dels gràfics, les taules, els peus, els números de diapositiva i els enllaços.
+- **Implementació:** aplicar els colors de l'apartat 3.3 i verificar les parelles cromàtiques de cada objectiu abans de produir un mòdul nou. El `#888888` sobre blanc (3,54:1) i l'antic `#0284C7` sobre blanc (4,10:1) són precedents descartats per als usos textuals normals sobre blanc. L'antic `#737373` sobre blanc (4,74:1) ja superava el mínim; el nou `#666666` aporta marge de llegibilitat. No substituir els colors de continguts externs ni enfosquir els grisos destinats a fons foscos sense valorar-ne el contrast.
+
+Per a automatitzar el càlcul: convertir cada canal sRGB de 0-255 a un valor `c` entre 0 i 1. Linealitzar-lo amb `c/12,92` si `c <= 0,04045`, i amb `((c+0,055)/1,055)^2,4` altrament. La luminància relativa és `L = 0,2126 R + 0,7152 G + 0,0722 B` amb canals linealitzats. La relació és `(L_més_clara + 0,05) / (L_més_fosca + 0,05)`. Fer servir la precisió completa per decidir el compliment; arrodonir només el valor mostrat.
+
+### 15.3. Contingut no textual i alternatives
+
+1. Inventariar imatges, captures, icones, logotips, segells, grups gràfics i taules. Identificar-ne la funció informativa o decorativa. En les imatges informatives, emplenar `title` amb un títol breu i específic i `description` amb una descripció alternativa en català del significat pertinent en el context, no només de l'aspecte visual. En automatitzacions, utilitzar `updatePageElementAltText` sobre l'objecte d'imatge; comprovar tots dos camps en una lectura posterior. No emprar noms de fitxer ni títols genèrics. Les icones amb marc independent han de poder seleccionar-se directament; situar el marc darrere de la imatge i no duplicar-ne la descripció en el marc decoratiu.
+2. En captures que demostren un procediment, explicar l'acció i el resultat observables. En gràfics o taules complexes, preservar les dades i relacions amb text estructurat, una descripció extensa o una taula semàntica equivalent. No donar per fet que el lector de pantalla pot recórrer les cel·les d'una taula nativa de Slides.
+3. En gràfics natius, preservar els textos editables i l'ordre lògic dels components. Si el significat es perd en una lectura lineal, proporcionar una descripció de conjunt. Evitar la duplicació de la informació quan el lector ja la recupera correctament.
+4. Mantenir els crèdits i les llicències com a informació diferenciada de la descripció. Els segells i logotips informatius han de transmetre la identificació institucional o jurídica, i els segells de llicència han d'enllaçar al recurs corresponent. No inventar dades o atribucions.
+5. Revisar la lectura amb tecnologia d'assistència: la presència d'una descripció a l'API no garanteix que el visor l'anunciï.
+
+### 15.4. Ordre de lectura, unitat de paràgraf i estructures
+
+- Organitzar la lectura de manera que la persona que escolta no hagi de reconstruir la disposició visual. L'ordre habitual és títol o missatge principal, context, contingut per unitats de significat, nota de síntesi i fonts; adaptar-lo quan el relat didàctic ho exigeixi.
+- En composicions paral·leles, llegir cada columna sencera (títol, definició, tasques o exemple) abans de passar a la següent. En seqüències, conservar l'ordre dels passos. Els elements decoratius no han d'interrompre la lectura.
+- Unificar cada paràgraf continu en una única capsa editable. Deixar que l'amplada determini els salts de línia. Ajustar-ne l'alçada i conservar la tipografia i els rangs d'estil. No convertir les línies visuals en paràgrafs independents; els salts entre paràgrafs han de respondre al significat del text.
+- Usar llistes natives quan el contingut sigui una llista, i taules natives quan hi hagi dades tabulars. En les alternatives HTML, usar encapçalaments semàntics en jerarquia, llistes i taules amb capçaleres associades, o fitxes lineals amb les etiquetes de cada dada. Conservar les fonts i els enllaços.
+- A Presentacions de Google, revisar l'ordre dels elements mitjançant les opcions d'ordenació. En automatitzacions, `updatePageElementsZOrder` permet reordenar-los; cal preservar la superposició visual dels fons, contorns i contingut. La comprovació de l'ordre dels objectes a l'API és estructural, no una prova de lectura amb un lector de pantalla.
+- Els títols visibles no es multipliquen per satisfer una regla formal: quan el missatge principal substitueix un títol, ha d'identificar la diapositiva de manera comprensible. En versions de lectura complementàries, identificar cada diapositiva amb un encapçalament descriptiu i el número corresponent.
+
+### 15.5. Teclat, pantalla estreta, ampliació i distribució
+
+- Navegar amb les fletxes per totes les diapositives i amb Tab i Maj + Tab pels elements interactius. Comprovar que el focus és visible, que segueix un ordre lògic i no queda ocult, que Retorn activa els enllaços correctes i que es pot reprendre la navegació sense bloquejos. Verificar els enllaços de l'índex, fonts, recursos, atribucions i llicències.
+- Revisar la presentació a escala de projecció, amb ampliació al 200% i en pantalla estreta (referència del precedent: 390 × 844 píxels). Detectar lletra il·legible, pèrdua de contingut i necessitat de desplaçaments laterals. El format 16:9 no es converteix automàticament en una graella de 2 × 2 o en una columna; conservar les composicions comparatives que tenen sentit en projecció.
+- El criteri WCAG 1.4.10 preveu una excepció per a contingut que necessita una disposició bidimensional per al seu ús o significat, incloses certes presentacions i taules. No és una exempció general de la resta de criteris d'accessibilitat. El llenç fix no demostra per si sol un incompliment de redistribució ni garanteix una lectura còmoda.
+- Quan el contingut de la presentació no sigui còmodament llegible a pantalla estreta, facilitar una versió equivalent de lectura en una sola columna, preferentment HTML adaptable dins l'EVA o en un recurs web accessible. Provar també la vista HTML nativa de Presentacions de Google quan sigui disponible; no donar per fet que conserva totes les relacions semàntiques.
+- L'alternativa de lectura ha d'incloure tot el contingut necessari per seguir les activitats: text, dades, instruccions, fonts i descripcions significatives. Es recomana `lang="ca"`, encapçalaments jeràrquics, enllaç de salt al contingut si escau, focus visible i amplades flexibles. Provar una amplada de 320 píxels CSS, ampliació i contrast; evitar el desplaçament horitzontal del text ordinari. Si s'utilitza una taula bidimensional, limitar el desplaçament al seu contenidor i oferir-ne una lectura equivalent quan calgui.
+- Publicar o lliurar la versió complementària juntament amb la presentació, amb un enllaç identificable i permisos d'accés verificats. Un HTML local no publicat no resol encara l'accés de les persones participants. Mantenir-ne la sincronització amb les modificacions de la presentació.
+- Si es distribueix un PDF, verificar-ne les etiquetes estructurals, l'idioma, l'ordre de lectura, els textos alternatius, la navegació i els enllaços. Un PDF visualment fidel o amb text seleccionable no és necessàriament accessible. Si l'exportació de Presentacions de Google no conté etiquetes, preparar una versió PDF accessible amb una eina adequada o distribuir una alternativa accessible equivalent, sense declarar que el PDF original s'ha corregit.
+
+### 15.6. Protocol de verificació per mòdul
+
+| Prova | Procediment | Evidència mínima |
+|---|---|---|
+| Contrast | Revisar estils efectius i mesurar les parelles cromàtiques en la renderització. | Relació, element i diapositiva de cada incidència; registre de correccions. |
+| Text alternatiu | Inventariar imatges, icones i elements informatius; comprovar els camps de títol i descripció i el significat anunciat. | Recompte separat de títols i descripcions, excepcions decoratives justificades i casos de descripció extensa. |
+| Marcs d'imatges | Comprovar color RGB explícit, gruix, visibilitat i ordre de capes; provar la selecció directa de les icones. | Marcs visibles `#D4D4D4` d'1 px, absència de marc a les excepcions de portada i de doble vora a les icones; comprovació visual registrada. |
+| Unitat de paràgraf | Detectar capses consecutives que contenen fragments del mateix paràgraf. | Una capsa per paràgraf continu i absència de salts artificials; comprovació de desbordament. |
+| Ordre de lectura | Inspeccionar l'ordre natiu i llegir diapositives amb tecnologia d'assistència. | Seqüència coherent per unitat; resultats del lector emprat. |
+| Teclat i focus | Recórrer totes les diapositives i els controls significatius. | Fletxes, Tab, Maj + Tab, Retorn, focus visible i absència de bloqueig. |
+| Color i gràfics | Revisar en escala de grisos i mesurar elements gràfics funcionals. | Significat recuperable sense color, contrast suficient. |
+| Mòbil i ampliació | Provar visor i alternativa a pantalla estreta i ampliació al 200%. | Resolució, escala, pèrdues de contingut i alternativa disponible. |
+| Auditoria automàtica | Executar axe-core o equivalent sobre els recursos web i el visor quan sigui possible. | Versió de l'eina, abast, infraccions i elements que requereixen revisió manual. |
+| Lector de pantalla | Provar amb NVDA, Narrador, VoiceOver o un lector equivalent en un entorn compatible. | Lector, navegador, mode de visualització i resultats observats. Una simulació es registra com a tal. |
+| Exportació | Revisar el format que es lliurarà, inclòs el PDF si escau. | Etiquetatge, estructura, lectura i enllaços, o alternativa accessible disponible. |
+
+Registrar la data, la revisió del document, l'entorn i el resultat de cada prova com a «correcte», «incidència», «pendent» o «no aplicable» amb justificació. Repetir les proves afectades després de cada correcció. Una auditoria automàtica sense infraccions no exclou problemes en contingut renderitzat en imatges, en llenços gràfics, en contrast ni en ordre de lectura. Una lectura de l'API o una simulació no substitueix les proves amb tecnologia d'assistència real.
+
+### 15.7. Precedent del Mòdul 1 (5 de desembre de 2026)
+
+Referència: [presentació del Mòdul 1](https://docs.google.com/presentation/d/1_ypIO63D7-ZcyuJfN3ZD2W0Qg7BSNs8vwHEVaAyrSao/edit), 44 diapositives. L'auditoria inicial comunicada assignava 0/2 al criteri 5 VCER, amb incidències en contrast, text alternatiu i pantalla estreta. El recorregut amb teclat de les 44 diapositives era correcte en aquella prova; axe-core 4.14.1 havia retornat 0 infraccions automàtiques i 21 casos `aria-hidden-focus` per revisar. La mesura de contrast de l'exportació havia detectat 58 fragments per sota del llindar aplicable. Aquestes dades corresponen a la versió anterior a les correccions i no es traslladen com a resultats de la versió corregida.
+
+| Element | Correcció o estat a la v4.3 |
+|---|---|
+| Portada | Text alternatiu de la llicència CC i enllaç a la llicència catalana; logotip institucional i segell sense marc. |
+| Títols i descripcions alternatives | 26 de 26 imatges amb títol específic i descripció, incloses les cinc icones MMM. S'han completat els camps de les icones i actualitzat 18 títols absents, genèrics o amb nom de fitxer, conservant les descripcions existents en aquesta darrera operació. Verificació estructural `49k5v2kkO-sixg`. |
+| Marcs d'imatges | 24 de 24 marcs visibles amb color `#D4D4D4` i gruix d'1 px (19 fotografies i captures, 5 marcs independents d'icones MMM). Les dues imatges de portada no tenen marc; la vora pròpia de les cinc icones està desactivada per evitar una doble vora. Verificació estructural `34xhlGrsHZFSWw`, amb els 26 títols i descripcions conservats. |
+| Numeració 2-42 | Color `#666666` aplicat als 41 marcadors sobre blanc, preservant la numeració nativa. |
+| Accent 1.A.1.3 | Blau `#0277B5` en textos i elements gràfics associats; no queda l'antic blau en els fragments de text explícits inspeccionats. |
+| Text secundari sobre blanc | `#666666` en substitució de `#737373` en els fragments revisats. |
+| Diapositiva 37 | Taula nativa conservada (7 files i 4 columnes); descripció alternativa amb les dades de cada model i les etiquetes de columna. Ordre estructural: capçalera, taula, nota, font i número. |
+| Diapositiva 44 | Ordre estructural del títol i dels quatre graus de mediació (d'esquerra a dreta), amb definició i tasques seguides; font i numeració al final. |
+| Diapositiva 44: icones | Els cinc marcs transparents s'han situat immediatament darrere de les imatges perquè la selecció directa permeti accedir al text alternatiu. Ordre de capes verificat estructuralment a la revisió `C1b2gYF5dMSx3g`. Els cinc marcs s'han unificat posteriorment amb la resta d'imatges. |
+| Diapositiva 44: paràgrafs | Substitució de 15 capses de línia per 4 capses de paràgraf complet, sense pèrdua textual; Inter Regular 10,5 pt i color original sobre fosc; amplada original i alçada aproximada de 70 pt per capsa. Recompte final: 33 elements en aquesta diapositiva. Revisió estructural `MN-bA3lZHNF4-A`. |
+| Lectura lineal | Recurs HTML complementari preparat per a les diapositives 30, 37, 41, 42 i 44. Segons l'informe anterior, provat a diverses amplades en Chromium; encara no publicat ni enllaçat a la presentació. No és una alternativa completa de les 44 diapositives. |
+| Diapositiva 30 | Pendent de millorar la delimitació dels segments textuals independentment del color de la captura. |
+| Verificació posterior | Pendent de nova auditoria visual i de contrast completa, comprovació amb axe-core i lector de pantalla real (NVDA o Narrador), revisió del PDF sense etiquetes i reavaluació del criteri 5 VCER. |
+
+Les correccions estructurals del precedent són reutilitzables en els altres mòduls. No es considera demostrada una puntuació VCER de 2/2 ni una conformitat completa WCAG. La revisió visual de la v4.2 i la verificació posterior de la v4.3 continuen pendents fins que es facin i es documentin.
+
+---
+
+## 16. Matriu d'objectius, accents i indicadors per presentació (v4.8)
+
+40 objectius de 14 presentacions corresponents a 11 mòduls. Es preserva el text de la diapositiva 3; la numeració es normalitza. La paleta didàctica és local a cada presentació. Les associacions amb indicadors i blocs són decisions de disseny derivades de l'índex i dels tancaments de les fonts, no correspondències oficials noves. El banc del centre queda en neutres a tots els mòduls. Els colors es calculen amb la luminància relativa WCAG sobre blanc; no s'ha realitzat la validació visual en projecció.
+
+### Mòdul 1
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/1_ypIO63D7-ZcyuJfN3ZD2W0Qg7BSNs8vwHEVaAyrSao/edit), diapositiva 3 (objectius), índex i tancament competencial.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Comprendre els conceptes bàsics que expliquen el funcionament dels sistemes d'IA. | `#0F766E` | 5,47:1 | 1.A.1.1 | 2. Models d’IA |
+| 2. Identificar els principals tipus de sistemes d'IA i les diferències entre ells. | `#3730A3` | 9,93:1 | 1.A.1.2 | 3. Paradigmes de la IA |
+| 3. Reconèixer quines funcions de les eines digitals incorporen IA i quines segueixen regles fixes. | `#0277B5` | 4,87:1 | 1.A.1.3 | 1. IA i eines digitals |
+
+### Mòdul 2A
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/1BfPckC4KNJ5F0hhK2T5AV-pNA8-4-7Sw0AfmTgAgigc/edit), diapositiva 3 (objectius), índex i tancament competencial.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Formular indicacions a partir d’un model. | `#2563EB` | 5,17:1 | 1.A.2.2 | 1. Introducció d’indicacions; 3. Disseny d’indicacions |
+| 2. Refinar indicacions a partir de les respostes obtingudes. | `#0F766E` | 5,47:1 | 1.A.2.3 | 4. El cicle de millora |
+| 3. Seleccionar el tipus de suport d’IA segons la tasca professional i la informació que es necessita. | `#3730A3` | 9,93:1 | 1.A.2.1, 1.A.2.3 | 2. Tria de models |
+
+### Mòdul 2B
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/1nSrhsCVkHfuNkkc6AHVj4cfDfQt3WWRimbHzw82yyuI/edit), diapositiva 3 (objectius), índex i tancament competencial.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Reconèixer diferents funcions d’IA i entendre què aporta cadascuna a una tasca docent. | `#1D4ED8` | 6,70:1 | 1.A.2.1 | 1. Models de conversa; 2. Cerca amb fonts |
+| 2. Triar una funció segons la necessitat i valorar què modifica en el procés després de provar-la. | `#0F766E` | 5,47:1 | 1.A.2.1, 1.A.2.2, 1.A.2.3 | 3. Context propi i Quaderns; 4. Aprenentatge guiat |
+
+### Mòdul 2C
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/15OZf6gPcu5RlkiVwrbgWhBwbmGQ1NwAl_shRRE1ppM4/edit), diapositiva 3 (objectius), índex i tancament competencial.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Distingir modalitats d’entrada oral i visual i triar-les segons la informació que necessita la tasca. | `#0369A1` | 5,93:1 | 1.A.2.2, 1.A.2.3 | 1. Entrada oral; 2. Imatge com a entrada |
+| 2. Seleccionar el format de resultat segons la funció prevista. Després, adaptar-hi la indicació i revisar-ne l’adequació amb una prova. | `#3730A3` | 9,93:1 | 1.A.2.1, 1.A.2.3 | 3. Resultats visuals i sonors; 4. Resultat editable i interactiu |
+
+### Mòdul 3
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/11NkdvmCmdGo-vfo1vf5pB_ijjZZSOTww_5_89l78mNw/edit), diapositiva 3 (objectius), índex i tancament competencial.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Identificar dades personals en tasques docents i preparar alternatives segures. | `#075985` | 7,56:1 | 1.A.3.1, 1.A.3.3 | 1. Protecció de dades |
+| 2. Reconèixer errors i biaixos en materials docents generats amb IA. | `#4338CA` | 7,90:1 | 1.A.3.1 | 2. Revisió de materials creats amb IA |
+| 3. Valorar els riscos que cal considerar abans d'incorporar una eina d'IA al centre. | `#0E7490` | 5,36:1 | 1.A.3.1, 1.A.3.2, 1.A.3.3 | 3. Riscos i garanties d’ús |
+
+**Matís de traçabilitat, objectiu 2:** Relació transversal amb l'avaluació de riscos; no és una equivalència literal. La lectura crítica 2.A.2.1 és afí, però no figura al tancament del M3.
+
+### Mòdul 4A
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/1n5hEuNZ4KrESeo4v61i2SQEuC3krUzDPEyFkciPunkM/edit), diapositiva 3 (objectius), índex i tancament competencial.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Comprendre la delegació cognitiva i els riscos de dependència excessiva de la IA. | `#6D28D9` | 7,10:1 | 2.A.1.2 | 1. La delegació cognitiva |
+| 2. Reconèixer com els biaixos i els interessos comercials poden condicionar els sistemes d'IA. | `#A21CAF` | 6,32:1 | 2.A.1.1 | 2. Els interessos comercials |
+| 3. Identificar l'antropomorfització i evitar atribuir qualitats humanes a la IA. | `#BE185D` | 6,04:1 | 2.A.2.2 | 3. La relació entre la IA i les persones usuàries |
+
+### Mòdul 4B
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/14Z3qOhfT_vKlqNPMsi28ZfebbAogzVXgsgPUouTeVPk/edit), diapositiva 3 (objectius), índex i tancament competencial.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Reconèixer errors i limitacions en respostes generades per IA. | `#A21CAF` | 6,32:1 | 2.A.2.1 | 1. Errors de la IA |
+| 2. Identificar biaixos relacionats amb les dades i les decisions de disseny. | `#581C87` | 10,88:1 | 2.A.2.1, 2.A.2.3 | 2. Biaixos de la IA |
+| 3. Aplicar una verificació amb fonts fiables i valorar la transparència dels sistemes. | `#9D174D` | 7,88:1 | 2.A.2.3, 2.A.2.4 | 3. Verificació de continguts |
+
+### Mòdul 5
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/16_r8D7ZK_wVjnf8DmF0Djjcb16nfbMRv5xBe0BJrx2g/edit), diapositiva 3 (objectius), índex i tancament competencial.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Comprendre la petjada mediambiental de la IA i justificar quan limitar-ne l'ús. | `#C026D3` | 4,71:1 | 2.A.3.2 | 1. Petjada mediambiental |
+| 2. Identificar els valors ètics implicats en l'ús educatiu i social de la IA. | `#6D28D9` | 7,10:1 | 2.A.3.1 | 2. Conseqüències socials |
+| 3. Respectar els drets d'autoria dels materials facilitats a la IA i llicenciar els recursos compartits. | `#881337` | 9,57:1 | 2.A.3.4 | 3. Drets d’autoria |
+
+### Mòdul 6
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/1nZgklDie1SuxARtS5Z50KbIKAeCfLbGBbKwt0m14Zh0/edit), diapositiva 3 (objectius), índex i tancament competencial.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Explorar eines amb IA i seleccionar-les segons l'objectiu d'aprenentatge. | `#B45309` | 5,02:1 | 3.A.1.1 | 1. Disseny i selecció |
+| 2. Explorar l'ús de fonts curriculars per al disseny didàctic amb IA. | `#9A3412` | 7,31:1 | 3.A.1.3, 3.A.1.1 | 2. Fonts curriculars i IA |
+| 3. Cocrear una activitat i revisar-ne els biaixos pedagògics. | `#BE123C` | 6,29:1 | 3.A.1.2 | 3. Cocreació didàctica |
+
+### Mòdul 7
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/1QYMn6odeX_50gpOYL3O57GkMWGyQQ-XY5VYf0Cm5KmY/edit), diapositiva 3 (objectius), índex i tancament competencial.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Comprendre els avantatges i les limitacions de la IA per personalitzar l'aprenentatge. | `#B35B05` | 4,76:1 | 3.A.2.1 | 1. Personalització i inclusió |
+| 2. Crear i adaptar bastides de suport amb IA per afavorir l'autonomia de l'alumnat. | `#C2410C` | 5,18:1 | 3.A.2.2 | 2. Bastides de suport |
+| 3. Elaborar recursos multinivell amb IA incorporant criteris d'accessibilitat digital. | `#9F1239` | 8,02:1 | 3.A.2.2 | 3. Recursos multinivell accessibles |
+
+### Mòdul 8
+
+Font vigent: [M8 v2](https://docs.google.com/presentation/d/1EZPQtFn7lrMr917lhFo0t_GZfLidwuLzp4TchXyEDa4/edit), diapositiva 4 (objectius), 3 (índex) i 54 (tancament competencial). Vegeu apartat 18.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Valorar les característiques dels textos d'IA i la fiabilitat i privacitat de les eines de detecció i revisió d'historial. | `#991B1B` | 8,31:1 | 3.A.3.3 | 1. Detecció i autoria |
+| 2. Establir criteris d'ús permès de la IA en activitats d'aprenentatge i avaluació. | `#B45309` | 5,02:1 | 3.A.3.2 | 2. Usos permissibles de la IA |
+| 3. Dissenyar instruments d'avaluació amb IA per afavorir la regulació dels aprenentatges. | `#DC2626` | 4,83:1 | 3.A.3.1 | 3. Instruments d’avaluació |
+
+### Mòdul 9
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/1f8q4lhbL__7Z2orgY7c1BhkJ9S4O76V583Aeo0xgfCc/edit), diapositiva 3 (objectius), índex i tancament competencial.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Avaluar els beneficis i els riscos de la IA en la càrrega de treball i l'autonomia professional docent. | `#065F46` | 7,68:1 | 4.A.2.1 | 1. Criteri professional |
+| 2. Aplicar eines d'IA al processament i l'organització de la informació professional docent. | `#1D4ED8` | 6,70:1 | 1.A.2.1 | 2. Processament de la informació |
+| 3. Experimentar amb l'automatització supervisada de tasques de gestió i organització docent mitjançant agents d'IA. | `#0E7490` | 5,36:1 | 1.A.2.1, 4.A.2.1 | 3. Automatització supervisada |
+
+### Mòdul 10
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/1Mjc1BFHYKoRhfv_MduGjAT5_J2ecPS3AfrYxirr-DPk/edit), diapositiva 3 (objectius), índex i tancament competencial.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Prioritzar els àmbits de desenvolupament professional en IA a partir de les necessitats competencials detectades. | `#578016` | 4,66:1 | 4.A.1.3, 4.A.1.1 | 1. Prioritats professionals |
+| 2. Dissenyar un itinerari personal de formació contínua en IA. | `#15803D` | 5,02:1 | 4.A.1.1, 4.A.1.2 | 2. Formació contínua amb IA |
+| 3. Explorar comunitats d'aprenentatge i xarxes professionals vinculades a la IA per a la formació contínua i la millora de la pràctica educativa. | `#0E7C80` | 4,98:1 | 4.A.1.5, 4.A.2.2 | 3. Aprenentatge professional en xarxa |
+
+
+### Mòdul 11
+
+Font: [presentació consultada](https://docs.google.com/presentation/d/1pImm4pMPPFwQ-6x4HGeJm9iJr5_NyqF4WT-YaYevcSE/edit), diapositiva 3 (objectius), diapositiva 2 (índex), diapositiva 45 (indicadors). 46 diapositives; revisió UX-08WZBv1P-kw.
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Analitzar les implicacions ètiques de la IA i la responsabilitat humana en les decisions educatives. | `#6D28D9` | 7,10:1 | 2.A.1.3, 2.A.3.1 | 1. Ètica i responsabilitat humana |
+| 2. Reflexionar sobre la participació pròpia en la creació amb IA i comunicar-ne l'ús de manera transparent. | `#C026D3` | 4,71:1 | 2.A.3.5 | 2. Transparència en l’ús de la IA |
+| 3. Formular una proposta de criteris compartits d'ús de la IA al centre a partir dels aprenentatges de la formació. | `#881337` | 9,57:1 | 2.A.1.3, 2.A.3.1, 2.A.3.5 | 3. Criteris compartits de centre |
+
+**Matís de traçabilitat, objectiu 3:** Objectiu integrador: recupera els tres indicadors del tancament per formular una proposta de centre; no és un indicador nou ni implica aprovació institucional.
+
+La gamma violeta, magenta i bordeus manté la dimensió 2.A amb tres accents locals diferenciats; la paleta de referència dels 35 indicadors no canvia. El Banc del centre i la declaració de transparència final es tracten com a composicions transversals neutres. Les etiquetes MMM no es recoloregen segons els objectius.
+
+---
+
+## 17. Actualització v4.6: aprofitament de l'espai, infografies i navegació
+
+**Norma històrica a partir del 14 de desembre de 2026, actualitzada per l'apartat 18 (v4.7).** Les mesures i composicions horitzontals de quatre columnes de les versions anteriors són precedents històrics; en noves transformacions preval aquesta secció. La paleta didàctica v4.5 es manté.
+
+### 17.1. Diapositives candidates a infografia
+
+Abans de la maquetació definitiva, revisar totes les diapositives i elaborar un inventari de candidates a infografia (número i ID, objectiu, contingut, motiu, tipus de representació, proposta, prioritat i estat). Prioritzar processos, cicles, jerarquies, relacions, comparatives i dades quan la representació aporti valor didàctic. Presentar les propostes per validar-les abans de construir-les; no substituir automàticament el text ni les captures. Construir les aprovades amb formes, connexions i text natius i agrupats quan sigui viable, preservant dades, relacions, fonts, contrast i una alternativa textual equivalent. Registrar les descartades i el motiu. Vegeu [FLUX_TREBALL.md](FLUX_TREBALL.md).
+
+### 17.2. Quatre unitats: disposició vertical (10.20)
+
+La composició ordinària de quatre conceptes, passos o opcions passa de quatre columnes horitzontals a **quatre files de dalt a baix**. El llenç continua essent 16:9. Cada fila té número si és seqüencial, títol i cos a la dreta; per a conceptes sense ordre, ometre la numeració. Separar les files amb filets fins #D4D4D4 i sense targetes ni fons decoratius. Les unitats paral·leles comparteixen jerarquia; a l'índex conservar el color propi de cada bloc. L'ordre de lectura és fila per fila. Aplicar també a les activitats de quatre passos i al Banc del centre quan correspongui. **Excepció v4.7: els índexs de quatre blocs es mantenen horitzontals** (apartat 18.2).
+
+Especificació nova de partida, en píxels de referència: zona útil x=80–1200, primera fila habitual y=210, última fila abans de y=630; quatre files amb alçada de partida 96 px i separació de 8 px, ajustables al contingut. Amb números: x=80 (64 px), títol x=160 (320 px), cos x=512 (688 px). Sense números: títol x=80 (400 px), cos x=512 (688 px). Títols 15,75 pt Inter 700; cossos 13,5 pt Inter 400; numeració 18 pt Inter 700. Amb gràfic superior o nota inferior, recalcular la zona útil; si no hi ha espai suficient, situar el gràfic al lateral o distribuir el contingut en més diapositives, mai reduir la lletra mecànicament. Les matrius, taules i figures externes amb relacions bidimensionals indispensables són excepcions justificades; no convertir una escala de cinc graus ni una matriu 4 × 2 en una llista arbitràriament.
+
+### 17.3. Tres fases en diagonal ascendent (10.21)
+
+Quan tres elements constitueixin un procés amb progressió (no una comparació de categories equivalents), valorar una composició esglaonada de baix a l'esquerra cap a dalt a la dreta. Usar tres unitats de 349,33 px d'amplada (x=80, 465, 851) amb ancoratges inicials y=440, 350 i 260; adaptar-los a l'alçada real del text i a la capçalera. Filets, número, títol i cos; connectar amb fletxes només si aporten significat. Numeració explícita 1–3 i ordre de lectura 1, 2, 3. No suggerir una millora quantitativa, una jerarquia o causalitat no presents. Si la diagonal no facilita la comprensió o no hi cap, mantenir tres columnes equivalents o una seqüència vertical.
+
+### 17.4. Etiquetes funcionals més visibles
+
+Inter 700, 15 pt (20 px) per a les etiquetes funcionals de contingut (Idea clau, Activitat, Marc conceptual i equivalents), amb el color de l'objectiu o gris funcional #666666 quan correspongui. Identificació de portada «Mòdul N»: Inter 700, 33 pt (44 px), blanc #FFFFFF sobre #111111 (v4.7, apartat 18.1; substitueix els 18 pt de la v4.6). El nom institucional/de la formació es manté a 12 pt i la numeració de diapositiva a 12 pt. El missatge principal d'una Idea clau continua a 24–25 pt. Referència de capçalera: etiqueta (80,56,1120,27), títol y=92, introducció y=145 per a una línia de títol; recalcular segons mètrica, no fixar salts artificials. Portada: capsa d'identificació (80,56,360,53) en el precedent del M8 v2, mantenint l'equilibri amb el nom de formació. En idees clau, recentrar el conjunt etiqueta + missatge en relació amb la fotografia. No recuperar etiquetes redundants ni augmentar indiscriminadament totes les mides.
+
+### 17.5. Llenguatge i enllaços de l'índex
+
+Evitar «hipòtesi» com a fórmula genèrica de consigna; substituir «Formuleu una hipòtesi» per «Proposeu una explicació», «Què creieu que ha passat?» o una acció concreta segons el context. Preservar el terme quan és un concepte científic o una citació imprescindible. No fer substitucions mecàniques que alterin el significat.
+
+Cada entrada de l'índex ha d'enllaçar al separador (diapositiva de títol) del bloc corresponent dins de la mateixa presentació, inclòs el Banc del centre si apareix a l'índex. Aplicar l'enllaç al títol descriptiu, en negre i subratllat sobre blanc, mantenint el número i filet en l'accent del bloc. En l'API de Presentacions de Google, establir l'estil del rang de text amb `link.pageObjectId` de la diapositiva de destinació; tornar a aplicar negre i subratllat si cal. Recuperar els identificadors de la còpia definitiva, no copiar els d'una altra presentació. Verificar cada destí en mode presentació després d'ordenar o afegir diapositives.
+
+### 17.6. Verificació i abast
+
+El flux operatiu és el de l'apartat 8 i [FLUX_TREBALL.md](FLUX_TREBALL.md). L'auditoria VCER s'ajorna fins al tancament global de tot el lot; es mantenen les comprovacions tècniques i d'accessibilitat per presentació. Les noves mides i geometries són especificacions de disseny adoptades en aquesta revisió, no mesures extretes de les presentacions ni una validació visual. El portfoli il·lustra les variants; cal comprovar-ne la renderització i l'aplicació nativa.
+
+
+---
+
+## 18. Actualització v4.7: Mòdul 8 v2 com a referència de producció
+
+**Norma vigent a partir del 20 de desembre de 2026.** Font: [M8 v2](https://docs.google.com/presentation/d/1EZPQtFn7lrMr917lhFo0t_GZfLidwuLzp4TchXyEDa4/edit), 54 diapositives, revisió de lectura `aRlZsFEhOsSxTQ`. Aquest apartat preval sobre les normes incompatibles de les v4.1–4.6. Es mantenen els precedents i la paleta didàctica de la v4.5, amb la revisió cromàtica del M10 establerta a la v4.8. Les mesures són lectures estructurals de la versió consultada; no equivalen a una verificació visual en projecció.
+
+### 18.1. Portada i seqüència comuna
+
+- Portada 16:9 (1280 × 720 px de referència; 960 × 540 pt; 12.192.000 × 6.858.000 EMU), fons #111111. Identificació «Mòdul N» **Inter Bold, 33 pt, blanc #FFFFFF**, amb el mateix pes i cos que el títol principal; capsa (80,56,360,53) en el precedent M8. Substitueix els 12/18 pt i el gris de les versions anteriors. Nom de la formació Inter Regular 12 pt blanc, (1000,56,250,19). Títol principal Inter Bold 33 pt blanc, capsa (80,301,1123,127) en el M8, centrada verticalment en la zona principal; adaptar-ne l'alçada al títol de cada mòdul. No reproduir un salt manual per encaixar el títol.
+- Filet inferior #333333 (80,603,1120,1); logotip institucional original (80,624,227,46), segell CC original (1128,648,72,25); conservar proporcions, text alternatiu, enllaç i llicència. No redibuixar ni generar els recursos. No mostrar número de pàgina a la portada.
+- Ordre fix inicial: **1 portada; 2 declaració d'ús de la IA; 3 índex; 4 objectius**. Si escau, l'autoavaluació inicial va després dels objectius (D5 del M8); a continuació separadors i blocs. L'última diapositiva és «Per saber-ne més» amb els indicadors vinculats i els seus enllaços.
+- La diapositiva 2 de totes les presentacions serà la mateixa declaració d'IA del M8 v2, objecte `h30ea631d1091362d_0_112`. Copiar-la íntegrament: no recrear-la, reescriure-la, recolorejar-la, canviar-ne el contingut, icones, tipografia, interlineat, geometria, enllaços, ordre ni assignació de tasques. Queda fora de la revisió editorial automàtica, canvi de paleta, arrodoniment general i remaquetació. En cas d'una discrepància factual sobre la declaració en una futura producció, registrar-la per a revisió humana, sense modificar unilateralment la plantilla.
+- Títol «Ús de la IA en el procés de creació», 27 pt; fletxa de menys a més mediació; cinc columnes de 207 px, x=80,308,537,765,993, pictogrames originals de 69 × 69 px a y=230; títols a y=321 (15 pt), descripcions a y=386 (9,5 pt), tasques a y=485 (12,5 pt), font a y=659 (11 pt). La mida de 9,5 pt és una excepció de la declaració fixa, no un mínim general. No s'ha de confondre amb l'ESIA ni amb exercicis ficticis de transparència. L'exemplar natiu és l'autoritat.
+
+| Grau | Tasques (text de la declaració fixa) |
+|---|---|
+| Sense IA | Verificació de la informació; Demostracions; Imatges |
+| Amb suport de la IA | Recerca; Estructura; Text de les diapositives |
+| Cocreació | Generació d'idees; Diagrames i infografies; Disseny de diapositives |
+| Majoritàriament IA | Text alternatiu |
+| Gairebé íntegrament IA | — |
+
+Font: Me & My Machine (Fontys), tal com figura a la diapositiva. Conservar les descripcions completes originals en copiar-la.
+
+### 18.2. Índex i estructura de formació
+
+- **Índex de quatre blocs en quatre columnes horitzontals**, no quatre files. La preferència de quatre files de la v4.6 es limita al contingut i les activitats quan la lectura ho demana; no s'aplica a l'índex. M8 D3: x=80,367,655,941; amplada 259 px; filet accent de 3 px a y=300; número 18 pt y=323; títol 15,75 pt y=371 (capsa 65 px); descripció 13,5 pt y=440. Cossos alineats; si hi ha títols llargs, ajustar la capsa sense canviar la graella. Títols negres subratllats amb enllaç intern al separador. Els quatre enllaços del M8 apunten a p6, p24, p33 i p47. El quart bloc és neutre #111111.
+- **Criteri històric v4.7, substituït per l'apartat 21 (v4.10).** Quan les activitats finals documentin la formació dels participants, emprar **Carpeta d'aprenentatge personal** a l'índex, separador i etiquetes de les activitats; descripció d'índex: **Documentació del vostre procés d'aprenentatge.** D51–53 del M8 (posició real). Evitar confondre-ho amb la carpeta d'aprenentatge com a instrument que utilitza l'alumnat, que conserva la denominació genèrica (D44). No identificar automàticament la carpeta personal amb un banc del centre. El banc del centre es manté només en els mòduls on realment és un recurs col·lectiu.
+- Les activitats de la carpeta personal del M8 no comporten lliurament ni PDF obligatori. S'han eliminat les instruccions de lliurament i les notes d'orador del M8 a petició expressa. No extrapolar la supressió de notes ni els requisits de lliurament a altres mòduls sense verificar la seva finalitat i instruccions originals.
+- Etiquetes funcionals Inter Bold 15 pt, capsa habitual (80,56,1120,33); títol Inter Bold 27 pt a y=92, introducció Inter Regular 15 pt a y=146 segons alçada real. Les etiquetes d'activitat transversal i carpeta personal són grises #666666. Mantenir l'accent local de l'objectiu; no utilitzar un accent anterior per proximitat física. Separadors i tancament han de conservar la seva funció.
+- Numeració: comprovar l'ordre real després d'afegir, suprimir o reordenar diapositives; distingir número de bloc i número de pàgina. El M8 consultat té 54 posicions, però les posicions 36–54 mostren els números 37–55. És una incidència pendent, no una convenció normativa. No modificar la declaració fixa per afegir-hi número.
+
+### 18.3. Llenguatge i didàctica
+
+- Registre expositiu, descriptiu i entenedor per a docents amb poca experiència prèvia. Evitar preguntes sistemàtiques als títols, verbs d'activitat innecessaris, paral·lelismes negatius artificials, enumeracions mecàniques i punts volats com a separadors, també dins dels grups de formes. Reservar les consignes, preguntes i verbs d'acció per a activitats o exemples on són útils.
+- Evitar negreta indiscriminada, contenidors innecessaris, dobles peus o subtítols redundants. Cada frase, connector, etiqueta o icona ha de tenir una funció. Les conclusions han d'aportar un matís i no repetir la introducció.
+- Diferenciar l'alfabetització en IA (reconèixer indicis en textos d'Internet) de l'avaluació i l'autoria de l'alumnat (un indici no prova un ús indegut). Mostrar els límits de la inferència, les interpretacions alternatives i altres evidències. A les demostracions, distingir el procediment, l'observació i la interpretació, amb textos ficticis o d'origen documentat i sense dades personals.
+- En el M8: «diari d'aula», no «diari d'avaluació». Conservar les denominacions ESIA i MMM diferenciades. Els exemples d'avaluació expliciten què es vol aprendre, què s'observa i qui pren decisions; no converteixen una modalitat d'IA en una escala de qualitat.
+
+### 18.4. Infografies, formes i icones
+
+1. Revisar la diapositiva completa i seleccionar la representació que facilita la comprensió. Preparar les propostes en SVG de referència (1280 × 720, marges de 80 px), amb diverses opcions si la composició és complexa; validar-ne la funció didàctica abans d'implementar-la.
+2. **Implementar a la presentació amb formes, línies, connectors i text natius editables**. L'SVG és prototip; no lliurar-lo com a substitut del treball a Presentacions de Google ni importar la infografia com a imatge plana si es pot reproduir amb primitives. Preservar el text, les dades, la font, els enllaços i les notes vigents, tret de canvis autoritzats. Agrupar cada infografia independentment quan sigui viable; si no està agrupada, registrar-ho. Les captures reals i els pictogrames originals poden continuar com a imatges.
+3. No generar imatges amb IA tret que se sol·liciti expressament. Utilitzar captures originals, imatges amb atribució o icones originals de [Lucide](https://lucide.dev/) quan tinguin una funció semàntica; mai com a decoració gratuïta. D7 i D12: icones originals Lucide, granat #991B1B, a l'esquerra de cada fila, mida homogènia i fons transparent. D42, D47 i D48: icona funcional a l'esquerra de cada fila, accent #DC2626. Si una reconstrucció de la icona amb primitives altera el dibuix original, utilitzar l'SVG original o la seva conversió transparent d'alta resolució. Conservar llicència/atribució i alternativa textual quan sigui informativa. En M8 hi ha tant imatges d'icones com grups natius; no afirmar que totes són SVG originals sense verificar cada actiu.
+4. Arrodonir **lleugerament i de manera consistent** les cantonades dels contenidors rectangulars de contingut quan existeixin; no afegir noves capses, no arrodonir filets, barres de gràfic, taules, captures ni elements de geometria semàntica, i no modificar la declaració fixa. Conservar la vora, el color, la mida i l'alineació. El radi exacte és una decisió de composició, no s'ha mesurat com un valor uniforme.
+5. Evitar repetir la mateixa composició d'infografia en diapositives diferents del mateix mòdul, excepte quan la repetició comunica equivalència (p. ex. seqüència de captures, activitats paral·leles o taules). Diversificar el model gràfic segons la relació: bifurcació, convergència, flux, matriu, comparativa, escala comuna, nivells niats, cronologia o mapa radial. No inventar causalitat ni nivells; no usar fletxes que confonguin la lectura.
+6. Gràfics quantitatius: escala comuna i zero visible quan sigui pertinent, etiquetes i unitats explícites, contrast i llegenda si cal. No comparar estudis diferents com si compartissin població o metodologia. D9: barres apilades per grup d'estudi; D30: dues files, desviació respecte del grup sense IA, +48% durant la pràctica i −17% en la prova posterior, eix percentual comú. Conservar el context i la font de la presentació, sense extrapolar els resultats.
+7. Les taules de text es mantenen nativament editables, amb capçalera i files llegibles. D42 (finalitat/instruments) és el precedent de taula amb icones funcionals a l'esquerra. No rasteritzar text, no fer servir gràfics d'IA decoratius. Les activitats amb quatre passos poden adoptar files verticals; les de tres fases poden ser ascendents només si expressen progressió.
+
+### 18.5. Precedents del M8 v2
+
+Posicions reals, no números impresos desalineats. La selecció de composicions és un catàleg de recursos, no una plantilla obligatòria.
+
+| Diap. | Precedent | Funció |
+|---:|---|---|
+| 1–5 | Portada, declaració fixa, índex horitzontal, objectius, matriu d'autoavaluació | Seqüència inicial comuna i diagnòstic opcional |
+| 7, 12 | Files amb icones Lucide | Identificació visual funcional de categories |
+| 8 | Dos contextos amb salt inferencial | Distingir lectura crítica d'acusació |
+| 9 | Barres apilades al 100% en dos panells | Comparar encerts i errors dins de cada estudi |
+| 10 | Comparativa de dos mecanismes d'anàlisi | Mesures estadístiques i model entrenat |
+| 13 | Flux de transformació i límit d'observació | Humanitzador i detector |
+| 14 | Matriu 2 × 2 | Origen real i classificació del detector |
+| 15–16 | Preparació docent i comparativa de privacitat | Distingir notes per a formadors i informació d'eines |
+| 17–19, 23–24 | Demostracions amb captures reals numerades | Separar passos i resultats; no inventar dades de captures |
+| 20, 25, 49 | Exploracions pràctiques seqüenciades | Consignes concretes, exemples i contrast |
+| 21–22 | Indici, interpretacions possibles, inferència limitada | No atribuir autoria a partir d'historials |
+| 26–27 | Riscos i contrast d'evidències | Equitat i decisions fonamentades |
+| 30 | Gràfic divergent de dues files | Rendiment amb IA i aprenentatge posterior |
+| 31–32, 35 | Taules editables | Modalitats ESIA i condicions d'ús per fase |
+| 33–34 | Nivells niats i mapa radial | Marc de centre/aula/activitat i criteris |
+| 38 | Bifurcació d'un aprenentatge en dues finalitats | Exemple comú d'evaporació, regulació i assoliment |
+| 39 | Convergència de dues perspectives | Avaluació formativa/formadora, finalitat compartida |
+| 40 | Comparativa abans/després | Adaptacions accessibles, mateix criteri |
+| 41 | Fonaments i progressió de tasques | Coneixements bàsics i tasques complexes |
+| 42 | Taula editable amb icones | Instrument adequat a la finalitat |
+| 43 | Línia temporal de sessions | Diari d'aula i tiquet de sortida |
+| 44 | Comparativa de dues carpetes | Recull vs selecció justificada d'evidències |
+| 45 | Seqüència d'observació i intervenció | Registre d'observació durant la tasca |
+| 46 | Radial al voltant d'un aspecte observable | Presència, freqüència, qualitat i millora |
+| 47–48 | Files amb icones i exemples | Indicació per crear un instrument i criteris de revisió |
+| 51–53 | Carpeta d'aprenentatge personal | Transferència i documentació del procés dels participants |
+
+### 18.6. Verificació i incidències
+
+La lectura estructural del M8 ha recuperat les 54 diapositives, els textos, les formes, els grups, les imatges i les quatre taules natives (D31, D32, D35, D42). Els gràfics D8–10, D13–14, D21–22, D26–27, D30, D33–34, D39–41, D44 i D46 tenen grups natius; D38, D43 i D45 tenen elements natius independents en la revisió consultada. Comprovar agrupació quan es reutilitzin. S'han identificat cinc captures de demostració (D17–19 i D23–24), els quatre enllaços interns de l'índex i les dues etiquetes finals de carpeta personal. La numeració desalineada des de D36, el contrast de la numeració grisa del M8 i la comprovació visual, d'accessibilitat amb lector de pantalla i VCER resten pendents. No s'ha alterat la presentació durant la consolidació documental. El portfoli és una reconstrucció de les mostres, no una certificació de renderització de les diapositives.
+
+### 18.7. Integració al flux de treball
+
+Es mantenen els cinc lots i les dotze fases. En inventari, protegir la diapositiva 2 i registrar si l'activitat final és personal o de centre. En planificació, mantenir l'índex horitzontal i decidir les infografies per significat; prototipar SVG abans de materialitzar formes natives. En validació, comparar la declaració amb la plantilla, comprovar numeració, enllaços, recursos, icones, agrupacions, contrast, llegibilitat i la coherència de la carpeta personal. L'auditoria VCER continua reservada al tancament global. Vegeu [FLUX_TREBALL.md](FLUX_TREBALL.md).
+
+
+**Portfoli (criteri de selecció).** Mantenir deu mostres representatives per presentació, no reproduir totes les diapositives. Prioritzar la portada, l'índex, els objectius i set mostres didàctiques representatives del mòdul. Excloure la declaració fixa d'ús de la IA de les deu mostres de cada presentació, perquè és comuna a tots els mòduls. Si cal documentar-la, fer-ho una sola vegada com a referència general, fora de la selecció de cada mòdul. La diapositiva 2 de les presentacions natives es manté íntegra i inalterada. Substituir les mostres anteriors quan es revisa un mòdul, en comptes d'acumular-ne de noves. Les mostres web han de ser netes i llegibles, sense capes superposades ni reconstruccions automàtiques defectuoses. Quan calgui, simplificar la representació, conservar les dades, els textos essencials i les fonts, i enllaçar la diapositiva original. No confondre les mostres web amb la declaració fixa nativa, que es conserva íntegra. Comprovar la renderització abans de donar-la per validada.
+
+## 19. Actualització v4.8: revisió cromàtica del Mòdul 10
+
+
+Revisió cromàtica del M10 aprovada per millorar la lluminositat i la diferenciació dels tres objectius en projecció. Objectiu 1: `#578016` (4,66:1 sobre blanc); objectiu 2: `#15803D` (5,02:1, sense canvis); objectiu 3: `#0E7C80` (4,98:1). Substitueixen els accents locals anteriors `#3F6212` i `#065F46` només al M10. Es mantenen la paleta de referència dels indicadors, els altres mòduls, la declaració fixa i els elements neutres. La [matriu vigent](objectius-v4.8.json) i les mostres web reflecteixen aquest canvi. [Presentació M10 actualitzada](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit). Contrast calculat segons la luminància relativa WCAG; mínim dels accents didàctics sobre blanc: 4,66:1. Verificació estructural de la presentació: 50 diapositives, cap dels dos accents locals antics fora de la declaració fixa. Pendent de comprovació visual en projecció i navegador.
+
+## 20. Actualització v4.9: acabat de captures de pantalla
+
+Les captures de pantalla tenen cantonades subtilment arrodonides i contorn continu gris `#D4D4D4` d'1 px del llenç de referència de 1280 × 720 px (0,75 pt; 9.525 EMU), sense ombra. En HTML s'adopta un radi de 8 px a escala del llenç. Es manté la proporció, el retall útil, la llegibilitat, el text alternatiu i els enllaços originals. Fotografies i icones MMM: marc existent, sense arrodoniment obligatori. Logotips i segell CC: sense marc. No modificar la declaració fixa.
+
+A Presentacions de Google, prioritzar una màscara arrodonida o una imatge preparada amb el contorn integrat, sense modificar el contingut informatiu. Si l'API no permet aplicar la màscara nativa, reproduir el patró del M9 amb quatre peces decoratives de cantonada de 10 × 10 px (7,5 pt; 95.250 EMU), situades a sobre del contorn original amb 1 px de marge exterior. Han de conservar el fons real, el contorn gris i la transparència necessària, sense duplicar el traç; no afegir descripcions informatives repetides. Aquesta alternativa només és adequada si el fons és uniforme i no es tapa informació. Revisar l'ordre de superposició, les quatre cantonades i l'absència d'artefactes en mode presentació; la verificació estructural no substitueix la visual ni la del lector de pantalla.
+
+Referència: [M9 v2](https://docs.google.com/presentation/d/1FaFfXibPD5SAPqw-q8l8B7DStwra7sJAT2Jt1BdImwo/edit), revisió `8zWlCn2cA6mwUw` (exemplar D15); aplicació al [M10](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit), revisió `AEGaYGR9p11epA`: 12 captures en 11 diapositives (10, 17, 20, 29–34, 41 i 44), amb 48 peces de cantonada. Les 3 fotografies del M10 i la declaració fixa no s'han modificat. Verificació estructural completada; pendent de revisió visual en mode presentació, de la lectura assistida i del desplegament web. La matriu cromàtica v4.8 es manté sense canvis.
+
+
+## 21. Actualització v4.10: denominació del bloc de pràctiques
+
+En les noves transformacions, el bloc final d'activitats s'anomena **Pràctiques del mòdul**, amb la descripció d'índex **Transferència dels aprenentatges a la pràctica docent**. Utilitzar el mateix títol al separador i a les etiquetes de les activitats; conservar el tractament neutre, la navegació interna i la intencionalitat didàctica. La carpeta d'aprenentatge personal pot continuar sent l'espai on es documenten les pràctiques, però no és el títol del bloc. No imposar nous lliuraments, formats ni requisits de compartició. Els exemplars històrics es mantenen com a documentació de les versions anteriors.
+
+Aplicació al M10: índex (D3), separador (D47), etiquetes de D48–49 i notes de l'orador; descripció de l'índex ampliada verticalment per donar cabuda al text. Es conserven els enunciats actuals de les activitats, inclosa la indicació d'incorporar la proposta a la carpeta d'aprenentatge. La paleta v4.8 i el tractament de captures v4.9 es mantenen. La presentació M10 i les seves mostres HTML s'han actualitzat; els altres mòduls no s'han modificat en aquesta operació. Pendent de verificació visual en mode presentació i del desplegament web.

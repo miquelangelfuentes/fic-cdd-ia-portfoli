@@ -124,3 +124,8 @@ La declaració fixa d'ús de la IA queda exclosa del mostrari de cada mòdul: é
 ## Acabat de captures (v4.9)
 
 Les captures de pantalla tenen cantonades subtilment arrodonides i contorn continu gris `#D4D4D4` d'1 px del llenç de referència de 1280 × 720 px (0,75 pt; 9.525 EMU), sense ombra. En HTML s'adopta un radi de 8 px a escala del llenç. Es manté la proporció, el retall útil, la llegibilitat, el text alternatiu i els enllaços originals. Fotografies i icones MMM: marc existent, sense arrodoniment obligatori. Logotips i segell CC: sense marc. No modificar la declaració fixa. [Llibre d'estil v4.9](llibre_d_estil_formacio_modular_cdd_ia_v4_9.md), apartats 6.1, 11.1 i 20.
+
+
+## Denominació del bloc final (v4.10)
+
+En les noves transformacions, el bloc final d'activitats s'anomena **Pràctiques del mòdul**, amb la descripció d'índex **Transferència dels aprenentatges a la pràctica docent**. Utilitzar el mateix títol al separador i a les etiquetes de les activitats; conservar el tractament neutre, la navegació interna i la intencionalitat didàctica. La carpeta d'aprenentatge personal pot continuar sent l'espai on es documenten les pràctiques, però no és el títol del bloc. No imposar nous lliuraments, formats ni requisits de compartició. Els exemplars històrics es mantenen com a documentació de les versions anteriors. [Llibre d'estil v4.10](llibre_d_estil_formacio_modular_cdd_ia_v4_10.md), apartat 21.

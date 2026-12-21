@@ -1,8 +1,8 @@
 # Portfoli de disseny de la formació modular CDD-IA
 
-## Referència vigent: v4.9
+## Referència vigent: v4.10
 
-[Portfoli web](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/) | [Llibre d'estil v4.9](llibre_d_estil_formacio_modular_cdd_ia_v4_9.md) | [Matriu cromàtica v4.8](objectius-v4.8.json) | [M8 v2](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8) | [Flux de treball](FLUX_TREBALL.md)
+[Portfoli web](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/) | [Llibre d'estil v4.10](llibre_d_estil_formacio_modular_cdd_ia_v4_10.md) | [Matriu cromàtica v4.8](objectius-v4.8.json) | [M8 v2](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8) | [Flux de treball](FLUX_TREBALL.md)
 
 10 mostres editorials del M8 v2; 140 mostres de mòdul i 37 de catàleg. Mostres simplificades, amb enllaç a Google Slides. El favicon és la icona original Presentation de Lucide (llicència a LUCIDE-LICENSE.txt).
 
@@ -107,3 +107,10 @@ Les captures de pantalla tenen cantonades subtilment arrodonides i contorn conti
 A Presentacions de Google, prioritzar una màscara arrodonida o una imatge preparada amb el contorn integrat, sense modificar el contingut informatiu. Si l'API no permet aplicar la màscara nativa, reproduir el patró del M9 amb quatre peces decoratives de cantonada de 10 × 10 px (7,5 pt; 95.250 EMU), situades a sobre del contorn original amb 1 px de marge exterior. Han de conservar el fons real, el contorn gris i la transparència necessària, sense duplicar el traç; no afegir descripcions informatives repetides. Aquesta alternativa només és adequada si el fons és uniforme i no es tapa informació. Revisar l'ordre de superposició, les quatre cantonades i l'absència d'artefactes en mode presentació; la verificació estructural no substitueix la visual ni la del lector de pantalla.
 
 Referència: [M9 v2](https://docs.google.com/presentation/d/1FaFfXibPD5SAPqw-q8l8B7DStwra7sJAT2Jt1BdImwo/edit), revisió `8zWlCn2cA6mwUw` (exemplar D15); aplicació al [M10](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit), revisió `AEGaYGR9p11epA`: 12 captures en 11 diapositives (10, 17, 20, 29–34, 41 i 44), amb 48 peces de cantonada. Les 3 fotografies del M10 i la declaració fixa no s'han modificat. Verificació estructural completada; pendent de revisió visual en mode presentació, de la lectura assistida i del desplegament web. La matriu cromàtica v4.8 es manté sense canvis.
+
+
+## Actualització v4.10 (21 de desembre de 2026)
+
+En les noves transformacions, el bloc final d'activitats s'anomena **Pràctiques del mòdul**, amb la descripció d'índex **Transferència dels aprenentatges a la pràctica docent**. Utilitzar el mateix títol al separador i a les etiquetes de les activitats; conservar el tractament neutre, la navegació interna i la intencionalitat didàctica. La carpeta d'aprenentatge personal pot continuar sent l'espai on es documenten les pràctiques, però no és el títol del bloc. No imposar nous lliuraments, formats ni requisits de compartició. Els exemplars històrics es mantenen com a documentació de les versions anteriors.
+
+Aplicació al M10: índex (D3), separador (D47), etiquetes de D48–49 i notes de l'orador; descripció de l'índex ampliada verticalment per donar cabuda al text. Es conserven els enunciats actuals de les activitats, inclosa la indicació d'incorporar la proposta a la carpeta d'aprenentatge. La paleta v4.8 i el tractament de captures v4.9 es mantenen. La presentació M10 i les seves mostres HTML s'han actualitzat; els altres mòduls no s'han modificat en aquesta operació. Pendent de verificació visual en mode presentació i del desplegament web.

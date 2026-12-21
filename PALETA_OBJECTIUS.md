@@ -1,6 +1,6 @@
 # Paleta didàctica v4.8
 
-Paleta cromàtica v4.8: es manté la v4.5 excepte els accents locals dels objectius 1 i 3 del M10. Referència vigent: [llibre d’estil v4.9](llibre_d_estil_formacio_modular_cdd_ia_v4_9.md), seccions 3.4, 16 i 19; [matriu JSON](objectius-v4.8.json). Cada objectiu té un accent diferent dins de la presentació. Els vincles objectiu-indicador i bloc-objectiu són decisions de disseny, no una modificació del marc CDD-IA.
+Paleta cromàtica v4.8: es manté la v4.5 excepte els accents locals dels objectius 1 i 3 del M10. Referència vigent: [llibre d’estil v4.10](llibre_d_estil_formacio_modular_cdd_ia_v4_10.md), seccions 3.4, 16 i 19; [matriu JSON](objectius-v4.8.json). Cada objectiu té un accent diferent dins de la presentació. Els vincles objectiu-indicador i bloc-objectiu són decisions de disseny, no una modificació del marc CDD-IA.
 
 ## M1
 

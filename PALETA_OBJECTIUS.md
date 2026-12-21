@@ -1,6 +1,6 @@
 # Paleta didàctica v4.8
 
-Paleta cromàtica v4.8: es manté la v4.5 excepte els accents locals dels objectius 1 i 3 del M10. Referència vigent: [llibre d’estil v4.11](llibre_d_estil_formacio_modular_cdd_ia_v4_11.md), seccions 3.4, 16 i 19; [matriu JSON](objectius-v4.8.json). Cada objectiu té un accent diferent dins de la presentació. Els vincles objectiu-indicador i bloc-objectiu són decisions de disseny, no una modificació del marc CDD-IA.
+Paleta cromàtica v4.8: es manté la v4.5 excepte els accents locals dels objectius 1 i 3 del M10. Referència vigent: [llibre d’estil v4.12](llibre_d_estil_formacio_modular_cdd_ia_v4_12.md), seccions 3.4, 16 i 19; [matriu JSON](objectius-v4.8.json). Cada objectiu té un accent diferent dins de la presentació. Els vincles objectiu-indicador i bloc-objectiu són decisions de disseny, no una modificació del marc CDD-IA.
 
 ## M1
 
@@ -124,3 +124,13 @@ M8 v2: els tres accents es mantenen. El bloc «Usos permissibles de la IA» corr
 ## Actualització v4.8 (21 de desembre de 2026)
 
 Revisió cromàtica del M10 aprovada per millorar la lluminositat i la diferenciació dels tres objectius en projecció. Objectiu 1: `#578016` (4,66:1 sobre blanc); objectiu 2: `#15803D` (5,02:1, sense canvis); objectiu 3: `#0E7C80` (4,98:1). Substitueixen els accents locals anteriors `#3F6212` i `#065F46` només al M10. Es mantenen la paleta de referència dels indicadors, els altres mòduls, la declaració fixa i els elements neutres. La [matriu vigent](objectius-v4.8.json) i les mostres web reflecteixen aquest canvi. [Presentació M10 actualitzada](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit). Contrast calculat segons la luminància relativa WCAG; mínim dels accents didàctics sobre blanc: 4,66:1. Verificació estructural de la presentació: 50 diapositives, cap dels dos accents locals antics fora de la declaració fixa. Pendent de comprovació visual en projecció i navegador.
+
+
+## Actualització v4.12 (21 de desembre de 2026)
+
+Els vuit pictogrames Lucide del pack funcional són exclusius: cadascun identifica una sola funció didàctica i només es pot utilitzar a la capçalera corresponent o a la llegenda comuna. No reutilitzar-los per representar conceptes, accions, elements d'una infografia, recursos, botons ni altres funcions, encara que canviïn de color o mida. Inventariar també les icones existents, incloses les integrades en grups natius, SVG i imatges; substituir les coincidències per altres pictogrames originals de Lucide no reservats, semànticament adequats. No alterar les icones de tercers, les captures originals ni la declaració fixa de la diapositiva 2.
+
+Mida única de totes les icones de capçalera en totes les presentacions: 24 × 24 pt (32 × 32 px de referència; 1/3 de polzada), relació 1:1, sense deformació ni ajust individual al títol. Separació horitzontal mínima de 12 pt (16 px) respecte de la capsa del títol; reservar una franja exclusiva per a la icona i alinear-la amb la primera línia. Si el títol ocupa més línies, reajustar la capsa, el contingut i la composició, mai reduir o superposar la icona. Comprovar les interseccions de les caixes, inclosos grups i imatges, i revisar en projecció i en les composicions web responsives. La llegenda és l'única excepció dimensional: les vuit icones negres tenen 0,36 × 0,36 polzades (25,92 × 25,92 pt; 34,56 × 34,56 px al llenç de referència); mai canviar-ne una individualment.
+
+Aplicació: llegenda del M10, vuit imatges redimensionades de 36 a 25,92 pt i centrades verticalment a la franja original; les 42 icones de capçalera mantenen 24 pt. Mostra `mostres/m8-v2/d42.svg`, «Orientar la tasca»: substitució de `compass` per `route`, Lucide original. La revisió dels SVG del portfoli ha identificat aquesta coincidència literal de traçat. La resta de presentacions natives i els pictogrames sense identificador o convertits en primitives requereixen inventari visual; no es declara completada una auditoria visual global.
+

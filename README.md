@@ -1,8 +1,8 @@
 # Portfoli de disseny de la formació modular CDD-IA
 
-## Referència vigent: v4.11
+## Referència vigent: v4.12
 
-[Portfoli web](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/) | [Llibre d'estil v4.11](llibre_d_estil_formacio_modular_cdd_ia_v4_11.md) | [Matriu cromàtica v4.8](objectius-v4.8.json) | [M8 v2](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8) | [Flux de treball](FLUX_TREBALL.md)
+[Portfoli web](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/) | [Llibre d'estil v4.12](llibre_d_estil_formacio_modular_cdd_ia_v4_12.md) | [Matriu cromàtica v4.8](objectius-v4.8.json) | [M8 v2](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8) | [Flux de treball](FLUX_TREBALL.md)
 
 10 mostres editorials del M8 v2; 140 mostres de mòdul i 37 de catàleg. Mostres simplificades, amb enllaç a Google Slides. El favicon és la icona original Presentation de Lucide (llicència a LUCIDE-LICENSE.txt).
 
@@ -136,3 +136,13 @@ Incloure una diapositiva comuna «Icones de les diapositives» després dels obj
 | Pràctiques del mòdul | `notebook-pen` | Transferència dels aprenentatges a la pràctica docent. |
 
 Aplicació al [M10](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit): 42 etiquetes substituïdes per icones, 16 peus de síntesi integrats, nova llegenda D5 i numeració ajustada a 51 diapositives. Els recursos informatius i les fonts es conserven; la icona és una imatge PNG transparent exportada del traçat SVG original, amb text alternatiu. Mostres HTML del portfoli harmonitzades, sense modificar els fitxers SVG històrics del M8. Les altres presentacions natives queden pendents d'adaptar a la nova norma. Pendent de comprovació visual, ordre de lectura assistida i desplegament web.
+
+
+## Actualització v4.12 (21 de desembre de 2026)
+
+Els vuit pictogrames Lucide del pack funcional són exclusius: cadascun identifica una sola funció didàctica i només es pot utilitzar a la capçalera corresponent o a la llegenda comuna. No reutilitzar-los per representar conceptes, accions, elements d'una infografia, recursos, botons ni altres funcions, encara que canviïn de color o mida. Inventariar també les icones existents, incloses les integrades en grups natius, SVG i imatges; substituir les coincidències per altres pictogrames originals de Lucide no reservats, semànticament adequats. No alterar les icones de tercers, les captures originals ni la declaració fixa de la diapositiva 2.
+
+Mida única de totes les icones de capçalera en totes les presentacions: 24 × 24 pt (32 × 32 px de referència; 1/3 de polzada), relació 1:1, sense deformació ni ajust individual al títol. Separació horitzontal mínima de 12 pt (16 px) respecte de la capsa del títol; reservar una franja exclusiva per a la icona i alinear-la amb la primera línia. Si el títol ocupa més línies, reajustar la capsa, el contingut i la composició, mai reduir o superposar la icona. Comprovar les interseccions de les caixes, inclosos grups i imatges, i revisar en projecció i en les composicions web responsives. La llegenda és l'única excepció dimensional: les vuit icones negres tenen 0,36 × 0,36 polzades (25,92 × 25,92 pt; 34,56 × 34,56 px al llenç de referència); mai canviar-ne una individualment.
+
+Aplicació: llegenda del M10, vuit imatges redimensionades de 36 a 25,92 pt i centrades verticalment a la franja original; les 42 icones de capçalera mantenen 24 pt. Mostra `mostres/m8-v2/d42.svg`, «Orientar la tasca»: substitució de `compass` per `route`, Lucide original. La revisió dels SVG del portfoli ha identificat aquesta coincidència literal de traçat. La resta de presentacions natives i els pictogrames sense identificador o convertits en primitives requereixen inventari visual; no es declara completada una auditoria visual global.
+

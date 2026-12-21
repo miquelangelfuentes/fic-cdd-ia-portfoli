@@ -157,3 +157,7 @@ Mida única de totes les icones de capçalera en totes les presentacions: 24 × 
 
 Aplicació: llegenda del M10, vuit imatges redimensionades de 36 a 25,92 pt i centrades verticalment a la franja original; les 42 icones de capçalera mantenen 24 pt. Mostra `mostres/m8-v2/d42.svg`, «Orientar la tasca»: substitució de `compass` per `route`, Lucide original. La revisió dels SVG del portfoli ha identificat aquesta coincidència literal de traçat. La resta de presentacions natives i els pictogrames sense identificador o convertits en primitives requereixen inventari visual; no es declara completada una auditoria visual global.
 
+
+## Verificació v4.13
+
+Fons natiu D2 i D5 del M10: RGB 243/243/243, opacitat 100 %. Redactat de la D5 verificat en les vuit capses originals; actualitzat en el pack, l'SVG i el criteri web. D2 representada amb els cinc SVG de la variant color-transparent del projecte Transparència en IA, sense afirmar identitat binària amb les imatges de la presentació. Pendent de verificació visual en navegador, en projecció i desplegament.

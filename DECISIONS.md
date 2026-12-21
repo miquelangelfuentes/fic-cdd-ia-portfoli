@@ -223,3 +223,16 @@ Mida única de totes les icones de capçalera en totes les presentacions: 24 × 
 
 Aplicació: llegenda del M10, vuit imatges redimensionades de 36 a 25,92 pt i centrades verticalment a la franja original; les 42 icones de capçalera mantenen 24 pt. Mostra `mostres/m8-v2/d42.svg`, «Orientar la tasca»: substitució de `compass` per `route`, Lucide original. La revisió dels SVG del portfoli ha identificat aquesta coincidència literal de traçat. La resta de presentacions natives i els pictogrames sense identificador o convertits en primitives requereixen inventari visual; no es declara completada una auditoria visual global.
 
+
+## 24. Diapositives comunes amb fons gris clar (v4.13, 21 de desembre de 2026)
+
+A les 14 presentacions dels 11 mòduls, les diapositives 2 i 5 són comunes i es copien íntegrament dels exemplars vigents del M10. Ambdues tenen fons uniforme `#F3F3F3` (RGB 243, 243, 243; opacitat 100 %). És una excepció explícita al fons blanc de les diapositives ordinàries, no un nou color d'accent. Es mantenen la resta de fons i la paleta per objectius.
+
+| Posició | Exemplar natiu de referència | Composició |
+|---|---|---|
+| 2 | [Ús de la IA en el procés de creació del mòdul](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit#slide=id.h7ff9a0a4ab4f0563_0_0) | Declaració fixa MMM, cinc graus i assignació de tasques originals; sense recolorir els pictogrames ni canviar textos, atribució, enllaços o geometria. |
+| 5 | [Llegenda d'icones de les diapositives](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit#slide=id.fic_v411_legend) | Vuit funcions en dues columnes de quatre entrades, pictogrames negres de 25,92 pt, amb el redactat revisat amb Declauding de l'apartat 22. |
+
+La D2 del M10 substitueix l'exemplar històric del M8 v2 com a plantilla comuna. La D5 ocupa sempre la cinquena posició, després dels objectius i abans de l'autoavaluació o del primer bloc. No s'han d'adaptar els textos o colors de les dues diapositives a cada objectiu. Conservar les descripcions alternatives coherents amb el redactat visible; si la declaració de transparència no reflecteix el procés real en una futura producció, registrar la discrepància per a revisió humana.
+
+Al portfoli es documenten una sola vegada a [Criteris de disseny](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#criteris), fora de les deu mostres de cada presentació. Es conserva la selecció didàctica i les mostres històriques. El fons s'ha comprovat a les propietats natives del M10; les mostres web són reconstruccions, no captures de la diapositiva. Pendent de comprovació visual en navegador i projecció.

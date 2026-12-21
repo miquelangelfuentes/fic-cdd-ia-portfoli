@@ -99,3 +99,8 @@ Es recupera el límit de deu mostres per presentació. S'han substituït les 43 
 ### Selecció definitiva de les deu mostres del M8 v2 (20 de desembre de 2026)
 
 La declaració fixa d'ús de la IA queda exclosa del mostrari de cada mòdul: és una diapositiva comuna i no aporta varietat a la selecció. Se substitueix D2 per D42 (taula amb icones Lucide originals: cerca, brúixola, gràfic de columnes i llista de verificació). Selecció vigent: D1, D3, D4, D5, D9, D14, D30, D39, D42 i D52. Es mantenen deu mostres per presentació (140 de mòdul i 37 de catàleg). La declaració de la presentació nativa no s'ha modificat. La mostra de D42 es representa amb SVG de text i geometria explícits, sense capes superposades, i taula HTML en la versió de lectura. Pendent de comprovació visual en el web desplegat.
+
+
+## Actualització v4.8 (21 de desembre de 2026)
+
+Revisió cromàtica del M10 aprovada per millorar la lluminositat i la diferenciació dels tres objectius en projecció. Objectiu 1: `#578016` (4,66:1 sobre blanc); objectiu 2: `#15803D` (5,02:1, sense canvis); objectiu 3: `#0E7C80` (4,98:1). Substitueixen els accents locals anteriors `#3F6212` i `#065F46` només al M10. Es mantenen la paleta de referència dels indicadors, els altres mòduls, la declaració fixa i els elements neutres. La [matriu vigent](objectius-v4.8.json) i les mostres web reflecteixen aquest canvi. [Presentació M10 actualitzada](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit). Contrast calculat segons la luminància relativa WCAG; mínim dels accents didàctics sobre blanc: 4,66:1. Verificació estructural de la presentació: 50 diapositives, cap dels dos accents locals antics fora de la declaració fixa. Pendent de comprovació visual en projecció i navegador.

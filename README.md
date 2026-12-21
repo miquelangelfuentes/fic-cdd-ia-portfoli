@@ -1,8 +1,8 @@
 # Portfoli de disseny de la formació modular CDD-IA
 
-## Referència vigent: v4.7
+## Referència vigent: v4.8
 
-[Portfoli web](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/) | [Llibre d'estil v4.7](llibre_d_estil_formacio_modular_cdd_ia_v4_7.md) | [M8 v2](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8) | [Flux de treball](FLUX_TREBALL.md)
+[Portfoli web](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/) | [Llibre d'estil v4.8](llibre_d_estil_formacio_modular_cdd_ia_v4_8.md) | [Matriu cromàtica v4.8](objectius-v4.8.json) | [M8 v2](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8) | [Flux de treball](FLUX_TREBALL.md)
 
 10 mostres editorials del M8 v2; 140 mostres de mòdul i 37 de catàleg. Mostres simplificades, amb enllaç a Google Slides. El favicon és la icona original Presentation de Lucide (llicència a LUCIDE-LICENSE.txt).
 
@@ -82,7 +82,7 @@ Referència vigent: [llibre d'estil v4.6](llibre_d_estil_formacio_modular_cdd_ia
 
 ## Actualització v4.7 (20 de desembre de 2026)
 
-Referència vigent: [llibre d'estil v4.7](llibre_d_estil_formacio_modular_cdd_ia_v4_7.md), apartat 18; [M8 v2](https://docs.google.com/presentation/d/1EZPQtFn7lrMr917lhFo0t_GZfLidwuLzp4TchXyEDa4/edit). Nova portada (identificació del mòdul blanca de 33 pt), declaració d'ús de la IA fixa i íntegra en la diapositiva 2, índex de quatre columnes horitzontals amb enllaços, objectius a la 4, carpeta d'aprenentatge personal quan es documenta la formació dels participants, registre més expositiu i infografies diferenciades, prototipades en SVG i implementades amb elements natius editables. Icones originals Lucide funcionals amb l'accent del bloc; contenidors lleugerament arrodonits. Sense imatges generades amb IA tret de petició expressa. El M8 no exigeix lliurament ni PDF i no té notes d'orador de contingut segons la decisió específica del mòdul. La paleta didàctica v4.5 es manté. La numeració del M8 a partir de la posició 36 està desalineada i queda pendent de correcció; la validació visual, proves de navegador i VCER global no s'han executat en aquesta consolidació.
+Referència de la v4.7: [llibre d'estil v4.7](llibre_d_estil_formacio_modular_cdd_ia_v4_7.md), apartat 18; [M8 v2](https://docs.google.com/presentation/d/1EZPQtFn7lrMr917lhFo0t_GZfLidwuLzp4TchXyEDa4/edit). Nova portada (identificació del mòdul blanca de 33 pt), declaració d'ús de la IA fixa i íntegra en la diapositiva 2, índex de quatre columnes horitzontals amb enllaços, objectius a la 4, carpeta d'aprenentatge personal quan es documenta la formació dels participants, registre més expositiu i infografies diferenciades, prototipades en SVG i implementades amb elements natius editables. Icones originals Lucide funcionals amb l'accent del bloc; contenidors lleugerament arrodonits. Sense imatges generades amb IA tret de petició expressa. El M8 no exigeix lliurament ni PDF i no té notes d'orador de contingut segons la decisió específica del mòdul. La paleta didàctica v4.5 es manté. La numeració del M8 a partir de la posició 36 està desalineada i queda pendent de correcció; la validació visual, proves de navegador i VCER global no s'han executat en aquesta consolidació.
 
 
 ## Selecció del portfoli M8 v2 (20 de desembre de 2026)
@@ -93,3 +93,8 @@ Es recupera el límit de deu mostres per presentació. S'han substituït les 43 
 ### Selecció definitiva de les deu mostres del M8 v2 (20 de desembre de 2026)
 
 La declaració fixa d'ús de la IA queda exclosa del mostrari de cada mòdul: és una diapositiva comuna i no aporta varietat a la selecció. Se substitueix D2 per D42 (taula amb icones Lucide originals: cerca, brúixola, gràfic de columnes i llista de verificació). Selecció vigent: D1, D3, D4, D5, D9, D14, D30, D39, D42 i D52. Es mantenen deu mostres per presentació (140 de mòdul i 37 de catàleg). La declaració de la presentació nativa no s'ha modificat. La mostra de D42 es representa amb SVG de text i geometria explícits, sense capes superposades, i taula HTML en la versió de lectura. Pendent de comprovació visual en el web desplegat.
+
+
+## Actualització v4.8 (21 de desembre de 2026)
+
+Revisió cromàtica del M10 aprovada per millorar la lluminositat i la diferenciació dels tres objectius en projecció. Objectiu 1: `#578016` (4,66:1 sobre blanc); objectiu 2: `#15803D` (5,02:1, sense canvis); objectiu 3: `#0E7C80` (4,98:1). Substitueixen els accents locals anteriors `#3F6212` i `#065F46` només al M10. Es mantenen la paleta de referència dels indicadors, els altres mòduls, la declaració fixa i els elements neutres. La [matriu vigent](objectius-v4.8.json) i les mostres web reflecteixen aquest canvi. [Presentació M10 actualitzada](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit). Contrast calculat segons la luminància relativa WCAG; mínim dels accents didàctics sobre blanc: 4,66:1. Verificació estructural de la presentació: 50 diapositives, cap dels dos accents locals antics fora de la declaració fixa. Pendent de comprovació visual en projecció i navegador.

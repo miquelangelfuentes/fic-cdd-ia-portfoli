@@ -1,0 +1,55 @@
+{
+  "version": "4.11",
+  "source": "https://github.com/lucide-icons/lucide/tree/main/icons",
+  "license": "../LUCIDE-LICENSE.txt",
+  "icons": [
+    {
+      "label": "Objectius",
+      "slug": "target",
+      "description": "Capacitats que es treballaran durant el mòdul.",
+      "file": "target.svg"
+    },
+    {
+      "label": "Marc conceptual",
+      "slug": "book-open",
+      "description": "Conceptes, criteris i coneixements de referència.",
+      "file": "book-open.svg"
+    },
+    {
+      "label": "Activitat",
+      "slug": "clipboard-list",
+      "description": "Tasques de reflexió, interacció o aplicació.",
+      "file": "clipboard-list.svg"
+    },
+    {
+      "label": "Exploració pràctica",
+      "slug": "compass",
+      "description": "Exploració de recursos, eines i possibilitats.",
+      "file": "compass.svg"
+    },
+    {
+      "label": "Pràctica guiada",
+      "slug": "list-ordered",
+      "description": "Demostració o procediment pautat pas a pas.",
+      "file": "list-ordered.svg"
+    },
+    {
+      "label": "Idea clau",
+      "slug": "lightbulb",
+      "description": "Missatge essencial per comprendre el contingut.",
+      "file": "lightbulb.svg"
+    },
+    {
+      "label": "Per a les persones formadores",
+      "slug": "presentation",
+      "description": "Orientacions per conduir o modelar la sessió.",
+      "file": "presentation.svg"
+    },
+    {
+      "label": "Pràctiques del mòdul",
+      "slug": "notebook-pen",
+      "description": "Transferència dels aprenentatges a la pràctica docent.",
+      "file": "notebook-pen.svg"
+    }
+  ]
+}

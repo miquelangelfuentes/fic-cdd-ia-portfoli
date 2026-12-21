@@ -1,6 +1,6 @@
-# Flux de treball per transformar les presentacions CDD-IA (v4.8)
+# Flux de treball per transformar les presentacions CDD-IA (v4.9)
 
-21 de desembre de 2026. Aplicable a les 14 presentacions dels 11 mòduls. Referència normativa: [llibre d'estil v4.8](llibre_d_estil_formacio_modular_cdd_ia_v4_8.md); paleta vigent: [matriu d'objectius v4.8](objectius-v4.8.json), amb els accents del M10 revisats. Treballar sobre una còpia i conservar l'original.
+21 de desembre de 2026. Aplicable a les 14 presentacions dels 11 mòduls. Referència normativa: [llibre d'estil v4.9](llibre_d_estil_formacio_modular_cdd_ia_v4_9.md); paleta vigent: [matriu d'objectius v4.8](objectius-v4.8.json), amb els accents del M10 revisats. Treballar sobre una còpia i conservar l'original.
 
 ## Lots per presentació
 
@@ -10,8 +10,8 @@
 | 1 | 2. Revisió editorial | Revisar amb Declauding quan correspongui i amb el TERMCAT; evitar «hipòtesi» en consignes genèriques, reformular amb verbs concrets i mantenir el significat. |
 | 1 | 3. Planificació visual | Assignar l'accent de cada objectiu i una composició a cada diapositiva. Mantenir l'índex de quatre blocs horitzontal; prioritzar quatre unitats de contingut en vertical quan sigui útil; valorar tres fases ascendents quan hi ha un procés. |
 | 1 | 4. Selecció de candidates a infografia | Inventariar les diapositives que guanyarien comprensió amb una infografia. Lliurar una taula amb número/ID, contingut, motiu, tipus d'infografia, proposta i prioritat. Distingir candidates, aprovades i descartades. No convertir automàticament totes les diapositives en infografies. |
-| 2 | 5. Transformació visual | Maquetar en Presentacions de Google segons v4.8, reforçant les etiquetes funcionals, amb portada de 33 pt i declaració fixa a la diapositiva 2, i crear els enllaços interns de l'índex horitzontal als separadors dels blocs. |
-| 2 | 6. Recuperació de recursos | Incorporar fotografies, captures, atribucions, fonts, notes i hipervincles originals; conservar les proporcions i llicències. |
+| 2 | 5. Transformació visual | Maquetar en Presentacions de Google segons v4.9, reforçant les etiquetes funcionals, amb portada de 33 pt i declaració fixa a la diapositiva 2, i crear els enllaços interns de l'índex horitzontal als separadors dels blocs. |
+| 2 | 6. Recuperació de recursos | Incorporar fotografies, captures, atribucions, fonts, notes i hipervincles originals; conservar les proporcions i llicències. Aplicar cantonades lleument arrodonides i contorn gris #D4D4D4 d’1 px a les captures; revisar la visualització. |
 | 3 | 7. Infografies i organitzadors | Prototipar en SVG, validar les opcions en context i desenvolupar les infografies aprovades; no generar imatges amb IA sense petició expressa. Reconstruir els organitzadors amb formes, línies i textos natius, agrupats per unitat. Conservar les fonts i els equivalents textuals. |
 | 3 | 8. Ajust geomètric | Recalcular capses, espais, alineacions i ordre de lectura; comprovar que les composicions verticals i ascendents són llegibles i aprofiten el llenç. |
 | 4 | 9. Accessibilitat | Revisar contrast, alternatives textuals, unitat de paràgraf, teclat, ordre de lectura, ampliació, pantalla estreta i format distribuït. Registrar proves no executades. |
@@ -33,7 +33,10 @@ Quan s'hagin transformat les 14 presentacions, fer una revisió transversal de c
 
 ## Protecció de les diapositives comunes
 
-La diapositiva 2 és una còpia íntegra de la declaració del [M8 v2](https://docs.google.com/presentation/d/1EZPQtFn7lrMr917lhFo0t_GZfLidwuLzp4TchXyEDa4/edit#slide=id.h30ea631d1091362d_0_112). Excloure-la de substitucions globals. Verificar que la portada i l'índex segueixin els criteris de la v4.8 i que els encapçalaments i el separador de la carpeta personal coincideixin. No eliminar notes d'altres mòduls sense autorització; al M8 es van suprimir per petició expressa.
+La diapositiva 2 és una còpia íntegra de la declaració del [M8 v2](https://docs.google.com/presentation/d/1EZPQtFn7lrMr917lhFo0t_GZfLidwuLzp4TchXyEDa4/edit#slide=id.h30ea631d1091362d_0_112). Excloure-la de substitucions globals. Verificar que la portada i l'índex segueixin els criteris de la v4.9 i que els encapçalaments i el separador de la carpeta personal coincideixin. No eliminar notes d'altres mòduls sense autorització; al M8 es van suprimir per petició expressa.
 
 
 **Portfoli (criteri de selecció).** Mantenir deu mostres representatives per presentació, no reproduir totes les diapositives. Prioritzar la portada, l'índex, els objectius i set mostres didàctiques representatives del mòdul. Excloure la declaració fixa d'ús de la IA de les deu mostres de cada presentació, perquè és comuna a tots els mòduls. Si cal documentar-la, fer-ho una sola vegada com a referència general, fora de la selecció de cada mòdul. La diapositiva 2 de les presentacions natives es manté íntegra i inalterada. Substituir les mostres anteriors quan es revisa un mòdul, en comptes d'acumular-ne de noves. Les mostres web han de ser netes i llegibles, sense capes superposades ni reconstruccions automàtiques defectuoses. Quan calgui, simplificar la representació, conservar les dades, els textos essencials i les fonts, i enllaçar la diapositiva original. No confondre les mostres web amb la declaració fixa nativa, que es conserva íntegra. Comprovar la renderització abans de donar-la per validada.
+
+
+Les captures de pantalla tenen cantonades subtilment arrodonides i contorn continu gris `#D4D4D4` d'1 px del llenç de referència de 1280 × 720 px (0,75 pt; 9.525 EMU), sense ombra. En HTML s'adopta un radi de 8 px a escala del llenç. Es manté la proporció, el retall útil, la llegibilitat, el text alternatiu i els enllaços originals. Fotografies i icones MMM: marc existent, sense arrodoniment obligatori. Logotips i segell CC: sense marc. No modificar la declaració fixa.

@@ -133,7 +133,7 @@ En les noves transformacions, el bloc final d'activitats s'anomena **Pràctiques
 
 ## Icones funcionals i síntesi (v4.12)
 
-Vegeu l'apartat 22 del [llibre d'estil v4.12](llibre_d_estil_formacio_modular_cdd_ia_v4_12.md). Icones Lucide de 32 × 32 px a l'esquerra del títol, separació de 16 px i color de l'accent. Sense etiqueta superior de text duplicada. La síntesi s'integra a la introducció; es conserven les fonts i atribucions. [Diapositiva de llegenda comuna](mostres/comunes/llegenda-icones.svg) i [pack](icones-funcionals/pack.json).
+Vegeu l'apartat 22 del [llibre d'estil v4.12](llibre_d_estil_formacio_modular_cdd_ia_v4_12.md). Icones Lucide de 32 × 32 px a l'esquerra del títol, separació de 16 px i color de l'accent. Sense etiqueta superior de text duplicada. La síntesi s'integra a la introducció; es conserven les fonts i atribucions. [Diapositiva de llegenda comuna](mostres/comunes/llegenda-icones-files.svg) i [pack](icones-funcionals/pack.json).
 
 
 ## Actualització v4.12 (21 de desembre de 2026)
@@ -152,17 +152,17 @@ A les 14 presentacions dels 11 mòduls, les diapositives 2 i 5 són comunes i es
 | Posició | Exemplar natiu de referència | Composició |
 |---|---|---|
 | 2 | [Ús de la IA en el procés de creació del mòdul](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit#slide=id.h7ff9a0a4ab4f0563_0_0) | Declaració fixa MMM, cinc graus i assignació de tasques originals; sense recolorir els pictogrames ni canviar textos, atribució, enllaços o geometria. |
-| 5 | [Llegenda d'icones de les diapositives](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit#slide=id.fic_v411_legend) | Vuit funcions en dues columnes de quatre entrades, pictogrames negres de 25,92 pt, amb el redactat revisat amb Declauding de l'apartat 22. |
+| 5 | [Llegenda d'icones de les diapositives](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit#slide=id.fic_v411_legend) | Vuit funcions en files horitzontals, una per icona, pictogrames negres de 25,92 pt, amb el redactat revisat amb Declauding de l'apartat 22. |
 
 La D2 del M10 substitueix l'exemplar històric del M8 v2 com a plantilla comuna. La D5 ocupa sempre la cinquena posició, després dels objectius i abans de l'autoavaluació o del primer bloc. No s'han d'adaptar els textos o colors de les dues diapositives a cada objectiu. Conservar les descripcions alternatives coherents amb el redactat visible; si la declaració de transparència no reflecteix el procés real en una futura producció, registrar la discrepància per a revisió humana.
 
 Al portfoli es documenten una sola vegada a [Criteris de disseny](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#criteris), fora de les deu mostres de cada presentació. Es conserva la selecció didàctica i les mostres històriques. El fons s'ha comprovat a les propietats natives del M10; les mostres web són reconstruccions, no captures de la diapositiva. Pendent de comprovació visual en navegador i projecció.
 
-### 24.1. Variant de llegenda en vuit files (proposta del 22 de desembre de 2026)
+### 24.1. Llegenda comuna en vuit files (variant B aprovada el 22 de desembre de 2026)
 
-Es presenta una alternativa a la composició vigent de dues columnes de quatre entrades. La variant B disposa les vuit funcions en una sola columna, amb una fila per icona, el nom a l'esquerra i la descripció a la dreta. Conserva l'ordre, els textos, el títol, la introducció, el fons `#F3F3F3` i els vuit pictogrames Lucide negres de 25,92 pt (34,56 px al llenç de referència). No incorpora numeració de les funcions.
+La variant B substitueix la composició anterior de dues columnes de quatre entrades i disposa les vuit funcions en una sola columna, amb una fila per icona, el nom a l'esquerra i la descripció a la dreta. Conserva l'ordre, els textos, el títol, la introducció, el fons `#F3F3F3` i els vuit pictogrames Lucide negres de 25,92 pt (34,56 px al llenç de referència). No incorpora numeració de les funcions.
 
-| Paràmetre | Variant B (proposta) |
+| Paràmetre | Variant B (vigent) |
 |---|---|
 | Llenç | 1280 × 720 px |
 | Eix de les files | y = 192 + 62 × i, amb i de 0 a 7 |
@@ -171,4 +171,4 @@ Es presenta una alternativa a la composició vigent de dues columnes de quatre e
 | Descripció | x = 505; Inter 18 px (13,5 pt) |
 | Separació | Filet gris `#D4D4D4` d'1 px entre files |
 
-[Variant A: dues columnes](mostres/comunes/llegenda-icones.svg) · [Variant B: vuit files](mostres/comunes/llegenda-icones-files.svg). Les dues es poden comparar al [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#icones-funcionals). La B és una proposta pendent de tria i validació visual; fins que es confirmi, la variant A del M10 continua sent la plantilla comuna. No inserir totes dues a les presentacions: la versió que s'aprovi ocuparà la diapositiva 5 de totes les presentacions.
+[Variant A: dues columnes](mostres/comunes/llegenda-icones.svg) · [Variant B: vuit files](mostres/comunes/llegenda-icones-files.svg). La B és el model comú vigent i ocupa la diapositiva 5 de totes les presentacions. La variant A es conserva exclusivament com a precedent històric. El [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#icones-funcionals) prioritza la B. Aplicació nativa al M10, revisió `EKiXJuSrVO8cFg`: vuit icones originals de 25,92 pt, vuit capses de nom (x=148, amplada 345 px) i de descripció (x=505, amplada 695 px), alçada 40 px i alineació vertical centrada; set filets d'1 px. Text alternatiu harmonitzat amb les descripcions visibles. Verificació estructural feta; pendent de revisió visual en projecció i navegador. La resta de presentacions s'han d'adaptar quan es transformin.

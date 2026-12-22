@@ -165,3 +165,7 @@ Fons natiu D2 i D5 del M10: RGB 243/243/243, opacitat 100 %. Redactat de la D5 v
 ## Variant B de la D5 (22 de desembre de 2026)
 
 Verificació estructural: vuit pictogrames copiats de la mostra A amb les mateixes dimensions i traç, vuit textos i títols originals, fons #F3F3F3 i comparativa HTML amb dues imatges SVG i enllaços. Pendent de validació visual en navegador i projecció. No s'ha modificat la presentació nativa.
+
+## Aprovació i aplicació de la variant B (22 de desembre de 2026)
+
+Variant B aprovada com a model comú. D5 del M10, revisió `EKiXJuSrVO8cFg`: verificats vuit pictogrames originals de 34,56 px en una sola columna, set filets, capses alineades i vuit descripcions alternatives actualitzades. No s'han alterat els textos ni el fons. Miniatura sol·licitada, però no inspeccionada visualment. Pendent de revisió visual en projecció i navegador, i d'adaptació dels altres mòduls.

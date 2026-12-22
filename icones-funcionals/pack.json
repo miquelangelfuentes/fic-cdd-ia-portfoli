@@ -79,5 +79,17 @@
       "to": "route"
     }
   ],
-  "legendBackground": "#F3F3F3"
+  "legendBackground": "#F3F3F3",
+  "legendLayout": {
+    "variant": "B",
+    "status": "approved",
+    "rows": 8,
+    "iconX": 80,
+    "rowCenterStart": 192,
+    "rowStep": 62,
+    "labelX": 148,
+    "descriptionX": 505,
+    "separator": "#D4D4D4",
+    "sample": "../mostres/comunes/llegenda-icones-files.svg"
+  }
 }

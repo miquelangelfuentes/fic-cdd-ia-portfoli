@@ -122,7 +122,7 @@ Els peus de text de síntesi, matís o instrucció es fusionen amb la introducci
 
 Les etiquetes funcionals de text sobre el títol se substitueixen per icones originals de [Lucide](https://lucide.dev/) del pack comú. La icona precedeix el títol a l'esquerra i s'alinea amb la primera línia; usa l'accent local de l'objectiu, o `#111111` a les diapositives transversals i de pràctiques. No duplicar la funció amb una etiqueta textual visible. A la graella de 1280 × 720 px, mida de la icona 32 × 32 px (24 pt), separació de 16 px (12 pt), traç original Lucide de 2 unitats sobre `viewBox 0 0 24 24`, sense contenidor ni ombra. Capçalera habitual: icona x=80, y=62; títol x=128, y=56, amb amplada útil 1072 px, i introducció ajustada segons alçada real. Quan el missatge és el títol (idea clau), la icona acompanya la primera línia del missatge. Mantenir l'accessibilitat amb el nom de la funció com a text alternatiu de la icona; al web, recurs SVG amb `role="img"` i `aria-label`. El color no identifica per si sol la funció.
 
-Incloure una diapositiva comuna «Icones de les diapositives» després dels objectius i abans de la primera activitat o bloc. La portada, la declaració fixa de la diapositiva 2 i l'índex mantenen la seva posició. Llegenda en dues columnes de quatre entrades: icones negres `#000000`, nom i descripció de cada funció. És una composició genèrica que es pot duplicar sense alterar-la en cada mòdul; recalcular només la numeració i conservar els enllaços interns. El pack es conserva a `icones-funcionals/`; utilitzar els SVG originals al web i, si cal, exportar PNG transparents d'alta resolució a Presentacions de Google, mantenint el traçat de Lucide i el text alternatiu. Llicència ISC i llicència MIT de les contribucions originals segons `LUCIDE-LICENSE.txt`.
+Incloure una diapositiva comuna «Icones de les diapositives» després dels objectius i abans de la primera activitat o bloc. La portada, la declaració fixa de la diapositiva 2 i l'índex mantenen la seva posició. Llegenda en vuit files, una per icona: icones negres `#000000`, nom i descripció de cada funció. És una composició genèrica que es pot duplicar sense alterar-la en cada mòdul; recalcular només la numeració i conservar els enllaços interns. El pack es conserva a `icones-funcionals/`; utilitzar els SVG originals al web i, si cal, exportar PNG transparents d'alta resolució a Presentacions de Google, mantenint el traçat de Lucide i el text alternatiu. Llicència ISC i llicència MIT de les contribucions originals segons `LUCIDE-LICENSE.txt`.
 
 | Funció | Icona Lucide | Significat |
 |---|---|---|
@@ -154,17 +154,17 @@ A les 14 presentacions dels 11 mòduls, les diapositives 2 i 5 són comunes i es
 | Posició | Exemplar natiu de referència | Composició |
 |---|---|---|
 | 2 | [Ús de la IA en el procés de creació del mòdul](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit#slide=id.h7ff9a0a4ab4f0563_0_0) | Declaració fixa MMM, cinc graus i assignació de tasques originals; sense recolorir els pictogrames ni canviar textos, atribució, enllaços o geometria. |
-| 5 | [Llegenda d'icones de les diapositives](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit#slide=id.fic_v411_legend) | Vuit funcions en dues columnes de quatre entrades, pictogrames negres de 25,92 pt, amb el redactat revisat amb Declauding de l'apartat 22. |
+| 5 | [Llegenda d'icones de les diapositives](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit#slide=id.fic_v411_legend) | Vuit funcions en files horitzontals, una per icona, pictogrames negres de 25,92 pt, amb el redactat revisat amb Declauding de l'apartat 22. |
 
 La D2 del M10 substitueix l'exemplar històric del M8 v2 com a plantilla comuna. La D5 ocupa sempre la cinquena posició, després dels objectius i abans de l'autoavaluació o del primer bloc. No s'han d'adaptar els textos o colors de les dues diapositives a cada objectiu. Conservar les descripcions alternatives coherents amb el redactat visible; si la declaració de transparència no reflecteix el procés real en una futura producció, registrar la discrepància per a revisió humana.
 
 Al portfoli es documenten una sola vegada a [Criteris de disseny](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#criteris), fora de les deu mostres de cada presentació. Es conserva la selecció didàctica i les mostres històriques. El fons s'ha comprovat a les propietats natives del M10; les mostres web són reconstruccions, no captures de la diapositiva. Pendent de comprovació visual en navegador i projecció.
 
-### 24.1. Variant de llegenda en vuit files (proposta del 22 de desembre de 2026)
+### 24.1. Llegenda comuna en vuit files (variant B aprovada el 22 de desembre de 2026)
 
-Es presenta una alternativa a la composició vigent de dues columnes de quatre entrades. La variant B disposa les vuit funcions en una sola columna, amb una fila per icona, el nom a l'esquerra i la descripció a la dreta. Conserva l'ordre, els textos, el títol, la introducció, el fons `#F3F3F3` i els vuit pictogrames Lucide negres de 25,92 pt (34,56 px al llenç de referència). No incorpora numeració de les funcions.
+La variant B substitueix la composició anterior de dues columnes de quatre entrades i disposa les vuit funcions en una sola columna, amb una fila per icona, el nom a l'esquerra i la descripció a la dreta. Conserva l'ordre, els textos, el títol, la introducció, el fons `#F3F3F3` i els vuit pictogrames Lucide negres de 25,92 pt (34,56 px al llenç de referència). No incorpora numeració de les funcions.
 
-| Paràmetre | Variant B (proposta) |
+| Paràmetre | Variant B (vigent) |
 |---|---|
 | Llenç | 1280 × 720 px |
 | Eix de les files | y = 192 + 62 × i, amb i de 0 a 7 |
@@ -173,4 +173,4 @@ Es presenta una alternativa a la composició vigent de dues columnes de quatre e
 | Descripció | x = 505; Inter 18 px (13,5 pt) |
 | Separació | Filet gris `#D4D4D4` d'1 px entre files |
 
-[Variant A: dues columnes](mostres/comunes/llegenda-icones.svg) · [Variant B: vuit files](mostres/comunes/llegenda-icones-files.svg). Les dues es poden comparar al [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#icones-funcionals). La B és una proposta pendent de tria i validació visual; fins que es confirmi, la variant A del M10 continua sent la plantilla comuna. No inserir totes dues a les presentacions: la versió que s'aprovi ocuparà la diapositiva 5 de totes les presentacions.
+[Variant A: dues columnes](mostres/comunes/llegenda-icones.svg) · [Variant B: vuit files](mostres/comunes/llegenda-icones-files.svg). La B és el model comú vigent i ocupa la diapositiva 5 de totes les presentacions. La variant A es conserva exclusivament com a precedent històric. El [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#icones-funcionals) prioritza la B. Aplicació nativa al M10, revisió `EKiXJuSrVO8cFg`: vuit icones originals de 25,92 pt, vuit capses de nom (x=148, amplada 345 px) i de descripció (x=505, amplada 695 px), alçada 40 px i alineació vertical centrada; set filets d'1 px. Text alternatiu harmonitzat amb les descripcions visibles. Verificació estructural feta; pendent de revisió visual en projecció i navegador. La resta de presentacions s'han d'adaptar quan es transformin.

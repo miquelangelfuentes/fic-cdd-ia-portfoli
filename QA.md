@@ -169,3 +169,7 @@ Verificació estructural: vuit pictogrames copiats de la mostra A amb les mateix
 ## Aprovació i aplicació de la variant B (22 de desembre de 2026)
 
 Variant B aprovada com a model comú. D5 del M10, revisió `EKiXJuSrVO8cFg`: verificats vuit pictogrames originals de 34,56 px en una sola columna, set filets, capses alineades i vuit descripcions alternatives actualitzades. No s'han alterat els textos ni el fons. Miniatura sol·licitada, però no inspeccionada visualment. Pendent de revisió visual en projecció i navegador, i d'adaptació dels altres mòduls.
+
+## Ajust manual de la D5 (22 de desembre de 2026)
+
+Revisió del M10 `RxoTCHFbu4iCZw`: sense introducció, tres descripcions modificades i desplaçament uniforme de les files (+4,776 px en x, −10,746 px en y). S'han actualitzat les tres descripcions alternatives a la revisió `krBc-AAvfNOgOA`. Verificació de les propietats natives; pendent de comprovació visual en projecció i navegador.

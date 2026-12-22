@@ -6,7 +6,7 @@
     {
       "label": "Objectius",
       "slug": "target",
-      "description": "Capacitats que es treballaran durant el mòdul.",
+      "description": "Cada objectiu està vinculat a un indicador del marc CDD-IA.",
       "file": "target.svg"
     },
     {
@@ -30,13 +30,13 @@
     {
       "label": "Pràctica guiada",
       "slug": "list-ordered",
-      "description": "Demostració o procediment pas a pas.",
+      "description": "Demostracions o procediments pas a pas.",
       "file": "list-ordered.svg"
     },
     {
       "label": "Idea clau",
       "slug": "lightbulb",
-      "description": "Missatge essencial per comprendre el contingut.",
+      "description": "Missatge essencial per comprendre els continguts.",
       "file": "lightbulb.svg"
     },
     {
@@ -84,12 +84,17 @@
     "variant": "B",
     "status": "approved",
     "rows": 8,
-    "iconX": 80,
-    "rowCenterStart": 192,
+    "iconX": 84.776,
+    "rowCenterStart": 181.254,
     "rowStep": 62,
-    "labelX": 148,
-    "descriptionX": 505,
+    "labelX": 152.776,
+    "descriptionX": 509.776,
     "separator": "#D4D4D4",
-    "sample": "../mostres/comunes/llegenda-icones-files.svg"
+    "sample": "../mostres/comunes/llegenda-icones-files.svg",
+    "labelWidth": 345.008,
+    "descriptionWidth": 694.992,
+    "textBoxHeight": 40,
+    "intro": false,
+    "sourceRevision": "krBc-AAvfNOgOA"
   }
 }

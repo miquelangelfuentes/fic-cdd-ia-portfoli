@@ -160,15 +160,27 @@ Al portfoli es documenten una sola vegada a [Criteris de disseny](https://miquel
 
 ### 24.1. Llegenda comuna en vuit files (variant B aprovada el 22 de desembre de 2026)
 
-La variant B substitueix la composició anterior de dues columnes de quatre entrades i disposa les vuit funcions en una sola columna, amb una fila per icona, el nom a l'esquerra i la descripció a la dreta. Conserva l'ordre, els textos, el títol, la introducció, el fons `#F3F3F3` i els vuit pictogrames Lucide negres de 25,92 pt (34,56 px al llenç de referència). No incorpora numeració de les funcions.
+La variant B substitueix la composició anterior de dues columnes de quatre entrades i disposa les vuit funcions en una sola columna, amb una fila per icona, el nom a l'esquerra i la descripció a la dreta. Conserva l'ordre, el títol i el fons `#F3F3F3` i els vuit pictogrames Lucide negres de 25,92 pt (34,56 px al llenç de referència). No incorpora text introductori ni numeració de les funcions. Les descripcions vigents són les de l'apartat 24.2.
 
 | Paràmetre | Variant B (vigent) |
 |---|---|
 | Llenç | 1280 × 720 px |
-| Eix de les files | y = 192 + 62 × i, amb i de 0 a 7 |
-| Icona | x = 80; centrada verticalment a l'eix de cada fila |
-| Nom de la funció | x = 148; Inter 22 px (16,5 pt), negreta |
-| Descripció | x = 505; Inter 18 px (13,5 pt) |
+| Eix de les files | y = 181,254 + 62 × i, amb i de 0 a 7 |
+| Icona | x = 84,776; centrada verticalment a l'eix de cada fila |
+| Nom de la funció | x = 152,776; Inter 22 px (16,5 pt), negreta |
+| Descripció | x = 509,776; Inter 18 px (13,5 pt) |
 | Separació | Filet gris `#D4D4D4` d'1 px entre files |
 
-[Variant A: dues columnes](mostres/comunes/llegenda-icones.svg) · [Variant B: vuit files](mostres/comunes/llegenda-icones-files.svg). La B és el model comú vigent i ocupa la diapositiva 5 de totes les presentacions. La variant A es conserva exclusivament com a precedent històric. El [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#icones-funcionals) prioritza la B. Aplicació nativa al M10, revisió `EKiXJuSrVO8cFg`: vuit icones originals de 25,92 pt, vuit capses de nom (x=148, amplada 345 px) i de descripció (x=505, amplada 695 px), alçada 40 px i alineació vertical centrada; set filets d'1 px. Text alternatiu harmonitzat amb les descripcions visibles. Verificació estructural feta; pendent de revisió visual en projecció i navegador. La resta de presentacions s'han d'adaptar quan es transformin.
+[Variant A: dues columnes](mostres/comunes/llegenda-icones.svg) · [Variant B: vuit files](mostres/comunes/llegenda-icones-files.svg). La B és el model comú vigent i ocupa la diapositiva 5 de totes les presentacions. La variant A es conserva exclusivament com a precedent històric. El [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#icones-funcionals) prioritza la B. Aplicació nativa al M10 i ajust final documentat a l'apartat 24.2: vuit icones originals de 25,92 pt, capses alineades i set filets d'1 px. Text alternatiu harmonitzat amb les descripcions visibles. Verificació estructural feta; pendent de revisió visual en projecció i navegador. La resta de presentacions s'han d'adaptar quan es transformin.
+
+### 24.2. Ajust final de la llegenda comuna (22 de desembre de 2026)
+
+La revisió manual del M10 és l'exemplar definitiu de la variant B. S'elimina el text introductori de la diapositiva 5: es manté únicament el títol «Llegenda d’icones de les diapositives» i les vuit files. El significat del color d'accent dels encapçalaments es conserva com a norma general del llibre d'estil, sense tornar a afegir-lo a aquesta diapositiva.
+
+| Funció | Redactat actualitzat |
+|---|---|
+| Objectius | Cada objectiu està vinculat a un indicador del marc CDD-IA. |
+| Pràctica guiada | Demostracions o procediments pas a pas. |
+| Idea clau | Missatge essencial per comprendre els continguts. |
+
+Geometria nativa mesurada en el llenç de referència de 1280 × 720 px: x de la icona 84,776; x de la capsa del nom 152,776; x de la capsa de descripció 509,776. Eix vertical de la primera fila 181,254 px, amb pas de 62 px; capses de text de 40 px d'alçada, amplades de 345,008 i 694,992 px i alineació vertical centrada. Els set filets comencen a x=84,776, tenen amplada de 1120 px i gruix nominal d'1 px. El títol i la numeració es mantenen. Fons #F3F3F3, icones de 34,56 px (25,92 pt) i tipografia Inter sense canvis. Revisió nativa `krBc-AAvfNOgOA`, amb els tres textos alternatius harmonitzats. No es modifica el contingut visible de l'exemplar manual. La mostra SVG, el pack i la representació HTML reprodueixen la revisió vigent; la variant A continua sent històrica.

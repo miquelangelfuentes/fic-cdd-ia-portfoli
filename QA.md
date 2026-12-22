@@ -161,3 +161,7 @@ Aplicació: llegenda del M10, vuit imatges redimensionades de 36 a 25,92 pt i ce
 ## Verificació v4.13
 
 Fons natiu D2 i D5 del M10: RGB 243/243/243, opacitat 100 %. Redactat de la D5 verificat en les vuit capses originals; actualitzat en el pack, l'SVG i el criteri web. D2 representada amb els cinc SVG de la variant color-transparent del projecte Transparència en IA, sense afirmar identitat binària amb les imatges de la presentació. Pendent de verificació visual en navegador, en projecció i desplegament.
+
+## Variant B de la D5 (22 de desembre de 2026)
+
+Verificació estructural: vuit pictogrames copiats de la mostra A amb les mateixes dimensions i traç, vuit textos i títols originals, fons #F3F3F3 i comparativa HTML amb dues imatges SVG i enllaços. Pendent de validació visual en navegador i projecció. No s'ha modificat la presentació nativa.

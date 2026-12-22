@@ -75,3 +75,18 @@ A les 14 presentacions dels 11 mòduls, les diapositives 2 i 5 són comunes i es
 La D2 del M10 substitueix l'exemplar històric del M8 v2 com a plantilla comuna. La D5 ocupa sempre la cinquena posició, després dels objectius i abans de l'autoavaluació o del primer bloc. No s'han d'adaptar els textos o colors de les dues diapositives a cada objectiu. Conservar les descripcions alternatives coherents amb el redactat visible; si la declaració de transparència no reflecteix el procés real en una futura producció, registrar la discrepància per a revisió humana.
 
 Al portfoli es documenten una sola vegada a [Criteris de disseny](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#criteris), fora de les deu mostres de cada presentació. Es conserva la selecció didàctica i les mostres històriques. El fons s'ha comprovat a les propietats natives del M10; les mostres web són reconstruccions, no captures de la diapositiva. Pendent de comprovació visual en navegador i projecció.
+
+### 24.1. Variant de llegenda en vuit files (proposta del 22 de desembre de 2026)
+
+Es presenta una alternativa a la composició vigent de dues columnes de quatre entrades. La variant B disposa les vuit funcions en una sola columna, amb una fila per icona, el nom a l'esquerra i la descripció a la dreta. Conserva l'ordre, els textos, el títol, la introducció, el fons `#F3F3F3` i els vuit pictogrames Lucide negres de 25,92 pt (34,56 px al llenç de referència). No incorpora numeració de les funcions.
+
+| Paràmetre | Variant B (proposta) |
+|---|---|
+| Llenç | 1280 × 720 px |
+| Eix de les files | y = 192 + 62 × i, amb i de 0 a 7 |
+| Icona | x = 80; centrada verticalment a l'eix de cada fila |
+| Nom de la funció | x = 148; Inter 22 px (16,5 pt), negreta |
+| Descripció | x = 505; Inter 18 px (13,5 pt) |
+| Separació | Filet gris `#D4D4D4` d'1 px entre files |
+
+[Variant A: dues columnes](mostres/comunes/llegenda-icones.svg) · [Variant B: vuit files](mostres/comunes/llegenda-icones-files.svg). Les dues es poden comparar al [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#icones-funcionals). La B és una proposta pendent de tria i validació visual; fins que es confirmi, la variant A del M10 continua sent la plantilla comuna. No inserir totes dues a les presentacions: la versió que s'aprovi ocuparà la diapositiva 5 de totes les presentacions.

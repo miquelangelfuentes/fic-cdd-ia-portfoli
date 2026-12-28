@@ -1,6 +1,6 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Següent mòdul: M11.** Comenceu per la D1 de la còpia vigent i llegiu les 55 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
+**En curs: acabats del M1.** El M11 queda per després. Comenceu per la D1 de la còpia vigent i llegiu les 55 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
 
 **Auditoria prèvia obligatòria.** Llegiu el llibre vigent i contrasteu els punts de la [llista de control i auditoria dels nou mòduls](AUDITORIA-ESTIL.md). Apliqueu cometes dobles rectes, també dins dels grups i als SVG. Cada paràgraf ha de tenir una sola capsa editable. Integreu la síntesi al text inicial i conserveu fonts i activitats.
 

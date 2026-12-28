@@ -1,6 +1,6 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**En curs: acabats del M1.** El M11 queda per després. Comenceu per la D1 de la còpia vigent i llegiu les 55 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
+**Següent mòdul: M11.** Comenceu per la D1 de la còpia vigent i llegiu les 55 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
 
 **Auditoria prèvia obligatòria.** Llegiu el llibre vigent i contrasteu els punts de la [llista de control i auditoria dels nou mòduls](AUDITORIA-ESTIL.md). Apliqueu cometes dobles rectes, també dins dels grups i als SVG. Cada paràgraf ha de tenir una sola capsa editable. Integreu la síntesi al text inicial i conserveu fonts i activitats.
 
@@ -26,7 +26,7 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 | [M7](M7.md) | Revisat | 44 | 12 | 3 | 44/44 | 9, 11, 12, 13, 18, 21, 22, 23, 24, 25, 26, 27 |
 | [M9](M9.md) | Revisat | 50 | 12 | 3 | 50/50 | 8, 11, 12, 15, 26, 29, 33, 34, 44, 47, 48, 49 |
 | M11 | Pendent | 55 | 15 | 3 | 0/55 | 8, 9, 10, 11, 12, 14, 19, 20, 23, 25, 33, 34, 38, 41, 44 |
-| M1 | Referència | 46 | 14 | 8 | — | 10, 11, 13, 15, 18, 19, 21, 30, 32, 34, 35, 36, 40, 44 |
+| [M1](M1.md) | Referència | 46 | 14 | 8 | 46/46 | 10, 11, 13, 15, 18, 19, 21, 30, 32, 34, 35, 36, 40, 44 |
 | M8 | Referència | 59 | 16 | 3 | — | 9, 10, 14, 18, 23, 27, 28, 29, 31, 32, 39, 40, 44, 45, 48, 52 |
 
 ## Com mantenir el registre
@@ -71,3 +71,5 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 - **M7 revisat.** [Fitxa i SVG](M7.md). 44 diapositives revisades i 28 gràfics amb 1151 elements natius. Tres fotos gratuïtes amb llicència Unsplash. Continueu a la D1 de les 50 del M9 de treball. Conserveu intacte el M9 de referència.
 
 - **M9 de treball revisat.** [Gràfics i acabats](M9.md). Revisió visual de les 50 diapositives, amb intervenció centrada en els 12 gràfics indicats i les cantonades. Continueu a la D1 del M11.
+
+- **M1, revisió específica de referència.** [Gràfics i acabats](M1.md). Revisades les 46 diapositives i els 14 gràfics. Es manté el còmput d’11 de 12 mòduls. El M11 queda pendent.

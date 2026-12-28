@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M3 · D32</title>
+<desc>Distingiu la puntuació social que trasllada conductes entre contextos de la inferència biomètrica d’emocions a l’aula.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Localitzeu la dada que fa servir cada sistema i expliqueu per què no s’hauria d’implantar a l’aula.</text>
+<text x="80" y="213" data-width="545" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Puntuació social perjudicial</text>
+<text x="667" y="213" data-width="547" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Inferència d’emocions a l’aula</text>
+<rect x="80" y="249" width="526" height="193" fill="#D4D4D4"/>
+<rect x="82" y="251" width="522" height="189" fill="#FFFFFF"/>
+<text x="100" y="293" data-width="493" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Conductes fora del centre</text>
+<text x="100" y="333" data-width="482" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Es puntuen durant mesos.</text>
+<line x1="101" y1="363" x2="584" y2="363" stroke="#D4D4D4" stroke-width="2"/>
+<text x="100" y="408" data-width="486" font-family="Inter" font-size="20" font-weight="700" fill="#111111">La puntuació exclou l’alumne d’una sortida.</text>
+<rect x="667" y="249" width="533" height="193" fill="#D4D4D4"/>
+<rect x="669" y="251" width="529" height="189" fill="#FFFFFF"/>
+<text x="687" y="293" data-width="492" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Càmera a classe</text>
+<text x="687" y="333" data-width="491" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Analitza dades biomètriques de la cara.</text>
+<line x1="688" y1="363" x2="1178" y2="363" stroke="#D4D4D4" stroke-width="2"/>
+<text x="687" y="408" data-width="497" font-family="Inter" font-size="20" font-weight="700" fill="#111111">El sistema atribueix tristesa a l’alumna.</text>
+<text x="80" y="507" data-width="522" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El centre aplica un tracte desfavorable en</text>
+<text x="80" y="535" data-width="522" font-family="Inter" font-size="21" font-weight="400" fill="#111111">un context aliè al de les dades recollides.</text>
+<text x="667" y="507" data-width="536" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La prohibició en educació preveu excepcions</text>
+<text x="667" y="535" data-width="536" font-family="Inter" font-size="21" font-weight="400" fill="#111111">per motius mèdics o de seguretat. Aquest</text>
+<text x="667" y="563" data-width="536" font-family="Inter" font-size="21" font-weight="400" fill="#111111">exemple no en planteja cap.</text>
+</svg>

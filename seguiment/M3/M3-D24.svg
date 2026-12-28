@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M3 · D24</title>
+<desc>La resposta d’una pregunta literal es pot copiar. La segona obliga a calcular una diferència i discutir si les dades demostren una causa.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Voleu que el grup justifiqui una conclusió amb dades. Quina de les dues activitats permet observar-ho?</text>
+<text x="80" y="217" data-width="485" font-family="Inter" font-size="23" font-weight="700" fill="#4338CA">Volum d’aigua  ·  Cas simulat</text>
+<rect x="96" y="299" width="111" height="250" fill="#4338CA"/>
+<text x="111" y="589" data-width="116" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Dia 1</text>
+<text x="110" y="285" data-width="111" font-family="Inter" font-size="19" font-weight="700" fill="#111111">100 mL</text>
+<rect x="251" y="324" width="111" height="225" fill="#4338CA"/>
+<text x="266" y="589" data-width="116" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Dia 2</text>
+<text x="265" y="310" data-width="111" font-family="Inter" font-size="19" font-weight="700" fill="#111111">90 mL</text>
+<rect x="406" y="374" width="111" height="175" fill="#4338CA"/>
+<text x="421" y="589" data-width="116" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Dia 3</text>
+<text x="420" y="360" data-width="111" font-family="Inter" font-size="19" font-weight="700" fill="#111111">70 mL</text>
+<line x1="80" y1="549" x2="554" y2="549" stroke="#111111" stroke-width="2"/>
+<text x="617" y="216" data-width="590" font-family="Inter" font-size="23" font-weight="700" fill="#4338CA">Primera versió</text>
+<text x="617" y="272" data-width="583" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Quants mil·lilitres hi havia el primer dia?»</text>
+<text x="617" y="323" data-width="575" font-family="Inter" font-size="21" font-weight="400" fill="#111111">N’hi ha prou de llegir una etiqueta.</text>
+<line x1="617" y1="367" x2="1200" y2="367" stroke="#D4D4D4" stroke-width="2"/>
+<text x="617" y="423" data-width="584" font-family="Inter" font-size="23" font-weight="700" fill="#4338CA">Versió revisada</text>
+<text x="617" y="475" data-width="587" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Quant ha baixat el volum del dia 1 al 3?</text>
+<text x="617" y="506" data-width="587" font-family="Inter" font-size="23" font-weight="400" fill="#111111">Podem atribuir el canvi a la calor? Per què?»</text>
+<text x="617" y="578" data-width="585" font-family="Inter" font-size="21" font-weight="700" fill="#111111">El volum baixa 30 mL. Per justificar la causa</text>
+<text x="617" y="606" data-width="585" font-family="Inter" font-size="21" font-weight="700" fill="#111111">caldria saber què ha passat amb el recipient.</text>
+</svg>

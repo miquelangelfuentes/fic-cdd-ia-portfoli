@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M3 · D13</title>
+<desc>Distingiu respondre una família al correu institucional de demanar un esborrany a Gemini i identifiqueu què rep cada servei.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">El compte XTEC és el mateix. Què passa amb el missatge quan canvieu de servei i de finalitat?</text>
+<rect x="442" y="192" width="397" height="59" fill="#075985"/>
+<text x="515" y="231" data-width="342" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Compte XTEC del docent</text>
+<line x1="640" y1="251" x2="640" y2="280" stroke="#075985" stroke-width="2"/>
+<line x1="346" y1="280" x2="931" y2="280" stroke="#075985" stroke-width="2"/>
+<line x1="346" y1="280" x2="346" y2="313" stroke="#075985" stroke-width="2"/>
+<rect x="80" y="313" width="533" height="282" fill="#D4D4D4"/>
+<rect x="82" y="315" width="529" height="278" fill="#FFFFFF"/>
+<text x="103" y="361" data-width="491" font-family="Inter" font-size="23" font-weight="700" fill="#075985">Gmail institucional</text>
+<text x="103" y="410" data-width="492" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Atendre la família</text>
+<text x="103" y="463" data-width="485" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Llegiu el correu i gestioneu la reunió</text>
+<text x="103" y="491" data-width="485" font-family="Inter" font-size="21" font-weight="400" fill="#111111">pel canal que preveu el centre.</text>
+<text x="103" y="559" data-width="488" font-family="Inter" font-size="21" font-weight="700" fill="#075985">Aquí treballeu amb el cas real.</text>
+<line x1="933" y1="280" x2="933" y2="313" stroke="#075985" stroke-width="2"/>
+<rect x="667" y="313" width="533" height="282" fill="#D4D4D4"/>
+<rect x="669" y="315" width="529" height="278" fill="#FFFFFF"/>
+<text x="690" y="361" data-width="491" font-family="Inter" font-size="23" font-weight="700" fill="#075985">Gemini for Education</text>
+<text x="690" y="410" data-width="492" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Preparar un model de resposta</text>
+<text x="690" y="463" data-width="485" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Demaneu un exemple fictici sense</text>
+<text x="690" y="491" data-width="485" font-family="Inter" font-size="21" font-weight="400" fill="#111111">adjuntar el missatge de la família.</text>
+<text x="690" y="559" data-width="488" font-family="Inter" font-size="21" font-weight="700" fill="#075985">Aquí només cal descriure la tasca.</text>
+</svg>

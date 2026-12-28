@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M3 · D52</title>
+<desc>Relacioneu cada dubte amb un document o una acció de comprovació abans de decidir si el sistema es pot utilitzar.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Decidiu si el centre pot continuar estudiant la proposta de reforç. Documenteu què falta per resoldre.</text>
+<rect x="80" y="189" width="1120" height="62" fill="#0E7490"/>
+<text x="99" y="230" data-width="391" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Comprovació</text>
+<text x="386" y="230" data-width="391" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Pregunta de l’equip</text>
+<text x="820" y="230" data-width="391" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Què demanarem</text>
+<text x="99" y="300" data-width="271" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Risc</text>
+<text x="386" y="300" data-width="421" font-family="Inter" font-size="20" font-weight="400" fill="#111111">El sistema avalua resultats per</text>
+<text x="386" y="327" data-width="421" font-family="Inter" font-size="20" font-weight="400" fill="#111111">assignar el reforç?</text>
+<text x="820" y="300" data-width="377" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Finalitat prevista i anàlisi de</text>
+<text x="820" y="327" data-width="377" font-family="Inter" font-size="20" font-weight="400" fill="#111111">l’article 6 i de l’annex III.</text>
+<line x1="80" y1="350" x2="1200" y2="350" stroke="#D4D4D4" stroke-width="2"/>
+<text x="99" y="390" data-width="271" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Transparència</text>
+<text x="386" y="390" data-width="421" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Com explicarem la funció de la IA</text>
+<text x="386" y="417" data-width="421" font-family="Inter" font-size="20" font-weight="400" fill="#111111">a l’alumnat i a les famílies?</text>
+<text x="820" y="390" data-width="377" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Avís comprensible i canal</text>
+<text x="820" y="417" data-width="377" font-family="Inter" font-size="20" font-weight="400" fill="#111111">per plantejar dubtes.</text>
+<line x1="80" y1="440" x2="1200" y2="440" stroke="#D4D4D4" stroke-width="2"/>
+<text x="99" y="480" data-width="271" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Dades personals</text>
+<text x="386" y="480" data-width="421" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Cal tractar tot l’informe?</text>
+<text x="386" y="507" data-width="421" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Qui hi podrà accedir?</text>
+<text x="820" y="480" data-width="377" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Base jurídica, dades mínimes</text>
+<text x="820" y="507" data-width="377" font-family="Inter" font-size="20" font-weight="400" fill="#111111">i garanties del servei.</text>
+<line x1="80" y1="530" x2="1200" y2="530" stroke="#D4D4D4" stroke-width="2"/>
+<text x="99" y="570" data-width="271" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Supervisió</text>
+<text x="386" y="570" data-width="421" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Qui pot revisar i corregir</text>
+<text x="386" y="597" data-width="421" font-family="Inter" font-size="20" font-weight="400" fill="#111111">una assignació inadequada?</text>
+<text x="820" y="570" data-width="377" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Responsable, evidències i</text>
+<text x="820" y="597" data-width="377" font-family="Inter" font-size="20" font-weight="400" fill="#111111">procediment de revisió.</text>
+<text x="80" y="666" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#0E7490">Si falten garanties, atureu la prova amb dades reals i consulteu el delegat de protecció de dades.</text>
+</svg>

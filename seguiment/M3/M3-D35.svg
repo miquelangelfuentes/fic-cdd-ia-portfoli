@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M3 · D35</title>
+<desc>Compareu les funcions de puntuació i vigilància d’exàmens de l’annex III amb l’elaboració de material genèric.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">En quin moment l’eina deixa de preparar una prova i passa a avaluar o supervisar alumnes?</text>
+<rect x="80" y="194" width="1120" height="87" fill="#F4F4F4"/>
+<text x="101" y="248" data-width="303" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Abans de la prova</text>
+<text x="395" y="248" data-width="781" font-family="Inter" font-size="22" font-weight="400" fill="#111111">La docent genera preguntes fictícies i en revisa la dificultat.</text>
+<line x1="638" y1="281" x2="638" y2="315" stroke="#0E7490" stroke-width="2"/>
+<line x1="338" y1="315" x2="930" y2="315" stroke="#0E7490" stroke-width="2"/>
+<line x1="338" y1="315" x2="338" y2="348" stroke="#0E7490" stroke-width="2"/>
+<line x1="930" y1="315" x2="930" y2="348" stroke="#0E7490" stroke-width="2"/>
+<rect x="80" y="348" width="538" height="194" fill="#0E7490"/>
+<rect x="82" y="350" width="534" height="190" fill="#FFFFFF"/>
+<text x="101" y="390" data-width="507" font-family="Inter" font-size="21" font-weight="700" fill="#0E7490">Durant la prova</text>
+<text x="101" y="435" data-width="510" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Supervisió de l’examen</text>
+<text x="101" y="481" data-width="505" font-family="Inter" font-size="20" font-weight="400" fill="#111111">El sistema analitza l’alumnat per detectar</text>
+<text x="101" y="508" data-width="505" font-family="Inter" font-size="20" font-weight="400" fill="#111111">conductes prohibides durant la prova.</text>
+<rect x="660" y="348" width="538" height="194" fill="#0E7490"/>
+<rect x="662" y="350" width="534" height="190" fill="#FFFFFF"/>
+<text x="681" y="390" data-width="507" font-family="Inter" font-size="21" font-weight="700" fill="#0E7490">Després de la prova</text>
+<text x="681" y="435" data-width="510" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Avaluació de resultats</text>
+<text x="681" y="481" data-width="505" font-family="Inter" font-size="20" font-weight="400" fill="#111111">El sistema puntua les redaccions i les</text>
+<text x="681" y="508" data-width="505" font-family="Inter" font-size="20" font-weight="400" fill="#111111">puntuacions determinen la nota final.</text>
+<text x="80" y="601" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Els dos usos requereixen valorar el règim d’alt risc de l’annex III, punt 3, i les condicions de l’article 6.</text>
+</svg>

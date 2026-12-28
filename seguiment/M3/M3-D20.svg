@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M3 · D20</title>
+<desc>Localitzeu tres vies de filtració en un esborrany simulat i decidiu si cal enviar el fitxer, el nom o els detalls mèdics.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Reviseu tant el que escriviu com el que adjunteu. Una captura pot revelar més dades que la indicació.</text>
+<rect x="80" y="205" width="565" height="377" fill="#D4D4D4"/>
+<rect x="82" y="207" width="561" height="373" fill="#FFFFFF"/>
+<rect x="82" y="207" width="561" height="62" fill="#F4F4F4"/>
+<text x="102" y="248" data-width="516" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Esborrany fictici  ·  Encara no enviat</text>
+<text x="104" y="320" data-width="446" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Respon a la mare de la Laia.»</text>
+<line x1="523" y1="314" x2="692" y2="314" stroke="#075985" stroke-width="2"/>
+<circle cx="692" cy="314" r="6" fill="#075985"/>
+<text x="718" y="320" data-width="480" font-family="Inter" font-size="22" font-weight="700" fill="#075985">Nom propi</text>
+<text x="718" y="355" data-width="495" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Reformuleu la tasca en termes generals.</text>
+<text x="104" y="427" data-width="446" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Explica les absències mèdiques.»</text>
+<line x1="523" y1="421" x2="692" y2="421" stroke="#075985" stroke-width="2"/>
+<circle cx="692" cy="421" r="6" fill="#075985"/>
+<text x="718" y="427" data-width="480" font-family="Inter" font-size="22" font-weight="700" fill="#075985">Dades de salut</text>
+<text x="718" y="462" data-width="495" font-family="Inter" font-size="19" font-weight="400" fill="#111111">No calen per proposar una reunió.</text>
+<rect x="108" y="503" width="43" height="54" fill="#075985"/>
+<rect x="110" y="505" width="39" height="50" fill="#FFFFFF"/>
+<line x1="115" y1="516" x2="144" y2="516" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="115" y1="528" x2="144" y2="528" stroke="#075985" stroke-width="3"/>
+<line x1="115" y1="540" x2="134" y2="540" stroke="#D4D4D4" stroke-width="3"/>
+<text x="174" y="534" data-width="344" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Correu_2nB.png</text>
+<line x1="523" y1="528" x2="692" y2="528" stroke="#075985" stroke-width="2"/>
+<circle cx="692" cy="528" r="6" fill="#075985"/>
+<text x="718" y="534" data-width="480" font-family="Inter" font-size="22" font-weight="700" fill="#075985">Captura adjunta</text>
+<text x="718" y="569" data-width="495" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Traieu-la. Pot mostrar el remitent i el grup.</text>
+<text x="80" y="620" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Abans de fer la prova, confirmeu que el centre autoritza el servei per a aquesta finalitat.</text>
+</svg>

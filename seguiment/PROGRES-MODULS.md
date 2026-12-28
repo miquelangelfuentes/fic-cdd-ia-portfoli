@@ -1,12 +1,12 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Mòdul en curs: M3.** Comenceu per la D1 de la còpia vigent i llegiu les 59 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables.
+**Següent mòdul: M4A.** Comenceu per la D1 de la còpia vigent i llegiu les 38 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables.
 
 ## Punt de partida del 28 de desembre de 2026
 
 Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar 179 diapositives amb gràfics editables, 138 de les quals van rebre SVG nous. Hi havia [49 fotografies d’Unsplash diferents](UNSPLASH.csv). Es van revisar les previsualitzacions de Google Slides i es van reajustar 129 composicions. El recompte inicial serveix per localitzar el material. La revisió de varietat gràfica queda oberta perquè es van repetir massa les seqüències d’icones, les fletxes i les composicions de gràfic superior amb text a sota.
 
-**Nova revisió: 4 de 12 mòduls completats.** M1 i M8 són models de consulta. El M9 de referència també orienta el disseny gràfic. Consulteu-ne les D14, D24, D32 i D43. El M9 de treball és un fitxer diferent. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
+**Nova revisió: 5 de 12 mòduls completats.** M1 i M8 són models de consulta. El M9 de referència també orienta el disseny gràfic. Consulteu-ne les D14, D24, D32 i D43. El M9 de treball és un fitxer diferent. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
 
 | Mòdul | Estat | Diapositives | Amb gràfic inicial | Fotos inicials | Revisió visual nova | D amb gràfic al punt de partida |
 |---|---|---:|---:|---:|---:|---|
@@ -14,7 +14,7 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 | [M2A](M2A.md) | Revisat | 42 | 12 | 5 | 42/42 | 11, 13, 14, 19, 20, 21, 22, 23, 35, 36, 39, 40 |
 | [M2B](M2B.md) | Revisat | 37 | 12 | 0 | 37/37 | 8, 12, 16, 18, 25, 27, 30, 31, 33, 34, 35, 36 |
 | [M2C](M2C.md) | Revisat | 39 | 12 | 0 | 39/39 | 8, 10, 12, 15, 17, 20, 23, 26, 29, 36, 37, 38 |
-| M3 | En curs | 59 | 12 | 5 | 0/59 | 8, 12, 13, 14, 15, 16, 20, 24, 43, 46, 49, 52 |
+| [M3](M3.md) | Revisat | 59 | 12 | 5 | 59/59 | 8, 12, 13, 14, 15, 16, 20, 24, 43, 46, 49, 52 |
 | M4A | Pendent | 38 | 12 | 3 | 0/38 | 9, 10, 11, 12, 13, 14, 17, 18, 20, 23, 31, 32 |
 | M4B | Pendent | 42 | 12 | 3 | 0/42 | 8, 9, 12, 13, 15, 17, 22, 24, 25, 29, 35, 36 |
 | M5 | Pendent | 42 | 12 | 6 | 0/42 | 7, 9, 10, 11, 13, 14, 15, 18, 22, 25, 28, 36 |
@@ -47,3 +47,5 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 - **M2B revisat.** [Fitxa i SVG](M2B.md). 37 diapositives comprovades. 13 gràfics amb 347 elements natius. Correcció de la procedència de la informació a D23. Cap canvi de fotografies. Següent mòdul, M2C.
 
 - **M2C revisat.** [Fitxa i SVG](M2C.md). 39 diapositives comprovades. 16 composicions noves amb 499 elements natius. Cap canvi de fotografies. Següent mòdul, M3.
+
+- **M3 revisat.** [Fitxa i SVG](M3.md). 59 diapositives comprovades. 18 composicions amb 466 elements natius. Es conserven les cinc fotografies. Repreneu la revisió a la D1 del M4A.

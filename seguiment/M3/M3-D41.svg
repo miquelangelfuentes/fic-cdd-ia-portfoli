@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M3 · D41</title>
+<desc>Una qualificació pot exigir alhora revisar el règim d’alt risc i la protecció de dades. Un control no substitueix l’altre.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Torneu als quatre casos. Marqueu totes les comprovacions que hi pertoquen, fins i tot si coincideixen.</text>
+<text x="80" y="230" data-width="371" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Cas</text>
+<text x="464" y="230" data-width="170" font-family="Inter" font-size="20" font-weight="700" fill="#0E7490">Alt risc</text>
+<text x="656" y="230" data-width="295" font-family="Inter" font-size="20" font-weight="700" fill="#0E7490">Interacció amb IA</text>
+<text x="963" y="230" data-width="260" font-family="Inter" font-size="20" font-weight="700" fill="#0E7490">Dades personals</text>
+<line x1="80" y1="253" x2="1199" y2="253" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="291" data-width="376" font-family="Inter" font-size="21" font-weight="700" fill="#111111">A   Qualificacions</text>
+<rect x="491" y="271" width="24" height="24" fill="#0E7490"/>
+<rect x="493" y="273" width="20" height="20" fill="#FFFFFF"/>
+<line x1="496" y1="282" x2="501" y2="288" stroke="#0E7490" stroke-width="3"/>
+<line x1="501" y1="288" x2="511" y2="277" stroke="#0E7490" stroke-width="3"/>
+<line x1="737" y1="283" x2="761" y2="283" stroke="#111111" stroke-width="2"/>
+<rect x="1036" y="271" width="24" height="24" fill="#0E7490"/>
+<rect x="1038" y="273" width="20" height="20" fill="#FFFFFF"/>
+<line x1="1041" y1="282" x2="1046" y2="288" stroke="#0E7490" stroke-width="3"/>
+<line x1="1046" y1="288" x2="1056" y2="277" stroke="#0E7490" stroke-width="3"/>
+<line x1="80" y1="321" x2="1199" y2="321" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="359" data-width="376" font-family="Inter" font-size="21" font-weight="700" fill="#111111">B   Xatbot educatiu</text>
+<line x1="491" y1="351" x2="515" y2="351" stroke="#111111" stroke-width="2"/>
+<rect x="737" y="339" width="24" height="24" fill="#0E7490"/>
+<rect x="739" y="341" width="20" height="20" fill="#FFFFFF"/>
+<line x1="742" y1="350" x2="747" y2="356" stroke="#0E7490" stroke-width="3"/>
+<line x1="747" y1="356" x2="757" y2="345" stroke="#0E7490" stroke-width="3"/>
+<text x="991" y="359" data-width="137" font-family="Inter" font-size="18" font-weight="700" fill="#0E7490">Depèn de l’ús</text>
+<line x1="80" y1="389" x2="1199" y2="389" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="427" data-width="376" font-family="Inter" font-size="21" font-weight="700" fill="#111111">C   Correcció lingüística</text>
+<line x1="491" y1="419" x2="515" y2="419" stroke="#111111" stroke-width="2"/>
+<line x1="737" y1="419" x2="761" y2="419" stroke="#111111" stroke-width="2"/>
+<line x1="1036" y1="419" x2="1060" y2="419" stroke="#111111" stroke-width="2"/>
+<line x1="80" y1="457" x2="1199" y2="457" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="495" data-width="376" font-family="Inter" font-size="21" font-weight="700" fill="#111111">D   Informe individual</text>
+<text x="446" y="495" data-width="137" font-family="Inter" font-size="18" font-weight="700" fill="#0E7490">Depèn de l’ús</text>
+<line x1="737" y1="487" x2="761" y2="487" stroke="#111111" stroke-width="2"/>
+<rect x="1036" y="475" width="24" height="24" fill="#0E7490"/>
+<rect x="1038" y="477" width="20" height="20" fill="#FFFFFF"/>
+<line x1="1041" y1="486" x2="1046" y2="492" stroke="#0E7490" stroke-width="3"/>
+<line x1="1046" y1="492" x2="1056" y2="481" stroke="#0E7490" stroke-width="3"/>
+<text x="80" y="553" data-width="1118" font-family="Inter" font-size="20" font-weight="400" fill="#111111">La marca indica què cal revisar. El guió indica que el cas no descriu aquest supòsit.</text>
+<text x="80" y="599" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Al cas B, comproveu si és evident que es parla amb una IA. Al D, aclariu quina decisió afecta.</text>
+</svg>

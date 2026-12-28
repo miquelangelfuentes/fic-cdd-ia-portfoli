@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M3 · D49</title>
+<desc>Dues produccions fictícies sumen sis punts amb necessitats diferents. Compareu els components abans de proposar el suport.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Un sistema assigna reforç a partir d’una prova. Quina informació es perd si només compta la nota?</text>
+<text x="80" y="221" data-width="621" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Exemple fictici  ·  10 punts possibles</text>
+<rect x="80" y="271" width="21" height="21" fill="#0E7490"/>
+<text x="114" y="290" data-width="262" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Comprensió literal</text>
+<rect x="351" y="271" width="21" height="21" fill="#555555"/>
+<text x="386" y="290" data-width="247" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Inferències</text>
+<text x="80" y="387" data-width="109" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Cas A</text>
+<rect x="185" y="348" width="330" height="62" fill="#0E7490"/>
+<rect x="515" y="348" width="66" height="62" fill="#555555"/>
+<text x="343" y="387" data-width="48" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">5</text>
+<text x="541" y="387" data-width="52" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">1</text>
+<text x="605" y="388" data-width="95" font-family="Inter" font-size="22" font-weight="700" fill="#111111">6/10</text>
+<text x="80" y="503" data-width="109" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Cas B</text>
+<rect x="185" y="464" width="132" height="62" fill="#0E7490"/>
+<rect x="317" y="464" width="264" height="62" fill="#555555"/>
+<text x="244" y="503" data-width="48" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">2</text>
+<text x="442" y="503" data-width="52" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">4</text>
+<text x="605" y="504" data-width="95" font-family="Inter" font-size="22" font-weight="700" fill="#111111">6/10</text>
+<rect x="721" y="189" width="479" height="408" fill="#F4F4F4"/>
+<text x="745" y="241" data-width="436" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Decisió automàtica</text>
+<text x="745" y="300" data-width="433" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El sistema envia els dos alumnes</text>
+<text x="745" y="330" data-width="433" font-family="Inter" font-size="22" font-weight="400" fill="#111111">al mateix grup de reforç.</text>
+<line x1="745" y1="372" x2="1172" y2="372" stroke="#D4D4D4" stroke-width="2"/>
+<text x="745" y="431" data-width="441" font-family="Inter" font-size="22" font-weight="700" fill="#0E7490">Revisió docent</text>
+<text x="745" y="484" data-width="440" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Llegiu les respostes originals.</text>
+<text x="745" y="512" data-width="440" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quina habilitat exploraríeu amb</text>
+<text x="745" y="540" data-width="440" font-family="Inter" font-size="21" font-weight="400" fill="#111111">cada alumne abans de decidir?</text>
+<text x="80" y="651" data-width="1115" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Cada habilitat val 5 punts. Una mateixa nota no justifica, per si sola, el mateix suport.</text>
+</svg>

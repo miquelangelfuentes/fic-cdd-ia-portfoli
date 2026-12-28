@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M4A · D32</title>
+<title>M4A, D32</title>
 <desc>Compareu els terminis i les dates reals de tres tasques per comprovar el retard. Separeu aquesta observació de la motivació atribuïda.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">El sistema escriu «Lliura tard perquè ha perdut l’interès». Contrasteu-ho amb el registre fictici.</text>
-<text x="80" y="206" data-width="535" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Registre de lliuraments · Octubre</text>
+<text x="80" y="206" data-width="535" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Lliuraments d’octubre</text>
 <text x="80" y="259" data-width="155" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Activitat</text>
 <text x="222" y="259" data-width="51" font-family="Inter" font-size="20" font-weight="700" fill="#111111">12</text>
 <line x1="235" y1="276" x2="235" y2="487" stroke="#D4D4D4" stroke-width="1"/>

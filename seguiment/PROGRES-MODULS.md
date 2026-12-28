@@ -1,12 +1,14 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Següent mòdul: M6.** Comenceu per la D1 de la còpia vigent i llegiu les 45 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
+**Següent mòdul: M7.** Comenceu per la D1 de la còpia vigent i llegiu les 44 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
+
+**Control de text.** Eviteu el punt volat com a separador també dins dels grups i als SVG. Preserveu la ela geminada. [Comprovació i resultats dels nou mòduls](PUNTS-VOLATS.md).
 
 ## Punt de partida del 28 de desembre de 2026
 
 Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar 179 diapositives amb gràfics editables, 138 de les quals van rebre SVG nous. Hi havia [49 fotografies d’Unsplash diferents](UNSPLASH.csv). Es van revisar les previsualitzacions de Google Slides i es van reajustar 129 composicions. El recompte inicial serveix per localitzar el material. La revisió de varietat gràfica queda oberta perquè es van repetir massa les seqüències d’icones, les fletxes i les composicions de gràfic superior amb text a sota.
 
-**Nova revisió: 8 de 12 mòduls completats.** M1 i M8 són models de consulta. El M9 de referència també orienta el disseny gràfic. Consulteu-ne les D14, D24, D32 i D43. El M9 de treball és un fitxer diferent. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
+**Nova revisió: 9 de 12 mòduls completats.** M1 i M8 són models de consulta. El M9 de referència també orienta el disseny gràfic. Consulteu-ne les D14, D24, D32 i D43. El M9 de treball és un fitxer diferent. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
 
 | Mòdul | Estat | Diapositives | Amb gràfic inicial | Fotos inicials | Revisió visual nova | D amb gràfic al punt de partida |
 |---|---|---:|---:|---:|---:|---|
@@ -18,7 +20,7 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 | [M4A](M4A.md) | Revisat | 38 | 12 | 3 | 38/38 | 9, 10, 11, 12, 13, 14, 17, 18, 20, 23, 31, 32 |
 | [M4B](M4B.md) | Revisat | 42 | 12 | 3 | 42/42 | 8, 9, 12, 13, 15, 17, 22, 24, 25, 29, 35, 36 |
 | [M5](M5.md) | Revisat | 42 | 12 | 6 | 42/42 | 7, 9, 10, 11, 13, 14, 15, 18, 22, 25, 28, 36 |
-| M6 | En curs | 45 | 12 | 4 | 0/45 | 8, 10, 11, 14, 15, 18, 19, 20, 25, 28, 33, 39 |
+| [M6](M6.md) | Revisat | 45 | 12 | 4 | 45/45 | 8, 10, 11, 14, 15, 18, 19, 20, 25, 28, 33, 39 |
 | M7 | Pendent | 44 | 12 | 3 | 0/44 | 9, 11, 12, 13, 18, 21, 22, 23, 24, 25, 26, 27 |
 | M9 | Pendent | 50 | 12 | 3 | 0/50 | 8, 11, 12, 15, 26, 29, 33, 34, 44, 47, 48, 49 |
 | M11 | Pendent | 55 | 15 | 3 | 0/55 | 8, 9, 10, 11, 12, 14, 19, 20, 23, 25, 33, 34, 38, 41, 44 |
@@ -58,4 +60,4 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 
 - **M5 revisat.** [Fitxa i SVG](M5.md). 42 diapositives revisades i 20 gràfics amb 1.021 elements natius. Cinc fotografies gratuïtes amb llicència Unsplash. La cronologia de la D17 substitueix una fotografia sense confirmació de gratuïtat. Queden 43 fotos a l’inventari. Continueu a la D1 del M6. Consulteu també les D9, D10, D14, D20, D25 i D36 del M5.
 
-- **M6 en curs.** Revisió de la còpia vigent des de la D1. Primer SVG i després formes natives.
+- **M6 revisat.** [Fitxa i SVG](M6.md). Revisió de 45 diapositives i 24 gràfics amb 920 elements editables. Quatre fotografies gratuïtes verificades sense canvis a l’inventari. Vegeu les D8, D13, D20, D25, D37 i D39. S’han corregit també els separadors als vuit mòduls anteriors. Continueu a la D1 del M7.

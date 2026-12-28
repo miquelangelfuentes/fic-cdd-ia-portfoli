@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M5 · D10</title>
+<title>M5, D10</title>
 <desc>Compareu dos perfils d’instal·lació amb la mateixa escala. La proporció elèctrica no mesura els litres d’aigua utilitzats.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">De cada 100 unitats d’electricitat, quantes es dediquen a refrigerar i controlar l’ambient?</text>
 <text x="80" y="209" data-width="1110" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Pes de la refrigeració i del control ambiental en el consum elèctric total</text>
@@ -57,5 +57,5 @@
 <rect rx="8" x="80" y="527" width="1120" height="90" fill="#FAEDFB"/>
 <text x="101" y="565" data-width="1086" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Per estimar l’ús d’aigua cal conèixer el sistema de refrigeració i les condicions locals.</text>
 <text x="101" y="598" data-width="1084" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quina dada demanaríeu per comparar dos centres situats en municipis diferents?</text>
-<a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"><text x="774" y="661" data-width="435" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">IEA · Energy demand from AI (2025)</text></a>
+<a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"><text x="774" y="661" data-width="435" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">IEA, Energy demand from AI (2025)</text></a>
 </svg>

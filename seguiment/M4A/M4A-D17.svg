@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M4A · D17</title>
+<title>M4A, D17</title>
 <desc>Anoteu la notícia com ho faria una redacció. Distingiu qui parla, què sosté i què falta contrastar.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Llegiu la notícia i marqueu quines paraules expressen una proposta, una previsió o una crítica.</text>
 <rect rx="8" x="80" y="183" width="580" height="382" fill="#D4D4D4"/>
@@ -10,7 +10,7 @@
 <circle cx="137" cy="207" r="5" fill="#969696"/>
 <text x="166" y="214" data-width="485" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Lectura de premsa  /  3CatInfo</text>
 <line x1="80" y1="230" x2="660" y2="230" stroke="#D4D4D4" stroke-width="1"/>
-<text x="104" y="277" data-width="524" font-family="Inter" font-size="18" font-weight="400" fill="#111111">5 de juny de 2026   ·   Síntesi de la notícia</text>
+<text x="104" y="277" data-width="524" font-family="Inter" font-size="18" font-weight="400" fill="#111111">Síntesi del 5 de juny de 2026</text>
 <text x="104" y="327" data-width="513" font-family="Inter" font-size="25" font-weight="700" fill="#111111">Anthropic proposa una pausa</text>
 <text x="104" y="361" data-width="513" font-family="Inter" font-size="25" font-weight="700" fill="#111111">coordinada en el desenvolupament</text>
 <text x="104" y="395" data-width="513" font-family="Inter" font-size="25" font-weight="700" fill="#111111">de la IA.</text>

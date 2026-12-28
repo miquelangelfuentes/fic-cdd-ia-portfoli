@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M6, D39</title>
+<desc>Relacioneu cada fragment de la consigna amb el criteri, la decisió que obre i la influència del diàleg.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Intercanvieu les versions. Comenteu un fragment i proposeu una millora a l’altra parella.</text>
+<text x="80" y="217" data-width="490" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Text de la parella A</text>
+<text x="720" y="217" data-width="486" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Retorn de la parella B</text>
+<rect rx="8" x="80" y="253" width="469" height="93" fill="#F4F4F4"/>
+<text x="103" y="291" data-width="438" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Compareu la transparència</text>
+<text x="103" y="321" data-width="438" font-family="Inter" font-size="22" font-weight="400" fill="#111111">amb dades del registre.»</text>
+<line x1="549" y1="299" x2="696" y2="299" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="621" cy="299" r="17" fill="#BE123C"/>
+<text x="615" y="306" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">1</text>
+<text x="720" y="285" data-width="490" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Podrem veure si el grup</text>
+<text x="720" y="313" data-width="490" font-family="Inter" font-size="21" font-weight="400" fill="#111111">justifica la comparació amb dades.</text>
+<rect rx="8" x="80" y="373" width="469" height="93" fill="#F4F4F4"/>
+<text x="103" y="411" data-width="438" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Trieu dos dies i expliqueu</text>
+<text x="103" y="441" data-width="438" font-family="Inter" font-size="22" font-weight="400" fill="#111111">per què els heu escollit.»</text>
+<line x1="549" y1="419" x2="696" y2="419" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="621" cy="419" r="17" fill="#BE123C"/>
+<text x="615" y="426" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">2</text>
+<text x="720" y="405" data-width="490" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Cada grup pot construir</text>
+<text x="720" y="433" data-width="490" font-family="Inter" font-size="21" font-weight="400" fill="#111111">una comparació diferent.</text>
+<rect rx="8" x="80" y="493" width="469" height="93" fill="#FFF0F4"/>
+<text x="103" y="531" data-width="438" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Compartiu la decisió amb</text>
+<text x="103" y="561" data-width="438" font-family="Inter" font-size="22" font-weight="400" fill="#111111">una altra parella.»</text>
+<line x1="549" y1="539" x2="696" y2="539" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="621" cy="539" r="17" fill="#BE123C"/>
+<text x="615" y="546" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
+<text x="720" y="525" data-width="490" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Afegiu què pot canviar</text>
+<text x="720" y="553" data-width="490" font-family="Inter" font-size="21" font-weight="400" fill="#111111">després d’escoltar l’altra parella.</text>
+<text x="80" y="648" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Torneu el text amb una frase revisada. Expliqueu què podrà fer ara l’alumnat que abans no podia.</text>
+</svg>

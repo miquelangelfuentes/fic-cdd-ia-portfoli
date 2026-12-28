@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M6, D18</title>
+<desc>Seguiu la selecció d’un fragment del PDF i distingiu la informació recuperada de l’aplicació que proposa el model.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">En la generació augmentada per recuperació (RAG), la cerca precedeix la redacció.</text>
+<text x="80" y="211" data-width="1130" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Quin saber de medi podem treballar quan comparem dues zones del pati?</text>
+<rect x="84" y="258" width="52" height="61" fill="#111111"/>
+<rect x="86" y="260" width="48" height="57" fill="#FFFFFF"/>
+<line x1="93" y1="271" x2="126" y2="271" stroke="#111111" stroke-width="3"/>
+<line x1="93" y1="282" x2="126" y2="282" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="93" y1="293" x2="126" y2="293" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="93" y1="304" x2="115.2" y2="304" stroke="#D4D4D4" stroke-width="3"/>
+<text x="166" y="295" data-width="306" font-family="Inter" font-size="21" font-weight="400" fill="#111111">P. 2    Tecnologia</text>
+<rect x="84" y="347" width="52" height="61" fill="#9A3412"/>
+<rect x="86" y="349" width="48" height="57" fill="#FFFFFF"/>
+<line x1="93" y1="360" x2="126" y2="360" stroke="#9A3412" stroke-width="3"/>
+<line x1="93" y1="371" x2="126" y2="371" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="93" y1="382" x2="126" y2="382" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="93" y1="393" x2="115.2" y2="393" stroke="#D4D4D4" stroke-width="3"/>
+<rect rx="8" x="153" y="347" width="319" height="58" fill="#FFF0E8"/>
+<text x="166" y="384" data-width="306" font-family="Inter" font-size="21" font-weight="700" fill="#111111">P. 3    Ecosistemes</text>
+<rect x="84" y="436" width="52" height="61" fill="#111111"/>
+<rect x="86" y="438" width="48" height="57" fill="#FFFFFF"/>
+<line x1="93" y1="449" x2="126" y2="449" stroke="#111111" stroke-width="3"/>
+<line x1="93" y1="460" x2="126" y2="460" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="93" y1="471" x2="126" y2="471" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="93" y1="482" x2="115.2" y2="482" stroke="#D4D4D4" stroke-width="3"/>
+<text x="166" y="473" data-width="306" font-family="Inter" font-size="21" font-weight="400" fill="#111111">P. 3    Altres cicles</text>
+<line x1="478" y1="375" x2="559" y2="375" stroke="#9A3412" stroke-width="3"/>
+<line x1="559" y1="375" x2="548" y2="382" stroke="#9A3412" stroke-width="3"/>
+<line x1="559" y1="375" x2="548" y2="368" stroke="#9A3412" stroke-width="3"/>
+<rect rx="8" x="580" y="250" width="613" height="274" fill="#D4D4D4"/>
+<rect rx="6" x="582" y="252" width="609" height="270" fill="#FFFFFF"/>
+<text x="608" y="294" data-width="570" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Fragment seleccionat de 3r i 4t</text>
+<text x="608" y="340" data-width="565" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El text relaciona els factors físics de</text>
+<text x="608" y="370" data-width="565" font-family="Inter" font-size="22" font-weight="400" fill="#111111">l’ecosistema amb els éssers vius.</text>
+<line x1="610" y1="395" x2="1160" y2="395" stroke="#D4D4D4" stroke-width="2"/>
+<text x="608" y="437" data-width="570" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Aplicació que proposa el model</text>
+<text x="608" y="482" data-width="570" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Comparar la humitat del sòl i la vegetació.</text>
+<text x="80" y="574" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Adjuntar un PDF aporta context. Per saber si hi ha hagut una cerca automàtica, cal conèixer</text>
+<text x="80" y="602" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#111111">com treballa l’eina. Comproveu sempre el fragment original.</text>
+</svg>

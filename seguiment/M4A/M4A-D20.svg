@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M4A · D20</title>
+<title>M4A, D20</title>
 <desc>Compareu les dues trajectòries d’un vehicle amb una avaria. Justifiqueu com afecta la decisió als passatgers i als vianants.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Repreneu un dilema de Moral Machine. Qui assumeix el risc quan el vehicle es desvia?</text>
-<text x="80" y="214" data-width="613" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Cas fictici · Els frens fallen</text>
+<text x="80" y="214" data-width="613" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Fallen els frens (ficció)</text>
 <rect x="80" y="249" width="619" height="290" fill="#EDEDED"/>
 <rect x="80" y="261" width="619" height="122" fill="#535353"/>
 <rect x="490" y="267" width="75" height="10" fill="#FFFFFF"/>

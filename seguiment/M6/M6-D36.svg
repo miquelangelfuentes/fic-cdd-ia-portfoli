@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M6, D36</title>
+<desc>Identifiqueu el producte de cada fase i el senyal que permet passar a la següent.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">En parelles, prepareu una versió que pugueu provar a classe. Conserveu les decisions de cada fase.</text>
+<text x="80" y="205" data-width="308" font-family="Inter" font-size="22" font-weight="700" fill="#BE123C">Fase</text>
+<text x="388" y="205" data-width="416" font-family="Inter" font-size="22" font-weight="700" fill="#BE123C">Acció de la parella</text>
+<text x="804" y="205" data-width="396" font-family="Inter" font-size="22" font-weight="700" fill="#BE123C">Què en queda?</text>
+<line x1="80" y1="226" x2="1200" y2="226" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="262" data-width="300" font-family="Inter" font-size="21" font-weight="700" fill="#111111">1   Definiu el repte</text>
+<text x="388" y="262" data-width="408" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Escolliu un criteri i concreteu</text>
+<text x="388" y="290" data-width="408" font-family="Inter" font-size="21" font-weight="400" fill="#111111">què cal observar.</text>
+<text x="804" y="262" data-width="388" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Una evidència d’aprenentatge</text>
+<text x="804" y="290" data-width="388" font-family="Inter" font-size="21" font-weight="400" fill="#111111">que voleu conservar.</text>
+<line x1="80" y1="331" x2="1200" y2="331" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="367" data-width="300" font-family="Inter" font-size="21" font-weight="700" fill="#111111">2   Dialogueu amb la IA</text>
+<text x="388" y="367" data-width="408" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Demaneu dues maneres de donar</text>
+<text x="388" y="395" data-width="408" font-family="Inter" font-size="21" font-weight="400" fill="#111111">més iniciativa al grup.</text>
+<text x="804" y="367" data-width="388" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Dues alternatives per comparar</text>
+<text x="804" y="395" data-width="388" font-family="Inter" font-size="21" font-weight="400" fill="#111111">amb la tasca original.</text>
+<line x1="80" y1="436" x2="1200" y2="436" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="472" data-width="300" font-family="Inter" font-size="21" font-weight="700" fill="#111111">3   Reviseu les decisions</text>
+<text x="388" y="472" data-width="408" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Preveieu què passarà si el grup</text>
+<text x="388" y="500" data-width="408" font-family="Inter" font-size="21" font-weight="400" fill="#111111">tria una opció diferent.</text>
+<text x="804" y="472" data-width="388" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Un canvi justificat en les dades,</text>
+<text x="804" y="500" data-width="388" font-family="Inter" font-size="21" font-weight="400" fill="#111111">el mètode o la conclusió.</text>
+<line x1="80" y1="541" x2="1200" y2="541" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="577" data-width="300" font-family="Inter" font-size="21" font-weight="700" fill="#111111">4   Refineu el material</text>
+<text x="388" y="577" data-width="408" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Incorporeu la millora i feu una</text>
+<text x="388" y="605" data-width="408" font-family="Inter" font-size="21" font-weight="400" fill="#111111">prova amb una altra parella.</text>
+<text x="804" y="577" data-width="388" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Una consigna per a l’alumnat</text>
+<text x="804" y="605" data-width="388" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i un criteri per revisar-la.</text>
+</svg>

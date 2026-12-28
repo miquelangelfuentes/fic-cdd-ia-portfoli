@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M6, D33</title>
+<desc>Identifiqueu qui fixa la pregunta, el procediment i la conclusió. El registre mostra dues observacions simulades.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Cas fictici. Investigueu com canvia la transparència de l’aigua d’una font després de la pluja.</text>
+<rect rx="8" x="80" y="185" width="532" height="440" fill="#D4D4D4"/>
+<rect rx="6" x="82" y="187" width="528" height="436" fill="#FFFFFF"/>
+<text x="106" y="231" data-width="480" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Fitxa que reparteix el docent</text>
+<text x="106" y="279" data-width="481" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Copieu les dades, marqueu el dia</text>
+<text x="106" y="307" data-width="481" font-family="Inter" font-size="21" font-weight="400" fill="#111111">amb menys transparència i completeu</text>
+<text x="106" y="335" data-width="481" font-family="Inter" font-size="21" font-weight="400" fill="#111111">la frase.»</text>
+<rect x="168" y="390" width="103" height="103" fill="#111111"/>
+<rect x="170" y="392" width="99" height="99" fill="#FFFFFF"/>
+<rect x="172" y="408" width="95" height="82" fill="#FFF0F4"/>
+<circle cx="181" cy="418" r="3" fill="#111111"/>
+<circle cx="218" cy="447" r="3" fill="#111111"/>
+<text x="148" y="530" data-width="205" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Abans</text>
+<rect x="388" y="390" width="103" height="103" fill="#111111"/>
+<rect x="390" y="392" width="99" height="99" fill="#FFFFFF"/>
+<rect x="392" y="408" width="95" height="82" fill="#D4D4D4"/>
+<circle cx="401" cy="418" r="3" fill="#111111"/>
+<circle cx="438" cy="447" r="3" fill="#111111"/>
+<circle cx="475" cy="476" r="3" fill="#111111"/>
+<circle cx="435" cy="440" r="3" fill="#111111"/>
+<circle cx="472" cy="469" r="3" fill="#111111"/>
+<circle cx="432" cy="433" r="3" fill="#111111"/>
+<circle cx="469" cy="462" r="3" fill="#111111"/>
+<circle cx="429" cy="426" r="3" fill="#111111"/>
+<circle cx="466" cy="455" r="3" fill="#111111"/>
+<circle cx="426" cy="419" r="3" fill="#111111"/>
+<circle cx="463" cy="448" r="3" fill="#111111"/>
+<circle cx="423" cy="477" r="3" fill="#111111"/>
+<circle cx="460" cy="441" r="3" fill="#111111"/>
+<text x="368" y="530" data-width="205" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Després</text>
+<text x="110" y="585" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«L’aigua es veu menys clara…»</text>
+<text x="667" y="225" data-width="530" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Qui pren les decisions?</text>
+<circle cx="688" cy="284" r="17" fill="#BE123C"/>
+<text x="682" y="291" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">1</text>
+<text x="726" y="292" data-width="478" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Què es vol investigar?</text>
+<circle cx="688" cy="353" r="17" fill="#BE123C"/>
+<text x="682" y="360" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">2</text>
+<text x="726" y="361" data-width="478" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Quins registres es comparen?</text>
+<circle cx="688" cy="422" r="17" fill="#BE123C"/>
+<text x="682" y="429" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
+<text x="726" y="430" data-width="478" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Com s’explica la diferència?</text>
+<line x1="668" y1="471" x2="1197" y2="471" stroke="#D4D4D4" stroke-width="2"/>
+<text x="667" y="517" data-width="530" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Trieu una decisió que obriríeu al grup.</text>
+<text x="667" y="547" data-width="530" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Quines dades noves podria demanar?</text>
+<text x="667" y="611" data-width="534" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Les dues observacions són simulades.</text>
+</svg>

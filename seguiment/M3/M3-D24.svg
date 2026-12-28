@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M3 · D24</title>
+<title>M3, D24</title>
 <desc>La resposta d’una pregunta literal es pot copiar. La segona obliga a calcular una diferència i discutir si les dades demostren una causa.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Voleu que el grup justifiqui una conclusió amb dades. Quina de les dues activitats permet observar-ho?</text>
-<text x="80" y="217" data-width="485" font-family="Inter" font-size="23" font-weight="700" fill="#4338CA">Volum d’aigua  ·  Cas simulat</text>
+<text x="80" y="217" data-width="485" font-family="Inter" font-size="23" font-weight="700" fill="#4338CA">Volum d’aigua simulat</text>
 <rect x="96" y="299" width="111" height="250" fill="#4338CA"/>
 <text x="111" y="589" data-width="116" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Dia 1</text>
 <text x="110" y="285" data-width="111" font-family="Inter" font-size="19" font-weight="700" fill="#111111">100 mL</text>

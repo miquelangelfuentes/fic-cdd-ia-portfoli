@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M4A · D23</title>
+<title>M4A, D23</title>
 <desc>Vegeu com els vint minuts guanyats en preparar es redueixen a deu quan es té en compte la revisió.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Mesureu quant trigueu a preparar i revisar una activitat amb IA i sense.</text>
-<text x="80" y="210" data-width="512" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Prova simulada · Temps en minuts</text>
+<text x="80" y="210" data-width="512" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Temps simulat en minuts</text>
 <rect x="80" y="249" width="21" height="21" fill="#A21CAF"/>
 <text x="117" y="267" data-width="204" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Preparació</text>
 <rect x="286" y="249" width="21" height="21" fill="#111111"/>

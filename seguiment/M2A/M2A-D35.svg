@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M2A · D35</title>
+<title>M2A, D35</title>
 <desc>Compareu errors de context, de precisió, de format i d’abast per decidir quan convé obrir una conversa nova.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Identifiqueu el problema que es repeteix i proveu la intervenció corresponent.</text>
 <text x="80" y="222" data-width="381" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Símptoma</text>
@@ -25,7 +25,7 @@
 <rect x="472" y="474" width="284" height="64" fill="#F2F4F4"/>
 <text x="493" y="514" data-width="280" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Exemple</text>
 <text x="808" y="500" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Segueix aquest patró per a</text>
-<text x="808" y="528" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111">cada dada: Sortida · 12 nov.»</text>
+<text x="808" y="528" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111">cada dada: Sortida, 12 nov.»</text>
 <line x1="80" y1="555" x2="1200" y2="555" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="600" data-width="374" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Resumeix i tradueix alhora.</text>
 <text x="80" y="628" data-width="374" font-family="Inter" font-size="21" font-weight="400" fill="#111111">En fer-ho, perd condicions.</text>

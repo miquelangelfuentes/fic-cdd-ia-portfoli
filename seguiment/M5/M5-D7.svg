@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M5 · D7</title>
+<title>M5, D7</title>
 <desc>Seguiu la mateixa petició amb un model local i amb un servei remot. Identifiqueu on s’executa el model i quins equips consumeixen electricitat.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Voleu generar una pregunta sobre el cicle de l’aigua. Localitzeu on es calcula la resposta en cada cas.</text>
 <text x="80" y="216" data-width="488" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Model local</text>

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M3 · D22</title>
+<title>M3, D22</title>
 <desc>Compareu el temps dels dos grups de docents dins del primer estudi i la proporció d’activitats dins del segon. Les escales són independents.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Cada estudi respon una pregunta diferent. Trieu un resultat i expliqueu què revisaríeu en un text.</text>
-<text x="80" y="205" data-width="524" font-family="Inter" font-size="23" font-weight="700" fill="#4338CA">Temps de preparació  ·  464 docents</text>
-<text x="668" y="205" data-width="538" font-family="Inter" font-size="23" font-weight="700" fill="#4338CA">Demanda cognitiva  ·  2.230 activitats</text>
+<text x="80" y="205" data-width="524" font-family="Inter" font-size="23" font-weight="700" fill="#4338CA">Preparació (464 docents)</text>
+<text x="668" y="205" data-width="538" font-family="Inter" font-size="23" font-weight="700" fill="#4338CA">Demanda cognitiva (2.230 tasques)</text>
 <text x="80" y="272" data-width="189" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Grup sense Aila</text>
 <rect x="267" y="248" width="252" height="33" fill="#777777"/>
 <text x="534" y="272" data-width="89" font-family="Inter" font-size="19" font-weight="700" fill="#111111">100 %</text>
@@ -16,7 +16,7 @@
 <rect x="669" y="251" width="511" height="36" fill="#E1E1E1"/>
 <rect x="669" y="251" width="49" height="36" fill="#4338CA"/>
 <line x1="693" y1="287" x2="693" y2="324" stroke="#4338CA" stroke-width="2"/>
-<text x="711" y="331" data-width="462" font-family="Inter" font-size="22" font-weight="700" fill="#4338CA">213 de 2.230  ·  prop del 10 %</text>
+<text x="711" y="331" data-width="462" font-family="Inter" font-size="22" font-weight="700" fill="#4338CA">213 de 2.230 (prop del 10 %)</text>
 <text x="669" y="391" data-width="523" font-family="Inter" font-size="20" font-weight="400" fill="#111111">En les propostes d’educació cívica, aquestes</text>
 <text x="669" y="418" data-width="523" font-family="Inter" font-size="20" font-weight="400" fill="#111111">activitats demanaven analitzar, avaluar o crear.</text>
 <a href="https://citejournal.org/volume-25/issue-3-25/social-studies/civic-education-in-the-age-of-ai-should-we-trust-ai-generated-lesson-plans"><text x="669" y="463" data-width="375" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Trust i col. (2025)</text></a>

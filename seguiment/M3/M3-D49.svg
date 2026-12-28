@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M3 · D49</title>
+<title>M3, D49</title>
 <desc>Dues produccions fictícies sumen sis punts amb necessitats diferents. Compareu els components abans de proposar el suport.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Un sistema assigna reforç a partir d’una prova. Quina informació es perd si només compta la nota?</text>
-<text x="80" y="221" data-width="621" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Exemple fictici  ·  10 punts possibles</text>
+<text x="80" y="221" data-width="621" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Cas fictici sobre 10 punts</text>
 <rect x="80" y="271" width="21" height="21" fill="#0E7490"/>
 <text x="114" y="290" data-width="262" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Comprensió literal</text>
 <rect x="351" y="271" width="21" height="21" fill="#555555"/>

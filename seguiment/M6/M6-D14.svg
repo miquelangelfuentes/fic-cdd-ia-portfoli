@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M6, D14</title>
+<desc>Relacioneu capacitat, saber i finalitat amb l’acció, el contingut i el context del criteri elaborat per al cas.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Exemple de 3r i 4t. El saber orienta l’objectiu i el criteri concreta com valorarem la proposta.</text>
+<text x="80" y="210" data-width="1130" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">El saber de medi relaciona els éssers vius amb els factors físics de l’ecosistema.</text>
+<text x="80" y="284" data-width="212" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Objectiu</text>
+<text x="297" y="284" data-width="220" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Comparar</text>
+<line x1="297" y1="336" x2="491" y2="336" stroke="#B45309" stroke-width="3"/>
+<text x="297" y="369" data-width="220" font-family="Inter" font-size="20" font-weight="700" fill="#B45309">Capacitat</text>
+<text x="535" y="284" data-width="344" font-family="Inter" font-size="22" font-weight="400" fill="#111111">la vegetació i la humitat</text>
+<text x="535" y="314" data-width="344" font-family="Inter" font-size="22" font-weight="400" fill="#111111">del sòl de dues zones</text>
+<line x1="535" y1="336" x2="853" y2="336" stroke="#B45309" stroke-width="3"/>
+<text x="535" y="369" data-width="344" font-family="Inter" font-size="20" font-weight="700" fill="#B45309">Saber</text>
+<text x="897" y="284" data-width="308" font-family="Inter" font-size="22" font-weight="400" fill="#111111">per proposar millores</text>
+<text x="897" y="314" data-width="308" font-family="Inter" font-size="22" font-weight="400" fill="#111111">al pati.</text>
+<line x1="897" y1="336" x2="1179" y2="336" stroke="#B45309" stroke-width="3"/>
+<text x="897" y="369" data-width="308" font-family="Inter" font-size="20" font-weight="700" fill="#B45309">Finalitat</text>
+<text x="80" y="453" data-width="212" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Criteri propi</text>
+<text x="297" y="453" data-width="220" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Justificar</text>
+<line x1="297" y1="505" x2="491" y2="505" stroke="#B45309" stroke-width="3"/>
+<text x="297" y="538" data-width="220" font-family="Inter" font-size="20" font-weight="700" fill="#B45309">Acció</text>
+<text x="535" y="453" data-width="344" font-family="Inter" font-size="22" font-weight="400" fill="#111111">una millora amb dades</text>
+<text x="535" y="483" data-width="344" font-family="Inter" font-size="22" font-weight="400" fill="#111111">de vegetació i humitat</text>
+<line x1="535" y1="505" x2="853" y2="505" stroke="#B45309" stroke-width="3"/>
+<text x="535" y="538" data-width="344" font-family="Inter" font-size="20" font-weight="700" fill="#B45309">Saber</text>
+<text x="897" y="453" data-width="308" font-family="Inter" font-size="22" font-weight="400" fill="#111111">en la proposta per al</text>
+<text x="897" y="483" data-width="308" font-family="Inter" font-size="22" font-weight="400" fill="#111111">consell escolar.</text>
+<line x1="897" y1="505" x2="1179" y2="505" stroke="#B45309" stroke-width="3"/>
+<text x="897" y="538" data-width="308" font-family="Inter" font-size="20" font-weight="700" fill="#B45309">Context</text>
+<text x="80" y="615" data-width="1115" font-family="Inter" font-size="21" font-weight="700" fill="#111111">El plànol comentat ha de mostrar quines dades justifiquen la millora proposada.</text>
+</svg>

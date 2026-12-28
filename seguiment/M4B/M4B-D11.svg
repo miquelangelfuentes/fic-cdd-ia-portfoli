@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M4B · D11</title>
+<title>M4B, D11</title>
 <desc>Relacioneu el dia de la visita amb el calendari i el mitjà de transport amb la font complementària que falta.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Compareu cada resposta amb la font. Distingiu una contradicció d’una dada pendent de confirmar.</text>
 <rect rx="8" x="80" y="182" width="1120" height="70" fill="#FAEDFB"/>
@@ -33,8 +33,8 @@
 <line x1="881" y1="407" x2="968" y2="407" stroke="#D4D4D4" stroke-width="3"/>
 <circle cx="1000" cy="407" r="26" fill="#111111"/>
 <text x="992" y="416" data-width="42" font-family="Inter" font-size="25" font-weight="700" fill="#FFFFFF">?</text>
-<text x="80" y="512" data-width="556" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Intrínseca · Contradiu la circular</text>
-<text x="673" y="512" data-width="526" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Extrínseca · La circular no ho diu</text>
+<text x="80" y="512" data-width="556" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Intrínseca (contradicció)</text>
+<text x="673" y="512" data-width="526" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Extrínseca (dada absent)</text>
 <text x="80" y="561" data-width="553" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El text fixa el dia. Podem corregir la frase</text>
 <text x="80" y="589" data-width="553" font-family="Inter" font-size="21" font-weight="400" fill="#111111">sense consultar cap altre document.</text>
 <text x="673" y="561" data-width="523" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Podria ser cert. Demaneu la reserva</text>

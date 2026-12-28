@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M2B · D35</title>
+<title>M2B, D35</title>
 <desc>Detecteu una citació que justifica la durada però no la freqüència. Localitzeu el segon document necessari.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Opció 2. Proveu un quadern i comproveu si les citacions sostenen la resposta.</text>
-<text x="80" y="215" data-width="615" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Cas simulat  ·  Pla lector i horari</text>
+<text x="80" y="215" data-width="615" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Pla lector i horari (simulació)</text>
 <text x="80" y="277" data-width="614" font-family="Inter" font-size="24" font-weight="700" fill="#111111">«Quant de temps dediquem a la lectura</text>
 <text x="80" y="309" data-width="614" font-family="Inter" font-size="24" font-weight="700" fill="#111111">en parella cada setmana?»</text>
 <rect x="80" y="365" width="510" height="111" rx="8" fill="#D4D4D4"/>
 <rect x="82" y="367" width="506" height="107" rx="6" fill="#FFFFFF"/>
-<text x="101" y="406" data-width="472" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Pla lector  ·  p. 3</text>
+<text x="101" y="406" data-width="472" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Pla lector, p. 3</text>
 <text x="101" y="447" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Cada sessió dura 15 minuts.</text>
 <rect x="80" y="501" width="510" height="111" rx="8" fill="#D4D4D4"/>
 <rect x="82" y="503" width="506" height="107" rx="6" fill="#FFFFFF"/>

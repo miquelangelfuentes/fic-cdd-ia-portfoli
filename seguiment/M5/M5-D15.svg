@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M5 · D15</title>
+<title>M5, D15</title>
 <desc>Completeu una fitxa de lectura distingint la font, el fet que aporta i la informació que encara cal demanar.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Trieu una de les vuit notícies. Prepareu una dada contrastable i una pregunta oberta.</text>
 <text x="80" y="214" data-width="472" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Repartiment de la lectura</text>
@@ -30,7 +30,7 @@
 <rect rx="8" x="572" y="182" width="626" height="396" fill="#D4D4D4"/>
 <rect rx="6" x="574" y="184" width="622" height="392" fill="#FFFFFF"/>
 <rect rx="8" x="595" y="204" width="579" height="52" fill="#FAEDFB"/>
-<text x="612" y="239" data-width="553" font-family="Inter" font-size="22" font-weight="700" fill="#C026D3">Exemple · Reportatge de la D11</text>
+<text x="612" y="239" data-width="553" font-family="Inter" font-size="22" font-weight="700" fill="#C026D3">Reportatge de la D11</text>
 <text x="601" y="314" data-width="139" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Font</text>
 <text x="743" y="314" data-width="438" font-family="Inter" font-size="20" font-weight="400" fill="#111111">3Cat, Revolució 4.0, 3 de maig de 2026.</text>
 <line x1="601" y1="365" x2="1169" y2="365" stroke="#D4D4D4" stroke-width="2"/>

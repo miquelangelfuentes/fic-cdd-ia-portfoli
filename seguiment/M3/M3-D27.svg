@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M3 · D27</title>
+<title>M3, D27</title>
 <desc>Localitzeu una causa afegida i una escala que exagera el canvi. Compareu el gràfic corregit amb les dades originals.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Apliqueu els cinc criteris a la vostra infografia. Deseu les dues versions i justifiqueu la decisió.</text>
-<text x="80" y="213" data-width="561" font-family="Inter" font-size="22" font-weight="700" fill="#4338CA">Versió 1  ·  «La calor fa perdre aigua»</text>
+<text x="80" y="213" data-width="561" font-family="Inter" font-size="22" font-weight="700" fill="#4338CA">1. «La calor fa perdre aigua»</text>
 <text x="80" y="263" data-width="537" font-family="Inter" font-size="18" font-weight="400" fill="#111111">Dades simulades en mL</text>
 <rect x="194" y="330" width="77" height="140" fill="#4338CA"/>
 <text x="209" y="319" data-width="88" font-family="Inter" font-size="20" font-weight="700" fill="#111111">100</text>
@@ -19,7 +19,7 @@
 <line x1="138" y1="330" x2="138" y2="470" stroke="#111111" stroke-width="2"/>
 <text x="80" y="558" data-width="533" font-family="Inter" font-size="21" font-weight="400" fill="#111111">L’eix comença a 60. El títol dona per</text>
 <text x="80" y="586" data-width="533" font-family="Inter" font-size="21" font-weight="400" fill="#111111">provada una causa que no hem mesurat.</text>
-<text x="660" y="213" data-width="561" font-family="Inter" font-size="22" font-weight="700" fill="#4338CA">Versió 2  ·  «Volum observat»</text>
+<text x="660" y="213" data-width="561" font-family="Inter" font-size="22" font-weight="700" fill="#4338CA">2. «Volum observat»</text>
 <text x="660" y="263" data-width="537" font-family="Inter" font-size="18" font-weight="400" fill="#111111">Dades simulades en mL</text>
 <rect x="774" y="330" width="77" height="140" fill="#4338CA"/>
 <text x="789" y="319" data-width="88" font-family="Inter" font-size="20" font-weight="700" fill="#111111">100</text>

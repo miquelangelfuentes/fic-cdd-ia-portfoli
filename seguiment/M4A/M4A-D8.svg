@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M4A · D8</title>
+<title>M4A, D8</title>
 <desc>Seguiu el canvi d’eina dels dos grups i distingiu els 54 participants inicials dels 18 que van fer la quarta sessió.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">El deute cognitiu és el possible cost de deixar de practicar una habilitat quan la deleguem.</text>
-<text x="80" y="210" data-width="503" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Sessions 1 a 3 · 54 participants</text>
-<text x="748" y="210" data-width="462" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Sessió 4 · 18 participants</text>
+<text x="80" y="210" data-width="503" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Sessions 1 a 3 (54 participants)</text>
+<text x="748" y="210" data-width="462" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Sessió 4 (18 participants)</text>
 <rect x="83" y="246" width="52" height="61" fill="#6D28D9"/>
 <rect x="85" y="248" width="48" height="57" fill="#FFFFFF"/>
 <line x1="92" y1="259" x2="125" y2="259" stroke="#6D28D9" stroke-width="3"/>
@@ -45,5 +45,5 @@
 <rect rx="8" x="80" y="492" width="1120" height="112" fill="#F0EBFD"/>
 <text x="100" y="532" data-width="1086" font-family="Inter" font-size="22" font-weight="700" fill="#111111">El grup amb IA va tenir més dificultats per citar de memòria fragments del seu text.</text>
 <text x="100" y="576" data-width="1072" font-family="Inter" font-size="22" font-weight="400" fill="#111111">L’estudi és preliminar. Quina prova caldria fer per saber si la dificultat persisteix?</text>
-<a href="https://arxiv.org/abs/2506.08872"><text x="736" y="661" data-width="483" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Kosmyna i col. (2025) · Estudi preliminar</text></a>
+<a href="https://arxiv.org/abs/2506.08872"><text x="736" y="661" data-width="483" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Estudi preliminar de Kosmyna i col. (2025)</text></a>
 </svg>

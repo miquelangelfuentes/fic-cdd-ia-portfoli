@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M2C · D37</title>
+<title>M2C, D37</title>
 <desc>Observeu com avançar la baixada del volum deixa espai per a la primera paraula. Apliqueu el mateix criteri de prova al format escollit.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Opció 2. Genereu una imatge o una peça original. Canvieu una condició i compareu les versions.</text>
-<text x="80" y="217" data-width="687" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Exemple sonor  ·  La veu entra al segon 5</text>
+<text x="80" y="217" data-width="687" font-family="Inter" font-size="23" font-weight="700" fill="#111111">La veu entra al segon 5</text>
 <text x="80" y="279" data-width="614" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Volum de la música</text>
 <line x1="440" y1="293" x2="440" y2="550" stroke="#111111" stroke-width="2"/>
 <text x="423" y="580" data-width="80" font-family="Inter" font-size="19" font-weight="700" fill="#111111">5 s</text>

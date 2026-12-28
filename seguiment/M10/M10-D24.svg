@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M10 · D24</title>
+<title>M10, D24</title>
 <desc>Relacioneu un criteri de la pauta amb els canvis visibles entre dues versions i identifiqueu què encara no es pot concloure.</desc>
 <text x="80" y="208" data-width="460" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Què consultem</text>
 <rect x="80" y="256" width="24" height="24" fill="#15803D"/>
@@ -21,7 +21,7 @@
 <rect x="576" y="186" width="624" height="423" fill="#D4D4D4"/>
 <rect x="578" y="188" width="620" height="419" fill="#FFFFFF"/>
 <rect x="576" y="186" width="624" height="48" fill="#15803D"/>
-<text x="591" y="218" data-width="604" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Prova a l’aula  ·  exemple inventat</text>
+<text x="591" y="218" data-width="604" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Prova d’aula fictícia</text>
 <text x="602" y="282" data-width="550" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Primer esborrany</text>
 <text x="602" y="326" data-width="555" font-family="Inter" font-size="24" font-weight="400" fill="#111111">«Al pati hi falten arbres.»</text>
 <line x1="602" y1="355" x2="1175" y2="355" stroke="#D4D4D4" stroke-width="2"/>

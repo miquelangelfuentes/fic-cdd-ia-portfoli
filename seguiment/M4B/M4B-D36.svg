@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M4B · D36</title>
+<title>M4B, D36</title>
 <desc>Contrasteu una alteració durant l’entrenament amb la recuperació d’una font enganyosa quan es formula la consulta.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Què es pot comprovar al text d’una resposta i què requereix informació del proveïdor?</text>
 <text x="80" y="213" data-width="553" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">Durant l’entrenament</text>

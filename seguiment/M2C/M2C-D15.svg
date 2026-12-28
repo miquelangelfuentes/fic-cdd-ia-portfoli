@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M2C · D15</title>
+<title>M2C, D15</title>
 <desc>El volum baixa de 100 a 70 mL. El gràfic sol no permet assegurar que la causa sigui la calor.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Compareu el gràfic amb la lectura de la IA. Què mostren les dades i què caldria investigar?</text>
-<text x="80" y="213" data-width="561" font-family="Inter" font-size="22" font-weight="700" fill="#0369A1">Aigua al recipient  ·  Dades simulades</text>
+<text x="80" y="213" data-width="561" font-family="Inter" font-size="22" font-weight="700" fill="#0369A1">Volum d’aigua simulat</text>
 <text x="80" y="270" data-width="115" font-family="Inter" font-size="19" font-weight="400" fill="#111111">mL</text>
 <line x1="152" y1="561" x2="621" y2="561" stroke="#111111" stroke-width="2"/>
 <text x="88" y="568" data-width="60" font-family="Inter" font-size="18" font-weight="400" fill="#111111">0</text>

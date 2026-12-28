@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M5 · D25</title>
+<title>M5, D25</title>
 <desc>Separeu la pregunta i el dibuix de la funció que comprova la resposta. Trieu la llicència de cada part si en teniu els drets.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Compartiu una activitat sobre el cicle de l’aigua. Distingiu què llegeix l’alumnat i què fa el programa.</text>
 <rect rx="8" x="80" y="180" width="520" height="393" fill="#D4D4D4"/>
@@ -56,5 +56,5 @@
 <text x="700" y="510" data-width="501" font-family="Inter" font-size="21" font-weight="400" fill="#111111">una pista. Per al codi, trieu una llicència</text>
 <text x="700" y="538" data-width="501" font-family="Inter" font-size="21" font-weight="400" fill="#111111">de programari com MIT o GPLv3.</text>
 <text x="80" y="615" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Si una altra escola vol canviar el dibuix i el programa, quins permisos ha de consultar?</text>
-<a href="https://creativecommons.org/faq/"><text x="80" y="662" data-width="720" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Creative Commons · Preguntes freqüents sobre programari</text></a>
+<a href="https://creativecommons.org/faq/"><text x="80" y="662" data-width="720" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Preguntes de Creative Commons sobre programari</text></a>
 </svg>

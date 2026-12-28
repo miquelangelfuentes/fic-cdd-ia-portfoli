@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M2B · D23</title>
+<title>M2B, D23</title>
 <desc>Distingiu la dada que figura a la guia de l’afirmació que requereix una altra font. Obriu la citació abans de donar-la per bona.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Gemini pot combinar les fonts del quadern amb dades del web. Què podeu verificar al document?</text>
 <text x="80" y="225" data-width="554" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Exemple simulat</text>
@@ -12,5 +12,5 @@
 <text x="80" y="532" data-width="555" font-family="Inter" font-size="23" font-weight="400" fill="#111111">la comprensió de tot l’alumnat.»</text>
 <text x="80" y="598" data-width="542" font-family="Inter" font-size="22" font-weight="700" fill="#0F766E">Què podeu confirmar amb la guia?</text>
 <text x="80" y="638" data-width="547" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Obriu la citació i busqueu la frase exacta.</text>
-<a href="https://support.google.com/gemininotebook/answer/17003757?hl=en-45"><text x="80" y="684" data-width="560" font-family="Inter" font-size="16" font-weight="400" fill="#111111" text-decoration="underline">Font: Ajuda de Google · Quaderns a Gemini</text></a>
+<a href="https://support.google.com/gemininotebook/answer/17003757?hl=en-45"><text x="80" y="684" data-width="560" font-family="Inter" font-size="16" font-weight="400" fill="#111111" text-decoration="underline">Font: Ajuda de Google, Quaderns a Gemini</text></a>
 </svg>

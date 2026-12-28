@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M6, D42</title>
+<desc>Comproveu si una producció de l’alumnat demostra el criteri o només descriu una dada aïllada.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Trieu un criteri i imagineu una resposta que el faci visible. Després, demaneu una tasca a la IA.</text>
+<text x="80" y="211" data-width="1130" font-family="Inter" font-size="23" font-weight="700" fill="#111111">El criteri del cas demana justificar una comparació amb dues dades del registre.</text>
+<line x1="80" y1="248" x2="1200" y2="248" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="305" data-width="530" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Resposta A</text>
+<text x="80" y="365" data-width="534" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Dijous la transparència</text>
+<text x="80" y="396" data-width="534" font-family="Inter" font-size="23" font-weight="400" fill="#111111">era baixa.»</text>
+<line x1="88" y1="491" x2="104" y2="507" stroke="#111111" stroke-width="4"/>
+<line x1="104" y1="491" x2="88" y2="507" stroke="#111111" stroke-width="4"/>
+<text x="131" y="507" data-width="480" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Descriu un sol dia.</text>
+<text x="663" y="305" data-width="530" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Resposta B</text>
+<text x="663" y="365" data-width="534" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Dilluns la transparència era alta</text>
+<text x="663" y="396" data-width="534" font-family="Inter" font-size="23" font-weight="400" fill="#111111">i dijous era baixa. Per tant, dijous</text>
+<text x="663" y="427" data-width="534" font-family="Inter" font-size="23" font-weight="400" fill="#111111">l’aigua es veia menys clara.»</text>
+<line x1="669" y1="499" x2="676" y2="507" stroke="#111111" stroke-width="4"/>
+<line x1="676" y1="507" x2="692" y2="489" stroke="#111111" stroke-width="4"/>
+<text x="714" y="507" data-width="480" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Compara dues observacions.</text>
+<rect rx="8" x="80" y="575" width="1120" height="62" fill="#F4F4F4"/>
+<text x="99" y="614" data-width="1084" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Presenteu la font, la tasca i una resposta. Marqueu-hi la prova que permet valorar el criteri.</text>
+</svg>

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M2C · D20</title>
+<title>M2C, D20</title>
 <desc>Manteniu la forma del recipient i l’escala perquè el canvi de nivell es pugui comparar sense confondre’l amb un canvi de mida.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">L’alumnat ha d’explicar què ha canviat entre dues escenes. Quins detalls cal conservar?</text>
-<text x="80" y="217" data-width="639" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Dues escenes per descriure  ·  Esbós</text>
+<text x="80" y="217" data-width="639" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Esbós de dues escenes</text>
 <text x="178" y="278" data-width="160" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Dia 1</text>
 <rect x="139" y="340" width="174" height="200" fill="#DCD9FA"/>
 <line x1="136" y1="300" x2="136" y2="540" stroke="#111111" stroke-width="4"/>

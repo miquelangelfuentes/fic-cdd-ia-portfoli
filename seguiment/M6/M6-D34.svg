@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M6, D34</title>
+<desc>Compareu una elecció de format amb una decisió que modifica les dades que s’han d’analitzar.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Compareu dues peticions i respostes simulades. Subratlleu què podria decidir el grup en cada versió.</text>
+<text x="80" y="212" data-width="539" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">A. Canvi de presentació</text>
+<rect rx="8" x="80" y="244" width="535" height="140" fill="#F4F4F4"/>
+<text x="100" y="287" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Fes que la fitxa de la font sigui</text>
+<text x="100" y="317" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111">més atractiva i fàcil de seguir.»</text>
+<text x="80" y="433" data-width="535" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Resposta simulada</text>
+<text x="80" y="478" data-width="536" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Trieu un color per a cada got.</text>
+<text x="80" y="508" data-width="536" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Copieu les dues dades i completeu</text>
+<text x="80" y="538" data-width="536" font-family="Inter" font-size="22" font-weight="400" fill="#111111">la mateixa frase.»</text>
+<text x="660" y="212" data-width="539" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">B. Decisió sobre la recerca</text>
+<rect rx="8" x="660" y="244" width="535" height="140" fill="#FFF0F4"/>
+<text x="680" y="287" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Mantén la comparació de dades.</text>
+<text x="680" y="317" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Deixa que el grup triï quins dies vol</text>
+<text x="680" y="347" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111">comparar i en justifiqui la tria.»</text>
+<text x="660" y="433" data-width="535" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Resposta simulada</text>
+<text x="660" y="478" data-width="536" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Aquí teniu el registre de set dies de</text>
+<text x="660" y="508" data-width="536" font-family="Inter" font-size="22" font-weight="400" fill="#111111">pluja i transparència. Trieu dos dies</text>
+<text x="660" y="538" data-width="536" font-family="Inter" font-size="22" font-weight="400" fill="#111111">i expliqueu per què els compareu.»</text>
+<rect rx="8" x="80" y="586" width="1120" height="62" fill="#FFF0F4"/>
+<text x="99" y="625" data-width="1084" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Si dos grups prenen decisions diferents, quina part de la investigació canviarà?</text>
+</svg>

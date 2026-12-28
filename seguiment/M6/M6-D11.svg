@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M6, D11</title>
+<desc>Compareu una ordre tancada amb un encàrrec que admet intervencions diferents i obliga a justificar-les.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">El consell escolar demana com protegir la vegetació del pati. Què haurà de decidir el grup?</text>
+<text x="80" y="210" data-width="405" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">Una solució decidida</text>
+<text x="80" y="272" data-width="407" font-family="Inter" font-size="25" font-weight="400" fill="#111111">«Poseu una tanca al costat</text>
+<text x="80" y="306" data-width="407" font-family="Inter" font-size="25" font-weight="400" fill="#111111">dels arbres.»</text>
+<rect rx="4" x="94" y="366" width="18" height="98" fill="#B45309"/>
+<rect rx="4" x="142" y="366" width="18" height="98" fill="#B45309"/>
+<rect rx="4" x="190" y="366" width="18" height="98" fill="#B45309"/>
+<rect rx="4" x="238" y="366" width="18" height="98" fill="#B45309"/>
+<rect rx="4" x="286" y="366" width="18" height="98" fill="#B45309"/>
+<rect rx="4" x="334" y="366" width="18" height="98" fill="#B45309"/>
+<rect rx="4" x="382" y="366" width="18" height="98" fill="#B45309"/>
+<line x1="86" y1="388" x2="414" y2="388" stroke="#111111" stroke-width="5"/>
+<line x1="86" y1="433" x2="414" y2="433" stroke="#111111" stroke-width="5"/>
+<text x="80" y="529" data-width="406" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El grup pot triar com fer-la.</text>
+<text x="80" y="559" data-width="406" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Qui ha decidit que calia</text>
+<text x="80" y="589" data-width="406" font-family="Inter" font-size="22" font-weight="400" fill="#111111">una tanca?</text>
+<rect rx="8" x="516" y="185" width="679" height="427" fill="#D4D4D4"/>
+<rect rx="6" x="518" y="187" width="675" height="423" fill="#FFFFFF"/>
+<rect rx="8" x="528" y="197" width="655" height="61" fill="#FFF4E4"/>
+<text x="550" y="236" data-width="615" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">Encàrrec del consell escolar</text>
+<text x="550" y="312" data-width="610" font-family="Inter" font-size="27" font-weight="700" fill="#111111">«Com protegiríeu les plantes sense</text>
+<text x="550" y="348" data-width="610" font-family="Inter" font-size="27" font-weight="700" fill="#111111">perdre espai de joc?»</text>
+<line x1="550" y1="387" x2="1157" y2="387" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="570" cy="435" r="17" fill="#B45309"/>
+<text x="564" y="442" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">1</text>
+<text x="610" y="443" data-width="560" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Compareu dues zones del pati.</text>
+<circle cx="570" cy="498" r="17" fill="#B45309"/>
+<text x="564" y="505" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">2</text>
+<text x="610" y="506" data-width="560" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Dibuixeu dues alternatives al plànol.</text>
+<circle cx="570" cy="561" r="17" fill="#B45309"/>
+<text x="564" y="568" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
+<text x="610" y="569" data-width="560" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Defenseu-ne una amb les dades recollides.</text>
+</svg>

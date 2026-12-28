@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M4B · D24</title>
+<title>M4B, D24</title>
 <desc>Compareu la representació inicial amb els encerts de dues mostres de prova iguals. La diferència és un indici, no una causa demostrada.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Dades simulades. El model reconeix igual de bé els dos tipus de calçat en dibuixos nous?</text>
 <text x="80" y="217" data-width="380" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Tipus de calçat</text>
-<text x="364" y="217" data-width="358" font-family="Inter" font-size="21" font-weight="700" fill="#581C87">Entrenament · 100 dibuixos</text>
-<text x="753" y="217" data-width="456" font-family="Inter" font-size="21" font-weight="700" fill="#581C87">Prova · 10 dibuixos nous per tipus</text>
+<text x="364" y="217" data-width="358" font-family="Inter" font-size="21" font-weight="700" fill="#581C87">100 dibuixos per entrenar</text>
+<text x="753" y="217" data-width="456" font-family="Inter" font-size="21" font-weight="700" fill="#581C87">Prova amb 10 casos per tipus</text>
 <line x1="80" y1="283" x2="97" y2="288" stroke="#111111" stroke-width="3"/>
 <line x1="97" y1="288" x2="108" y2="275" stroke="#111111" stroke-width="3"/>
 <line x1="108" y1="275" x2="132" y2="294" stroke="#111111" stroke-width="3"/>

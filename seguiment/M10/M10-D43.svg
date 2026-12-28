@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10 · D43</title>
+<desc>Distingiu el grup on participaríeu de l’etiqueta que permet trobar converses sobre IA en diferents contextos.</desc>
+<a href="https://projectes.xtec.cat/digital/grups-de-nus/"><text x="80" y="237" data-width="360" font-family="Inter" font-size="21" font-weight="700" fill="#111111" text-decoration="underline">Grups i converses</text></a>
+<text x="80" y="298" data-width="404" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Registreu-vos amb el correu</text>
+<text x="80" y="328" data-width="404" font-family="Inter" font-size="22" font-weight="400" fill="#111111">XTEC. La validació del compte</text>
+<text x="80" y="358" data-width="404" font-family="Inter" font-size="22" font-weight="400" fill="#111111">és manual.</text>
+<text x="80" y="456" data-width="404" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Quan hi tingueu accés, trieu</text>
+<text x="80" y="486" data-width="404" font-family="Inter" font-size="22" font-weight="400" fill="#111111">un grup i cerqueu-hi una</text>
+<text x="80" y="516" data-width="404" font-family="Inter" font-size="22" font-weight="400" fill="#111111">conversa sobre el vostre repte.</text>
+<text x="538" y="237" data-width="680" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">Exemple de cerca a Nus</text>
+<line x1="553" y1="280" x2="553" y2="462" stroke="#0E7C80" stroke-width="3"/>
+<line x1="553" y1="301" x2="600" y2="301" stroke="#0E7C80" stroke-width="3"/>
+<line x1="553" y1="462" x2="600" y2="462" stroke="#0E7C80" stroke-width="3"/>
+<text x="618" y="309" data-width="565" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Grup de llengua</text>
+<text x="618" y="352" data-width="565" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Com revisem un esborrany?</text>
+<text x="618" y="393" data-width="565" font-family="Inter" font-size="21" font-weight="700" fill="#0E7C80">#intel·ligència-artificial</text>
+<text x="618" y="470" data-width="565" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Grup de ciències</text>
+<text x="618" y="513" data-width="565" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Com contrastem una hipòtesi?</text>
+<text x="618" y="554" data-width="565" font-family="Inter" font-size="21" font-weight="700" fill="#0E7C80">#intel·ligència-artificial</text>
+</svg>

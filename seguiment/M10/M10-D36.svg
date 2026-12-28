@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10 · D36</title>
+<desc>Compareu dos fragments inventats per separar l’acord sobre els rols de la discrepància sobre quan canvien.</desc>
+<text x="80" y="215" data-width="775" font-family="Inter" font-size="21" font-weight="700" fill="#15803D">Fragments inventats per practicar el contrast</text>
+<text x="80" y="292" data-width="145" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Font A</text>
+<text x="249" y="292" data-width="500" font-family="Inter" font-size="24" font-weight="400" fill="#111111">«El grup reparteix els rols i els</text>
+<text x="249" y="324" data-width="500" font-family="Inter" font-size="24" font-weight="400" fill="#111111">canvia a cada sessió.»</text>
+<line x1="80" y1="365" x2="716" y2="365" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="424" data-width="145" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Font B</text>
+<text x="249" y="424" data-width="500" font-family="Inter" font-size="24" font-weight="400" fill="#111111">«El grup reparteix els rols i els</text>
+<text x="249" y="456" data-width="500" font-family="Inter" font-size="24" font-weight="400" fill="#111111">manté fins al final del projecte.»</text>
+<rect x="764" y="203" width="436" height="291" fill="#F4F4F4"/>
+<text x="787" y="251" data-width="390" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Coincidència</text>
+<text x="787" y="294" data-width="390" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El grup reparteix els rols.</text>
+<text x="787" y="370" data-width="390" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Discrepància</text>
+<text x="787" y="413" data-width="390" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Els rols canvien a cada sessió</text>
+<text x="787" y="443" data-width="390" font-family="Inter" font-size="22" font-weight="400" fill="#111111">o es mantenen tot el projecte.</text>
+<text x="80" y="553" data-width="1115" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Tapeu els fragments i expliqueu de memòria què diu cada font sobre la rotació.</text>
+<text x="80" y="597" data-width="1115" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Després rellegiu-los i corregiu la resposta abans de consultar el retorn de la IA.</text>
+</svg>

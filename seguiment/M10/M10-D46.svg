@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10 · D46</title>
+<desc>Relacioneu una generalització injustificada amb el comentari d’un company i reescriviu la conclusió dins dels límits de la font.</desc>
+<text x="80" y="225" data-width="620" font-family="Inter" font-size="22" font-weight="700" fill="#0E7C80">Exemple de revisió d’un quadern</text>
+<text x="80" y="286" data-width="600" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Font original</text>
+<text x="80" y="331" data-width="620" font-family="Inter" font-size="25" font-weight="400" fill="#111111">«En aquest grup, més alumnes van</text>
+<text x="80" y="365" data-width="620" font-family="Inter" font-size="25" font-weight="400" fill="#111111">intervenir durant la segona sessió.»</text>
+<text x="80" y="444" data-width="630" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Resposta del quadern</text>
+<text x="80" y="490" data-width="580" font-family="Inter" font-size="27" font-weight="400" fill="#111111">«Tothom participa més.»</text>
+<line x1="82" y1="506" x2="195" y2="506" stroke="#0E7C80" stroke-width="4"/>
+<line x1="195" y1="506" x2="620" y2="506" stroke="#0E7C80" stroke-width="2"/>
+<line x1="620" y1="506" x2="620" y2="390" stroke="#0E7C80" stroke-width="2"/>
+<line x1="620" y1="390" x2="681" y2="390" stroke="#0E7C80" stroke-width="2"/>
+<circle cx="681" cy="390" r="6" fill="#0E7C80"/>
+<rect x="689" y="225" width="511" height="293" fill="#F4F4F4"/>
+<text x="716" y="278" data-width="470" font-family="Inter" font-size="22" font-weight="700" fill="#0E7C80">Comentari del company</text>
+<text x="716" y="335" data-width="462" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«La comparació entre sessions</text>
+<text x="716" y="366" data-width="462" font-family="Inter" font-size="23" font-weight="400" fill="#111111">és útil. La font diu “més alumnes”.</text>
+<text x="716" y="397" data-width="462" font-family="Inter" font-size="23" font-weight="400" fill="#111111">Pots indicar de quin grup parles</text>
+<text x="716" y="428" data-width="462" font-family="Inter" font-size="23" font-weight="400" fill="#111111">i evitar dir “tothom”?»</text>
+<text x="80" y="604" data-width="1130" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Proposeu una millora concreta al company i anoteu quin canvi fareu al vostre quadern.</text>
+</svg>

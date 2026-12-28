@@ -1,16 +1,16 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Mòdul en curs: M10.** Comenceu llegint les 52 diapositives de la còpia de treball. Compareu-les amb el M8 i el M1 abans de dibuixar cap gràfic.
+**Següent mòdul: M2A.** Comenceu per la D1 de la còpia vigent i reviseu les 42 diapositives abans de dissenyar els gràfics. Compareu-les amb M1, M8 i [M10](M10.md).
 
 ## Punt de partida del 28 de desembre de 2026
 
 Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar 179 diapositives amb gràfics editables, 138 de les quals van rebre SVG nous. Hi ha [49 fotografies d’Unsplash diferents](UNSPLASH.csv). Es van revisar les previsualitzacions de Google Slides i es van reajustar 129 composicions. El recompte inicial serveix per localitzar el material. La revisió de varietat gràfica queda oberta perquè es van repetir massa les seqüències d’icones, les fletxes i les composicions de gràfic superior amb text a sota.
 
-**Nova revisió: 0 de 12 mòduls completats.** M1 i M8 són models de consulta. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
+**Nova revisió: 1 de 12 mòduls completats.** M1 i M8 són models de consulta. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
 
 | Mòdul | Estat | Diapositives | Amb gràfic inicial | Fotos inicials | Revisió visual nova | D amb gràfic al punt de partida |
 |---|---|---:|---:|---:|---:|---|
-| M10 | En curs | 52 | 14 | 3 | 0/52 | 8, 10, 12, 17, 19, 24, 25, 27, 36, 40, 41, 43, 44, 46 |
+| [M10](M10.md) | Revisat | 52 | 14 | 3 | 52/52 | 8, 10, 12, 17, 19, 24, 25, 27, 36, 40, 41, 43, 44, 46 |
 | M2A | Pendent | 42 | 12 | 5 | 0/42 | 11, 13, 14, 19, 20, 21, 22, 23, 35, 36, 39, 40 |
 | M2B | Pendent | 37 | 12 | 0 | 0/37 | 8, 12, 16, 18, 25, 27, 30, 31, 33, 34, 35, 36 |
 | M2C | Pendent | 39 | 12 | 0 | 0/39 | 8, 10, 12, 15, 17, 20, 23, 26, 29, 36, 37, 38 |
@@ -37,3 +37,5 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 ## Historial
 
 - **28/12/2026.** Inventari inicial verificat. La revisió específica de varietat comença pel M10. La D8 ja mostra el contrast entre una citació i el document original. La D19 compara durades amb barres. Reviseu amb especial atenció les D10, 12, 17, 24, 36, 40, 43, 44 i 46 per valorar si la representació actual explica alguna cosa que el text sol no mostri.
+
+- **28/12/2026.** [M10 revisat](M10.md). 14 gràfics comptabilitzats, 12 de nous i 2 de conservats. Revisió visual de les 52 diapositives. Els accessos directes a RACO i ERIC no s’han pogut confirmar automàticament. Següent mòdul, M2A.

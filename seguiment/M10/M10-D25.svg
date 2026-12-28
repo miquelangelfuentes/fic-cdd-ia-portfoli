@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10 · D25</title>
+<desc>Relacioneu cada necessitat de cerca amb un cercador o un portal i distingiu una referència del text complet.</desc>
+<text x="80" y="236" data-width="415" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Si busqueu…</text>
+<text x="516" y="236" data-width="255" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Comenceu per…</text>
+<line x1="80" y1="261" x2="735" y2="261" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="302" data-width="425" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Revistes catalanes en accés obert</text>
+<a href="https://raco.cat/"><text x="516" y="302" data-width="246" font-family="Inter" font-size="21" font-weight="700" fill="#111111" text-decoration="underline">RACO</text></a>
+<line x1="80" y1="331" x2="735" y2="331" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="372" data-width="425" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Bibliografia en castellà</text>
+<a href="https://dialnet.unirioja.es/"><text x="516" y="372" data-width="246" font-family="Inter" font-size="21" font-weight="700" fill="#111111" text-decoration="underline">Dialnet</text></a>
+<line x1="80" y1="401" x2="735" y2="401" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="442" data-width="425" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Publicacions en diverses llengües</text>
+<a href="https://scholar.google.com/"><text x="516" y="442" data-width="246" font-family="Inter" font-size="21" font-weight="700" fill="#111111" text-decoration="underline">Google Acadèmic</text></a>
+<line x1="80" y1="471" x2="735" y2="471" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="512" data-width="425" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Estudis sobre educació</text>
+<a href="https://eric.ed.gov/"><text x="516" y="512" data-width="246" font-family="Inter" font-size="21" font-weight="700" fill="#111111" text-decoration="underline">ERIC</text></a>
+<line x1="80" y1="541" x2="735" y2="541" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="582" data-width="425" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Revistes iberoamericanes obertes</text>
+<a href="https://scielo.org/"><text x="516" y="582" data-width="246" font-family="Inter" font-size="21" font-weight="700" fill="#111111" text-decoration="underline">SciELO</text></a>
+<rect x="794" y="202" width="401" height="395" fill="#F4F4F4"/>
+<rect x="818" y="222" width="353" height="106" fill="#FFFFFF"/>
+<text x="839" y="261" data-width="321" font-family="Inter" font-size="21" font-weight="700" fill="#15803D">Referència bibliogràfica</text>
+<text x="839" y="301" data-width="310" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Autoria, títol i any</text>
+<line x1="855" y1="328" x2="855" y2="380" stroke="#15803D" stroke-width="3"/>
+<text x="881" y="364" data-width="300" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Obriu el document</text>
+<rect x="818" y="381" width="353" height="191" fill="#FFFFFF"/>
+<text x="840" y="427" data-width="310" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Text complet</text>
+<text x="840" y="474" data-width="312" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Podeu comprovar el</text>
+<text x="840" y="502" data-width="312" font-family="Inter" font-size="21" font-weight="400" fill="#111111">mètode, els resultats</text>
+<text x="840" y="530" data-width="312" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i els límits de l’estudi.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10 · D17</title>
+<desc>Distingiu la certificació d’un curs de l’acreditació d’un nivell de competència digital docent i de l’autoformació lliure.</desc>
+<text x="80" y="246" data-width="275" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Oferta</text>
+<text x="375" y="246" data-width="275" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Modalitat</text>
+<text x="650" y="246" data-width="275" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Acompanyament</text>
+<text x="929" y="246" data-width="275" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Reconeixement</text>
+<line x1="80" y1="269" x2="1200" y2="269" stroke="#15803D" stroke-width="2"/>
+<text x="80" y="315" data-width="285" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Curs certificable</text>
+<text x="375" y="315" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Curs temàtic</text>
+<text x="375" y="343" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">asíncron</text>
+<text x="650" y="315" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Amb seguiment</text>
+<text x="650" y="343" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">o tutoria</text>
+<text x="929" y="315" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Certificat si compliu</text>
+<text x="929" y="343" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">els requisits del curs.</text>
+<line x1="80" y1="383" x2="1200" y2="383" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="429" data-width="285" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Acreditació de</text>
+<text x="80" y="457" data-width="285" font-family="Inter" font-size="21" font-weight="700" fill="#111111">la CDD</text>
+<text x="375" y="429" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Formació individual</text>
+<text x="375" y="457" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">asíncrona</text>
+<text x="650" y="429" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Amb tutoria</text>
+<text x="929" y="429" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Consulteu els requisits</text>
+<text x="929" y="457" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">del nivell que voleu</text>
+<text x="929" y="485" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">acreditar.</text>
+<line x1="80" y1="497" x2="1200" y2="497" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="543" data-width="285" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Formació Oberta</text>
+<text x="375" y="543" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Materials per</text>
+<text x="375" y="571" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">treballar al vostre</text>
+<text x="375" y="599" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">ritme</text>
+<text x="650" y="543" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Sense tutoria</text>
+<text x="929" y="543" data-width="270" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Sense certificat.</text>
+</svg>

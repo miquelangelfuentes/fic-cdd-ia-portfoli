@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10 · D41</title>
+<desc>Distingiu la xarxa de persones, inclosa en l’entorn d’aprenentatge, dels recursos i les eines que també en formen part.</desc>
+<rect x="80" y="202" width="1120" height="420" fill="#F4F4F4"/>
+<text x="106" y="249" data-width="1060" font-family="Inter" font-size="26" font-weight="700" fill="#0E7C80">Entorn personal d’aprenentatge</text>
+<text x="107" y="336" data-width="360" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Recurs</text>
+<text x="107" y="379" data-width="365" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Una pauta d’avaluació</text>
+<text x="107" y="409" data-width="365" font-family="Inter" font-size="22" font-weight="400" fill="#111111">d’un projecte XTEC.</text>
+<text x="107" y="487" data-width="360" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Eina</text>
+<text x="107" y="530" data-width="360" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El quadern on comparo</text>
+<text x="107" y="560" data-width="360" font-family="Inter" font-size="22" font-weight="400" fill="#111111">la pauta amb un estudi.</text>
+<rect x="489" y="279" width="678" height="314" fill="#FFFFFF"/>
+<rect x="489" y="279" width="6" height="314" fill="#0E7C80"/>
+<text x="518" y="323" data-width="615" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">Xarxa personal d’aprenentatge</text>
+<line x1="638" y1="432" x2="903" y2="385" stroke="#0E7C80" stroke-width="2"/>
+<line x1="638" y1="432" x2="903" y2="528" stroke="#0E7C80" stroke-width="2"/>
+<line x1="903" y1="385" x2="903" y2="528" stroke="#0E7C80" stroke-width="2"/>
+<circle cx="638" cy="432" r="15" fill="#0E7C80"/>
+<circle cx="903" cy="385" r="11" fill="#0E7C80"/>
+<circle cx="903" cy="528" r="11" fill="#0E7C80"/>
+<text x="537" y="441" data-width="95" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Jo</text>
+<text x="929" y="392" data-width="230" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La tutora de 2n</text>
+<text x="929" y="522" data-width="230" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Docents del</text>
+<text x="929" y="550" data-width="230" font-family="Inter" font-size="21" font-weight="400" fill="#111111">grup de Nus</text>
+<text x="538" y="526" data-width="210" font-family="Inter" font-size="19" font-weight="700" fill="#0E7C80">Compartim</text>
+<text x="538" y="552" data-width="210" font-family="Inter" font-size="19" font-weight="700" fill="#0E7C80">esborranys</text>
+</svg>

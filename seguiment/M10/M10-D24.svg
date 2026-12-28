@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10 · D24</title>
+<desc>Separeu les orientacions per aplicar una pauta de les dades que permeten valorar si funcionaria amb el vostre grup.</desc>
+<text x="80" y="232" data-width="500" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Orientacions d’un projecte XTEC</text>
+<text x="673" y="232" data-width="515" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Article de recerca</text>
+<line x1="80" y1="256" x2="592" y2="256" stroke="#15803D" stroke-width="2"/>
+<line x1="673" y1="256" x2="1200" y2="256" stroke="#15803D" stroke-width="2"/>
+<text x="80" y="310" data-width="525" font-family="Inter" font-size="24" font-weight="400" fill="#111111">Localitzeu la pauta i llegiu com la fan</text>
+<text x="80" y="342" data-width="525" font-family="Inter" font-size="24" font-weight="400" fill="#111111">servir els alumnes abans de lliurar</text>
+<text x="80" y="374" data-width="525" font-family="Inter" font-size="24" font-weight="400" fill="#111111">la segona versió.</text>
+<text x="673" y="310" data-width="535" font-family="Inter" font-size="23" font-weight="400" fill="#111111">Comproveu quins grups compara l’estudi,</text>
+<text x="673" y="341" data-width="535" font-family="Inter" font-size="23" font-weight="400" fill="#111111">com valora els textos i si l’alumnat té</text>
+<text x="673" y="372" data-width="535" font-family="Inter" font-size="23" font-weight="400" fill="#111111">una edat semblant a la del vostre grup.</text>
+<line x1="330" y1="410" x2="330" y2="450" stroke="#15803D" stroke-width="2"/>
+<line x1="930" y1="410" x2="930" y2="450" stroke="#15803D" stroke-width="2"/>
+<line x1="330" y1="450" x2="930" y2="450" stroke="#15803D" stroke-width="2"/>
+<line x1="630" y1="450" x2="630" y2="487" stroke="#15803D" stroke-width="2"/>
+<rect x="145" y="487" width="980" height="124" fill="#F4F4F4"/>
+<text x="174" y="530" data-width="907" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Decisió per a l’aula</text>
+<text x="174" y="575" data-width="976" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Trieu un criteri de la pauta i compareu els dos esborranys amb el mateix criteri.</text>
+</svg>

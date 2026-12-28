@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10 · D40</title>
+<desc>Seguiu com dues docents adapten una mateixa observació a les seves aules i acorden què compararan a la trobada següent.</desc>
+<line x1="129" y1="233" x2="129" y2="565" stroke="#0E7C80" stroke-width="3"/>
+<circle cx="129" cy="231" r="12" fill="#0E7C80"/>
+<text x="176" y="239" data-width="305" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">Primera trobada</text>
+<text x="486" y="238" data-width="711" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Acordem anotar qui proposa una idea i </text>
+<text x="486" y="268" data-width="711" font-family="Inter" font-size="22" font-weight="400" fill="#111111">qui la recull a la resposta final.</text>
+<circle cx="129" cy="376" r="12" fill="#0E7C80"/>
+<text x="176" y="384" data-width="305" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">Prova a l’aula</text>
+<circle cx="129" cy="549" r="12" fill="#0E7C80"/>
+<text x="176" y="557" data-width="305" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">Segona trobada</text>
+<text x="486" y="556" data-width="711" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Comparem els registres i triem un canvi </text>
+<text x="486" y="586" data-width="711" font-family="Inter" font-size="22" font-weight="400" fill="#111111">per a la pròxima sessió.</text>
+<line x1="449" y1="319" x2="449" y2="449" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="449" y1="319" x2="475" y2="319" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="449" y1="449" x2="475" y2="449" stroke="#D4D4D4" stroke-width="2"/>
+<text x="490" y="327" data-width="710" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Aula A   ·   Cada alumne escriu una idea abans de parlar.</text>
+<text x="490" y="456" data-width="710" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Aula B   ·   El grup comença amb una ronda oral.</text>
+<text x="177" y="643" data-width="1000" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Exemple didàctic. Decidiu quin registre portaríeu a la segona trobada.</text>
+</svg>

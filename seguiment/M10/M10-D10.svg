@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10 · D10</title>
+<desc>Compareu quatre maneres de revisar un mateix comentari i trieu el projecte XTEC que us pot orientar.</desc>
+<text x="80" y="224" data-width="320" font-family="Inter" font-size="23" font-weight="700" fill="#578016">Projecte XTEC</text>
+<text x="410" y="224" data-width="300" font-family="Inter" font-size="23" font-weight="700" fill="#578016">Què hi busqueu</text>
+<text x="735" y="224" data-width="465" font-family="Inter" font-size="23" font-weight="700" fill="#578016">Com ho aplicareu al comentari</text>
+<line x1="80" y1="249" x2="1200" y2="249" stroke="#578016" stroke-width="2"/>
+<a href="https://projectes.xtec.cat/xarxacb/"><text x="80" y="291" data-width="320" font-family="Inter" font-size="21" font-weight="700" fill="#111111" text-decoration="underline">Xarxa de Competències</text></a>
+<text x="410" y="291" data-width="310" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Avaluació formativa</text>
+<text x="735" y="291" data-width="470" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Indiqueu quin pas pot fer ara</text>
+<text x="735" y="319" data-width="470" font-family="Inter" font-size="21" font-weight="400" fill="#111111">l’alumne per millorar el text.</text>
+<line x1="80" y1="339" x2="1200" y2="339" stroke="#D4D4D4" stroke-width="2"/>
+<a href="https://projectes.xtec.cat/educacioinclusiva/"><text x="80" y="381" data-width="320" font-family="Inter" font-size="21" font-weight="700" fill="#111111" text-decoration="underline">Educació inclusiva</text></a>
+<text x="410" y="381" data-width="310" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Disseny universal per</text>
+<text x="410" y="409" data-width="310" font-family="Inter" font-size="21" font-weight="400" fill="#111111">a l’aprenentatge</text>
+<text x="735" y="381" data-width="470" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Oferiu la mateixa orientació</text>
+<text x="735" y="409" data-width="470" font-family="Inter" font-size="21" font-weight="400" fill="#111111">per escrit i en àudio.</text>
+<line x1="80" y1="429" x2="1200" y2="429" stroke="#D4D4D4" stroke-width="2"/>
+<a href="https://projectes.xtec.cat/recerca/recercaula/"><text x="80" y="471" data-width="320" font-family="Inter" font-size="21" font-weight="700" fill="#111111" text-decoration="underline">RecercAULA</text></a>
+<text x="410" y="471" data-width="310" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Recerca educativa</text>
+<text x="735" y="471" data-width="470" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Busqueu estudis sobre com utilitza</text>
+<text x="735" y="499" data-width="470" font-family="Inter" font-size="21" font-weight="400" fill="#111111">l’alumnat els comentaris rebuts.</text>
+<line x1="80" y1="519" x2="1200" y2="519" stroke="#D4D4D4" stroke-width="2"/>
+<a href="https://projectes.xtec.cat/digital/"><text x="80" y="561" data-width="320" font-family="Inter" font-size="21" font-weight="700" fill="#111111" text-decoration="underline">DIGITAL</text></a>
+<text x="410" y="561" data-width="310" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Competència digital</text>
+<text x="410" y="589" data-width="310" font-family="Inter" font-size="21" font-weight="400" fill="#111111">docent</text>
+<text x="735" y="561" data-width="470" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Reviseu si la IA atribueix errors</text>
+<text x="735" y="589" data-width="470" font-family="Inter" font-size="21" font-weight="400" fill="#111111">que el text no conté.</text>
+</svg>

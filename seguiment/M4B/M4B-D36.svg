@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D36</title>
 <desc>Contrasteu una alteració durant l’entrenament amb la recuperació d’una font enganyosa quan es formula la consulta.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Què es pot comprovar al text d’una resposta i què requereix informació del proveïdor?</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Què es pot comprovar al text d’una resposta i què requereix informació del proveïdor?</text>
 <text x="80" y="213" data-width="553" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">Durant l’entrenament</text>
 <text x="664" y="213" data-width="534" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">En el moment de la consulta</text>
 <rect x="83" y="252" width="52" height="66" fill="#898989"/>
@@ -68,14 +68,10 @@
 <text x="712" y="356" data-width="469" font-family="Inter" font-size="19" font-weight="700" fill="#9D174D">Còpia que altera una dada</text>
 <circle cx="689" cy="388" r="6" fill="#111111"/>
 <text x="712" y="393" data-width="469" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Verificació independent</text>
-<text x="80" y="481" data-width="509" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Un conjunt de dades manipulat pot</text>
-<text x="80" y="509" data-width="509" font-family="Inter" font-size="21" font-weight="400" fill="#111111">alterar el comportament del model.</text>
-<text x="664" y="481" data-width="523" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Una cerca pot recuperar un text fals</text>
-<text x="664" y="509" data-width="523" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i incorporar-lo a la resposta.</text>
+<text x="80" y="481" data-width="509" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="481">Un conjunt de dades manipulat pot</tspan> <tspan x="80" y="509">alterar el comportament del model.</tspan></text>
+<text x="664" y="481" data-width="523" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="664" y="481">Una cerca pot recuperar un text fals</tspan> <tspan x="664" y="509">i incorporar-lo a la resposta.</tspan></text>
 <text x="80" y="574" data-width="509" font-family="Inter" font-size="21" font-weight="700" fill="#9D174D">Demaneu al proveïdor</text>
 <text x="664" y="574" data-width="522" font-family="Inter" font-size="21" font-weight="700" fill="#9D174D">Obriu les fonts citades</text>
-<text x="80" y="617" data-width="520" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quins controls i avaluacions ha fet sobre</text>
-<text x="80" y="645" data-width="520" font-family="Inter" font-size="21" font-weight="400" fill="#111111">les dades d’entrenament?</text>
-<text x="664" y="617" data-width="530" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Compareu el fragment recuperat amb</text>
-<text x="664" y="645" data-width="530" font-family="Inter" font-size="21" font-weight="400" fill="#111111">l’original i documenteu la diferència.</text>
+<text x="80" y="617" data-width="520" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="617">Quins controls i avaluacions ha fet sobre</tspan> <tspan x="80" y="645">les dades d’entrenament?</tspan></text>
+<text x="664" y="617" data-width="530" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="664" y="617">Compareu el fragment recuperat amb</tspan> <tspan x="664" y="645">l’original i documenteu la diferència.</tspan></text>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D23</title>
 <desc>Vegeu com els vint minuts guanyats en preparar es redueixen a deu quan es té en compte la revisió.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Mesureu quant trigueu a preparar i revisar una activitat amb IA i sense.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Mesureu quant trigueu a preparar i revisar una activitat amb IA i sense.</tspan> <tspan x="80" y="161">Què revisaríeu de la qualitat de les dues activitats abans de pagar el servei?</tspan></text>
 <text x="80" y="210" data-width="512" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Temps simulat en minuts</text>
 <rect x="80" y="249" width="21" height="21" fill="#A21CAF"/>
 <text x="117" y="267" data-width="204" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Preparació</text>
@@ -38,5 +38,4 @@
 <text x="881" y="444" data-width="311" font-family="Inter" font-size="23" font-weight="700" fill="#111111">18 − 8 = 10 min</text>
 <line x1="880" y1="477" x2="1185" y2="477" stroke="#D4D4D4" stroke-width="2"/>
 <text x="881" y="530" data-width="320" font-family="Inter" font-size="25" font-weight="700" fill="#A21CAF">20 − 10 = 10 min</text>
-<text x="80" y="637" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què revisaríeu de la qualitat de les dues activitats abans de pagar el servei?</text>
 </svg>

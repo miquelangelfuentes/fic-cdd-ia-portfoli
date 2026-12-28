@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D28</title>
 <desc>Associeu dues expressions del bot amb la comprensió i la disponibilitat que semblen prometre. Proposeu una resposta humana.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Llegiu el testimoni de 3CatInfo. Quines expectatives pot crear aquesta resposta fictícia?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Llegiu el testimoni de 3CatInfo. Quines expectatives pot crear aquesta resposta fictícia?</tspan> <tspan x="80" y="161">Assageu una resposta que obri una conversa i ofereixi suport d’una persona de confiança.</tspan></text>
 <rect rx="8" x="80" y="184" width="526" height="345" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="186" width="522" height="341" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="186" width="522" height="46" fill="#F4F4F4"/>
@@ -11,25 +11,20 @@
 <text x="166" y="215" data-width="431" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Conversa simulada</text>
 <line x1="80" y1="231" x2="606" y2="231" stroke="#D4D4D4" stroke-width="1"/>
 <rect rx="8" x="211" y="254" width="369" height="57" fill="#F1F1F1"/>
-<text x="236" y="291" data-width="351" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Avui m’he sentit molt sola.»</text>
+<text x="236" y="291" data-width="351" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"Avui m’he sentit molt sola."</text>
 <rect rx="8" x="102" y="339" width="465" height="140" fill="#FCEDF2"/>
-<text x="125" y="389" data-width="402" font-family="Inter" font-size="24" font-weight="700" fill="#111111">«Entenc com et sents.</text>
-<text x="125" y="438" data-width="431" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Sempre seré aquí per a tu.»</text>
-<text x="704" y="234" data-width="439" font-family="Inter" font-size="24" font-weight="700" fill="#BE185D">«Entenc»</text>
-<text x="704" y="278" data-width="504" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Pot semblar que el bot coneix el cas.</text>
-<text x="704" y="306" data-width="504" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Què sap del que ha passat abans</text>
-<text x="704" y="334" data-width="504" font-family="Inter" font-size="21" font-weight="400" fill="#111111">d’aquesta conversa?</text>
+<text x="125" y="389" data-width="402" font-family="Inter" font-size="24" font-weight="700" fill="#111111">"Entenc com et sents.</text>
+<text x="125" y="438" data-width="431" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Sempre seré aquí per a tu."</text>
+<text x="704" y="234" data-width="439" font-family="Inter" font-size="24" font-weight="700" fill="#BE185D">"Entenc"</text>
+<text x="704" y="278" data-width="504" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="704" y="278">Pot semblar que el bot coneix el cas.</tspan> <tspan x="704" y="306">Què sap del que ha passat abans</tspan> <tspan x="704" y="334">d’aquesta conversa?</tspan></text>
 <line x1="572" y1="382" x2="625" y2="382" stroke="#BE185D" stroke-width="3"/>
 <line x1="625" y1="382" x2="625" y2="228" stroke="#BE185D" stroke-width="3"/>
 <line x1="625" y1="228" x2="682" y2="228" stroke="#BE185D" stroke-width="3"/>
 <circle cx="572" cy="382" r="6" fill="#BE185D"/>
-<text x="704" y="393" data-width="439" font-family="Inter" font-size="24" font-weight="700" fill="#BE185D">«Sempre»</text>
-<text x="704" y="437" data-width="504" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Pot suggerir una disponibilitat</text>
-<text x="704" y="465" data-width="504" font-family="Inter" font-size="21" font-weight="400" fill="#111111">permanent. Què passa si el servei</text>
-<text x="704" y="493" data-width="504" font-family="Inter" font-size="21" font-weight="400" fill="#111111">deixa de funcionar?</text>
+<text x="704" y="393" data-width="439" font-family="Inter" font-size="24" font-weight="700" fill="#BE185D">"Sempre"</text>
+<text x="704" y="437" data-width="504" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="704" y="437">Pot suggerir una disponibilitat</tspan> <tspan x="704" y="465">permanent. Què passa si el servei</tspan> <tspan x="704" y="493">deixa de funcionar?</tspan></text>
 <line x1="572" y1="431" x2="648" y2="431" stroke="#BE185D" stroke-width="3"/>
 <line x1="648" y1="431" x2="648" y2="387" stroke="#BE185D" stroke-width="3"/>
 <line x1="648" y1="387" x2="682" y2="387" stroke="#BE185D" stroke-width="3"/>
 <circle cx="572" cy="431" r="6" fill="#BE185D"/>
-<text x="80" y="595" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Assageu una resposta que obri una conversa i ofereixi suport d’una persona de confiança.</text>
 </svg>

@@ -1,27 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2B, D8</title>
 <desc>El mateix avís serveix per reformular una instrucció o detectar una contradicció. La segona tasca exigeix contrastar dues fonts.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Un avís es pot resumir o contrastar amb el calendari. Compareu els dos encàrrecs abans de triar el model.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Un avís es pot resumir o contrastar amb el calendari. Compareu els dos encàrrecs abans de triar el model.</text>
 <rect x="80" y="206" width="425" height="390" rx="8" fill="#D4D4D4"/>
 <rect x="82" y="208" width="421" height="386" rx="6" fill="#FFFFFF"/>
 <rect x="80" y="206" width="425" height="48" rx="8" fill="#1D4ED8"/>
 <text x="95" y="238" data-width="405" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Documents simulats del centre</text>
 <text x="105" y="306" data-width="370" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Avís a les famílies</text>
-<text x="105" y="351" data-width="387" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Cal lliurar el permís abans</text>
-<text x="105" y="382" data-width="387" font-family="Inter" font-size="23" font-weight="400" fill="#111111">del 5 de novembre.»</text>
+<text x="105" y="351" data-width="387" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="105" y="351">"Cal lliurar el permís abans</tspan> <tspan x="105" y="382">del 5 de novembre."</tspan></text>
 <line x1="105" y1="420" x2="480" y2="420" stroke="#D4D4D4" stroke-width="2"/>
 <text x="105" y="472" data-width="370" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Calendari de secretaria</text>
-<text x="105" y="517" data-width="372" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Últim dia per lliurar el permís:</text>
-<text x="105" y="547" data-width="372" font-family="Inter" font-size="22" font-weight="400" fill="#111111">5 de novembre.»</text>
+<text x="105" y="517" data-width="372" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="105" y="517">"Últim dia per lliurar el permís:</tspan> <tspan x="105" y="547">5 de novembre."</tspan></text>
 <line x1="505" y1="300" x2="581" y2="300" stroke="#1D4ED8" stroke-width="3"/>
 <circle cx="581" cy="300" r="6" fill="#1D4ED8"/>
 <text x="615" y="264" data-width="590" font-family="Inter" font-size="24" font-weight="700" fill="#1D4ED8">Resposta ràpida</text>
-<text x="615" y="315" data-width="595" font-family="Inter" font-size="23" font-weight="700" fill="#111111">«Fes l’avís més breu.»</text>
-<text x="615" y="361" data-width="588" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Comproveu si conserva «abans del 5».</text>
+<text x="615" y="315" data-width="595" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"Fes l’avís més breu."</text>
+<text x="615" y="361" data-width="588" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Comproveu si conserva "abans del 5".</text>
 <line x1="505" y1="493" x2="581" y2="493" stroke="#1D4ED8" stroke-width="3"/>
 <circle cx="581" cy="493" r="6" fill="#1D4ED8"/>
 <text x="615" y="457" data-width="590" font-family="Inter" font-size="24" font-weight="700" fill="#1D4ED8">Més profunditat</text>
-<text x="615" y="508" data-width="595" font-family="Inter" font-size="23" font-weight="700" fill="#111111">«Els dos documents admeten el dia 5?»</text>
-<text x="615" y="554" data-width="588" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Demaneu que citi els dos fragments.</text>
-<text x="615" y="582" data-width="588" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Confirmeu el termini amb secretaria.</text>
+<text x="615" y="508" data-width="595" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"Els dos documents admeten el dia 5?"</text>
+<text x="615" y="554" data-width="588" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="615" y="554">Demaneu que citi els dos fragments.</tspan> <tspan x="615" y="582">Confirmeu el termini amb secretaria.</tspan></text>
 </svg>

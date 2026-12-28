@@ -1,20 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2A, D21</title>
 <desc>Llegiu la matriu per columnes per identificar què especifica cada indicació i què continua obert, fins i tot a la versió C.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Marqueu només les decisions que cada versió fixa explícitament. Compareu les tres columnes.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Marqueu només les decisions que cada versió fixa explícitament. Compareu les tres columnes.</text>
 <text x="80" y="216" data-width="345" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">Decisió</text>
 <text x="453" y="216" data-width="66" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">A</text>
 <text x="560" y="216" data-width="66" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">B</text>
 <text x="667" y="216" data-width="66" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">C</text>
 <rect x="797" y="185" width="403" height="422" rx="8" fill="#F4F4F4"/>
 <text x="820" y="235" data-width="370" font-family="Inter" font-size="22" font-weight="700" fill="#2563EB">Prova amb la versió C</text>
-<text x="820" y="298" data-width="361" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El model escriu «Benvolgudes</text>
-<text x="820" y="326" data-width="361" font-family="Inter" font-size="21" font-weight="400" fill="#111111">famílies» i afegeix una</text>
-<text x="820" y="354" data-width="361" font-family="Inter" font-size="21" font-weight="400" fill="#111111">salutació de comiat.</text>
+<text x="820" y="298" data-width="361" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="820" y="298">El model escriu "Benvolgudes</tspan> <tspan x="820" y="326">famílies" i afegeix una</tspan> <tspan x="820" y="354">salutació de comiat.</tspan></text>
 <line x1="820" y1="402" x2="1174" y2="402" stroke="#D4D4D4" stroke-width="2"/>
 <text x="820" y="458" data-width="353" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Havíeu demanat aquest to?</text>
-<text x="820" y="511" data-width="354" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Si el registre és important,</text>
-<text x="820" y="539" data-width="354" font-family="Inter" font-size="21" font-weight="400" fill="#111111">afegiu-ne un exemple.</text>
+<text x="820" y="511" data-width="354" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="820" y="511">Si el registre és important,</tspan> <tspan x="820" y="539">afegiu-ne un exemple.</tspan></text>
 <line x1="80" y1="243" x2="735" y2="243" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="280" data-width="355" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Reescriure l’avís</text>
 <rect x="447" y="260" width="24" height="24" fill="#2563EB"/>

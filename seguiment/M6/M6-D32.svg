@@ -1,32 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D32</title>
 <desc>Reformuleu una petició vaga perquè preservi una acció que permet observar l’aprenentatge.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Indiqueu què ha de conservar la IA. Compareu els riscos de quatre consignes.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Indiqueu què ha de conservar la IA. Compareu els riscos de quatre consignes.</text>
 <text x="80" y="207" data-width="267" font-family="Inter" font-size="22" font-weight="700" fill="#BE123C">Petició</text>
 <text x="347" y="207" data-width="377" font-family="Inter" font-size="22" font-weight="700" fill="#BE123C">Què es podria perdre?</text>
 <text x="724" y="207" data-width="476" font-family="Inter" font-size="22" font-weight="700" fill="#BE123C">Indicació més precisa</text>
 <line x1="80" y1="228" x2="1200" y2="228" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="264" data-width="259" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Simplifica-ho.»</text>
-<text x="347" y="264" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">L’explicació de com es</text>
-<text x="347" y="292" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">comparen les dades.</text>
-<text x="724" y="264" data-width="468" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Usa frases curtes i mantén</text>
-<text x="724" y="292" data-width="468" font-family="Inter" font-size="21" font-weight="400" fill="#111111">l’exemple de comparació.»</text>
+<text x="80" y="264" data-width="259" font-family="Inter" font-size="21" font-weight="700" fill="#111111">"Simplifica-ho."</text>
+<text x="347" y="264" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="347" y="264">L’explicació de com es</tspan> <tspan x="347" y="292">comparen les dades.</tspan></text>
+<text x="724" y="264" data-width="468" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="724" y="264">"Usa frases curtes i mantén</tspan> <tspan x="724" y="292">l’exemple de comparació."</tspan></text>
 <line x1="80" y1="329" x2="1200" y2="329" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="365" data-width="259" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Fes-ho més breu.»</text>
-<text x="347" y="365" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Una segona observació</text>
-<text x="347" y="393" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">per comprovar el resultat.</text>
-<text x="724" y="365" data-width="468" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Escurça la introducció i conserva</text>
-<text x="724" y="393" data-width="468" font-family="Inter" font-size="21" font-weight="400" fill="#111111">les dues observacions.»</text>
+<text x="80" y="365" data-width="259" font-family="Inter" font-size="21" font-weight="700" fill="#111111">"Fes-ho més breu."</text>
+<text x="347" y="365" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="347" y="365">Una segona observació</tspan> <tspan x="347" y="393">per comprovar el resultat.</tspan></text>
+<text x="724" y="365" data-width="468" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="724" y="365">"Escurça la introducció i conserva</tspan> <tspan x="724" y="393">les dues observacions."</tspan></text>
 <line x1="80" y1="430" x2="1200" y2="430" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="466" data-width="259" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Fes-ho atractiu.»</text>
-<text x="347" y="466" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La pregunta del grup, si només</text>
-<text x="347" y="494" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">s’hi afegeix decoració.</text>
-<text x="724" y="466" data-width="468" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Comença amb dues dades que</text>
-<text x="724" y="494" data-width="468" font-family="Inter" font-size="21" font-weight="400" fill="#111111">el grup vulgui explicar.»</text>
+<text x="80" y="466" data-width="259" font-family="Inter" font-size="21" font-weight="700" fill="#111111">"Fes-ho atractiu."</text>
+<text x="347" y="466" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="347" y="466">La pregunta del grup, si només</tspan> <tspan x="347" y="494">s’hi afegeix decoració.</tspan></text>
+<text x="724" y="466" data-width="468" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="724" y="466">"Comença amb dues dades que</tspan> <tspan x="724" y="494">el grup vulgui explicar."</tspan></text>
 <line x1="80" y1="531" x2="1200" y2="531" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="567" data-width="259" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Fes-ho útil.»</text>
-<text x="347" y="567" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El propòsit de l’activitat</text>
-<text x="347" y="595" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i a qui s’adreça.</text>
-<text x="724" y="567" data-width="468" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Ajuda el grup de 4t a justificar</text>
-<text x="724" y="595" data-width="468" font-family="Inter" font-size="21" font-weight="400" fill="#111111">una proposta al consell.»</text>
+<text x="80" y="567" data-width="259" font-family="Inter" font-size="21" font-weight="700" fill="#111111">"Fes-ho útil."</text>
+<text x="347" y="567" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="347" y="567">El propòsit de l’activitat</tspan> <tspan x="347" y="595">i a qui s’adreça.</tspan></text>
+<text x="724" y="567" data-width="468" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="724" y="567">"Ajuda el grup de 4t a justificar</tspan> <tspan x="724" y="595">una proposta al consell."</tspan></text>
 </svg>

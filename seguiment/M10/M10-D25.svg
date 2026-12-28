@@ -22,7 +22,7 @@
 <circle cx="669" cy="222" r="14" fill="#15803D"/>
 <circle cx="669" cy="222" r="11" fill="#F4F4F4"/>
 <line x1="679" y1="232" x2="693" y2="246" stroke="#15803D" stroke-width="4"/>
-<text x="716" y="233" data-width="464" font-family="Inter" font-size="23" font-weight="700" fill="#111111">“peer feedback”  “writing”</text>
+<text x="716" y="233" data-width="464" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"peer feedback"  "writing"</text>
 <text x="653" y="303" data-width="531" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Resultats simulats</text>
 <rect x="656" y="336" width="43" height="54" fill="#15803D"/>
 <rect x="658" y="338" width="39" height="50" fill="#FFFFFF"/>

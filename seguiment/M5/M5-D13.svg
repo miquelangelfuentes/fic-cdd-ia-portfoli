@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D13</title>
 <desc>Resseguiu tres decisions fins a trobar una font, adaptar una activitat o generar només una part nova.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Prepareu una activitat sobre el cicle de l’aigua. Decidiu què necessiteu abans de generar material.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Prepareu una activitat sobre el cicle de l’aigua. Decidiu què necessiteu abans de generar material.</tspan> <tspan x="80" y="161">Si cal generar, trieu el model més senzill que resolgui bé la tasca i comproveu el resultat.</tspan></text>
 <circle cx="105" cy="217" r="21" fill="#C026D3"/>
 <text x="98" y="224" data-width="36" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">1</text>
 <text x="148" y="223" data-width="376" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Només us falta una dada?</text>
@@ -14,8 +14,7 @@
 <line x1="605" y1="216" x2="594" y2="209" stroke="#C026D3" stroke-width="3"/>
 <text x="527" y="199" data-width="60" font-family="Inter" font-size="19" font-weight="700" fill="#C026D3">Sí</text>
 <text x="641" y="223" data-width="554" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Consulteu la font</text>
-<text x="641" y="266" data-width="561" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Busqueu la definició d’evaporació en una</text>
-<text x="641" y="294" data-width="561" font-family="Inter" font-size="21" font-weight="400" fill="#111111">font científica i conserveu-ne l’enllaç.</text>
+<text x="641" y="266" data-width="561" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="641" y="266">Busqueu la definició d’evaporació en una</tspan> <tspan x="641" y="294">font científica i conserveu-ne l’enllaç.</tspan></text>
 <circle cx="105" cy="359" r="21" fill="#C026D3"/>
 <text x="98" y="366" data-width="36" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">2</text>
 <text x="148" y="365" data-width="376" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Ja teniu una activitat útil?</text>
@@ -28,8 +27,7 @@
 <line x1="605" y1="358" x2="594" y2="351" stroke="#C026D3" stroke-width="3"/>
 <text x="527" y="341" data-width="60" font-family="Inter" font-size="19" font-weight="700" fill="#C026D3">Sí</text>
 <text x="641" y="365" data-width="554" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Adapteu el que ja teniu</text>
-<text x="641" y="408" data-width="561" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Reutilitzeu l’esquema i canvieu la pregunta</text>
-<text x="641" y="436" data-width="561" font-family="Inter" font-size="21" font-weight="400" fill="#111111">per ajustar-la al nivell del grup.</text>
+<text x="641" y="408" data-width="561" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="641" y="408">Reutilitzeu l’esquema i canvieu la pregunta</tspan> <tspan x="641" y="436">per ajustar-la al nivell del grup.</tspan></text>
 <circle cx="105" cy="501" r="21" fill="#C026D3"/>
 <text x="98" y="508" data-width="36" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">3</text>
 <text x="148" y="507" data-width="376" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Cal un recurs nou?</text>
@@ -38,8 +36,5 @@
 <line x1="605" y1="500" x2="594" y2="493" stroke="#C026D3" stroke-width="3"/>
 <text x="527" y="483" data-width="60" font-family="Inter" font-size="19" font-weight="700" fill="#C026D3">Sí</text>
 <text x="641" y="507" data-width="554" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Genereu només el que falta</text>
-<text x="641" y="550" data-width="561" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Proveu primer una pregunta de text.</text>
-<text x="641" y="578" data-width="561" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Què aportaria una animació a l’aprenentatge?</text>
-<rect rx="8" x="80" y="604" width="1120" height="58" fill="#FAEDFB"/>
-<text x="99" y="642" data-width="1088" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Si cal generar, trieu el model més senzill que resolgui bé la tasca i comproveu el resultat.</text>
+<text x="641" y="550" data-width="561" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="641" y="550">Proveu primer una pregunta de text.</tspan> <tspan x="641" y="578">Què aportaria una animació a l’aprenentatge?</tspan></text>
 </svg>

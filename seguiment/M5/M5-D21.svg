@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D21</title>
 <desc>Compareu una subscripció obligatòria, la revisió externalitzada i la retirada d’una funció. Distingiu qui pot modificar cada condició.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Casos ficticis. Assenyaleu la barrera que introdueix cada servei i qui en rep les conseqüències.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Trieu un cas fictici i identifiqueu qui troba una barrera. Escriviu</tspan> <tspan x="80" y="161">una pregunta per al proveïdor i una mesura que el centre pugui aplicar ara.</tspan></text>
 <text x="80" y="213" data-width="355" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">1   Tasca a casa</text>
 <line x1="80" y1="239" x2="415" y2="239" stroke="#D4D4D4" stroke-width="2"/>
 <text x="464" y="213" data-width="355" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">2   Revisió externa</text>
@@ -38,13 +38,7 @@
 <text x="853" y="375" data-width="247" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Pla nou</text>
 <line x1="1120" y1="360" x2="1136" y2="376" stroke="#111111" stroke-width="4"/>
 <line x1="1136" y1="360" x2="1120" y2="376" stroke="#111111" stroke-width="4"/>
-<text x="80" y="468" data-width="357" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Per enviar la resposta,</text>
-<text x="80" y="496" data-width="357" font-family="Inter" font-size="21" font-weight="700" fill="#111111">activeu el pla de pagament.»</text>
-<text x="464" y="468" data-width="357" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Una empresa externa revisa</text>
-<text x="464" y="496" data-width="357" font-family="Inter" font-size="21" font-weight="700" fill="#111111">les respostes de l’assistent.»</text>
-<text x="848" y="468" data-width="357" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«A partir de dilluns, exportar</text>
-<text x="848" y="496" data-width="357" font-family="Inter" font-size="21" font-weight="700" fill="#111111">activitats serà de pagament.»</text>
-<rect rx="8" x="80" y="566" width="1120" height="82" fill="#F3EEFC"/>
-<text x="105" y="599" data-width="1080" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Trieu un cas. Escriviu una pregunta per al proveïdor i una mesura que pugui aplicar el centre</text>
-<text x="105" y="630" data-width="1080" font-family="Inter" font-size="21" font-weight="400" fill="#111111">sense esperar que canviïn les condicions del servei.</text>
+<text x="80" y="468" data-width="357" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="468">"Per enviar la resposta,</tspan> <tspan x="80" y="496">activeu el pla de pagament."</tspan></text>
+<text x="464" y="468" data-width="357" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="464" y="468">"Una empresa externa revisa</tspan> <tspan x="464" y="496">les respostes de l’assistent."</tspan></text>
+<text x="848" y="468" data-width="357" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="848" y="468">"A partir de dilluns, exportar</tspan> <tspan x="848" y="496">activitats serà de pagament."</tspan></text>
 </svg>

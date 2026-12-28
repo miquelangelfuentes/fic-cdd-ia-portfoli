@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D14</title>
 <desc>Localitzeu a la petició revisada les condicions que en el primer xat només apareixen després de tres correccions.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Compareu dues consultes sobre evaporació. Quines peticions us podríeu estalviar?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Compareu les peticions i deseu la indicació útil. Reviseu les funcions</tspan> <tspan x="80" y="161">automàtiques. Per estimar el consum cal mesurar els recursos de cada resposta.</tspan></text>
 <rect rx="8" x="80" y="182" width="505" height="363" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="184" width="501" height="359" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="184" width="501" height="46" fill="#F4F4F4"/>
@@ -19,20 +19,15 @@
 <text x="726" y="213" data-width="464" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Una petició preparada</text>
 <line x1="640" y1="229" x2="1199" y2="229" stroke="#D4D4D4" stroke-width="1"/>
 <rect rx="8" x="103" y="249" width="457" height="48" fill="#EEEEEE"/>
-<text x="120" y="281" data-width="431" font-family="Inter" font-size="20" font-weight="700" fill="#111111">«Fes una activitat sobre l’aigua.»</text>
+<text x="120" y="281" data-width="431" font-family="Inter" font-size="20" font-weight="700" fill="#111111">"Fes una activitat sobre l’aigua."</text>
 <rect rx="8" x="103" y="318" width="457" height="48" fill="#FAEDFB"/>
-<text x="120" y="350" data-width="431" font-family="Inter" font-size="20" font-weight="400" fill="#111111">«Que sigui per a cinquè.»</text>
+<text x="120" y="350" data-width="431" font-family="Inter" font-size="20" font-weight="400" fill="#111111">"Que sigui per a cinquè."</text>
 <rect rx="8" x="103" y="387" width="457" height="48" fill="#FAEDFB"/>
-<text x="120" y="419" data-width="431" font-family="Inter" font-size="20" font-weight="400" fill="#111111">«Només una pregunta.»</text>
+<text x="120" y="419" data-width="431" font-family="Inter" font-size="20" font-weight="400" fill="#111111">"Només una pregunta."</text>
 <rect rx="8" x="103" y="456" width="457" height="48" fill="#FAEDFB"/>
-<text x="120" y="488" data-width="431" font-family="Inter" font-size="20" font-weight="400" fill="#111111">«Afegeix una pista breu.»</text>
-<text x="664" y="278" data-width="507" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Escriu una pregunta per a cinquè</text>
-<text x="664" y="308" data-width="507" font-family="Inter" font-size="22" font-weight="400" fill="#111111">sobre per què s’asseca un bassal.</text>
-<text x="664" y="338" data-width="507" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Afegeix una pista de deu paraules</text>
-<text x="664" y="368" data-width="507" font-family="Inter" font-size="22" font-weight="400" fill="#111111">com a màxim. No donis la solució.»</text>
+<text x="120" y="488" data-width="431" font-family="Inter" font-size="20" font-weight="400" fill="#111111">"Afegeix una pista breu."</text>
+<text x="664" y="278" data-width="507" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="664" y="278">"Escriu una pregunta per a cinquè</tspan> <tspan x="664" y="308">sobre per què s’asseca un bassal.</tspan> <tspan x="664" y="338">Afegeix una pista de deu paraules</tspan> <tspan x="664" y="368">com a màxim. No donis la solució."</tspan></text>
 <line x1="663" y1="417" x2="1171" y2="417" stroke="#D4D4D4" stroke-width="2"/>
 <text x="664" y="461" data-width="505" font-family="Inter" font-size="21" font-weight="700" fill="#C026D3">Abans d’enviar</text>
 <text x="664" y="502" data-width="502" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Comproveu el nivell, la tasca i l’extensió.</text>
-<text x="80" y="592" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Deseu la indicació útil i reviseu quines funcions automàtiques teniu activades.</text>
-<text x="80" y="635" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#111111">El recompte mostra peticions. Per comparar el consum caldria mesurar els recursos de cada resposta.</text>
 </svg>

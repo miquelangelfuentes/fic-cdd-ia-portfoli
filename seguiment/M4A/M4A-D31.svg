@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D31</title>
 <desc>Seguiu dos registres fins a la preferència que se’n podria extreure. Reformuleu la metàfora i identifiqueu què es perd en resumir.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Anthropic fa servir «somiar» per descriure una operació de memòria entre sessions. Exemple fictici.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Anthropic fa servir "somiar" per descriure una operació de memòria entre sessions. Exemple fictici.</text>
 <text x="80" y="217" data-width="490" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Registres de dues sessions</text>
 <text x="652" y="217" data-width="535" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Informació que es podria recuperar</text>
 <rect x="82" y="257" width="68" height="76" fill="#BE185D"/>
@@ -11,7 +11,7 @@
 <line x1="91" y1="292" x2="140" y2="292" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="91" y1="303" x2="122.8" y2="303" stroke="#D4D4D4" stroke-width="3"/>
 <text x="171" y="282" data-width="370" font-family="Inter" font-size="19" font-weight="700" fill="#BE185D">Sessió 1</text>
-<text x="171" y="315" data-width="373" font-family="Inter" font-size="20" font-weight="400" fill="#111111">«Fes servir una recta numèrica.»</text>
+<text x="171" y="315" data-width="373" font-family="Inter" font-size="20" font-weight="400" fill="#111111">"Fes servir una recta numèrica."</text>
 <line x1="518" y1="291" x2="597" y2="352" stroke="#BE185D" stroke-width="3"/>
 <rect x="82" y="380" width="68" height="76" fill="#BE185D"/>
 <rect x="84" y="382" width="64" height="72" fill="#FFFFFF"/>
@@ -20,7 +20,7 @@
 <line x1="91" y1="415" x2="140" y2="415" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="91" y1="426" x2="122.8" y2="426" stroke="#D4D4D4" stroke-width="3"/>
 <text x="171" y="405" data-width="370" font-family="Inter" font-size="19" font-weight="700" fill="#BE185D">Sessió 2</text>
-<text x="171" y="438" data-width="373" font-family="Inter" font-size="20" font-weight="400" fill="#111111">«Representa la suma amb barres.»</text>
+<text x="171" y="438" data-width="373" font-family="Inter" font-size="20" font-weight="400" fill="#111111">"Representa la suma amb barres."</text>
 <line x1="518" y1="414" x2="597" y2="352" stroke="#BE185D" stroke-width="3"/>
 <circle cx="597" cy="352" r="10" fill="#BE185D"/>
 <line x1="602" y1="352" x2="670" y2="352" stroke="#BE185D" stroke-width="3"/>
@@ -28,13 +28,10 @@
 <line x1="670" y1="352" x2="659" y2="345" stroke="#BE185D" stroke-width="3"/>
 <rect rx="8" x="686" y="279" width="510" height="147" fill="#FCEDF2"/>
 <text x="708" y="323" data-width="475" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Resum inferit pel sistema</text>
-<text x="708" y="366" data-width="468" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Per explicar les fraccions,</text>
-<text x="708" y="396" data-width="468" font-family="Inter" font-size="22" font-weight="400" fill="#111111">prefereix exemples visuals.»</text>
+<text x="708" y="366" data-width="468" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="708" y="366">"Per explicar les fraccions,</tspan> <tspan x="708" y="396">prefereix exemples visuals."</tspan></text>
 <line x1="80" y1="496" x2="1200" y2="496" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="547" data-width="526" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Què descriu la metàfora?</text>
-<text x="80" y="594" data-width="525" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El sistema revisa registres i en resumeix</text>
-<text x="80" y="624" data-width="525" font-family="Inter" font-size="22" font-weight="400" fill="#111111">una possible preferència.</text>
+<text x="80" y="594" data-width="525" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="594">El sistema revisa registres i en resumeix</tspan> <tspan x="80" y="624">una possible preferència.</tspan></text>
 <text x="660" y="547" data-width="538" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Què pot induir a pensar?</text>
-<text x="660" y="594" data-width="537" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Que el programa dorm o viu experiències.</text>
-<text x="660" y="624" data-width="537" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Quin detall s’ha perdut en el resum?</text>
+<text x="660" y="594" data-width="537" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="660" y="594">Que el programa dorm o viu experiències.</tspan> <tspan x="660" y="624">Quin detall s’ha perdut en el resum?</tspan></text>
 </svg>

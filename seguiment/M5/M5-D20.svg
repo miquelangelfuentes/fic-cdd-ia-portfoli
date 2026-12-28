@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D20</title>
 <desc>Seguiu les connexions entre el centre, les famílies, la plataforma i les persones que revisen les respostes. Distingiu tres responsabilitats.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">El centre proposa una tasca amb IA a casa. De qui depèn que tothom la pugui completar?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">El centre proposa una tasca amb IA a casa. De qui depèn que tothom la pugui completar?</tspan> <tspan x="80" y="161">Trieu una connexió i expliqueu què hauria de comprovar el centre abans d’encarregar la tasca.</tspan></text>
 <text x="80" y="214" data-width="572" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Qui intervé en l’activitat?</text>
 <line x1="175" y1="318" x2="175" y2="465" stroke="#6D28D9" stroke-width="3"/>
 <line x1="239" y1="293" x2="471" y2="293" stroke="#6D28D9" stroke-width="3"/>
@@ -61,13 +61,9 @@
 <circle cx="536" cy="413" r="21" fill="#6D28D9"/>
 <text x="530" y="420" data-width="35" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">3</text>
 <text x="680" y="223" data-width="529" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">1   Autonomia del centre</text>
-<text x="721" y="265" data-width="480" font-family="Inter" font-size="20" font-weight="400" fill="#111111">El proveïdor pot retirar una funció.</text>
-<text x="721" y="292" data-width="480" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Quina alternativa té el centre?</text>
+<text x="721" y="265" data-width="480" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="721" y="265">El proveïdor pot retirar una funció.</tspan> <tspan x="721" y="292">Quina alternativa té el centre?</tspan></text>
 <text x="680" y="349" data-width="529" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">2   Equitat d’accés</text>
-<text x="721" y="391" data-width="480" font-family="Inter" font-size="20" font-weight="400" fill="#111111">La tasca demana un dispositiu i connexió.</text>
-<text x="721" y="418" data-width="480" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Què passa si una família no en té?</text>
+<text x="721" y="391" data-width="480" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="721" y="391">La tasca demana un dispositiu i connexió.</tspan> <tspan x="721" y="418">Què passa si una família no en té?</tspan></text>
 <text x="680" y="475" data-width="529" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">3   Condicions laborals</text>
-<text x="721" y="517" data-width="480" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Qui examina les respostes i amb quines</text>
-<text x="721" y="544" data-width="480" font-family="Inter" font-size="20" font-weight="400" fill="#111111">garanties si el servei és extern?</text>
-<text x="80" y="641" data-width="1118" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Trieu una connexió i expliqueu què hauria de comprovar el centre abans d’encarregar la tasca.</text>
+<text x="721" y="517" data-width="480" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="721" y="517">Qui examina les respostes i amb quines</tspan> <tspan x="721" y="544">garanties si el servei és extern?</tspan></text>
 </svg>

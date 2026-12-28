@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D10</title>
 <desc>Compareu dos perfils d’instal·lació amb la mateixa escala. La proporció elèctrica no mesura els litres d’aigua utilitzats.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">De cada 100 unitats d’electricitat, quantes es dediquen a refrigerar i controlar l’ambient?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Compareu el consum elèctric de la refrigeració. Per estimar l’ús d’aigua</tspan> <tspan x="80" y="161">de dos centres, quines dades del sistema i del clima local demanaríeu?</tspan></text>
 <text x="80" y="209" data-width="1110" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Pes de la refrigeració i del control ambiental en el consum elèctric total</text>
-<text x="80" y="292" data-width="312" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Centre de gran escala</text>
-<text x="80" y="320" data-width="312" font-family="Inter" font-size="21" font-weight="700" fill="#111111">molt eficient</text>
+<text x="80" y="292" data-width="312" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="292">Centre de gran escala</tspan> <tspan x="80" y="320">molt eficient</tspan></text>
 <rect x="412" y="276" width="26" height="52" fill="#C026D3"/>
 <rect x="443" y="276" width="26" height="52" fill="#D4D4D4"/>
 <rect x="474" y="276" width="26" height="52" fill="#D4D4D4"/>
@@ -27,8 +26,7 @@
 <rect x="1001" y="276" width="26" height="52" fill="#D4D4D4"/>
 <rect x="443" y="276" width="10.4" height="52" fill="#C026D3"/>
 <text x="1050" y="311" data-width="151" font-family="Inter" font-size="25" font-weight="700" fill="#111111">≈ 7 %</text>
-<text x="80" y="406" data-width="312" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Centre empresarial</text>
-<text x="80" y="434" data-width="312" font-family="Inter" font-size="21" font-weight="700" fill="#111111">menys eficient</text>
+<text x="80" y="406" data-width="312" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="406">Centre empresarial</tspan> <tspan x="80" y="434">menys eficient</tspan></text>
 <rect x="412" y="390" width="26" height="52" fill="#C026D3"/>
 <rect x="443" y="390" width="26" height="52" fill="#C026D3"/>
 <rect x="474" y="390" width="26" height="52" fill="#C026D3"/>
@@ -54,8 +52,5 @@
 <line x1="640" y1="416" x2="629" y2="409" stroke="#111111" stroke-width="3"/>
 <text x="1050" y="425" data-width="151" font-family="Inter" font-size="25" font-weight="700" fill="#111111">> 30 %</text>
 <text x="411" y="489" data-width="640" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Cada segment representa un 5 % del consum total.</text>
-<rect rx="8" x="80" y="527" width="1120" height="90" fill="#FAEDFB"/>
-<text x="101" y="565" data-width="1086" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Per estimar l’ús d’aigua cal conèixer el sistema de refrigeració i les condicions locals.</text>
-<text x="101" y="598" data-width="1084" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quina dada demanaríeu per comparar dos centres situats en municipis diferents?</text>
-<a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"><text x="774" y="661" data-width="435" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">IEA, Energy demand from AI (2025)</text></a>
+<a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"><text x="774" y="661" data-width="435" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">IEA, Energy demand from AI (2025)</text></a>
 </svg>

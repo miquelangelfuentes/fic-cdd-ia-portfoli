@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D13</title>
 <desc>Compareu els canvis en les qualificacions dels deures i dels exàmens. Distingiu un descens màxim d’una mitjana.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">3CatInfo descriu un estudi amb 26.811 estudiants de secundària a la Xina. Compareu les notes.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">3CatInfo descriu un estudi amb 26.811 estudiants de secundària a la Xina. Compareu les notes.</tspan> <tspan x="80" y="161">Per avaluar què han après, proposeu un problema nou sense ajuda i demaneu que l’expliquin.</tspan></text>
 <text x="80" y="219" data-width="718" font-family="Inter" font-size="22" font-weight="700" fill="#6D28D9">Canvi de nota respecte d’abans de fer servir IA</text>
 <line x1="223" y1="260" x2="223" y2="487" stroke="#D4D4D4" stroke-width="1"/>
 <text x="195" y="523" data-width="109" font-family="Inter" font-size="18" font-weight="400" fill="#111111">-20 %</text>
@@ -22,12 +22,6 @@
 <text x="80" y="425" data-width="135" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Examen</text>
 <text x="80" y="456" data-width="140" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Sense IA</text>
 <text x="816" y="221" data-width="395" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Com llegim les dades?</text>
-<text x="816" y="280" data-width="387" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Als deures, l’alumnat obtenia</text>
-<text x="816" y="308" data-width="387" font-family="Inter" font-size="21" font-weight="400" fill="#111111">notes més altes i acabava</text>
-<text x="816" y="336" data-width="387" font-family="Inter" font-size="21" font-weight="400" fill="#111111">abans.</text>
-<text x="816" y="403" data-width="390" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Als exàmens, les notes van</text>
-<text x="816" y="431" data-width="390" font-family="Inter" font-size="21" font-weight="400" fill="#111111">arribar a baixar un 20 %.</text>
-<text x="816" y="459" data-width="390" font-family="Inter" font-size="21" font-weight="400" fill="#111111">És el descens màxim citat.</text>
-<rect rx="8" x="80" y="554" width="1120" height="62" fill="#F0EBFD"/>
-<text x="100" y="594" data-width="1092" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Per avaluar què han après, proposeu un problema nou sense ajuda i demaneu que l’expliquin.</text>
+<text x="816" y="280" data-width="387" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="816" y="280">Als deures, l’alumnat obtenia</tspan> <tspan x="816" y="308">notes més altes i acabava</tspan> <tspan x="816" y="336">abans.</tspan></text>
+<text x="816" y="403" data-width="390" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="816" y="403">Als exàmens, les notes van</tspan> <tspan x="816" y="431">arribar a baixar un 20 %.</tspan> <tspan x="816" y="459">És el descens màxim citat.</tspan></text>
 </svg>

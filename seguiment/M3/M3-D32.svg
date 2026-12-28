@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M3, D32</title>
 <desc>Distingiu la puntuació social que trasllada conductes entre contextos de la inferència biomètrica d’emocions a l’aula.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Localitzeu la dada que fa servir cada sistema i expliqueu per què no s’hauria d’implantar a l’aula.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Localitzeu la dada que fa servir cada sistema i expliqueu per què no s’hauria d’implantar a l’aula.</text>
 <text x="80" y="214" data-width="566" font-family="Inter" font-size="25" font-weight="700" fill="#0E7490">Puntuació social perjudicial</text>
 <text x="681" y="214" data-width="530" font-family="Inter" font-size="25" font-weight="700" fill="#0E7490">Inferència d’emocions a l’aula</text>
 <line x1="109" y1="386" x2="541" y2="386" stroke="#D4D4D4" stroke-width="3"/>
@@ -26,15 +26,9 @@
 <circle cx="768" cy="344" r="7" fill="#0E7490"/>
 <circle cx="744" cy="373" r="7" fill="#0E7490"/>
 <circle cx="790" cy="373" r="7" fill="#0E7490"/>
-<text x="887" y="317" data-width="320" font-family="Inter" font-size="22" font-weight="400" fill="#111111">La càmera analitza</text>
-<text x="887" y="347" data-width="320" font-family="Inter" font-size="22" font-weight="400" fill="#111111">dades biomètriques</text>
-<text x="887" y="377" data-width="320" font-family="Inter" font-size="22" font-weight="400" fill="#111111">de la cara.</text>
+<text x="887" y="317" data-width="320" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="887" y="317">La càmera analitza</tspan> <tspan x="887" y="347">dades biomètriques</tspan> <tspan x="887" y="377">de la cara.</tspan></text>
 <text x="80" y="481" data-width="548" font-family="Inter" font-size="22" font-weight="700" fill="#111111">El centre exclou un alumne d’una sortida.</text>
-<text x="80" y="535" data-width="535" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La puntuació condiciona el tracte que rep</text>
-<text x="80" y="563" data-width="535" font-family="Inter" font-size="21" font-weight="400" fill="#111111">en un context diferent del que va originar</text>
-<text x="80" y="591" data-width="535" font-family="Inter" font-size="21" font-weight="400" fill="#111111">les dades.</text>
+<text x="80" y="535" data-width="535" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="535">La puntuació condiciona el tracte que rep</tspan> <tspan x="80" y="563">en un context diferent del que va originar</tspan> <tspan x="80" y="591">les dades.</tspan></text>
 <text x="681" y="481" data-width="537" font-family="Inter" font-size="22" font-weight="700" fill="#111111">El sistema atribueix tristesa a l’alumna.</text>
-<text x="681" y="535" data-width="523" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La prohibició admet excepcions per motius</text>
-<text x="681" y="563" data-width="523" font-family="Inter" font-size="21" font-weight="400" fill="#111111">mèdics o de seguretat. En aquest exemple</text>
-<text x="681" y="591" data-width="523" font-family="Inter" font-size="21" font-weight="400" fill="#111111">no se’n dona cap.</text>
+<text x="681" y="535" data-width="523" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="681" y="535">La prohibició admet excepcions per motius</tspan> <tspan x="681" y="563">mèdics o de seguretat. En aquest exemple</tspan> <tspan x="681" y="591">no se’n dona cap.</tspan></text>
 </svg>

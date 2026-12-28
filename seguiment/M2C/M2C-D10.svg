@@ -1,27 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2C, D10</title>
 <desc>Una objecció sobre la roba estesa fa visible que l’explicació inicial confon evaporació i ebullició.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Assageu una explicació en veu alta. Demaneu a l’assistent que faci d’alumne i expressi un dubte.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Assageu una explicació en veu alta. Demaneu a l’assistent que faci d’alumne i expressi un dubte.</text>
 <text x="80" y="215" data-width="624" font-family="Inter" font-size="23" font-weight="700" fill="#0369A1">Conversa simulada</text>
 <line x1="101" y1="271" x2="101" y2="555" stroke="#0369A1" stroke-width="3"/>
 <circle cx="101" cy="270" r="10" fill="#0369A1"/>
 <text x="137" y="277" data-width="541" font-family="Inter" font-size="20" font-weight="700" fill="#0369A1">Docent</text>
-<text x="137" y="321" data-width="558" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«L’aigua s’evapora quan bull.»</text>
+<text x="137" y="321" data-width="558" font-family="Inter" font-size="22" font-weight="400" fill="#111111">"L’aigua s’evapora quan bull."</text>
 <circle cx="101" cy="402" r="10" fill="#0369A1"/>
 <text x="137" y="409" data-width="541" font-family="Inter" font-size="20" font-weight="700" fill="#0369A1">Assistent en el paper d’alumne</text>
-<text x="137" y="453" data-width="558" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«I la roba estesa? S’asseca sense bullir.»</text>
+<text x="137" y="453" data-width="558" font-family="Inter" font-size="22" font-weight="400" fill="#111111">"I la roba estesa? S’asseca sense bullir."</text>
 <circle cx="101" cy="534" r="10" fill="#0369A1"/>
 <text x="137" y="541" data-width="541" font-family="Inter" font-size="20" font-weight="700" fill="#0369A1">Docent</text>
-<text x="137" y="585" data-width="558" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Tens raó. L’aigua també pot passar a vapor</text>
-<text x="137" y="615" data-width="558" font-family="Inter" font-size="22" font-weight="400" fill="#111111">a temperatura ambient.»</text>
+<text x="137" y="585" data-width="558" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="137" y="585">"Tens raó. L’aigua també pot passar a vapor</tspan> <tspan x="137" y="615">a temperatura ambient."</tspan></text>
 <rect x="737" y="199" width="463" height="428" rx="8" fill="#F4F4F4"/>
 <text x="760" y="255" data-width="424" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Què ha revelat el dubte?</text>
-<text x="760" y="316" data-width="420" font-family="Inter" font-size="22" font-weight="400" fill="#111111">La primera frase pot fer pensar</text>
-<text x="760" y="346" data-width="420" font-family="Inter" font-size="22" font-weight="400" fill="#111111">que l’aigua només s’evapora</text>
-<text x="760" y="376" data-width="420" font-family="Inter" font-size="22" font-weight="400" fill="#111111">quan bull.</text>
+<text x="760" y="316" data-width="420" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="760" y="316">La primera frase pot fer pensar</tspan> <tspan x="760" y="346">que l’aigua només s’evapora</tspan> <tspan x="760" y="376">quan bull.</tspan></text>
 <line x1="760" y1="422" x2="1177" y2="422" stroke="#D4D4D4" stroke-width="2"/>
 <text x="760" y="480" data-width="413" font-family="Inter" font-size="22" font-weight="700" fill="#0369A1">Proveu un altre torn</text>
-<text x="760" y="534" data-width="410" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Demaneu un contraexemple</text>
-<text x="760" y="562" data-width="410" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i reviseu l’explicació abans</text>
-<text x="760" y="590" data-width="410" font-family="Inter" font-size="21" font-weight="400" fill="#111111">de portar-la a classe.</text>
+<text x="760" y="534" data-width="410" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="760" y="534">Demaneu un contraexemple</tspan> <tspan x="760" y="562">i reviseu l’explicació abans</tspan> <tspan x="760" y="590">de portar-la a classe.</tspan></text>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M3, D49</title>
 <desc>Dues produccions fictícies sumen sis punts amb necessitats diferents. Compareu els components abans de proposar el suport.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Un sistema assigna reforç a partir d’una prova. Quina informació es perd si només compta la nota?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Un sistema assigna reforç a partir d’una prova. Quina informació es perd si només compta la</tspan> <tspan x="80" y="161">nota? Cada habilitat val 5 punts. Una mateixa nota no justifica, per si sola, el mateix suport.</tspan></text>
 <text x="80" y="221" data-width="621" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Cas fictici sobre 10 punts</text>
 <rect x="80" y="271" width="21" height="21" fill="#0E7490"/>
 <text x="114" y="290" data-width="262" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Comprensió literal</text>
@@ -19,14 +19,9 @@
 <text x="244" y="503" data-width="48" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">2</text>
 <text x="442" y="503" data-width="52" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">4</text>
 <text x="605" y="504" data-width="95" font-family="Inter" font-size="22" font-weight="700" fill="#111111">6/10</text>
-
 <text x="745" y="241" data-width="436" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Decisió automàtica</text>
-<text x="745" y="300" data-width="433" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El sistema envia els dos alumnes</text>
-<text x="745" y="330" data-width="433" font-family="Inter" font-size="22" font-weight="400" fill="#111111">al mateix grup de reforç.</text>
+<text x="745" y="300" data-width="433" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="745" y="300">El sistema envia els dos alumnes</tspan> <tspan x="745" y="330">al mateix grup de reforç.</tspan></text>
 <line x1="745" y1="372" x2="1172" y2="372" stroke="#D4D4D4" stroke-width="2"/>
 <text x="745" y="431" data-width="441" font-family="Inter" font-size="22" font-weight="700" fill="#0E7490">Revisió docent</text>
-<text x="745" y="484" data-width="440" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Llegiu les respostes originals.</text>
-<text x="745" y="512" data-width="440" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quina habilitat exploraríeu amb</text>
-<text x="745" y="540" data-width="440" font-family="Inter" font-size="21" font-weight="400" fill="#111111">cada alumne abans de decidir?</text>
-<text x="80" y="651" data-width="1115" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Cada habilitat val 5 punts. Una mateixa nota no justifica, per si sola, el mateix suport.</text>
+<text x="745" y="484" data-width="440" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="745" y="484">Llegiu les respostes originals.</tspan> <tspan x="745" y="512">Quina habilitat exploraríeu amb</tspan> <tspan x="745" y="540">cada alumne abans de decidir?</tspan></text>
 </svg>

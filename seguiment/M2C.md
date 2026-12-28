@@ -1,6 +1,8 @@
-# M2C · Com podem interactuar amb la IA a través de diferents formats?
+# M2C, Com podem interactuar amb la IA a través de diferents formats?
 
-[Registre de progrés](PROGRES-MODULS.md) · Revisat · 39/39 diapositives
+**[Auditoria retroactiva del llibre d’estil](AUDITORIA-ESTIL.md).** Els 16 gràfics amb SVG tenen ara 486 elements natius. Les taules reflecteixen la revisió. Els recomptes anteriors del relat corresponen a la conversió inicial.
+
+[Registre de progrés](PROGRES-MODULS.md), Revisat, 39/39 diapositives
 
 ## Una mateixa observació en formats diferents
 
@@ -14,30 +16,30 @@ La comparació d’etapes del M1, les representacions de dades del M8 i les simu
 
 | SVG | Composició | Tasca docent | Peces |
 |---|---|---|---:|
-| [D8](M2C/M2C-D8.svg) | Dictat i transcripció amb el canvi destacat | Compareu «sense» i «amb» en una transcripció simulada i expliqueu com canvia el dibuix que ha de fer l’alumnat. | 34 |
-| [D10](M2C/M2C-D10.svg) | Diàleg i contraexemple | Una objecció sobre la roba estesa fa visible que l’explicació inicial confon evaporació i ebullició. | 25 |
-| [D12](M2C/M2C-D12.svg) | Dues modalitats en paral·lel | Llegiu una columna sencera per provar el dictat o la conversa i distingiu què es pot revisar en cada cas. | 26 |
-| [D15](M2C/M2C-D15.svg) | Barres amb base zero i lectura crítica | El volum baixa de 100 a 70 mL. El gràfic sol no permet assegurar que la causa sigui la calor. | 34 |
-| [D17](M2C/M2C-D17.svg) | Intervals parcials i canvi total | Comproveu quina diferència correspon a cada interval. Distingiu un descens de 20 mL en un dia de 30 mL en tot el període. | 28 |
-| [D20](M2C/M2C-D20.svg) | Recipients a la mateixa escala | Manteniu la forma del recipient i l’escala perquè el canvi de nivell es pugui comparar sense confondre’l amb un canvi de mida. | 50 |
-| [D21](M2C/M2C-D21.svg) | Indicació i control visual | Cada fragment de la indicació té una prova visible, des de l’alineació de les bases fins al nombre de marques. | 34 |
+| [D8](M2C/M2C-D8.svg) | Dictat i transcripció amb el canvi destacat | Compareu "sense" i "amb" en una transcripció simulada i expliqueu com canvia el dibuix que ha de fer l’alumnat. | 31 |
+| [D10](M2C/M2C-D10.svg) | Diàleg i contraexemple | Una objecció sobre la roba estesa fa visible que l’explicació inicial confon evaporació i ebullició. | 20 |
+| [D12](M2C/M2C-D12.svg) | Dues modalitats en paral·lel | Llegiu una columna sencera per provar el dictat o la conversa i distingiu què es pot revisar en cada cas. | 20 |
+| [D15](M2C/M2C-D15.svg) | Barres amb base zero i lectura crítica | El volum baixa de 100 a 70 mL. El gràfic sol no permet assegurar que la causa sigui la calor. | 32 |
+| [D17](M2C/M2C-D17.svg) | Intervals parcials i canvi total | Comproveu quina diferència correspon a cada interval. Distingiu un descens de 20 mL en un dia de 30 mL en tot el període. | 25 |
+| [D20](M2C/M2C-D20.svg) | Recipients a la mateixa escala | Manteniu la forma del recipient i l’escala perquè el canvi de nivell es pugui comparar sense confondre’l amb un canvi de mida. | 48 |
+| [D21](M2C/M2C-D21.svg) | Indicació i control visual | Cada fragment de la indicació té una prova visible, des de l’alineació de les bases fins al nombre de marques. | 28 |
 | [D23](M2C/M2C-D23.svg) | Dues pistes sobre un eix temporal | Alineeu l’entrada de la veu amb la baixada de la música i comproveu a l’escolta si s’entén la primera frase. | 27 |
-| [D24](M2C/M2C-D24.svg) | Encàrrec i prova auditiva | Distingiu la durada, l’ambient, el timbre i el canvi d’intensitat. Relacioneu cada petició amb una comprovació auditiva. | 35 |
-| [D26](M2C/M2C-D26.svg) | Proves de visió i d’escolta | Per comparar nivells cal veure l’escala. Per seguir una narració cal sentir les paraules. Cada prova demana un ajust diferent. | 53 |
-| [D29](M2C/M2C-D29.svg) | Dos intents del qüestionari | Dues pantalles simulades mostren com ha de reaccionar el recurs davant un error d’interval i davant la resposta correcta. | 48 |
-| [D30](M2C/M2C-D30.svg) | Comportament i prova amb teclat | Relacioneu el comportament demanat amb una prova concreta del càlcul, el retorn, la navegació i el segon intent. | 36 |
-| [D33](M2C/M2C-D33.svg) | Canvi de llengua i retorn | Distingiu la confirmació escrita del canvi de la prova real. Canvieu de català a anglès i torneu al català. | 16 |
-| [D36](M2C/M2C-D36.svg) | Mostres abans i després | Compareu quina evidència convé conservar en un dictat i en una conversa. Documenteu només l’opció que hàgiu provat. | 26 |
-| [D37](M2C/M2C-D37.svg) | Corbes de volum amb una entrada de veu comuna | Observeu com avançar la baixada del volum deixa espai per a la primera paraula. Apliqueu el mateix criteri de prova al format escollit. | 32 |
+| [D24](M2C/M2C-D24.svg) | Encàrrec i prova auditiva | Distingiu la durada, l’ambient, el timbre i el canvi d’intensitat. Relacioneu cada petició amb una comprovació auditiva. | 28 |
+| [D26](M2C/M2C-D26.svg) | Proves de visió i d’escolta | Per comparar nivells cal veure l’escala. Per seguir una narració cal sentir les paraules. Cada prova demana un ajust diferent. | 52 |
+| [D29](M2C/M2C-D29.svg) | Dos intents del qüestionari | Dues pantalles simulades mostren com ha de reaccionar el recurs davant un error d’interval i davant la resposta correcta. | 46 |
+| [D30](M2C/M2C-D30.svg) | Comportament i prova amb teclat | Relacioneu el comportament demanat amb una prova concreta del càlcul, el retorn, la navegació i el segon intent. | 28 |
+| [D33](M2C/M2C-D33.svg) | Canvi de llengua i retorn | Distingiu la confirmació escrita del canvi de la prova real. Canvieu de català a anglès i torneu al català. | 13 |
+| [D36](M2C/M2C-D36.svg) | Mostres abans i després | Compareu quina evidència convé conservar en un dictat i en una conversa. Documenteu només l’opció que hàgiu provat. | 25 |
+| [D37](M2C/M2C-D37.svg) | Corbes de volum amb una entrada de veu comuna | Observeu com avançar la baixada del volum deixa espai per a la primera paraula. Apliqueu el mateix criteri de prova al format escollit. | 28 |
 | [D38](M2C/M2C-D38.svg) | Matriu de tasques, entrades, resultats i proves | Distingiu una imatge que aporta dades d’una imatge que cal generar i trieu la prova segons el format de sortida. | 35 |
 
 ## Pistes per a la posada en comú
 
-- D8–12. «Sense» i «amb» demanen dibuixos diferents. L’aigua pot evaporar-se a temperatura ambient. La pregunta sobre la roba estesa ajuda a detectar la confusió amb l’ebullició.
-- D15–17. Del dia 1 al 3 el volum baixa 30 mL. Del dia 2 al 3 baixa 20 mL. Les dades no permeten atribuir la baixada a la calor.
-- D20–21. Compareu l’alineació de les bases, la separació de les marques i el nivell de 70 mL. Una imatge amb escales diferents pot induir a error.
-- D23–26 i D37. La veu entra al segon 5. Compareu si la música ja ha baixat en aquell instant. Les corbes són guions de producció, no mesures d’un enregistrament.
-- D29–33. Distingiu una resposta que dona una pista d’una que només assenyala l’error. La captura de Canvas mostra canvis anunciats. La prova del selector forma part de l’activitat de l’equip docent.
+- D8-12. "Sense" i "amb" demanen dibuixos diferents. L’aigua pot evaporar-se a temperatura ambient. La pregunta sobre la roba estesa ajuda a detectar la confusió amb l’ebullició.
+- D15-17. Del dia 1 al 3 el volum baixa 30 mL. Del dia 2 al 3 baixa 20 mL. Les dades no permeten atribuir la baixada a la calor.
+- D20-21. Compareu l’alineació de les bases, la separació de les marques i el nivell de 70 mL. Una imatge amb escales diferents pot induir a error.
+- D23-26 i D37. La veu entra al segon 5. Compareu si la música ja ha baixat en aquell instant. Les corbes són guions de producció, no mesures d’un enregistrament.
+- D29-33. Distingiu una resposta que dona una pista d’una que només assenyala l’error. La captura de Canvas mostra canvis anunciats. La prova del selector forma part de l’activitat de l’equip docent.
 
 ## Redacció i control
 

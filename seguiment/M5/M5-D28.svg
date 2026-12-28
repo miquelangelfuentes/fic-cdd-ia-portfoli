@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D28</title>
 <desc>Distingiu entre mostrar un recurs a classe, enviar-lo a un servei extern i publicar-lo. Resoleu els dubtes abans de pujar el fitxer.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Abans de pujar un fitxer, comproveu si en podeu autoritzar aquest ús i la publicació posterior.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Abans de pujar un fitxer, comproveu si en podeu autoritzar aquest ús i la publicació posterior.</tspan> <tspan x="80" y="161">Poder mostrar un material a classe no implica que el pugueu enviar a un servei extern.</tspan></text>
 <text x="80" y="211" data-width="509" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Materials de partida</text>
 <text x="449" y="211" data-width="365" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Què cal verificar?</text>
 <text x="885" y="211" data-width="314" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Si falta permís</text>
@@ -13,10 +13,8 @@
 <line x1="90" y1="292" x2="121" y2="292" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="90" y1="303" x2="111" y2="303" stroke="#D4D4D4" stroke-width="3"/>
 <text x="151" y="297" data-width="291" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Guió del centre</text>
-<text x="449" y="283" data-width="407" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Qui té els drets d’explotació?</text>
-<text x="449" y="310" data-width="407" font-family="Inter" font-size="20" font-weight="400" fill="#111111">L’ús previst hi està inclòs?</text>
-<text x="886" y="283" data-width="316" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Confirmeu-ho amb</text>
-<text x="886" y="310" data-width="316" font-family="Inter" font-size="20" font-weight="400" fill="#111111">el titular dels drets.</text>
+<text x="449" y="283" data-width="407" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="449" y="283">Qui té els drets d’explotació?</tspan> <tspan x="449" y="310">L’ús previst hi està inclòs?</tspan></text>
+<text x="886" y="283" data-width="316" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="886" y="283">Confirmeu-ho amb</tspan> <tspan x="886" y="310">el titular dels drets.</tspan></text>
 <line x1="80" y1="340" x2="1200" y2="340" stroke="#D4D4D4" stroke-width="2"/>
 <rect x="81" y="353" width="50" height="65" fill="#881337"/>
 <rect x="83" y="355" width="46" height="61" fill="#FFFFFF"/>
@@ -25,10 +23,8 @@
 <line x1="90" y1="388" x2="121" y2="388" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="90" y1="399" x2="111" y2="399" stroke="#D4D4D4" stroke-width="3"/>
 <text x="151" y="393" data-width="291" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Dibuix d’un alumne</text>
-<text x="449" y="379" data-width="407" font-family="Inter" font-size="20" font-weight="400" fill="#111111">L’alumne n’és l’autor. Quines</text>
-<text x="449" y="406" data-width="407" font-family="Inter" font-size="20" font-weight="400" fill="#111111">autoritzacions teniu per a cada ús?</text>
-<text x="886" y="379" data-width="316" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Feu un dibuix propi</text>
-<text x="886" y="406" data-width="316" font-family="Inter" font-size="20" font-weight="400" fill="#111111">sense dades personals.</text>
+<text x="449" y="379" data-width="407" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="449" y="379">L’alumne n’és l’autor. Quines</tspan> <tspan x="449" y="406">autoritzacions teniu per a cada ús?</tspan></text>
+<text x="886" y="379" data-width="316" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="886" y="379">Feu un dibuix propi</tspan> <tspan x="886" y="406">sense dades personals.</tspan></text>
 <line x1="80" y1="436" x2="1200" y2="436" stroke="#D4D4D4" stroke-width="2"/>
 <rect x="81" y="449" width="50" height="65" fill="#881337"/>
 <rect x="83" y="451" width="46" height="61" fill="#FFFFFF"/>
@@ -37,10 +33,6 @@
 <line x1="90" y1="484" x2="121" y2="484" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="90" y1="495" x2="111" y2="495" stroke="#D4D4D4" stroke-width="3"/>
 <text x="151" y="489" data-width="291" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Pàgina d’un llibre</text>
-<text x="449" y="475" data-width="407" font-family="Inter" font-size="20" font-weight="400" fill="#111111">La llicència permet carregar-la</text>
-<text x="449" y="502" data-width="407" font-family="Inter" font-size="20" font-weight="400" fill="#111111">i reproduir-la al web?</text>
-<text x="886" y="475" data-width="316" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Busqueu una alternativa</text>
-<text x="886" y="502" data-width="316" font-family="Inter" font-size="20" font-weight="400" fill="#111111">amb permisos compatibles.</text>
-<rect rx="8" x="80" y="554" width="1120" height="62" fill="#FCEDF2"/>
-<text x="102" y="594" data-width="1071" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Poder mostrar un material a classe no implica que el pugueu enviar a un servei extern.</text>
+<text x="449" y="475" data-width="407" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="449" y="475">La llicència permet carregar-la</tspan> <tspan x="449" y="502">i reproduir-la al web?</tspan></text>
+<text x="886" y="475" data-width="316" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="886" y="475">Busqueu una alternativa</tspan> <tspan x="886" y="502">amb permisos compatibles.</tspan></text>
 </svg>

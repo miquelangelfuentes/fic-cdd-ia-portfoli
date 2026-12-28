@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D22</title>
 <desc>Localitzeu el màxim i la mediana de nou observacions simulades. Expliqueu què amagaria un anunci basat només en el màxim.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Llegiu l’anunci fictici. Comproveu si el màxim que destaca representa l’experiència habitual del grup.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Llegiu l’anunci fictici. Comproveu si el màxim que destaca representa l’experiència habitual</tspan> <tspan x="80" y="161">del grup. Ordeneu les nou dades. Quantes hores ha estalviat la persona que ocupa el cinquè lloc?</tspan></text>
 <rect rx="8" x="80" y="190" width="424" height="365" fill="#A21CAF"/>
 <rect rx="6" x="82" y="192" width="420" height="361" fill="#FAEDFB"/>
-<text x="106" y="234" data-width="374" font-family="Inter" font-size="19" font-weight="700" fill="#A21CAF">PLA PROFESSIONAL</text>
+<text x="106" y="234" data-width="374" font-family="Inter" font-size="19" font-weight="700" fill="#A21CAF">Pla professional</text>
 <text x="106" y="294" data-width="370" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Estalvieu fins a</text>
 <text x="106" y="380" data-width="374" font-family="Inter" font-size="67" font-weight="700" fill="#A21CAF">5 hores</text>
 <text x="106" y="424" data-width="369" font-family="Inter" font-size="26" font-weight="700" fill="#111111">cada setmana</text>
@@ -35,8 +35,6 @@
 <circle cx="1144" cy="448" r="14" fill="#111111"/>
 <line x1="577" y1="476" x2="1164" y2="476" stroke="#111111" stroke-width="3"/>
 <text x="725" y="560" data-width="455" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Hores d’estalvi setmanal</text>
-<text x="895" y="340" data-width="315" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Només un docent</text>
-<text x="895" y="368" data-width="315" font-family="Inter" font-size="21" font-weight="700" fill="#111111">arriba al màxim.</text>
+<text x="895" y="340" data-width="315" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="895" y="340">Només un docent</tspan> <tspan x="895" y="368">arriba al màxim.</tspan></text>
 <line x1="1088" y1="380" x2="1144" y2="421" stroke="#111111" stroke-width="2"/>
-<text x="80" y="633" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Ordeneu les nou dades. Quantes hores ha estalviat la persona que ocupa el cinquè lloc?</text>
 </svg>

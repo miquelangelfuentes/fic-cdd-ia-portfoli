@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D25</title>
 <desc>Diferencieu la varietat que admet una escena inventada dels trets que s’han de documentar en una reconstrucció històrica.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">El 2024, Gemini va generar imatges amb errors històrics. Compareu què cal verificar en dos encàrrecs.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">El 2024, Gemini va generar imatges amb errors històrics. Compareu què cal verificar en</tspan> <tspan x="80" y="161">dos encàrrecs. Quina informació de la segona imatge hauria de provenir d’una font històrica?</tspan></text>
 <text x="80" y="216" data-width="525" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Escena oberta</text>
 <text x="671" y="216" data-width="536" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Reconstrucció històrica</text>
-<text x="80" y="270" data-width="550" font-family="Inter" font-size="22" font-weight="700" fill="#111111">«Dibuixa persones passejant un gos.»</text>
-<text x="671" y="270" data-width="540" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Representa un papa concret del segle XVI.»</text>
+<text x="80" y="270" data-width="550" font-family="Inter" font-size="22" font-weight="700" fill="#111111">"Dibuixa persones passejant un gos."</text>
+<text x="671" y="270" data-width="540" font-family="Inter" font-size="21" font-weight="700" fill="#111111">"Representa un papa concret del segle XVI."</text>
 <circle cx="120" cy="351" r="7" fill="#581C87"/>
 <line x1="120" y1="361" x2="120" y2="385" stroke="#581C87" stroke-width="6"/>
 <line x1="109" y1="368" x2="131" y2="368" stroke="#581C87" stroke-width="4"/>
@@ -52,11 +52,7 @@
 <line x1="694" y1="364" x2="733" y2="364" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="783" y1="368" x2="825" y2="368" stroke="#581C87" stroke-width="3"/>
 <text x="845" y="342" data-width="350" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Retrat datat</text>
-<text x="845" y="381" data-width="344" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Identitat, indumentària</text>
-<text x="845" y="408" data-width="344" font-family="Inter" font-size="20" font-weight="400" fill="#111111">i context de l’època</text>
-<text x="80" y="493" data-width="522" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Hi ha moltes respostes possibles.</text>
-<text x="80" y="523" data-width="522" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Observeu qui apareix i qui hi falta.</text>
-<text x="671" y="493" data-width="527" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Contrasteu els detalls amb fonts d’arxiu.</text>
-<text x="671" y="521" data-width="527" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La versemblança visual és insuficient.</text>
-<text x="80" y="604" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#581C87">Quina informació de la segona imatge hauria de provenir d’una font històrica?</text>
+<text x="845" y="381" data-width="344" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="845" y="381">Identitat, indumentària</tspan> <tspan x="845" y="408">i context de l’època</tspan></text>
+<text x="80" y="493" data-width="522" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="493">Hi ha moltes respostes possibles.</tspan> <tspan x="80" y="523">Observeu qui apareix i qui hi falta.</tspan></text>
+<text x="671" y="493" data-width="527" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="671" y="493">Contrasteu els detalls amb fonts d’arxiu.</tspan> <tspan x="671" y="521">La versemblança visual és insuficient.</tspan></text>
 </svg>

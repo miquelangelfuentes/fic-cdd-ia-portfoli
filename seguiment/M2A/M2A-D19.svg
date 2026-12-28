@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2A, D19</title>
 <desc>Detecteu quin dels dos terminis s’ha perdut i convertiu l’omissió en una instrucció precisa per al torn següent.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Llegiu l’avís i la resposta simulada. Podria una família saber quan ha de lliurar l’autorització?</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Llegiu l’avís i la resposta simulada. Podria una família saber quan ha de lliurar l’autorització?</text>
 <text x="80" y="222" data-width="504" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">Avís de partida</text>
 <line x1="113" y1="334" x2="568" y2="334" stroke="#111111" stroke-width="3"/>
 <circle cx="178" cy="334" r="12" fill="#2563EB"/>
@@ -13,12 +13,11 @@
 <rect x="635" y="196" width="565" height="249" rx="8" fill="#D4D4D4"/>
 <rect x="637" y="198" width="561" height="245" rx="6" fill="#FFFFFF"/>
 <text x="660" y="242" data-width="506" font-family="Inter" font-size="20" font-weight="700" fill="#2563EB">Docent</text>
-<text x="660" y="282" data-width="515" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Fes l’avís més breu.»</text>
+<text x="660" y="282" data-width="515" font-family="Inter" font-size="23" font-weight="400" fill="#111111">"Fes l’avís més breu."</text>
 <line x1="660" y1="311" x2="1174" y2="311" stroke="#D4D4D4" stroke-width="2"/>
 <text x="660" y="351" data-width="507" font-family="Inter" font-size="20" font-weight="700" fill="#2563EB">Resposta de la IA</text>
-<text x="660" y="393" data-width="521" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Porteu l’autorització per al 12 de novembre.»</text>
+<text x="660" y="393" data-width="521" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"Porteu l’autorització per al 12 de novembre."</text>
 <rect x="80" y="502" width="1120" height="119" rx="8" fill="#F4F4F4"/>
 <text x="104" y="548" data-width="316" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">Torn següent</text>
-<text x="375" y="548" data-width="808" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Distingeix la data de la sortida del termini per lliurar</text>
-<text x="375" y="583" data-width="810" font-family="Inter" font-size="23" font-weight="400" fill="#111111">l’autorització. Conserva l’expressió “abans del 5”.»</text>
+<text x="375" y="548" data-width="808" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="375" y="548">"Distingeix la data de la sortida del termini per lliurar</tspan> <tspan x="375" y="583">l’autorització. Conserva l’expressió "abans del 5"."</tspan></text>
 </svg>

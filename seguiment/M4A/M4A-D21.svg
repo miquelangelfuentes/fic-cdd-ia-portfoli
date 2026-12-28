@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D21</title>
 <desc>Distingiu el 76 % de respostes de l’estudi 1 de les medianes 50 i 19 sobre una escala d’1 a 100 a l’estudi 3.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Compareu dos estudis de Bonnefon i col. Què canvia entre aprovar un criteri i comprar un vehicle?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Compareu dos estudis de Bonnefon i col. Què canvia entre aprovar un criteri i comprar</tspan> <tspan x="80" y="161">un vehicle? Per què seria incorrecte afirmar que el 19 % compraria el segon vehicle?</tspan></text>
 <text x="80" y="215" data-width="463" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Estudi 1 (182 participants)</text>
 <text x="606" y="215" data-width="599" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Estudi 3 (259 participants)</text>
 <text x="80" y="264" data-width="488" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Judici moral</text>
@@ -33,8 +33,7 @@
 <circle cx="216" cy="428" r="11" fill="#D4D4D4"/>
 <text x="281" y="377" data-width="243" font-family="Inter" font-size="48" font-weight="700" fill="#A21CAF">76 %</text>
 <text x="279" y="415" data-width="259" font-family="Inter" font-size="20" font-weight="400" fill="#111111">del grup</text>
-<text x="80" y="488" data-width="509" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Consideraven més moral sacrificar</text>
-<text x="80" y="516" data-width="509" font-family="Inter" font-size="21" font-weight="400" fill="#111111">un passatger per salvar deu vianants.</text>
+<text x="80" y="488" data-width="509" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="488">Consideraven més moral sacrificar</tspan> <tspan x="80" y="516">un passatger per salvar deu vianants.</tspan></text>
 <line x1="558" y1="194" x2="558" y2="557" stroke="#D4D4D4" stroke-width="2"/>
 <text x="606" y="311" data-width="583" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Protegir els ocupants</text>
 <line x1="620" y1="346" x2="1140" y2="346" stroke="#D4D4D4" stroke-width="4"/>
@@ -49,7 +48,6 @@
 <text x="610" y="483" data-width="46" font-family="Inter" font-size="18" font-weight="400" fill="#111111">1</text>
 <text x="1108" y="483" data-width="79" font-family="Inter" font-size="18" font-weight="400" fill="#111111">100</text>
 <text x="605" y="529" data-width="584" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Mediana de la resposta en una escala d’1 a 100.</text>
-<text x="80" y="608" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Per què seria incorrecte afirmar que el 19 % compraria el segon vehicle?</text>
-<a href="https://www.science.org/doi/10.1126/science.aaf2654"><text x="629" y="682" data-width="577" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Bonnefon, Shariff i Rahwan (2016), Science</text></a>
+<a href="https://www.science.org/doi/10.1126/science.aaf2654"><text x="629" y="682" data-width="577" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">Bonnefon, Shariff i Rahwan (2016), Science</text></a>
 <text x="80" y="560" data-width="490" font-family="Inter" font-size="18" font-weight="400" fill="#111111">Cada punt equival a 4 punts percentuals.</text>
 </svg>

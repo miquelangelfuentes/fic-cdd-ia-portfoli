@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2A, D39</title>
 <desc>Distingiu les variables del text que es manté i comproveu si el patró serveix per a un altre grup.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Compartiu al banc del centre una indicació i marqueu quines parts ha d’adaptar un altre docent.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Compartiu al banc del centre una indicació i marqueu quines parts ha d’adaptar un altre docent.</text>
 <text x="80" y="213" data-width="330" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Fitxa del banc</text>
 <text x="393" y="213" data-width="806" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Adaptar una explicació de ciències</text>
 <line x1="80" y1="248" x2="1200" y2="248" stroke="#D4D4D4" stroke-width="2"/>
@@ -11,17 +11,15 @@
 <text x="80" y="378" data-width="300" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Indicació</text>
 <line x1="80" y1="464" x2="1200" y2="464" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="506" data-width="300" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què cal adaptar</text>
-<text x="393" y="506" data-width="818" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Per a 2n d’ESO, indiqueu els termes «mitosi» i «cromosomes».</text>
-<text x="393" y="533" data-width="818" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Enganxeu el text de partida a continuació.</text>
+<text x="393" y="506" data-width="818" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="393" y="506">Per a 2n d’ESO, indiqueu els termes "mitosi" i "cromosomes".</tspan> <tspan x="393" y="533">Enganxeu el text de partida a continuació.</tspan></text>
 <line x1="80" y1="564" x2="1200" y2="564" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="606" data-width="300" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què hem après</text>
-<text x="393" y="606" data-width="818" font-family="Inter" font-size="20" font-weight="400" fill="#111111">El model pot conservar els termes i ometre una idea. Demaneu a un company</text>
-<text x="393" y="633" data-width="818" font-family="Inter" font-size="20" font-weight="400" fill="#111111">que comprovi si encara s’explica què es divideix.</text>
-<text x="393" y="378" data-width="287" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Adapta aquest text a</text>
+<text x="393" y="606" data-width="818" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="393" y="606">El model pot conservar els termes i ometre una idea. Demaneu a un company</tspan> <tspan x="393" y="633">que comprovi si encara s’explica què es divideix.</tspan></text>
+<text x="393" y="378" data-width="287" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"Adapta aquest text a</text>
 <rect x="622" y="348" width="116" height="43" rx="8" fill="#111111"/>
 <text x="638" y="378" data-width="102" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">[nivell]</text>
 <text x="753" y="378" data-width="326" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i conserva els termes</text>
 <rect x="984" y="348" width="193" height="43" rx="8" fill="#111111"/>
 <text x="1000" y="378" data-width="182" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">[llista de mots].</text>
-<text x="393" y="429" data-width="810" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Explica cada concepte amb una frase breu.»</text>
+<text x="393" y="429" data-width="810" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Explica cada concepte amb una frase breu."</text>
 </svg>

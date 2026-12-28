@@ -1,18 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2A, D30</title>
 <desc>Separeu una resposta literal de la inferència que relaciona un paraigua moll i els bassals amb la pluja.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Voleu cinc preguntes de comprensió. Llegiu el text i compareu una pregunta de cada prova.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Voleu cinc preguntes de comprensió. Llegiu el text i compareu una pregunta de cada prova.</text>
 <rect x="80" y="189" width="1120" height="92" rx="8" fill="#F4F4F4"/>
-<text x="100" y="246" data-width="1090" font-family="Inter" font-size="23" font-weight="700" fill="#111111">«La Jana va deixar el paraigua moll a l’entrada. Els bassals reflectien els fanals.»</text>
+<text x="100" y="246" data-width="1090" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"La Jana va deixar el paraigua moll a l’entrada. Els bassals reflectien els fanals."</text>
 <text x="80" y="346" data-width="538" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Primera indicació</text>
-<text x="80" y="393" data-width="539" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Crea cinc preguntes sobre el text.»</text>
+<text x="80" y="393" data-width="539" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"Crea cinc preguntes sobre el text."</text>
 <line x1="80" y1="462" x2="602" y2="462" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="508" data-width="539" font-family="Inter" font-size="23" font-weight="700" fill="#111111">On deixa el paraigua la Jana?</text>
 <text x="80" y="556" data-width="539" font-family="Inter" font-size="22" font-weight="400" fill="#111111">A l’entrada.</text>
 <text x="80" y="607" data-width="535" font-family="Inter" font-size="21" font-weight="700" fill="#0F766E">La resposta apareix al text.</text>
 <text x="664" y="346" data-width="538" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Indicació refinada</text>
-<text x="664" y="393" data-width="539" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Fes que dues preguntes demanin deduir</text>
-<text x="664" y="421" data-width="539" font-family="Inter" font-size="21" font-weight="400" fill="#111111">informació i justificar-la amb dues pistes.»</text>
+<text x="664" y="393" data-width="539" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="664" y="393">"Fes que dues preguntes demanin deduir</tspan> <tspan x="664" y="421">informació i justificar-la amb dues pistes."</tspan></text>
 <line x1="664" y1="462" x2="1186" y2="462" stroke="#D4D4D4" stroke-width="2"/>
 <text x="664" y="508" data-width="539" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Què fa pensar que ha plogut?</text>
 <text x="664" y="556" data-width="539" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El paraigua moll i els bassals.</text>

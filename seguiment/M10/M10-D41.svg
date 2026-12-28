@@ -18,8 +18,7 @@
 <line x1="128" y1="475" x2="149" y2="475" stroke="#0E7C80" stroke-width="2"/>
 <line x1="128" y1="486" x2="149" y2="486" stroke="#0E7C80" stroke-width="2"/>
 <text x="179" y="480" data-width="335" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Eina</text>
-<text x="179" y="520" data-width="337" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quadern on comparo</text>
-<text x="179" y="548" data-width="337" font-family="Inter" font-size="21" font-weight="400" fill="#111111">dues versions del text</text>
+<text x="179" y="520" data-width="337" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="179" y="520">Quadern on comparo</tspan> <tspan x="179" y="548">dues versions del text</tspan></text>
 <rect x="513" y="258" width="658" height="344" fill="#0E7C80"/>
 <rect x="515" y="260" width="654" height="340" fill="#FFFFFF"/>
 <text x="540" y="304" data-width="580" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">La meva xarxa professional</text>
@@ -36,8 +35,7 @@
 <rect x="805" y="525" width="32" height="12" fill="#FFFFFF"/>
 <text x="604" y="498" data-width="85" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Jo</text>
 <text x="878" y="360" data-width="281" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Tutora de 2n</text>
-<text x="878" y="398" data-width="282" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Em deixa una mostra</text>
-<text x="878" y="424" data-width="282" font-family="Inter" font-size="19" font-weight="400" fill="#111111">d’escriptura.</text>
+<text x="878" y="398" data-width="282" font-family="Inter" font-size="19" font-weight="400" fill="#111111"><tspan x="878" y="398">Em deixa una mostra</tspan> <tspan x="878" y="424">d’escriptura.</tspan></text>
 <text x="878" y="511" data-width="273" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Grup de Nus</text>
 <text x="878" y="548" data-width="283" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Revisa el meu criteri.</text>
 </svg>

@@ -18,6 +18,5 @@
 <circle cx="911" cy="390" r="9" fill="#FFFFFF"/>
 <line x1="911" y1="411" x2="911" y2="453" stroke="#075985" stroke-width="3"/>
 <text x="701" y="494" data-width="505" font-family="Inter" font-size="25" font-weight="700" fill="#075985">Si falta una comprovació,</text>
-<text x="701" y="534" data-width="490" font-family="Inter" font-size="24" font-weight="400" fill="#111111">atureu l’enviament i consulteu</text>
-<text x="701" y="566" data-width="490" font-family="Inter" font-size="24" font-weight="400" fill="#111111">el responsable del centre.</text>
+<text x="701" y="534" data-width="490" font-family="Inter" font-size="24" font-weight="400" fill="#111111"><tspan x="701" y="534">atureu l’enviament i consulteu</tspan> <tspan x="701" y="566">el responsable del centre.</tspan></text>
 </svg>

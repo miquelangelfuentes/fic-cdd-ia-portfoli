@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D22</title>
 <desc>Distingiu un taló alt d’una sola plana i registreu per separat els casos dubtosos sense excloure’ls del total.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Fixeu un criteri de classificació abans de comptar. Apliqueu-lo a vint dibuixos seguits de «shoe».</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Fixeu un criteri de classificació abans de comptar. Apliqueu-lo a vint dibuixos seguits</tspan> <tspan x="80" y="161">de "shoe". Els tres dibuixos són exemples. Feu el recompte sobre la captura que heu triat.</tspan></text>
 <line x1="82" y1="223" x2="101" y2="228" stroke="#581C87" stroke-width="3"/>
 <line x1="101" y1="228" x2="114" y2="214" stroke="#581C87" stroke-width="3"/>
 <line x1="114" y1="214" x2="141" y2="235" stroke="#581C87" stroke-width="3"/>
@@ -61,5 +61,4 @@
 <text x="97" y="595" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">4</text>
 <text x="144" y="593" data-width="294" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Proposeu una prova</text>
 <text x="451" y="593" data-width="741" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Com sabríeu si el model reconeix igual de bé cada tipus?</text>
-<text x="80" y="650" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#581C87">Els tres dibuixos són exemples. Feu el recompte sobre la captura que heu triat.</text>
 </svg>

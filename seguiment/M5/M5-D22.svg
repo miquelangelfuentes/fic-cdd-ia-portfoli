@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D22</title>
 <desc>Relacioneu cada situació amb el valor afectat, una decisió del claustre i una evidència observable.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Contrasteu les vostres propostes amb aquestes alternatives. Digueu com comprovareu si funcionen.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Contrasteu les vostres propostes amb aquestes alternatives. Digueu com comprovareu si</tspan> <tspan x="80" y="161">funcionen. Redacteu un acord de claustre. Incloeu qui el revisarà, quan i amb quina evidència.</tspan></text>
 <text x="80" y="217" data-width="423" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Valor afectat</text>
 <text x="390" y="217" data-width="423" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Decisió del centre</text>
 <text x="849" y="217" data-width="423" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Comprovació</text>
@@ -9,26 +9,18 @@
 <circle cx="100" cy="289" r="18" fill="#6D28D9"/>
 <text x="94" y="296" data-width="33" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">1</text>
 <text x="139" y="296" data-width="249" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Equitat</text>
-<text x="390" y="296" data-width="441" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Oferir una alternativa gratuïta</text>
-<text x="390" y="324" data-width="441" font-family="Inter" font-size="21" font-weight="400" fill="#111111">amb el mateix objectiu.</text>
-<text x="849" y="296" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Una família pot completar</text>
-<text x="849" y="323" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111">la tasca sense pagar?</text>
+<text x="390" y="296" data-width="441" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="390" y="296">Oferir una alternativa gratuïta</tspan> <tspan x="390" y="324">amb el mateix objectiu.</tspan></text>
+<text x="849" y="296" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="849" y="296">Una família pot completar</tspan> <tspan x="849" y="323">la tasca sense pagar?</tspan></text>
 <line x1="80" y1="364" x2="1197" y2="364" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="100" cy="399" r="18" fill="#6D28D9"/>
 <text x="94" y="406" data-width="33" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">2</text>
 <text x="139" y="406" data-width="249" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Dignitat laboral</text>
-<text x="390" y="406" data-width="441" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Demanar informació sobre les</text>
-<text x="390" y="434" data-width="441" font-family="Inter" font-size="21" font-weight="400" fill="#111111">condicions dels equips de revisió.</text>
-<text x="849" y="406" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Qui revisa els textos i amb</text>
-<text x="849" y="433" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111">quines garanties laborals?</text>
+<text x="390" y="406" data-width="441" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="390" y="406">Demanar informació sobre les</tspan> <tspan x="390" y="434">condicions dels equips de revisió.</tspan></text>
+<text x="849" y="406" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="849" y="406">Qui revisa els textos i amb</tspan> <tspan x="849" y="433">quines garanties laborals?</tspan></text>
 <line x1="80" y1="474" x2="1197" y2="474" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="100" cy="509" r="18" fill="#6D28D9"/>
 <text x="94" y="516" data-width="33" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
 <text x="139" y="516" data-width="249" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Autonomia</text>
-<text x="390" y="516" data-width="441" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Desar una còpia del material en</text>
-<text x="390" y="544" data-width="441" font-family="Inter" font-size="21" font-weight="400" fill="#111111">un format que es pugui reutilitzar.</text>
-<text x="849" y="516" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Podem obrir i editar la còpia</text>
-<text x="849" y="543" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111">sense accés al servei?</text>
-<rect rx="8" x="80" y="588" width="1120" height="64" fill="#F3EEFC"/>
-<text x="101" y="629" data-width="1087" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Redacteu un acord de claustre. Incloeu qui el revisarà, quan i amb quina evidència.</text>
+<text x="390" y="516" data-width="441" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="390" y="516">Desar una còpia del material en</tspan> <tspan x="390" y="544">un format que es pugui reutilitzar.</tspan></text>
+<text x="849" y="516" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="849" y="516">Podem obrir i editar la còpia</tspan> <tspan x="849" y="543">sense accés al servei?</tspan></text>
 </svg>

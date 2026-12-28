@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D29</title>
 <desc>Distingiu dos mecanismes de proximitat, la invitació a reprendre una conversa i la presència física del penjoll. Valoreu què implica cadascun.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Què fa que un servei sembli una amistat? Compareu una notificació amb un penjoll que es porta al coll.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Què fa que un servei sembli una amistat? Compareu una notificació amb un penjoll que es</tspan> <tspan x="80" y="161">porta al coll. Què canviaríeu de l’avís o de l’anunci perquè quedés clar què pot oferir l’eina?</tspan></text>
 <text x="80" y="204" data-width="528" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Tornar al xat de Character.AI</text>
 <text x="667" y="204" data-width="552" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Portar el dispositiu Friend a sobre</text>
 <rect rx="8" x="80" y="242" width="506" height="142" fill="#D4D4D4"/>
@@ -11,7 +11,7 @@
 <circle cx="133" cy="321" r="13" fill="#FFFFFF"/>
 <circle cx="158" cy="281" r="10" fill="#111111"/>
 <text x="191" y="281" data-width="387" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Personatge virtual</text>
-<text x="191" y="321" data-width="398" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Continuem la conversa?»</text>
+<text x="191" y="321" data-width="398" font-family="Inter" font-size="22" font-weight="400" fill="#111111">"Continuem la conversa?"</text>
 <text x="191" y="359" data-width="379" font-family="Inter" font-size="18" font-weight="400" fill="#111111">Exemple fictici de notificació</text>
 <line x1="683" y1="239" x2="768" y2="317" stroke="#111111" stroke-width="4"/>
 <line x1="854" y1="239" x2="768" y2="317" stroke="#111111" stroke-width="4"/>
@@ -22,13 +22,7 @@
 <circle cx="768" cy="334" r="14" fill="#FFFFFF"/>
 <circle cx="768" cy="301" r="4" fill="#111111"/>
 <text x="882" y="279" data-width="322" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Penjoll amb IA</text>
-<text x="882" y="322" data-width="332" font-family="Inter" font-size="20" font-weight="400" fill="#111111">La campanya el presentava</text>
-<text x="882" y="349" data-width="332" font-family="Inter" font-size="20" font-weight="400" fill="#111111">com a company de conversa.</text>
-<text x="80" y="446" data-width="530" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Futurism va documentar que un compte</text>
-<text x="80" y="474" data-width="530" font-family="Inter" font-size="21" font-weight="400" fill="#111111">de menor rebia avisos per tornar a un xat</text>
-<text x="80" y="502" data-width="530" font-family="Inter" font-size="21" font-weight="400" fill="#111111">amb contingut perjudicial.</text>
-<text x="667" y="446" data-width="541" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Al metro de Nova York, algunes persones</text>
-<text x="667" y="474" data-width="541" font-family="Inter" font-size="21" font-weight="400" fill="#111111">van escriure als anuncis missatges crítics</text>
-<text x="667" y="502" data-width="541" font-family="Inter" font-size="21" font-weight="400" fill="#111111">sobre la soledat i la privacitat.</text>
-<text x="80" y="590" data-width="1118" font-family="Inter" font-size="22" font-weight="700" fill="#BE185D">Què canviaríeu de l’avís o de l’anunci perquè quedés clar què pot oferir l’eina?</text>
+<text x="882" y="322" data-width="332" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="882" y="322">La campanya el presentava</tspan> <tspan x="882" y="349">com a company de conversa.</tspan></text>
+<text x="80" y="446" data-width="530" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="446">Futurism va documentar que un compte</tspan> <tspan x="80" y="474">de menor rebia avisos per tornar a un xat</tspan> <tspan x="80" y="502">amb contingut perjudicial.</tspan></text>
+<text x="667" y="446" data-width="541" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="667" y="446">Al metro de Nova York, algunes persones</tspan> <tspan x="667" y="474">van escriure als anuncis missatges crítics</tspan> <tspan x="667" y="502">sobre la soledat i la privacitat.</tspan></text>
 </svg>

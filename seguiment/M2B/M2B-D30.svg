@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2B, D30</title>
 <desc>Dos blocs tenen la mateixa massa però ocupen volums diferents. La partició en unitats iguals permet comparar la massa per unitat de volum.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">«Si dos blocs tenen la mateixa massa, són igual de densos.» Quina pista donaríeu per revisar-ho?</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">"Si dos blocs tenen la mateixa massa, són igual de densos." Quina pista donaríeu per revisar-ho?</text>
 <text x="80" y="220" data-width="560" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Dos blocs de 120 g cadascun</text>
 <text x="82" y="332" data-width="70" font-family="Inter" font-size="27" font-weight="700" fill="#111111">A</text>
 <rect x="147" y="282" width="110" height="85" fill="#0F766E"/>
@@ -30,9 +30,7 @@
 <text x="689" y="306" data-width="483" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què és igual en tots dos blocs?</text>
 <text x="689" y="353" data-width="479" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Assenyala les dades de massa.</text>
 <line x1="689" y1="395" x2="1170" y2="395" stroke="#D4D4D4" stroke-width="2"/>
-<text x="689" y="447" data-width="490" font-family="Inter" font-size="22" font-weight="700" fill="#111111">On es reparteix la mateixa massa</text>
-<text x="689" y="477" data-width="490" font-family="Inter" font-size="22" font-weight="700" fill="#111111">entre menys parts iguals?</text>
-<text x="689" y="550" data-width="483" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Calcula quants grams corresponen</text>
-<text x="689" y="578" data-width="483" font-family="Inter" font-size="21" font-weight="400" fill="#111111">a cada 30 cm³ i revisa la predicció.</text>
+<text x="689" y="447" data-width="490" font-family="Inter" font-size="22" font-weight="700" fill="#111111"><tspan x="689" y="447">On es reparteix la mateixa massa</tspan> <tspan x="689" y="477">entre menys parts iguals?</tspan></text>
+<text x="689" y="550" data-width="483" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="689" y="550">Calcula quants grams corresponen</tspan> <tspan x="689" y="578">a cada 30 cm³ i revisa la predicció.</tspan></text>
 <line x1="257" y1="282" x2="257" y2="367" stroke="#FFFFFF" stroke-width="3"/>
 </svg>

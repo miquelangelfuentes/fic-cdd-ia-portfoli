@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D24</title>
 <desc>Compareu la representació inicial amb els encerts de dues mostres de prova iguals. La diferència és un indici, no una causa demostrada.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Dades simulades. El model reconeix igual de bé els dos tipus de calçat en dibuixos nous?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">En aquesta simulació hi ha quatre encerts de diferència. Per comprovar</tspan> <tspan x="80" y="161">si la causa és la mostra d’entrenament, què canviaríeu i què mantindríeu igual?</tspan></text>
 <text x="80" y="217" data-width="380" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Tipus de calçat</text>
 <text x="364" y="217" data-width="358" font-family="Inter" font-size="21" font-weight="700" fill="#581C87">100 dibuixos per entrenar</text>
 <text x="753" y="217" data-width="456" font-family="Inter" font-size="21" font-weight="700" fill="#581C87">Prova amb 10 casos per tipus</text>
@@ -85,7 +85,4 @@
 <line x1="926" y1="491" x2="942" y2="507" stroke="#111111" stroke-width="4"/>
 <line x1="942" y1="491" x2="926" y2="507" stroke="#111111" stroke-width="4"/>
 <text x="959" y="506" data-width="159" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Error</text>
-<rect rx="8" x="80" y="541" width="1120" height="79" fill="#F3EEFC"/>
-<text x="102" y="574" data-width="1072" font-family="Inter" font-size="21" font-weight="700" fill="#111111">La diferència és de quatre encerts. Per saber si la causa és la mostra d’entrenament,</text>
-<text x="102" y="604" data-width="1072" font-family="Inter" font-size="21" font-weight="400" fill="#111111">què hauríeu de canviar i què mantindríeu igual en repetir la prova?</text>
 </svg>

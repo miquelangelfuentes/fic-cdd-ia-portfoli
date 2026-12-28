@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D18</title>
 <desc>Compareu una solució amb passos de pagament i una pista interactiva oberta. Identifiqueu qui transforma el mig en quarts.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Dos serveis ficticis responen a la mateixa consulta. Què pot practicar l’alumne amb cada pla gratuït?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Compareu els plans gratuïts de dos serveis ficticis. Trieu el que permet</tspan> <tspan x="80" y="161">observar el raonament de l’alumne i expliqueu què li demanaríeu després.</tspan></text>
 <rect rx="8" x="80" y="183" width="541" height="357" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="185" width="537" height="353" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="185" width="537" height="46" fill="#F4F4F4"/>
@@ -11,7 +11,7 @@
 <text x="166" y="214" data-width="446" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Servei A  /  Resultat directe</text>
 <line x1="80" y1="230" x2="621" y2="230" stroke="#D4D4D4" stroke-width="1"/>
 <rect rx="8" x="202" y="248" width="394" height="50" fill="#FAEDFB"/>
-<text x="224" y="281" data-width="372" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Com puc sumar 1/2 i 1/4?»</text>
+<text x="224" y="281" data-width="372" font-family="Inter" font-size="21" font-weight="700" fill="#111111">"Com puc sumar 1/2 i 1/4?"</text>
 <rect rx="8" x="658" y="183" width="541" height="357" fill="#D4D4D4"/>
 <rect rx="6" x="660" y="185" width="537" height="353" fill="#FFFFFF"/>
 <rect rx="6" x="660" y="185" width="537" height="46" fill="#F4F4F4"/>
@@ -21,7 +21,7 @@
 <text x="744" y="214" data-width="446" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Servei B  /  Pista guiada</text>
 <line x1="658" y1="230" x2="1199" y2="230" stroke="#D4D4D4" stroke-width="1"/>
 <rect rx="8" x="780" y="248" width="394" height="50" fill="#FAEDFB"/>
-<text x="802" y="281" data-width="372" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Com puc sumar 1/2 i 1/4?»</text>
+<text x="802" y="281" data-width="372" font-family="Inter" font-size="21" font-weight="700" fill="#111111">"Com puc sumar 1/2 i 1/4?"</text>
 <text x="106" y="358" data-width="472" font-family="Inter" font-size="31" font-weight="700" fill="#111111">1/2 + 1/4 = 3/4</text>
 <line x1="104" y1="399" x2="596" y2="399" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="149" cy="450" r="18" fill="#A21CAF"/>
@@ -47,5 +47,4 @@
 <line x1="1107" y1="482" x2="1123" y2="464" stroke="#A21CAF" stroke-width="4"/>
 <text x="80" y="599" data-width="495" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">La solució ja està escrita.</text>
 <text x="658" y="599" data-width="535" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">L’alumne ha de triar una equivalència.</text>
-<text x="80" y="654" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Escolliu l’eina que us permet observar el raonament i expliqueu què demanaríeu a continuació.</text>
 </svg>

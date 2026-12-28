@@ -8,7 +8,7 @@
 <text x="1044" y="262" data-width="167" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Sessió 3</text>
 <circle cx="104" cy="326" r="20" fill="#15803D"/>
 <text x="96" y="333" data-width="35" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">A</text>
-<text x="149" y="333" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Canviem de rol a cada sessió.»</text>
+<text x="149" y="333" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111">"Canviem de rol a cada sessió."</text>
 <rect x="660" y="294" width="151" height="64" fill="#15803D"/>
 <rect x="662" y="296" width="147" height="60" fill="#15803D"/>
 <text x="705" y="335" data-width="110" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">Aina</text>
@@ -22,8 +22,7 @@
 <text x="1075" y="335" data-width="110" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Ona</text>
 <circle cx="104" cy="443" r="20" fill="#15803D"/>
 <text x="96" y="450" data-width="35" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">B</text>
-<text x="149" y="450" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Mantenim el rol fins que acaba</text>
-<text x="149" y="480" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111">el projecte.»</text>
+<text x="149" y="450" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="149" y="450">"Mantenim el rol fins que acaba</tspan> <tspan x="149" y="480">el projecte."</tspan></text>
 <rect x="660" y="411" width="151" height="64" fill="#15803D"/>
 <rect x="662" y="413" width="147" height="60" fill="#15803D"/>
 <text x="705" y="452" data-width="110" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">Aina</text>
@@ -37,7 +36,7 @@
 <text x="1075" y="452" data-width="110" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">Aina</text>
 <line x1="80" y1="523" x2="1200" y2="523" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="572" data-width="471" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Resposta que cal revisar</text>
-<text x="80" y="612" data-width="523" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«El portaveu sempre canvia.»</text>
+<text x="80" y="612" data-width="523" font-family="Inter" font-size="22" font-weight="400" fill="#111111">"El portaveu sempre canvia."</text>
 <text x="639" y="572" data-width="530" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Quina font ho contradiu?</text>
 <text x="639" y="612" data-width="580" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Tapeu el gràfic i expliqueu les dues opcions.</text>
 </svg>

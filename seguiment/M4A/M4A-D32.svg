@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D32</title>
 <desc>Compareu els terminis i les dates reals de tres tasques per comprovar el retard. Separeu aquesta observació de la motivació atribuïda.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">El sistema escriu «Lliura tard perquè ha perdut l’interès». Contrasteu-ho amb el registre fictici.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">El sistema escriu "Lliura tard perquè ha perdut l’interès". Contrasteu-ho amb el registre fictici.</text>
 <text x="80" y="206" data-width="535" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Lliuraments d’octubre</text>
 <text x="80" y="259" data-width="155" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Activitat</text>
 <text x="222" y="259" data-width="51" font-family="Inter" font-size="20" font-weight="700" fill="#111111">12</text>
@@ -35,13 +35,9 @@
 <circle cx="290" cy="522" r="10" fill="#BE185D"/>
 <text x="312" y="530" data-width="293" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Lliurament real</text>
 <text x="769" y="227" data-width="439" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Què podeu verificar?</text>
-<text x="769" y="277" data-width="437" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La lectura es va lliurar dos dies</text>
-<text x="769" y="305" data-width="437" font-family="Inter" font-size="21" font-weight="400" fill="#111111">tard i l’informe, tres. Comproveu</text>
-<text x="769" y="333" data-width="437" font-family="Inter" font-size="21" font-weight="400" fill="#111111">si hi havia pròrrogues.</text>
+<text x="769" y="277" data-width="437" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="769" y="277">La lectura es va lliurar dos dies</tspan> <tspan x="769" y="305">tard i l’informe, tres. Comproveu</tspan> <tspan x="769" y="333">si hi havia pròrrogues.</tspan></text>
 <text x="769" y="405" data-width="451" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Què desconeixeu?</text>
-<text x="769" y="453" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El registre no explica els motius.</text>
-<text x="769" y="481" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Abans de valorar l’interès, parleu</text>
-<text x="769" y="509" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111">amb l’alumne.</text>
+<text x="769" y="453" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="769" y="453">El registre no explica els motius.</tspan> <tspan x="769" y="481">Abans de valorar l’interès, parleu</tspan> <tspan x="769" y="509">amb l’alumne.</tspan></text>
 <rect rx="8" x="80" y="584" width="1120" height="66" fill="#FCEDF2"/>
-<text x="101" y="627" data-width="1085" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Retorn revisat   «He vist dos lliuraments fora de termini. Què t’ha dificultat arribar-hi?»</text>
+<text x="101" y="627" data-width="1085" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Retorn revisat   "He vist dos lliuraments fora de termini. Què t’ha dificultat arribar-hi?"</text>
 </svg>

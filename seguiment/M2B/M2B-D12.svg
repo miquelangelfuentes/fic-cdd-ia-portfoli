@@ -1,42 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2B, D12</title>
 <desc>Marqueu quines feines resoldríeu amb una resposta ràpida i quines demanen contrastar criteris. El tema no determina la tria.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Trieu una opció en cada fila. Justifiqueu la tria amb una dificultat concreta de la tasca.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Trieu una opció en cada fila. Justifiqueu la tria amb una dificultat concreta</tspan> <tspan x="80" y="161">de la tasca. Compareu les tries per parelles. Quina dada us faria canviar d’opció?</tspan></text>
 <text x="80" y="213" data-width="277" font-family="Inter" font-size="23" font-weight="700" fill="#1D4ED8">Tasca docent</text>
 <text x="355" y="213" data-width="464" font-family="Inter" font-size="23" font-weight="700" fill="#1D4ED8">Resultat que necessiteu</text>
 <text x="860" y="213" data-width="178" font-family="Inter" font-size="21" font-weight="700" fill="#1D4ED8">Ràpida</text>
 <text x="1015" y="213" data-width="205" font-family="Inter" font-size="21" font-weight="700" fill="#1D4ED8">Més profunditat</text>
 <line x1="80" y1="247" x2="1200" y2="247" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="300" data-width="266" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Densitat</text>
-<text x="355" y="291" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Dos exemples quotidians per introduir</text>
-<text x="355" y="319" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">el concepte.</text>
+<text x="355" y="291" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="355" y="291">Dos exemples quotidians per introduir</tspan> <tspan x="355" y="319">el concepte.</tspan></text>
 <rect x="885" y="279" width="32" height="32" fill="#1D4ED8"/>
 <rect x="887" y="281" width="28" height="28" fill="#FFFFFF"/>
 <rect x="1089" y="279" width="32" height="32" fill="#1D4ED8"/>
 <rect x="1091" y="281" width="28" height="28" fill="#FFFFFF"/>
 <line x1="80" y1="347" x2="1200" y2="347" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="400" data-width="266" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Repàs</text>
-<text x="355" y="391" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Cinc preguntes breus sobre un text</text>
-<text x="355" y="419" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">que ja heu triat.</text>
+<text x="355" y="391" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="355" y="391">Cinc preguntes breus sobre un text</tspan> <tspan x="355" y="419">que ja heu triat.</tspan></text>
 <rect x="885" y="379" width="32" height="32" fill="#1D4ED8"/>
 <rect x="887" y="381" width="28" height="28" fill="#FFFFFF"/>
 <rect x="1089" y="379" width="32" height="32" fill="#1D4ED8"/>
 <rect x="1091" y="381" width="28" height="28" fill="#FFFFFF"/>
 <line x1="80" y1="447" x2="1200" y2="447" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="500" data-width="266" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Menys sessions</text>
-<text x="355" y="491" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Passar de tres sessions a dues sense</text>
-<text x="355" y="519" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">perdre la pràctica ni l’avaluació.</text>
+<text x="355" y="491" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="355" y="491">Passar de tres sessions a dues sense</tspan> <tspan x="355" y="519">perdre la pràctica ni l’avaluació.</tspan></text>
 <rect x="885" y="479" width="32" height="32" fill="#1D4ED8"/>
 <rect x="887" y="481" width="28" height="28" fill="#FFFFFF"/>
 <rect x="1089" y="479" width="32" height="32" fill="#1D4ED8"/>
 <rect x="1091" y="481" width="28" height="28" fill="#FFFFFF"/>
 <line x1="80" y1="547" x2="1200" y2="547" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="600" data-width="266" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Rúbrica</text>
-<text x="355" y="591" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Detectar si dos nivells diferents premien</text>
-<text x="355" y="619" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">la mateixa resposta i justificar-ho.</text>
+<text x="355" y="591" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="355" y="591">Detectar si dos nivells diferents premien</tspan> <tspan x="355" y="619">la mateixa resposta i justificar-ho.</tspan></text>
 <rect x="885" y="579" width="32" height="32" fill="#1D4ED8"/>
 <rect x="887" y="581" width="28" height="28" fill="#FFFFFF"/>
 <rect x="1089" y="579" width="32" height="32" fill="#1D4ED8"/>
 <rect x="1091" y="581" width="28" height="28" fill="#FFFFFF"/>
-<text x="80" y="662" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#1D4ED8">Compareu les tries per parelles. Quina dada us faria canviar d’opció?</text>
 </svg>

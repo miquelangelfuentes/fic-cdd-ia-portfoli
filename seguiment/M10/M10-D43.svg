@@ -2,13 +2,9 @@
 <title>M10, D43</title>
 <desc>Compareu què trobeu si entreu en un grup o si seguiu una etiqueta compartida per diverses converses.</desc>
 <a href="https://projectes.xtec.cat/digital/grups-de-nus/"><text x="80" y="215" data-width="295" font-family="Inter" font-size="21" font-weight="700" fill="#111111" text-decoration="underline">Grups i converses</text></a>
-<text x="80" y="276" data-width="345" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Registreu-vos amb el correu</text>
-<text x="80" y="304" data-width="345" font-family="Inter" font-size="21" font-weight="400" fill="#111111">XTEC i espereu la validació</text>
-<text x="80" y="332" data-width="345" font-family="Inter" font-size="21" font-weight="400" fill="#111111">manual del compte.</text>
+<text x="80" y="276" data-width="345" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="276">Registreu-vos amb el correu</tspan> <tspan x="80" y="304">XTEC i espereu la validació</tspan> <tspan x="80" y="332">manual del compte.</tspan></text>
 <text x="80" y="422" data-width="355" font-family="Inter" font-size="22" font-weight="700" fill="#0E7C80">Quan hi tingueu accés</text>
-<text x="80" y="474" data-width="347" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Cerqueu una conversa sobre</text>
-<text x="80" y="502" data-width="347" font-family="Inter" font-size="21" font-weight="400" fill="#111111">IA fora del vostre grup.</text>
-<text x="80" y="530" data-width="347" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quina etiqueta us hi porta?</text>
+<text x="80" y="474" data-width="347" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="474">Cerqueu una conversa sobre</tspan> <tspan x="80" y="502">IA fora del vostre grup.</tspan> <tspan x="80" y="530">Quina etiqueta us hi porta?</tspan></text>
 <rect x="470" y="182" width="730" height="424" fill="#D4D4D4"/>
 <rect x="472" y="184" width="726" height="420" fill="#FFFFFF"/>
 <rect x="472" y="184" width="726" height="66" fill="#F4F4F4"/>

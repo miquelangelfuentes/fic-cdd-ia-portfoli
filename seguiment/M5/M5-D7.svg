@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D7</title>
 <desc>Seguiu la mateixa petició amb un model local i amb un servei remot. Identifiqueu on s’executa el model i quins equips consumeixen electricitat.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Voleu generar una pregunta sobre el cicle de l’aigua. Localitzeu on es calcula la resposta en cada cas.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Voleu generar una pregunta sobre el cicle de l’aigua. Localitzeu on es calcula la resposta en</tspan> <tspan x="80" y="161">cada cas. En tots dos casos es consumeix electricitat. Quins equips hi afegiríeu en el segon cas?</tspan></text>
 <text x="80" y="216" data-width="488" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Model local</text>
 <text x="617" y="216" data-width="585" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Model al núvol</text>
 <rect rx="8" x="198" y="288" width="189" height="118" fill="#111111"/>
@@ -55,12 +55,6 @@
 <text x="856" y="299" data-width="148" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Petició</text>
 <text x="849" y="374" data-width="158" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Resposta</text>
 <line x1="557" y1="194" x2="557" y2="536" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="485" data-width="456" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El vostre dispositiu executa el model.</text>
-<text x="80" y="513" data-width="456" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Necessita prou memòria i potència</text>
-<text x="80" y="541" data-width="456" font-family="Inter" font-size="21" font-weight="400" fill="#111111">de càlcul.</text>
-<text x="617" y="485" data-width="598" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El dispositiu envia la consulta per la xarxa.</text>
-<text x="617" y="513" data-width="598" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Els servidors processen la petició i retornen</text>
-<text x="617" y="541" data-width="598" font-family="Inter" font-size="21" font-weight="400" fill="#111111">la pregunta que han generat.</text>
-<rect rx="8" x="80" y="584" width="1120" height="66" fill="#FAEDFB"/>
-<text x="102" y="626" data-width="1084" font-family="Inter" font-size="21" font-weight="700" fill="#111111">En tots dos casos es consumeix electricitat. Quins equips hi afegiríeu en el segon cas?</text>
+<text x="80" y="485" data-width="456" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="485">El vostre dispositiu executa el model.</tspan> <tspan x="80" y="513">Necessita prou memòria i potència</tspan> <tspan x="80" y="541">de càlcul.</tspan></text>
+<text x="617" y="485" data-width="598" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="617" y="485">El dispositiu envia la consulta per la xarxa.</tspan> <tspan x="617" y="513">Els servidors processen la petició i retornen</tspan> <tspan x="617" y="541">la pregunta que han generat.</tspan></text>
 </svg>

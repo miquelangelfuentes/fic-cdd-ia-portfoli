@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D15</title>
 <desc>Completeu una fitxa de lectura distingint la font, el fet que aporta i la informació que encara cal demanar.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Trieu una de les vuit notícies. Prepareu una dada contrastable i una pregunta oberta.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Trieu una de les vuit notícies. Prepareu una dada contrastable i una pregunta oberta. En</tspan> <tspan x="80" y="161">el titular, subratlleu la paraula que podria fer confondre un projecte amb un centre operatiu.</tspan></text>
 <text x="80" y="214" data-width="472" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Repartiment de la lectura</text>
 <rect x="83" y="260" width="51" height="63" fill="#C026D3"/>
 <rect x="85" y="262" width="47" height="59" fill="#FFFFFF"/>
@@ -35,11 +35,8 @@
 <text x="743" y="314" data-width="438" font-family="Inter" font-size="20" font-weight="400" fill="#111111">3Cat, Revolució 4.0, 3 de maig de 2026.</text>
 <line x1="601" y1="365" x2="1169" y2="365" stroke="#D4D4D4" stroke-width="2"/>
 <text x="601" y="408" data-width="139" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Fet</text>
-<text x="743" y="408" data-width="438" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Catalunya estudiava 26 projectes</text>
-<text x="743" y="435" data-width="438" font-family="Inter" font-size="20" font-weight="400" fill="#111111">de centres de dades.</text>
+<text x="743" y="408" data-width="438" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="743" y="408">Catalunya estudiava 26 projectes</tspan> <tspan x="743" y="435">de centres de dades.</tspan></text>
 <line x1="601" y1="459" x2="1169" y2="459" stroke="#D4D4D4" stroke-width="2"/>
 <text x="601" y="502" data-width="139" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Pregunta</text>
-<text x="743" y="502" data-width="438" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Quants havien rebut autorització</text>
-<text x="743" y="529" data-width="438" font-family="Inter" font-size="20" font-weight="400" fill="#111111">en aquella data?</text>
-<text x="80" y="641" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111">En el titular, subratlleu la paraula que podria fer confondre un projecte amb un centre operatiu.</text>
+<text x="743" y="502" data-width="438" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="743" y="502">Quants havien rebut autorització</tspan> <tspan x="743" y="529">en aquella data?</tspan></text>
 </svg>

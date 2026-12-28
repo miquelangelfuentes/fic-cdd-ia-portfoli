@@ -1,8 +1,8 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Auditoria retroactiva en curs.** M10, M2A, M2B, M2C, M3, M4A, M4B, M5 i M6. El M7 queda en pausa.
+**Següent mòdul: M7.** Comenceu per la D1 de la còpia vigent i llegiu les 44 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
 
-**Després de l’auditoria: M7.** Comenceu per la D1 de la còpia vigent i llegiu les 44 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
+**Auditoria prèvia obligatòria.** Llegiu el llibre vigent i contrasteu els punts de la [llista de control i auditoria dels nou mòduls](AUDITORIA-ESTIL.md). Apliqueu cometes dobles rectes, també dins dels grups i als SVG. Cada paràgraf ha de tenir una sola capsa editable. Integreu la síntesi al text inicial i conserveu fonts i activitats.
 
 **Control de text.** Eviteu el punt volat com a separador també dins dels grups i als SVG. Preserveu la ela geminada. [Comprovació i resultats dels nou mòduls](PUNTS-VOLATS.md).
 
@@ -63,3 +63,5 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 - **M5 revisat.** [Fitxa i SVG](M5.md). 42 diapositives revisades i 20 gràfics amb 1.021 elements natius. Cinc fotografies gratuïtes amb llicència Unsplash. La cronologia de la D17 substitueix una fotografia sense confirmació de gratuïtat. Queden 43 fotos a l’inventari. Continueu a la D1 del M6. Consulteu també les D9, D10, D14, D20, D25 i D36 del M5.
 
 - **M6 revisat.** [Fitxa i SVG](M6.md). Revisió de 45 diapositives i 24 gràfics amb 920 elements editables. Quatre fotografies gratuïtes verificades sense canvis a l’inventari. Vegeu les D8, D13, D20, D25, D37 i D39. S’han corregit també els separadors als vuit mòduls anteriors. Continueu a la D1 del M7.
+
+- **Auditoria transversal dels nou mòduls.** [Resultats i límits](AUDITORIA-ESTIL.md). Revisió de 396 diapositives i 163 SVG. D2 i D5 intactes. A la D33 del M2A s’ha substituït una foto amb enllaç trencat. El M7 continua pendent des de la D1.

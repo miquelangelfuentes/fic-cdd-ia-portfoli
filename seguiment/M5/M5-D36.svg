@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D36</title>
 <desc>Detecteu que la pista resol la pregunta i que el codi font és inaccessible. Verifiqueu els permisos del lloc abans de difondre l’enllaç.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Decidiu si publicaríeu aquesta versió de prova. Localitzeu els dos problemes i proposeu una correcció.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Decidiu si publicaríeu aquesta versió de prova. Localitzeu els dos problemes i proposeu una</tspan> <tspan x="80" y="161">correcció. Justifiqueu què ha de canviar abans de compartir la versió definitiva amb el grup.</tspan></text>
 <rect rx="8" x="80" y="182" width="557" height="381" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="184" width="553" height="377" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="184" width="553" height="46" fill="#F4F4F4"/>
@@ -12,22 +12,17 @@
 <line x1="80" y1="229" x2="637" y2="229" stroke="#D4D4D4" stroke-width="1"/>
 <text x="103" y="275" data-width="516" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què passa quan s’asseca un bassal?</text>
 <rect rx="8" x="102" y="300" width="513" height="50" fill="#FCEDF2"/>
-<text x="117" y="333" data-width="483" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Heu triat «Precipitació»</text>
-<text x="104" y="391" data-width="502" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Pista: la resposta és evaporació.»</text>
+<text x="117" y="333" data-width="483" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Heu triat "Precipitació"</text>
+<text x="104" y="391" data-width="502" font-family="Inter" font-size="22" font-weight="400" fill="#111111">"Pista: la resposta és evaporació."</text>
 <line x1="104" y1="427" x2="612" y2="427" stroke="#D4D4D4" stroke-width="2"/>
 <text x="103" y="469" data-width="518" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Textos amb CC BY-SA 4.0</text>
 <text x="103" y="520" data-width="479" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Codi GPLv3 sense accés</text>
 <line x1="573" y1="505" x2="589" y2="521" stroke="#111111" stroke-width="4"/>
 <line x1="589" y1="505" x2="573" y2="521" stroke="#111111" stroke-width="4"/>
 <text x="691" y="220" data-width="505" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Retorn a l’alumnat</text>
-<text x="691" y="263" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La pista ajuda a pensar o ja revela</text>
-<text x="691" y="291" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111">la solució? Reescriviu-la.</text>
+<text x="691" y="263" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="691" y="263">La pista ajuda a pensar o ja revela</tspan> <tspan x="691" y="291">la solució? Reescriviu-la.</tspan></text>
 <text x="691" y="349" data-width="505" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Permisos del codi</text>
-<text x="691" y="392" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Comproveu el repositori amb un compte</text>
-<text x="691" y="420" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111">que no sigui el del propietari.</text>
+<text x="691" y="392" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="691" y="392">Comproveu el repositori amb un compte</tspan> <tspan x="691" y="420">que no sigui el del propietari.</tspan></text>
 <text x="691" y="478" data-width="505" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Accés al lloc</text>
-<text x="691" y="521" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Obriu el web com a destinatari. Reviseu</text>
-<text x="691" y="549" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111">la interacció i els crèdits.</text>
-<rect rx="8" x="80" y="597" width="1120" height="60" fill="#FCEDF2"/>
-<text x="102" y="636" data-width="1085" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Justifiqueu què ha de canviar abans de compartir la versió definitiva amb el grup.</text>
+<text x="691" y="521" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="691" y="521">Obriu el web com a destinatari. Reviseu</tspan> <tspan x="691" y="549">la interacció i els crèdits.</tspan></text>
 </svg>

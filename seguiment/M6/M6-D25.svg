@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D25</title>
 <desc>Detecteu una atribució falsa al currículum i redacteu una versió que separi el saber oficial de la decisió docent.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Contrasteu aquesta resposta simulada amb la pàgina 3 del PDF de medi. Quina part corregiríeu?</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Contrasteu aquesta resposta simulada amb la pàgina 3 del PDF de medi. Quina part corregiríeu?</text>
 <rect rx="8" x="80" y="185" width="550" height="337" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="187" width="546" height="333" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="187" width="546" height="46" fill="#F4F4F4"/>
@@ -10,19 +10,13 @@
 <circle cx="137" cy="209" r="5" fill="#969696"/>
 <text x="166" y="216" data-width="455" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Resposta simulada</text>
 <line x1="80" y1="232" x2="630" y2="232" stroke="#D4D4D4" stroke-width="1"/>
-<text x="103" y="278" data-width="507" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«El currículum de 4t exigeix construir</text>
-<text x="103" y="309" data-width="507" font-family="Inter" font-size="23" font-weight="400" fill="#111111">una tanca al pati per protegir</text>
-<text x="103" y="340" data-width="507" font-family="Inter" font-size="23" font-weight="400" fill="#111111">les plantes.»</text>
-
+<text x="103" y="278" data-width="507" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="103" y="278">"El currículum de 4t exigeix construir</tspan> <tspan x="103" y="309">una tanca al pati per protegir</tspan> <tspan x="103" y="340">les plantes."</tspan></text>
 <text x="103" y="414" data-width="503" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Referència indicada per l’assistent</text>
 <text x="103" y="454" data-width="510" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Sabers de medi, 3r i 4t, pàgina 3</text>
 <text x="693" y="218" data-width="510" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Què diu la font?</text>
-<text x="693" y="262" data-width="510" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Relaciona els factors físics i els éssers</text>
-<text x="693" y="292" data-width="510" font-family="Inter" font-size="22" font-weight="400" fill="#111111">vius dels ecosistemes.</text>
+<text x="693" y="262" data-width="510" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="693" y="262">Relaciona els factors físics i els éssers</tspan> <tspan x="693" y="292">vius dels ecosistemes.</tspan></text>
 <text x="693" y="360" data-width="516" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Què hi afegeix l’assistent?</text>
-<text x="693" y="404" data-width="512" font-family="Inter" font-size="22" font-weight="400" fill="#111111">La tanca és una possible intervenció.</text>
-<text x="693" y="434" data-width="512" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El document no obliga a triar-la.</text>
+<text x="693" y="404" data-width="512" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="693" y="404">La tanca és una possible intervenció.</tspan> <tspan x="693" y="434">El document no obliga a triar-la.</tspan></text>
 <line x1="80" y1="550" x2="1200" y2="550" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="588" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Comparar la vegetació i la humitat de dues zones del pati per proposar</text>
-<text x="80" y="616" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111">una millora que protegeixi les plantes.</text>
+<text x="80" y="588" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="588">Comparar la vegetació i la humitat de dues zones del pati per proposar</tspan> <tspan x="80" y="616">una millora que protegeixi les plantes.</tspan></text>
 </svg>

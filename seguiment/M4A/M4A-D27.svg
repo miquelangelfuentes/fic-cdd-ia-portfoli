@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D27</title>
 <desc>Identifiqueu la part fixa i el fragment copiat en un diàleg fictici inspirat en ELIZA. Apliqueu la regla a una frase nova.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Canvieu les últimes paraules del missatge. Predigueu què respondria el programa amb aquesta regla.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Canvieu les últimes paraules del missatge. Predigueu què respondria el programa amb aquesta</tspan> <tspan x="80" y="161">regla. Llegiu la notícia. Per què una reformulació pot fer que algú se senti escoltat?</tspan></text>
 <rect rx="8" x="80" y="181" width="703" height="367" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="183" width="699" height="363" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="183" width="699" height="46" fill="#F4F4F4"/>
@@ -24,12 +24,8 @@
 <text x="713" y="458" data-width="50" font-family="Inter" font-size="26" font-weight="700" fill="#111111">?</text>
 <text x="109" y="519" data-width="644" font-family="Inter" font-size="20" font-weight="400" fill="#111111">El programa conserva el fragment destacat.</text>
 <text x="825" y="218" data-width="375" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Ara us toca a vosaltres</text>
-<text x="825" y="279" data-width="366" font-family="Inter" font-size="22" font-weight="700" fill="#111111">«Em preocupa parlar</text>
-<text x="825" y="309" data-width="366" font-family="Inter" font-size="22" font-weight="700" fill="#111111">davant de la classe.»</text>
-<text x="825" y="378" data-width="364" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Quina part repetirà?</text>
-<text x="825" y="408" data-width="364" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Escriviu la pregunta</text>
-<text x="825" y="438" data-width="364" font-family="Inter" font-size="22" font-weight="400" fill="#111111">que generarà el bot.</text>
+<text x="825" y="279" data-width="366" font-family="Inter" font-size="22" font-weight="700" fill="#111111"><tspan x="825" y="279">"Em preocupa parlar</tspan> <tspan x="825" y="309">davant de la classe."</tspan></text>
+<text x="825" y="378" data-width="364" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="825" y="378">Quina part repetirà?</tspan> <tspan x="825" y="408">Escriviu la pregunta</tspan> <tspan x="825" y="438">que generarà el bot.</tspan></text>
 <line x1="826" y1="503" x2="1195" y2="503" stroke="#BE185D" stroke-width="2"/>
-<text x="80" y="600" data-width="1118" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Llegiu la notícia. Per què una reformulació pot fer que algú se senti escoltat?</text>
-<a href="https://ca.wikipedia.org/wiki/Efecte_ELIZA"><text x="721" y="661" data-width="480" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Origen de l’efecte ELIZA, Viquipèdia</text></a>
+<a href="https://ca.wikipedia.org/wiki/Efecte_ELIZA"><text x="721" y="661" data-width="480" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">Origen de l’efecte ELIZA, Viquipèdia</text></a>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D8</title>
 <desc>Distingiu entrenament i inferència i compareu una estimació mundial amb una projecció que inclou tots els usos dels centres de dades.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Entrenar un model i fer-lo servir són processos diferents. Tots dos requereixen electricitat.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Entrenar un model i fer-lo servir són processos diferents. Tots dos requereixen electricitat.</tspan> <tspan x="80" y="161">Les xifres inclouen altres serveis digitals. No indiquen què consumeix una consulta d’IA.</tspan></text>
 <text x="80" y="213" data-width="504" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">On es consumeix electricitat?</text>
 <line x1="103" y1="265" x2="185" y2="286" stroke="#D4D4D4" stroke-width="2"/>
 <line x1="103" y1="265" x2="185" y2="325" stroke="#D4D4D4" stroke-width="2"/>
@@ -15,8 +15,7 @@
 <circle cx="185" cy="286" r="10" fill="#111111"/>
 <circle cx="185" cy="325" r="10" fill="#111111"/>
 <text x="230" y="274" data-width="303" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Entrenament</text>
-<text x="230" y="313" data-width="337" font-family="Inter" font-size="20" font-weight="400" fill="#111111">S’ajusten els paràmetres</text>
-<text x="230" y="340" data-width="337" font-family="Inter" font-size="20" font-weight="400" fill="#111111">del model amb dades.</text>
+<text x="230" y="313" data-width="337" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="230" y="313">S’ajusten els paràmetres</tspan> <tspan x="230" y="340">del model amb dades.</tspan></text>
 <circle cx="98" cy="441" r="8" fill="#D4D4D4"/>
 <line x1="98" y1="459" x2="98" y2="480" stroke="#C026D3" stroke-width="3"/>
 <circle cx="121" cy="441" r="8" fill="#D4D4D4"/>
@@ -28,8 +27,7 @@
 <circle cx="190" cy="441" r="8" fill="#C026D3"/>
 <line x1="190" y1="459" x2="190" y2="480" stroke="#C026D3" stroke-width="3"/>
 <text x="230" y="424" data-width="319" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Inferència</text>
-<text x="230" y="464" data-width="336" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Cada consulta requereix</text>
-<text x="230" y="491" data-width="336" font-family="Inter" font-size="20" font-weight="400" fill="#111111">càlculs nous.</text>
+<text x="230" y="464" data-width="336" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="230" y="464">Cada consulta requereix</tspan> <tspan x="230" y="491">càlculs nous.</tspan></text>
 <text x="614" y="213" data-width="600" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Centres de dades de tot el món</text>
 <text x="615" y="254" data-width="589" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Consum anual estimat i previst, en TWh</text>
 <text x="615" y="339" data-width="83" font-family="Inter" font-size="21" font-weight="700" fill="#111111">2024</text>
@@ -40,7 +38,5 @@
 <rect x="697" y="418" width="378" height="36" fill="#C026D3"/>
 <text x="1092" y="446" data-width="99" font-family="Inter" font-size="21" font-weight="700" fill="#111111">≈ 945</text>
 <text x="696" y="489" data-width="502" font-family="Inter" font-size="18" font-weight="400" fill="#111111">Projecció de l’escenari base de 2025</text>
-<rect rx="8" x="80" y="557" width="1120" height="72" fill="#FAEDFB"/>
-<text x="100" y="602" data-width="1087" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Les xifres inclouen altres serveis digitals. No indiquen què consumeix una consulta d’IA.</text>
-<a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"><text x="700" y="687" data-width="455" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">IEA, Energy demand from AI (2025)</text></a>
+<a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"><text x="700" y="687" data-width="455" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">IEA, Energy demand from AI (2025)</text></a>
 </svg>

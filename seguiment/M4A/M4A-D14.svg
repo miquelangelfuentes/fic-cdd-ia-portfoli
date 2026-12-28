@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D14</title>
 <desc>Relacioneu cada afirmació amb l’estudi que la pot sostenir i detecteu les generalitzacions sense evidència.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Separeu la dada observada d’una interpretació que encara s’hauria de comprovar.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Separeu la dada observada d’una interpretació que encara s’hauria de comprovar.</tspan> <tspan x="80" y="161">Trieu una afirmació sense suport. Quina dada necessitaríeu per posar-la a prova?</tspan></text>
 <text x="80" y="216" data-width="420" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Afirmació per contrastar</text>
 <text x="668" y="216" data-width="202" font-family="Inter" font-size="21" font-weight="700" fill="#6D28D9">Escriptura</text>
 <text x="859" y="216" data-width="170" font-family="Inter" font-size="21" font-weight="700" fill="#6D28D9">Deures</text>
@@ -34,6 +34,5 @@
 <circle cx="1084" cy="516" r="20" fill="#111111"/>
 <line x1="1076" y1="508" x2="1092" y2="524" stroke="#FFFFFF" stroke-width="4"/>
 <line x1="1092" y1="508" x2="1076" y2="524" stroke="#FFFFFF" stroke-width="4"/>
-<text x="80" y="598" data-width="1140" font-family="Inter" font-size="22" font-weight="700" fill="#6D28D9">Trieu una afirmació sense suport. Quina dada necessitaríeu per posar-la a prova?</text>
-<a href="https://www.3cat.cat/3catinfo/la-ia-passa-factura-a-laprenentatge-els-estudiants-obtenen-notes-mes-baixes-als-examens/noticia/3425399/"><text x="778" y="661" data-width="415" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Deures i exàmens, 3CatInfo (2026)</text></a>
+<a href="https://www.3cat.cat/3catinfo/la-ia-passa-factura-a-laprenentatge-els-estudiants-obtenen-notes-mes-baixes-als-examens/noticia/3425399/"><text x="778" y="661" data-width="415" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">Deures i exàmens, 3CatInfo (2026)</text></a>
 </svg>

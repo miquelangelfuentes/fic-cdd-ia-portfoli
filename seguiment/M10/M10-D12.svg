@@ -7,10 +7,8 @@
 <line x1="229" y1="537" x2="783" y2="537" stroke="#111111" stroke-width="2"/>
 <line x1="502" y1="250" x2="502" y2="537" stroke="#D4D4D4" stroke-width="2"/>
 <line x1="230" y1="389" x2="783" y2="389" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="288" data-width="145" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Ens ajuda</text>
-<text x="80" y="315" data-width="145" font-family="Inter" font-size="20" font-weight="700" fill="#111111">a revisar</text>
-<text x="80" y="465" data-width="145" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Vincle poc</text>
-<text x="80" y="492" data-width="145" font-family="Inter" font-size="20" font-weight="400" fill="#111111">clar</text>
+<text x="80" y="288" data-width="145" font-family="Inter" font-size="20" font-weight="700" fill="#111111"><tspan x="80" y="288">Ens ajuda</tspan> <tspan x="80" y="315">a revisar</tspan></text>
+<text x="80" y="465" data-width="145" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="80" y="465">Vincle poc</tspan> <tspan x="80" y="492">clar</tspan></text>
 <text x="232" y="578" data-width="280" font-family="Inter" font-size="19" font-weight="400" fill="#111111">No el coneixem</text>
 <text x="558" y="578" data-width="262" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Ja l’hem provat</text>
 <circle cx="276" cy="308" r="13" fill="#111111"/>
@@ -18,20 +16,15 @@
 <text x="299" y="314" data-width="213" font-family="Inter" font-size="20" font-weight="700" fill="#111111">DIGITAL</text>
 <circle cx="540" cy="308" r="13" fill="#578016"/>
 <circle cx="540" cy="308" r="6" fill="#FFFFFF"/>
-<text x="563" y="314" data-width="213" font-family="Inter" font-size="20" font-weight="700" fill="#578016">Xarxa de</text>
-<text x="563" y="341" data-width="213" font-family="Inter" font-size="20" font-weight="700" fill="#578016">Competències</text>
+<text x="563" y="314" data-width="213" font-family="Inter" font-size="20" font-weight="700" fill="#578016"><tspan x="563" y="314">Xarxa de</tspan> <tspan x="563" y="341">Competències</tspan></text>
 <circle cx="322" cy="457" r="13" fill="#111111"/>
 <circle cx="322" cy="457" r="6" fill="#FFFFFF"/>
 <text x="345" y="463" data-width="213" font-family="Inter" font-size="20" font-weight="700" fill="#111111">RecercAULA</text>
 <rect x="832" y="220" width="366" height="372" fill="#578016"/>
 <rect x="834" y="222" width="362" height="368" fill="#FFFFFF"/>
 <text x="855" y="269" data-width="326" font-family="Inter" font-size="24" font-weight="700" fill="#578016">La nostra tria</text>
-<text x="855" y="324" data-width="330" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Recuperem la pauta de</text>
-<text x="855" y="352" data-width="330" font-family="Inter" font-size="21" font-weight="700" fill="#111111">la Xarxa de Competències.</text>
-<text x="855" y="408" data-width="325" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Ja la coneixem i podem</text>
-<text x="855" y="436" data-width="325" font-family="Inter" font-size="21" font-weight="400" fill="#111111">provar-la demà mateix.</text>
+<text x="855" y="324" data-width="330" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="855" y="324">Recuperem la pauta de</tspan> <tspan x="855" y="352">la Xarxa de Competències.</tspan></text>
+<text x="855" y="408" data-width="325" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="855" y="408">Ja la coneixem i podem</tspan> <tspan x="855" y="436">provar-la demà mateix.</tspan></text>
 <line x1="855" y1="461" x2="1174" y2="461" stroke="#D4D4D4" stroke-width="2"/>
-<text x="855" y="507" data-width="327" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quina part de la pauta</text>
-<text x="855" y="535" data-width="327" font-family="Inter" font-size="21" font-weight="400" fill="#111111">pot aplicar l’alumne</text>
-<text x="855" y="563" data-width="327" font-family="Inter" font-size="21" font-weight="400" fill="#111111">sense ajuda?</text>
+<text x="855" y="507" data-width="327" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="855" y="507">Quina part de la pauta</tspan> <tspan x="855" y="535">pot aplicar l’alumne</tspan> <tspan x="855" y="563">sense ajuda?</tspan></text>
 </svg>

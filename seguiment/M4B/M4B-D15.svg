@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D15</title>
 <desc>Separeu una prova finita amb resultats correctes de la garantia universal que la recerca teòrica descarta.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Una resposta correcta avui garanteix que el model encertarà totes les consultes futures?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Una resposta correcta avui garanteix que el model encertarà totes les consultes futures?</tspan> <tspan x="80" y="161">El model formal estudiat no permet garantir zero errors en totes les consultes possibles.</tspan></text>
 <text x="80" y="218" data-width="588" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Prova fictícia de sis consultes</text>
 <text x="698" y="218" data-width="507" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Preguntes que no hem provat</text>
 <circle cx="114" cy="312" r="30" fill="#A21CAF"/>
@@ -44,11 +44,7 @@
 <line x1="85" y1="351" x2="85" y2="367" stroke="#A21CAF" stroke-width="3"/>
 <line x1="610" y1="351" x2="610" y2="367" stroke="#A21CAF" stroke-width="3"/>
 <text x="80" y="425" data-width="519" font-family="Inter" font-size="25" font-weight="700" fill="#111111">6 de 6 respostes correctes</text>
-<text x="80" y="472" data-width="532" font-family="Inter" font-size="21" font-weight="400" fill="#111111">L’eina ha resolt bé aquests casos.</text>
-<text x="80" y="500" data-width="532" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Hem comprovat cadascuna de les fonts.</text>
+<text x="80" y="472" data-width="532" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="472">L’eina ha resolt bé aquests casos.</tspan> <tspan x="80" y="500">Hem comprovat cadascuna de les fonts.</tspan></text>
 <text x="698" y="425" data-width="502" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Cap garantia per al cas següent</text>
-<text x="698" y="472" data-width="508" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El resultat teòric de Xu i col. no prediu</text>
-<text x="698" y="500" data-width="508" font-family="Inter" font-size="21" font-weight="400" fill="#111111">quantes vegades fallarà una eina.</text>
-<rect rx="8" x="80" y="551" width="1120" height="63" fill="#FAEDFB"/>
-<text x="102" y="592" data-width="1092" font-family="Inter" font-size="21" font-weight="700" fill="#111111">El model formal estudiat no permet garantir zero errors en totes les consultes possibles.</text>
+<text x="698" y="472" data-width="508" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="698" y="472">El resultat teòric de Xu i col. no prediu</tspan> <tspan x="698" y="500">quantes vegades fallarà una eina.</tspan></text>
 </svg>

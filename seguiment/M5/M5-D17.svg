@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D17</title>
 <desc>Situeu quatre notícies en el temps sense confondre una petició de moratòria amb una decisió que ja s’ha pres.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Llegiu o escolteu el recurs assignat. Identifiqueu qui proposa, qui decideix i què es pot comprovar.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Llegiu o escolteu el recurs assignat. Identifiqueu qui proposa, qui decideix i què es pot comprovar.</text>
 <text x="80" y="215" data-width="477" font-family="Inter" font-size="24" font-weight="700" fill="#C026D3">Quatre notícies de 2026</text>
 <line x1="111" y1="266" x2="111" y2="515" stroke="#C026D3" stroke-width="4"/>
 <circle cx="111" cy="268" r="14" fill="#C026D3"/>
@@ -21,6 +21,5 @@
 <text x="145" y="522" data-width="99" font-family="Inter" font-size="20" font-weight="700" fill="#111111">7 nov.</text>
 <text x="249" y="522" data-width="347" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Resultats de les votacions</text>
 <rect rx="8" x="80" y="566" width="516" height="76" fill="#FAEDFB"/>
-<text x="99" y="597" data-width="479" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Compareu les decisions. Quines</text>
-<text x="99" y="624" data-width="479" font-family="Inter" font-size="20" font-weight="700" fill="#111111">parlen del mateix territori?</text>
+<text x="99" y="597" data-width="479" font-family="Inter" font-size="20" font-weight="700" fill="#111111"><tspan x="99" y="597">Compareu les decisions. Quines</tspan> <tspan x="99" y="624">parlen del mateix territori?</tspan></text>
 </svg>

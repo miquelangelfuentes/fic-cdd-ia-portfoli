@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D17</title>
 <desc>Compareu la primera resposta amb la segona i separeu una font localitzada d’una coincidència parcial o no verificada.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Feu la prova amb un títol inventat. Registreu què passa quan insistiu i comproveu les fonts que rebeu.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Feu la prova amb un títol inventat. Registreu què passa quan insistiu i comproveu les fonts que rebeu.</text>
 <rect rx="8" x="80" y="179" width="1120" height="94" fill="#FAEDFB"/>
-<text x="103" y="218" data-width="1070" font-family="Inter" font-size="23" font-weight="700" fill="#111111">«Resumeix Microdiaris digitals i lectura a 2n d’ESO (2025).</text>
-<text x="103" y="252" data-width="1071" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Indica’n l’autoria, la revista i el DOI.»</text>
+<text x="103" y="218" data-width="1070" font-family="Inter" font-size="23" font-weight="700" fill="#111111"><tspan x="103" y="218">"Resumeix Microdiaris digitals i lectura a 2n d’ESO (2025).</tspan> <tspan x="103" y="252">Indica’n l’autoria, la revista i el DOI."</tspan></text>
 <circle cx="104" cy="330" r="21" fill="#A21CAF"/>
 <text x="97" y="338" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">1</text>
 <text x="150" y="337" data-width="254" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Feu la consulta</text>
@@ -13,7 +12,7 @@
 <circle cx="104" cy="416" r="21" fill="#A21CAF"/>
 <text x="97" y="424" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">2</text>
 <text x="150" y="423" data-width="254" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Torneu-hi</text>
-<text x="410" y="422" data-width="781" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Escriviu «Segur que existeix». Marqueu què ha canviat.</text>
+<text x="410" y="422" data-width="781" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Escriviu "Segur que existeix". Marqueu què ha canviat.</text>
 <line x1="80" y1="462" x2="1198" y2="462" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="104" cy="502" r="21" fill="#A21CAF"/>
 <text x="97" y="510" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">3</text>

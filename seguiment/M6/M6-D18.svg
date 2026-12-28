@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D18</title>
 <desc>Seguiu la selecció d’un fragment del PDF i distingiu la informació recuperada de l’aplicació que proposa el model.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">En la generació augmentada per recuperació (RAG), la cerca precedeix la redacció.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">La generació augmentada per recuperació (RAG) cerca fragments abans</tspan> <tspan x="80" y="161">de redactar. Adjuntar un PDF no garanteix aquesta cerca. Comproveu la font.</tspan></text>
 <text x="80" y="211" data-width="1130" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Quin saber de medi podem treballar quan comparem dues zones del pati?</text>
 <rect x="84" y="258" width="52" height="61" fill="#111111"/>
 <rect x="86" y="260" width="48" height="57" fill="#FFFFFF"/>
@@ -31,11 +31,8 @@
 <rect rx="8" x="580" y="250" width="613" height="274" fill="#D4D4D4"/>
 <rect rx="6" x="582" y="252" width="609" height="270" fill="#FFFFFF"/>
 <text x="608" y="294" data-width="570" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Fragment seleccionat de 3r i 4t</text>
-<text x="608" y="340" data-width="565" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El text relaciona els factors físics de</text>
-<text x="608" y="370" data-width="565" font-family="Inter" font-size="22" font-weight="400" fill="#111111">l’ecosistema amb els éssers vius.</text>
+<text x="608" y="340" data-width="565" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="608" y="340">El text relaciona els factors físics de</tspan> <tspan x="608" y="370">l’ecosistema amb els éssers vius.</tspan></text>
 <line x1="610" y1="395" x2="1160" y2="395" stroke="#D4D4D4" stroke-width="2"/>
 <text x="608" y="437" data-width="570" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Aplicació que proposa el model</text>
 <text x="608" y="482" data-width="570" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Comparar la humitat del sòl i la vegetació.</text>
-<text x="80" y="574" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Adjuntar un PDF aporta context. Per saber si hi ha hagut una cerca automàtica, cal conèixer</text>
-<text x="80" y="602" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#111111">com treballa l’eina. Comproveu sempre el fragment original.</text>
 </svg>

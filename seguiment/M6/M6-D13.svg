@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D13</title>
 <desc>Compareu desviar el pas amb protegir un parterre. Escolliu quines dades portaríeu al consell escolar.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Dibuixeu dues solucions al mateix plànol. Expliqueu què hi guanya el pati i què caldria comprovar.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Dibuixeu dues alternatives al plànol. Presenteu al consell la que</tspan> <tspan x="80" y="161">trieu, una dada que en justifiqui els avantatges i un dubte pendent.</tspan></text>
 <text x="80" y="206" data-width="535" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">A. Desviar el pas</text>
 <rect rx="8" x="80" y="240" width="532" height="186" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="242" width="528" height="182" fill="#FFFFFF"/>
@@ -32,8 +32,7 @@
 <line x1="551" y1="365" x2="573" y2="365" stroke="#111111" stroke-width="4"/>
 <line x1="562" y1="373" x2="554" y2="386" stroke="#111111" stroke-width="4"/>
 <line x1="562" y1="373" x2="570" y2="386" stroke="#111111" stroke-width="4"/>
-<text x="80" y="473" data-width="536" font-family="Inter" font-size="23" font-weight="400" fill="#111111">Proposem un altre recorregut.</text>
-<text x="80" y="504" data-width="536" font-family="Inter" font-size="23" font-weight="400" fill="#111111">El faria servir qui travessa el pati?</text>
+<text x="80" y="473" data-width="536" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="80" y="473">Proposem un altre recorregut.</tspan> <tspan x="80" y="504">El faria servir qui travessa el pati?</tspan></text>
 <text x="664" y="206" data-width="535" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">B. Protegir una franja</text>
 <rect rx="8" x="664" y="240" width="532" height="186" fill="#D4D4D4"/>
 <rect rx="6" x="666" y="242" width="528" height="182" fill="#FFFFFF"/>
@@ -68,8 +67,5 @@
 <line x1="1135" y1="365" x2="1157" y2="365" stroke="#111111" stroke-width="4"/>
 <line x1="1146" y1="373" x2="1138" y2="386" stroke="#111111" stroke-width="4"/>
 <line x1="1146" y1="373" x2="1154" y2="386" stroke="#111111" stroke-width="4"/>
-<text x="664" y="473" data-width="536" font-family="Inter" font-size="23" font-weight="400" fill="#111111">Delimitem el parterre. Quin espai</text>
-<text x="664" y="504" data-width="536" font-family="Inter" font-size="23" font-weight="400" fill="#111111">quedaria lliure per jugar?</text>
-<rect rx="8" x="80" y="564" width="1120" height="62" fill="#FFF4E4"/>
-<text x="99" y="603" data-width="1084" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Presenteu al consell el plànol triat, una dada que el justifiqui i un dubte que encara tingueu.</text>
+<text x="664" y="473" data-width="536" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="664" y="473">Delimitem el parterre. Quin espai</tspan> <tspan x="664" y="504">quedaria lliure per jugar?</tspan></text>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D29</title>
 <desc>Localitzeu l’autoria, les llicències i l’accés al codi font en un peu de crèdits. Distingiu els avisos de les obligacions de distribució.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Exemple de crèdits. Adapteu els avisos als drets que teniu i als materials que heu reutilitzat.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Substituïu els camps entre claudàtors. Indiqueu autoria, font, llicència,</tspan> <tspan x="80" y="161">canvis i excepcions de tercers. Proveu els enllaços des d’un altre compte.</tspan></text>
 <rect rx="8" x="80" y="181" width="1120" height="319" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="183" width="1116" height="315" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="183" width="1116" height="46" fill="#F4F4F4"/>
@@ -14,12 +14,8 @@
 <line x1="106" y1="300" x2="1165" y2="300" stroke="#D4D4D4" stroke-width="2"/>
 <text x="108" y="342" data-width="488" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Contingut</text>
 <text x="673" y="342" data-width="486" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Programari</text>
-<text x="108" y="387" data-width="510" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Les preguntes i els dibuixos originals</text>
-<text x="108" y="415" data-width="510" font-family="Inter" font-size="21" font-weight="400" fill="#111111">es publiquen amb llicència CC BY-SA 4.0.</text>
-<text x="673" y="387" data-width="500" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El codi propi es distribueix sota la GPLv3.</text>
-<text x="673" y="415" data-width="500" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Codi font i fitxer de llicència: [enllaç].</text>
+<text x="108" y="387" data-width="510" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="108" y="387">Les preguntes i els dibuixos originals</tspan> <tspan x="108" y="415">es publiquen amb llicència CC BY-SA 4.0.</tspan></text>
+<text x="673" y="387" data-width="500" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="673" y="387">El codi propi es distribueix sota la GPLv3.</tspan> <tspan x="673" y="415">Codi font i fitxer de llicència: [enllaç].</tspan></text>
 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca"><text x="108" y="466" data-width="530" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Creative Commons BY-SA 4.0</text></a>
 <a href="https://www.gnu.org/licenses/gpl-3.0.html"><text x="673" y="466" data-width="530" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Text de la GNU GPL v3</text></a>
-<text x="80" y="559" data-width="1110" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Si adapteu una obra, indiqueu autoria, font, llicència i canvis. Identifiqueu les excepcions de tercers.</text>
-<text x="80" y="623" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Substituïu els camps entre claudàtors i proveu els enllaços des d’un altre compte.</text>
 </svg>

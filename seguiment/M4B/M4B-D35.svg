@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D35</title>
 <desc>Identifiqueu l’origen comú dels webs de Portal Kombat i distingiu les citacions documentades de la possible reutilització per un assistent.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">El Parlament Europeu descriu com alguns continguts de la xarxa Pravda van arribar a la Viquipèdia.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">El Parlament Europeu descriu com alguns continguts de la xarxa Pravda van arribar a la</tspan> <tspan x="80" y="161">Viquipèdia. La línia discontínua marca un pas que cal demostrar en cada resposta concreta.</tspan></text>
 <text x="80" y="214" data-width="399" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">Xarxa Portal Kombat</text>
 <text x="516" y="214" data-width="317" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">Viquipèdia</text>
 <text x="942" y="214" data-width="268" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">Assistent d’IA</text>
@@ -51,9 +51,6 @@
 <circle cx="1015" cy="362" r="7" fill="#FFFFFF"/>
 <circle cx="1043" cy="362" r="7" fill="#FFFFFF"/>
 <circle cx="1071" cy="362" r="7" fill="#FFFFFF"/>
-<text x="80" y="519" data-width="725" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Alguns articles citaven webs de la xarxa. La citació podia</text>
-<text x="80" y="547" data-width="725" font-family="Inter" font-size="21" font-weight="400" fill="#111111">donar credibilitat a un relat enganyós.</text>
-<text x="858" y="519" data-width="345" font-family="Inter" font-size="21" font-weight="400" fill="#111111">L’ús posterior per una IA</text>
-<text x="858" y="547" data-width="345" font-family="Inter" font-size="21" font-weight="400" fill="#111111">és una possibilitat.</text>
-<text x="80" y="609" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">La línia discontínua marca un pas que cal demostrar en cada resposta concreta.</text>
+<text x="80" y="519" data-width="725" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="519">Alguns articles citaven webs de la xarxa. La citació podia</tspan> <tspan x="80" y="547">donar credibilitat a un relat enganyós.</tspan></text>
+<text x="858" y="519" data-width="345" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="858" y="519">L’ús posterior per una IA</tspan> <tspan x="858" y="547">és una possibilitat.</tspan></text>
 </svg>

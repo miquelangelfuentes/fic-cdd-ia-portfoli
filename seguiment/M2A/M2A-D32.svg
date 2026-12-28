@@ -1,17 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2A, D32</title>
 <desc>Localitzeu el termini, la data de sortida i les dues condicions que les famílies han de poder recuperar després de la reescriptura.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">En grups petits, demaneu a la IA que aclareixi l’avís sense canviar les condicions de la sortida.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">En grups petits, demaneu a la IA que aclareixi l’avís sense canviar les condicions de la sortida.</text>
 <rect x="80" y="198" width="614" height="414" rx="8" fill="#D4D4D4"/>
 <rect x="82" y="200" width="610" height="410" rx="6" fill="#FFFFFF"/>
 <rect x="80" y="198" width="614" height="48" rx="8" fill="#0F766E"/>
 <text x="95" y="230" data-width="594" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Comunicació a les famílies</text>
-<text x="107" y="299" data-width="565" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Per participar en la sortida del 12 de novembre,</text>
-<text x="107" y="329" data-width="565" font-family="Inter" font-size="22" font-weight="400" fill="#111111">cal lliurar l’autorització abans del 5 de novembre.</text>
-<text x="107" y="405" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Si no es presenta, l’alumnat seguirà l’horari</text>
-<text x="107" y="435" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111">lectiu al centre.</text>
-<text x="107" y="514" data-width="559" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Les famílies que necessitin una adaptació de</text>
-<text x="107" y="544" data-width="559" font-family="Inter" font-size="22" font-weight="400" fill="#111111">pagament s’han d’adreçar a secretaria.</text>
+<text x="107" y="299" data-width="565" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="107" y="299">Per participar en la sortida del 12 de novembre,</tspan> <tspan x="107" y="329">cal lliurar l’autorització abans del 5 de novembre.</tspan></text>
+<text x="107" y="405" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="107" y="405">Si no es presenta, l’alumnat seguirà l’horari</tspan> <tspan x="107" y="435">lectiu al centre.</tspan></text>
+<text x="107" y="514" data-width="559" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="107" y="514">Les famílies que necessitin una adaptació de</tspan> <tspan x="107" y="544">pagament s’han d’adreçar a secretaria.</tspan></text>
 <text x="753" y="231" data-width="457" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Control de la reescriptura</text>
 <rect x="755" y="284" width="24" height="24" fill="#0F766E"/>
 <rect x="757" y="286" width="20" height="20" fill="#FFFFFF"/>

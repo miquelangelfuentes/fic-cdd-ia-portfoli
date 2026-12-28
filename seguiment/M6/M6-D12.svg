@@ -1,32 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D12</title>
 <desc>Contrasteu quatre condicions del repte amb les proves que en permeten valorar la qualitat.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Reviseu l’encàrrec del consell escolar. Utilitzeu la darrera columna per millorar el vostre repte.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Reviseu l’encàrrec del consell escolar. Utilitzeu la darrera columna per millorar el vostre repte.</text>
 <text x="80" y="207" data-width="298" font-family="Inter" font-size="22" font-weight="700" fill="#B45309">Què revisem?</text>
 <text x="378" y="207" data-width="410" font-family="Inter" font-size="22" font-weight="700" fill="#B45309">En el cas del pati</text>
 <text x="788" y="207" data-width="412" font-family="Inter" font-size="22" font-weight="700" fill="#B45309">Què us falta concretar?</text>
 <line x1="80" y1="228" x2="1200" y2="228" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="264" data-width="290" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Context</text>
-<text x="378" y="264" data-width="402" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Hi ha més plantes a la zona A</text>
-<text x="378" y="292" data-width="402" font-family="Inter" font-size="21" font-weight="400" fill="#111111">que a la B.</text>
-<text x="788" y="264" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quina observació del grup</text>
-<text x="788" y="292" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">origina el repte?</text>
+<text x="378" y="264" data-width="402" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="378" y="264">Hi ha més plantes a la zona A</tspan> <tspan x="378" y="292">que a la B.</tspan></text>
+<text x="788" y="264" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="788" y="264">Quina observació del grup</tspan> <tspan x="788" y="292">origina el repte?</tspan></text>
 <line x1="80" y1="328" x2="1200" y2="328" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="364" data-width="290" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Saber i acció</text>
-<text x="378" y="364" data-width="402" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Comparem la vegetació i les</text>
-<text x="378" y="392" data-width="402" font-family="Inter" font-size="21" font-weight="400" fill="#111111">condicions del sòl.</text>
-<text x="788" y="364" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Què haurà de saber fer</text>
-<text x="788" y="392" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">l’alumnat amb les dades?</text>
+<text x="378" y="364" data-width="402" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="378" y="364">Comparem la vegetació i les</tspan> <tspan x="378" y="392">condicions del sòl.</tspan></text>
+<text x="788" y="364" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="788" y="364">Què haurà de saber fer</tspan> <tspan x="788" y="392">l’alumnat amb les dades?</tspan></text>
 <line x1="80" y1="428" x2="1200" y2="428" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="464" data-width="290" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Decisió</text>
-<text x="378" y="464" data-width="402" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El grup tria com protegir</text>
-<text x="378" y="492" data-width="402" font-family="Inter" font-size="21" font-weight="400" fill="#111111">les plantes.</text>
-<text x="788" y="464" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Hi ha més d’una resposta</text>
-<text x="788" y="492" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">que es pugui defensar?</text>
+<text x="378" y="464" data-width="402" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="378" y="464">El grup tria com protegir</tspan> <tspan x="378" y="492">les plantes.</tspan></text>
+<text x="788" y="464" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="788" y="464">Hi ha més d’una resposta</tspan> <tspan x="788" y="492">que es pugui defensar?</tspan></text>
 <line x1="80" y1="528" x2="1200" y2="528" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="564" data-width="290" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Destinatari</text>
-<text x="378" y="564" data-width="402" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El consell escolar valorarà</text>
-<text x="378" y="592" data-width="402" font-family="Inter" font-size="21" font-weight="400" fill="#111111">les propostes.</text>
-<text x="788" y="564" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Com sabrà el grup què s’ha</text>
-<text x="788" y="592" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">fet amb la seva proposta?</text>
+<text x="378" y="564" data-width="402" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="378" y="564">El consell escolar valorarà</tspan> <tspan x="378" y="592">les propostes.</tspan></text>
+<text x="788" y="564" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="788" y="564">Com sabrà el grup què s’ha</tspan> <tspan x="788" y="592">fet amb la seva proposta?</tspan></text>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2A, D23</title>
 <desc>Seguiu els torns sobre contingut, temps i material, i relacioneu les respostes amb les condicions de l’activitat final.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Seguiu el diàleg simulat. Quina pregunta permet preparar l’activitat amb el material disponible?</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Seguiu el diàleg simulat. Quina pregunta permet preparar l’activitat amb el material disponible?</text>
 <rect x="80" y="197" width="559" height="83" rx="8" fill="#EFF4FF"/>
 <text x="95" y="227" data-width="521" font-family="Inter" font-size="18" font-weight="700" fill="#2563EB">IA</text>
 <text x="95" y="260" data-width="539" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quin tema treballareu i quant temps teniu?</text>
@@ -18,13 +18,11 @@
 <rect x="782" y="199" width="416" height="382" rx="6" fill="#FFFFFF"/>
 <rect x="780" y="197" width="420" height="48" rx="8" fill="#2563EB"/>
 <text x="795" y="229" data-width="400" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Proposta per a 5è</text>
-<text x="805" y="300" data-width="378" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Com canvia l’ombra quan</text>
-<text x="805" y="331" data-width="378" font-family="Inter" font-size="23" font-weight="700" fill="#111111">movem la llanterna?</text>
+<text x="805" y="300" data-width="378" font-family="Inter" font-size="23" font-weight="700" fill="#111111"><tspan x="805" y="300">Com canvia l’ombra quan</tspan> <tspan x="805" y="331">movem la llanterna?</tspan></text>
 <text x="804" y="392" data-width="93" font-family="Inter" font-size="20" font-weight="700" fill="#2563EB">5 min</text>
 <text x="898" y="392" data-width="296" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Feu una predicció.</text>
 <text x="804" y="453" data-width="93" font-family="Inter" font-size="20" font-weight="700" fill="#2563EB">10 min</text>
-<text x="898" y="453" data-width="296" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Moveu la llanterna i</text>
-<text x="898" y="480" data-width="296" font-family="Inter" font-size="20" font-weight="400" fill="#111111">resseguiu dues ombres.</text>
+<text x="898" y="453" data-width="296" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="898" y="453">Moveu la llanterna i</tspan> <tspan x="898" y="480">resseguiu dues ombres.</tspan></text>
 <text x="804" y="546" data-width="93" font-family="Inter" font-size="20" font-weight="700" fill="#2563EB">5 min</text>
 <text x="898" y="546" data-width="296" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Compareu els dibuixos.</text>
 <text x="80" y="657" data-width="1100" font-family="Inter" font-size="16" font-weight="400" fill="#111111">Exemple adaptat del model R-I-T-A d’INTEF/CEDEC. CC BY-SA 4.0.</text>

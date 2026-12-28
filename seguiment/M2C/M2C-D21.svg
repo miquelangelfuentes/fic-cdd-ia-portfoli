@@ -1,38 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2C, D21</title>
 <desc>Cada fragment de la indicació té una prova visible, des de l’alineació de les bases fins al nombre de marques.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Redacteu una indicació per comparar els recipients i reviseu la imatge amb els mateixos criteris.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Redacteu una indicació per comparar els recipients i reviseu la imatge amb els mateixos criteris.</text>
 <text x="80" y="214" data-width="311" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Decisió</text>
 <text x="370" y="214" data-width="466" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Fragment de la indicació</text>
 <text x="869" y="214" data-width="349" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Control visual</text>
 <line x1="80" y1="249" x2="1200" y2="249" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="291" data-width="266" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Funció</text>
-<text x="370" y="291" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Mostra el mateix recipient amb</text>
-<text x="370" y="319" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">100 mL i després amb 70 mL.»</text>
+<text x="370" y="291" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="370" y="291">"Mostra el mateix recipient amb</tspan> <tspan x="370" y="319">100 mL i després amb 70 mL."</tspan></text>
 <rect x="831" y="272" width="23" height="23" fill="#3730A3"/>
 <rect x="833" y="274" width="19" height="19" fill="#FFFFFF"/>
 <text x="870" y="291" data-width="335" font-family="Inter" font-size="20" font-weight="400" fill="#111111">El segon nivell és més baix?</text>
 <line x1="80" y1="349" x2="1200" y2="349" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="391" data-width="266" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Composició</text>
-<text x="370" y="391" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Posa els dos recipients de costat,</text>
-<text x="370" y="419" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">a la mateixa escala i vistos de front.»</text>
+<text x="370" y="391" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="370" y="391">"Posa els dos recipients de costat,</tspan> <tspan x="370" y="419">a la mateixa escala i vistos de front."</tspan></text>
 <rect x="831" y="372" width="23" height="23" fill="#3730A3"/>
 <rect x="833" y="374" width="19" height="19" fill="#FFFFFF"/>
 <text x="870" y="391" data-width="335" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Les bases estan alineades?</text>
 <line x1="80" y1="449" x2="1200" y2="449" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="491" data-width="266" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Estil</text>
-<text x="370" y="491" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Dibuixa deu marques equidistants</text>
-<text x="370" y="519" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">a cada recipient, sobre fons blanc.»</text>
+<text x="370" y="491" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="370" y="491">"Dibuixa deu marques equidistants</tspan> <tspan x="370" y="519">a cada recipient, sobre fons blanc."</tspan></text>
 <rect x="831" y="472" width="23" height="23" fill="#3730A3"/>
 <rect x="833" y="474" width="19" height="19" fill="#FFFFFF"/>
-<text x="870" y="491" data-width="335" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Hi ha deu marques</text>
-<text x="870" y="518" data-width="335" font-family="Inter" font-size="20" font-weight="400" fill="#111111">a cada costat?</text>
+<text x="870" y="491" data-width="335" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="870" y="491">Hi ha deu marques</tspan> <tspan x="870" y="518">a cada costat?</tspan></text>
 <line x1="80" y1="549" x2="1200" y2="549" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="591" data-width="266" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Revisió</text>
-<text x="370" y="591" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Mantén les marques i ajusta el segon</text>
-<text x="370" y="619" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">nivell a la setena, comptant des de baix.»</text>
+<text x="370" y="591" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="370" y="591">"Mantén les marques i ajusta el segon</tspan> <tspan x="370" y="619">nivell a la setena, comptant des de baix."</tspan></text>
 <rect x="831" y="572" width="23" height="23" fill="#3730A3"/>
 <rect x="833" y="574" width="19" height="19" fill="#FFFFFF"/>
-<text x="870" y="591" data-width="335" font-family="Inter" font-size="20" font-weight="400" fill="#111111">El nivell coincideix amb</text>
-<text x="870" y="618" data-width="335" font-family="Inter" font-size="20" font-weight="400" fill="#111111">la marca correcta?</text>
+<text x="870" y="591" data-width="335" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="870" y="591">El nivell coincideix amb</tspan> <tspan x="870" y="618">la marca correcta?</tspan></text>
 </svg>

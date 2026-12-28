@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D38</title>
 <desc>Adapteu una indicació copiable i comproveu si dues decisions possibles produeixen recorreguts diferents.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Substituïu els camps entre claudàtors i adjunteu la font curricular. Ometeu qualsevol dada personal.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Substituïu els camps entre claudàtors i adjunteu la font curricular. Ometeu qualsevol dada personal.</text>
 <rect rx="8" x="80" y="184" width="732" height="443" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="186" width="728" height="439" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="186" width="728" height="46" fill="#F4F4F4"/>
@@ -10,17 +10,11 @@
 <circle cx="137" cy="208" r="5" fill="#969696"/>
 <text x="166" y="215" data-width="637" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Indicació per copiar i adaptar</text>
 <line x1="80" y1="231" x2="812" y2="231" stroke="#D4D4D4" stroke-width="1"/>
-<text x="105" y="282" data-width="682" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Revisa [activitat] per a [curs] segons [criteri].</text>
-<text x="105" y="312" data-width="682" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Indica on apareix el criteri a la font adjunta.</text>
-<text x="105" y="342" data-width="682" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Si no el localitzes, demana’m el fragment.</text>
-<text x="105" y="412" data-width="677" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Identifica què decideix el docent i què pot decidir</text>
-<text x="105" y="442" data-width="677" font-family="Inter" font-size="22" font-weight="400" fill="#111111">l’alumnat. Proposa dues variants que mantinguin</text>
-<text x="105" y="472" data-width="677" font-family="Inter" font-size="22" font-weight="400" fill="#111111">l’aprenentatge i donin més iniciativa al grup.</text>
-<text x="105" y="540" data-width="675" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Per a cadascuna, escriu la consigna i explica quina</text>
-<text x="105" y="570" data-width="675" font-family="Inter" font-size="22" font-weight="400" fill="#111111">producció permetrà valorar el criteri.</text>
+<text x="105" y="282" data-width="682" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="105" y="282">Revisa [activitat] per a [curs] segons [criteri].</tspan> <tspan x="105" y="312">Indica on apareix el criteri a la font adjunta.</tspan> <tspan x="105" y="342">Si no el localitzes, demana’m el fragment.</tspan></text>
+<text x="105" y="412" data-width="677" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="105" y="412">Identifica què decideix el docent i què pot decidir</tspan> <tspan x="105" y="442">l’alumnat. Proposa dues variants que mantinguin</tspan> <tspan x="105" y="472">l’aprenentatge i donin més iniciativa al grup.</tspan></text>
+<text x="105" y="540" data-width="675" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="105" y="540">Per a cadascuna, escriu la consigna i explica quina</tspan> <tspan x="105" y="570">producció permetrà valorar el criteri.</tspan></text>
 <text x="861" y="218" data-width="347" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Prova de contrast</text>
-<text x="861" y="269" data-width="346" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Imagineu dues tries</text>
-<text x="861" y="299" data-width="346" font-family="Inter" font-size="22" font-weight="400" fill="#111111">diferents del grup.</text>
+<text x="861" y="269" data-width="346" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="861" y="269">Imagineu dues tries</tspan> <tspan x="861" y="299">diferents del grup.</tspan></text>
 <line x1="870" y1="388" x2="906" y2="388" stroke="#BE123C" stroke-width="3"/>
 <line x1="906" y1="388" x2="939" y2="352" stroke="#BE123C" stroke-width="3"/>
 <line x1="939" y1="352" x2="969" y2="352" stroke="#BE123C" stroke-width="3"/>
@@ -28,8 +22,5 @@
 <line x1="939" y1="424" x2="969" y2="424" stroke="#111111" stroke-width="3"/>
 <text x="983" y="361" data-width="222" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Dies seguits</text>
 <text x="983" y="432" data-width="222" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Dies separats</text>
-<text x="861" y="517" data-width="350" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Canvien les dades que</text>
-<text x="861" y="545" data-width="350" font-family="Inter" font-size="21" font-weight="400" fill="#111111">hauran d’interpretar?</text>
-<text x="861" y="573" data-width="350" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Podreu aplicar el mateix</text>
-<text x="861" y="601" data-width="350" font-family="Inter" font-size="21" font-weight="400" fill="#111111">criteri a tots dos grups?</text>
+<text x="861" y="517" data-width="350" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="861" y="517">Canvien les dades que</tspan> <tspan x="861" y="545">hauran d’interpretar?</tspan> <tspan x="861" y="573">Podreu aplicar el mateix</tspan> <tspan x="861" y="601">criteri a tots dos grups?</tspan></text>
 </svg>

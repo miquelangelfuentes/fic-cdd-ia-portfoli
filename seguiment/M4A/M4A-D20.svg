@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D20</title>
 <desc>Compareu les dues trajectòries d’un vehicle amb una avaria. Justifiqueu com afecta la decisió als passatgers i als vianants.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Repreneu un dilema de Moral Machine. Qui assumeix el risc quan el vehicle es desvia?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Repreneu un dilema de Moral Machine. Qui assumeix el risc quan el vehicle es desvia?</tspan> <tspan x="80" y="161">Defenseu una opció com a ciutadans. Ara imagineu que sou dins del cotxe. Manteniu el criteri?</tspan></text>
 <text x="80" y="214" data-width="613" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Fallen els frens (ficció)</text>
 <rect x="80" y="249" width="619" height="290" fill="#EDEDED"/>
 <rect x="80" y="261" width="619" height="122" fill="#535353"/>
@@ -69,11 +69,7 @@
 <text x="583" y="328" data-width="112" font-family="Inter" font-size="26" font-weight="700" fill="#FFFFFF">A</text>
 <text x="583" y="475" data-width="112" font-family="Inter" font-size="26" font-weight="700" fill="#FFFFFF">B</text>
 <text x="741" y="254" data-width="462" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">A   Seguir recte</text>
-<text x="741" y="299" data-width="470" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Hi ha tres persones al pas de</text>
-<text x="741" y="329" data-width="470" font-family="Inter" font-size="22" font-weight="400" fill="#111111">vianants. Qui queda protegit?</text>
+<text x="741" y="299" data-width="470" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="741" y="299">Hi ha tres persones al pas de</tspan> <tspan x="741" y="329">vianants. Qui queda protegit?</tspan></text>
 <text x="741" y="415" data-width="456" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">B   Desviar-se</text>
-<text x="741" y="463" data-width="466" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El cotxe impacta contra una</text>
-<text x="741" y="493" data-width="466" font-family="Inter" font-size="22" font-weight="400" fill="#111111">barrera i posa en risc la persona</text>
-<text x="741" y="523" data-width="466" font-family="Inter" font-size="22" font-weight="400" fill="#111111">que hi viatja.</text>
-<text x="80" y="623" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Defenseu una opció com a ciutadans. Ara imagineu que sou dins del cotxe. Manteniu el criteri?</text>
+<text x="741" y="463" data-width="466" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="741" y="463">El cotxe impacta contra una</tspan> <tspan x="741" y="493">barrera i posa en risc la persona</tspan> <tspan x="741" y="523">que hi viatja.</tspan></text>
 </svg>

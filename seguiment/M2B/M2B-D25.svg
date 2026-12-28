@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2B, D25</title>
 <desc>Distingiu una còpia concreta, un document de Drive i una col·lecció de fonts que voleu tornar a consultar.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Teniu una guia, un document compartit i diverses lectures. Trieu què incorporareu a cada consulta.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Teniu una guia, un document compartit i diverses lectures. Trieu què incorporareu a cada consulta.</text>
 <text x="80" y="227" data-width="355" font-family="Inter" font-size="24" font-weight="700" fill="#0F766E">Fitxer adjunt</text>
 <rect x="195" y="261" width="115" height="126" fill="#0F766E"/>
 <rect x="197" y="263" width="111" height="122" fill="#FFFFFF"/>
@@ -10,8 +10,7 @@
 <line x1="215" y1="337" x2="290" y2="337" stroke="#D4D4D4" stroke-width="2"/>
 <line x1="215" y1="355" x2="271" y2="355" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="443" data-width="366" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Guia de setembre.pdf</text>
-<text x="80" y="493" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Voleu saber què deia la guia</text>
-<text x="80" y="521" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">que vau enviar a les famílies.</text>
+<text x="80" y="493" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="493">Voleu saber què deia la guia</tspan> <tspan x="80" y="521">que vau enviar a les famílies.</tspan></text>
 <line x1="80" y1="584" x2="421" y2="584" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="629" data-width="365" font-family="Inter" font-size="20" font-weight="700" fill="#0F766E">Adjunteu la còpia enviada.</text>
 <text x="464" y="227" data-width="355" font-family="Inter" font-size="24" font-weight="700" fill="#0F766E">Google Drive</text>
@@ -27,8 +26,7 @@
 <circle cx="699" cy="322" r="13" fill="#888888"/>
 <line x1="614" y1="352" x2="710" y2="352" stroke="#0F766E" stroke-width="3"/>
 <text x="464" y="443" data-width="366" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Pla lector compartit</text>
-<text x="464" y="493" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Voleu revisar la proposta</text>
-<text x="464" y="521" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">que prepara l’equip docent.</text>
+<text x="464" y="493" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="464" y="493">Voleu revisar la proposta</tspan> <tspan x="464" y="521">que prepara l’equip docent.</tspan></text>
 <line x1="464" y1="584" x2="805" y2="584" stroke="#D4D4D4" stroke-width="2"/>
 <text x="464" y="629" data-width="365" font-family="Inter" font-size="20" font-weight="700" fill="#0F766E">Confirmeu el nom i la versió.</text>
 <text x="848" y="227" data-width="355" font-family="Inter" font-size="24" font-weight="700" fill="#0F766E">Quadern</text>
@@ -55,9 +53,7 @@
 <rect x="890" y="328" width="253" height="59" rx="8" fill="#0F766E"/>
 <text x="968" y="367" data-width="151" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">4 fonts</text>
 <text x="848" y="443" data-width="366" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Materials de lectura</text>
-<text x="848" y="493" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Voleu comparar una guia,</text>
-<text x="848" y="521" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">una rúbrica i dos articles</text>
-<text x="848" y="549" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">al llarg del trimestre.</text>
+<text x="848" y="493" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="848" y="493">Voleu comparar una guia,</tspan> <tspan x="848" y="521">una rúbrica i dos articles</tspan> <tspan x="848" y="549">al llarg del trimestre.</tspan></text>
 <line x1="848" y1="584" x2="1189" y2="584" stroke="#D4D4D4" stroke-width="2"/>
 <text x="848" y="629" data-width="365" font-family="Inter" font-size="20" font-weight="700" fill="#0F766E">Reviseu les fonts incloses.</text>
 </svg>

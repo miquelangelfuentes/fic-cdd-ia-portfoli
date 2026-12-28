@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D9</title>
 <desc>Dues veus de l’aula proposen causes diferents. Identifiqueu què es podria observar per contrastar-les.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Recolliu les preguntes del grup i trieu un fil conductor que pugueu investigar al pati.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Recolliu les preguntes del grup i trieu un fil conductor que pugueu investigar al pati.</text>
 <text x="80" y="212" data-width="505" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">A la conversa inicial</text>
 <text x="730" y="212" data-width="478" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">Al quadern de camp</text>
 <circle cx="106" cy="276" r="7" fill="#B45309"/>
@@ -10,28 +10,24 @@
 <line x1="106" y1="301" x2="98" y2="314" stroke="#B45309" stroke-width="4"/>
 <line x1="106" y1="301" x2="114" y2="314" stroke="#B45309" stroke-width="4"/>
 <rect rx="8" x="149" y="249" width="420" height="97" fill="#FFF4E4"/>
-<text x="170" y="287" data-width="392" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Quan juguem a pilota,</text>
-<text x="170" y="318" data-width="392" font-family="Inter" font-size="23" font-weight="400" fill="#111111">sempre passem pel mig.»</text>
+<text x="170" y="287" data-width="392" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="170" y="287">"Quan juguem a pilota,</tspan> <tspan x="170" y="318">sempre passem pel mig."</tspan></text>
 <line x1="588" y1="296" x2="685" y2="296" stroke="#B45309" stroke-width="3"/>
 <line x1="685" y1="296" x2="674" y2="303" stroke="#B45309" stroke-width="3"/>
 <line x1="685" y1="296" x2="674" y2="289" stroke="#B45309" stroke-width="3"/>
 <text x="730" y="283" data-width="465" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Trepig</text>
-<text x="730" y="319" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Compteu quantes persones hi</text>
-<text x="730" y="347" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">passen durant el mateix esbarjo.</text>
+<text x="730" y="319" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="730" y="319">Compteu quantes persones hi</tspan> <tspan x="730" y="347">passen durant el mateix esbarjo.</tspan></text>
 <circle cx="106" cy="419" r="7" fill="#111111"/>
 <line x1="106" y1="429" x2="106" y2="446" stroke="#111111" stroke-width="6"/>
 <line x1="95" y1="436" x2="117" y2="436" stroke="#111111" stroke-width="4"/>
 <line x1="106" y1="444" x2="98" y2="457" stroke="#111111" stroke-width="4"/>
 <line x1="106" y1="444" x2="114" y2="457" stroke="#111111" stroke-width="4"/>
 <rect rx="8" x="149" y="392" width="420" height="97" fill="#F4F4F4"/>
-<text x="170" y="430" data-width="392" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Potser al sol la terra</text>
-<text x="170" y="461" data-width="392" font-family="Inter" font-size="23" font-weight="400" fill="#111111">s’asseca més de pressa.»</text>
+<text x="170" y="430" data-width="392" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="170" y="430">"Potser al sol la terra</tspan> <tspan x="170" y="461">s’asseca més de pressa."</tspan></text>
 <line x1="588" y1="439" x2="685" y2="439" stroke="#B45309" stroke-width="3"/>
 <line x1="685" y1="439" x2="674" y2="446" stroke="#B45309" stroke-width="3"/>
 <line x1="685" y1="439" x2="674" y2="432" stroke="#B45309" stroke-width="3"/>
 <text x="730" y="426" data-width="465" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Humitat</text>
-<text x="730" y="462" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Compareu la humitat de les dues</text>
-<text x="730" y="490" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">zones a la mateixa hora.</text>
+<text x="730" y="462" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="730" y="462">Compareu la humitat de les dues</tspan> <tspan x="730" y="490">zones a la mateixa hora.</tspan></text>
 <line x1="80" y1="539" x2="1200" y2="539" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="590" data-width="260" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">Fil conductor</text>
 <text x="335" y="590" data-width="870" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Per què trobem més plantes en un racó del pati que en un altre?</text>

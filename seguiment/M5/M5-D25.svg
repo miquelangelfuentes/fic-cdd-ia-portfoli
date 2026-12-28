@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D25</title>
 <desc>Separeu la pregunta i el dibuix de la funció que comprova la resposta. Trieu la llicència de cada part si en teniu els drets.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Compartiu una activitat sobre el cicle de l’aigua. Distingiu què llegeix l’alumnat i què fa el programa.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Una escola vol adaptar el dibuix i el programa d’una activitat sobre el</tspan> <tspan x="80" y="161">cicle de l’aigua. Distingiu les dues parts i els permisos que cal consultar.</tspan></text>
 <rect rx="8" x="80" y="180" width="520" height="393" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="182" width="516" height="389" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="182" width="516" height="46" fill="#F4F4F4"/>
@@ -46,15 +46,10 @@
 <line x1="588" y1="324" x2="676" y2="228" stroke="#881337" stroke-width="3"/>
 <circle cx="588" cy="324" r="7" fill="#881337"/>
 <text x="700" y="235" data-width="491" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Textos i il·lustracions</text>
-<text x="700" y="285" data-width="501" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La pregunta, el dibuix i la pista poden</text>
-<text x="700" y="313" data-width="501" font-family="Inter" font-size="21" font-weight="400" fill="#111111">tenir una llicència Creative Commons</text>
-<text x="700" y="341" data-width="501" font-family="Inter" font-size="21" font-weight="400" fill="#111111">si podeu autoritzar-ne els usos.</text>
+<text x="700" y="285" data-width="501" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="700" y="285">La pregunta, el dibuix i la pista poden</tspan> <tspan x="700" y="313">tenir una llicència Creative Commons</tspan> <tspan x="700" y="341">si podeu autoritzar-ne els usos.</tspan></text>
 <line x1="588" y1="529" x2="676" y2="425" stroke="#881337" stroke-width="3"/>
 <circle cx="588" cy="529" r="7" fill="#881337"/>
 <text x="700" y="432" data-width="491" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Codi de l’aplicació</text>
-<text x="700" y="482" data-width="501" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El programa comprova la tria i mostra</text>
-<text x="700" y="510" data-width="501" font-family="Inter" font-size="21" font-weight="400" fill="#111111">una pista. Per al codi, trieu una llicència</text>
-<text x="700" y="538" data-width="501" font-family="Inter" font-size="21" font-weight="400" fill="#111111">de programari com MIT o GPLv3.</text>
-<text x="80" y="615" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Si una altra escola vol canviar el dibuix i el programa, quins permisos ha de consultar?</text>
-<a href="https://creativecommons.org/faq/"><text x="80" y="662" data-width="720" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Preguntes de Creative Commons sobre programari</text></a>
+<text x="700" y="482" data-width="501" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="700" y="482">El programa comprova la tria i mostra</tspan> <tspan x="700" y="510">una pista. Per al codi, trieu una llicència</tspan> <tspan x="700" y="538">de programari com MIT o GPLv3.</tspan></text>
+<a href="https://creativecommons.org/faq/"><text x="80" y="662" data-width="720" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">Preguntes de Creative Commons sobre programari</text></a>
 </svg>

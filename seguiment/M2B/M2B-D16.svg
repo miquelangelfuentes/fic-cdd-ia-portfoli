@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2B, D16</title>
 <desc>Contrasteu la data de publicació amb el termini i identifiqueu quina rectificació substitueix la informació anterior.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Una convocatòria fictícia té dues dates de tancament. Quina comunicaríeu al claustre?</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Una convocatòria fictícia té dues dates de tancament. Quina comunicaríeu al claustre?</text>
 <text x="80" y="213" data-width="498" font-family="Inter" font-size="23" font-weight="700" fill="#1D4ED8">Cerca amb fonts</text>
 <text x="80" y="259" data-width="525" font-family="Inter" font-size="23" font-weight="400" fill="#111111">Comproveu el termini vigent.</text>
 <line x1="111" y1="321" x2="111" y2="535" stroke="#1D4ED8" stroke-width="3"/>
@@ -15,11 +15,8 @@
 <text x="145" y="597" data-width="465" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El termini s’amplia fins al 20 de maig.</text>
 <rect x="662" y="191" width="538" height="429" rx="8" fill="#F4F4F4"/>
 <text x="689" y="241" data-width="476" font-family="Inter" font-size="23" font-weight="700" fill="#1D4ED8">Recerca aprofundida</text>
-<text x="689" y="299" data-width="483" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Ara voleu comparar els criteris de</text>
-<text x="689" y="330" data-width="483" font-family="Inter" font-size="23" font-weight="700" fill="#111111">selecció de tres convocatòries.</text>
+<text x="689" y="299" data-width="483" font-family="Inter" font-size="23" font-weight="700" fill="#111111"><tspan x="689" y="299">Ara voleu comparar els criteris de</tspan> <tspan x="689" y="330">selecció de tres convocatòries.</tspan></text>
 <line x1="690" y1="377" x2="1175" y2="377" stroke="#D4D4D4" stroke-width="2"/>
-<text x="689" y="428" data-width="484" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Demaneu una síntesi per any amb</text>
-<text x="689" y="458" data-width="484" font-family="Inter" font-size="22" font-weight="400" fill="#111111">el criteri, el pes i el document oficial.</text>
-<text x="689" y="529" data-width="484" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Obriu cada document i comproveu</text>
-<text x="689" y="559" data-width="484" font-family="Inter" font-size="22" font-weight="400" fill="#111111">si hi ha rectificacions posteriors.</text>
+<text x="689" y="428" data-width="484" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="689" y="428">Demaneu una síntesi per any amb</tspan> <tspan x="689" y="458">el criteri, el pes i el document oficial.</tspan></text>
+<text x="689" y="529" data-width="484" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="689" y="529">Obriu cada document i comproveu</tspan> <tspan x="689" y="559">si hi ha rectificacions posteriors.</tspan></text>
 </svg>

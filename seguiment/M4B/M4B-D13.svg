@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D13</title>
 <desc>Compareu encerts, errors i abstencions de dos models a SimpleQA i decidiu quin cost té guanyar dos punts d’encert.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Un encert val un punt. Un error i una abstenció, zero. Quin incentiu té el model per endevinar?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Un encert val un punt. Un error o una abstenció, zero. El segon model guanya 2</tspan> <tspan x="80" y="161">punts en encerts i 49 en errors. Com puntuaríeu una hora inventada i un "no consta"?</tspan></text>
 <text x="80" y="210" data-width="630" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Resultats de SimpleQA segons OpenAI</text>
 <text x="987" y="208" data-width="215" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Prova de 2025</text>
 <rect x="363" y="249" width="21" height="21" fill="#A21CAF"/>
@@ -24,7 +24,4 @@
 <text x="807.245" y="439" data-width="80" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">75 %</text>
 <rect x="1118.37" y="403" width="7.63" height="55" fill="#D4D4D4"/>
 <text x="1140" y="439" data-width="80" font-family="Inter" font-size="20" font-weight="700" fill="#111111">1 %</text>
-<rect rx="8" x="80" y="513" width="1120" height="99" fill="#FAEDFB"/>
-<text x="104" y="553" data-width="1055" font-family="Inter" font-size="22" font-weight="700" fill="#111111">El segon model guanya 2 punts percentuals en encerts i en suma 49 més en errors.</text>
-<text x="104" y="590" data-width="1044" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Per revisar una circular, com puntuaríeu una hora inventada i un «no consta»?</text>
 </svg>

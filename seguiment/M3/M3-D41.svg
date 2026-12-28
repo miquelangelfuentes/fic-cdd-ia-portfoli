@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M3, D41</title>
 <desc>Una qualificació pot exigir alhora revisar el règim d’alt risc i la protecció de dades. Un control no substitueix l’altre.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Torneu als quatre casos. Marqueu totes les comprovacions que hi pertoquen, fins i tot si coincideixen.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Marqueu totes les comprovacions aplicables. Al cas B, valoreu si queda</tspan> <tspan x="80" y="161">clar que es parla amb una IA. Al D, identifiqueu quina decisió afecta.</tspan></text>
 <text x="80" y="230" data-width="371" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Cas</text>
 <text x="464" y="230" data-width="170" font-family="Inter" font-size="20" font-weight="700" fill="#0E7490">Alt risc</text>
 <text x="656" y="230" data-width="295" font-family="Inter" font-size="20" font-weight="700" fill="#0E7490">Interacció amb IA</text>
@@ -38,6 +38,4 @@
 <rect x="1038" y="477" width="20" height="20" fill="#FFFFFF"/>
 <line x1="1041" y1="486" x2="1046" y2="492" stroke="#0E7490" stroke-width="3"/>
 <line x1="1046" y1="492" x2="1056" y2="481" stroke="#0E7490" stroke-width="3"/>
-<text x="80" y="553" data-width="1118" font-family="Inter" font-size="20" font-weight="400" fill="#111111">La marca indica què cal revisar. El guió indica que el cas no descriu aquest supòsit.</text>
-<text x="80" y="599" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Al cas B, comproveu si és evident que es parla amb una IA. Al D, aclariu quina decisió afecta.</text>
 </svg>

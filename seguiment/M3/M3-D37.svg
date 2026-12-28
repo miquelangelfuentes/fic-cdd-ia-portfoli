@@ -1,11 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M3, D37</title>
 <desc>Distingiu la marca llegible per màquina que correspon al proveïdor de l’avís al públic quan es difon una falsificació profunda.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Quina informació acompanya el fitxer i què han de saber les persones que el veuran?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Quina informació acompanya el fitxer i què han de saber les persones que el veuran?</tspan> <tspan x="80" y="161">Una marca tècnica pot passar desapercebuda al públic. Comproveu també l’avís visible.</tspan></text>
 <text x="80" y="221" data-width="526" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Proveïdor del sistema</text>
 <text x="675" y="221" data-width="529" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Centre que difon el vídeo</text>
-
-
 <rect x="107" y="305" width="43" height="54" fill="#0E7490"/>
 <rect x="109" y="307" width="39" height="50" fill="#FFFFFF"/>
 <line x1="114" y1="318" x2="143" y2="318" stroke="#D4D4D4" stroke-width="3"/>
@@ -15,14 +13,7 @@
 <rect rx="8" x="178" y="332" width="383" height="51" fill="#F4F4F4"/>
 <text x="190" y="365" data-width="364" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Marca detectable per programari</text>
 <rect rx="8" x="676" y="255" width="524" height="155" fill="#0E7490"/>
-<text x="703" y="309" data-width="469" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">«Aquest vídeo s’ha generat amb IA.</text>
-<text x="703" y="339" data-width="469" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">La persona que hi apareix no va fer</text>
-<text x="703" y="369" data-width="469" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">aquestes declaracions.»</text>
-<text x="80" y="474" data-width="518" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quan s’aplica l’article 50.2, el proveïdor</text>
-<text x="80" y="502" data-width="518" font-family="Inter" font-size="21" font-weight="400" fill="#111111">ha de facilitar el marcatge en un format</text>
-<text x="80" y="530" data-width="518" font-family="Inter" font-size="21" font-weight="400" fill="#111111">llegible per màquina.</text>
-<text x="676" y="474" data-width="526" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Si es publica una falsificació profunda,</text>
-<text x="676" y="502" data-width="526" font-family="Inter" font-size="21" font-weight="400" fill="#111111">cal informar del contingut artificial d’acord</text>
-<text x="676" y="530" data-width="526" font-family="Inter" font-size="21" font-weight="400" fill="#111111">amb l’article 50.4 i les seves excepcions.</text>
-<text x="80" y="604" data-width="1110" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Una marca tècnica pot passar desapercebuda al públic. Comproveu també l’avís visible.</text>
+<text x="703" y="309" data-width="469" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF"><tspan x="703" y="309">"Aquest vídeo s’ha generat amb IA.</tspan> <tspan x="703" y="339">La persona que hi apareix no va fer</tspan> <tspan x="703" y="369">aquestes declaracions."</tspan></text>
+<text x="80" y="474" data-width="518" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="474">Quan s’aplica l’article 50.2, el proveïdor</tspan> <tspan x="80" y="502">ha de facilitar el marcatge en un format</tspan> <tspan x="80" y="530">llegible per màquina.</tspan></text>
+<text x="676" y="474" data-width="526" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="676" y="474">Si es publica una falsificació profunda,</tspan> <tspan x="676" y="502">cal informar del contingut artificial d’acord</tspan> <tspan x="676" y="530">amb l’article 50.4 i les seves excepcions.</tspan></text>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D28</title>
 <desc>Distingiu la revisió humana d’una proposta de la IA de la capacitat de l’alumnat per decidir què investigarà.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">L’agència és la capacitat d’actuar i influir en el que passa. Qui pot canviar el curs de l’activitat?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">L’agència és la capacitat d’actuar i influir en el que passa. Qui pot canviar el curs de</tspan> <tspan x="80" y="161">l’activitat? Identifiqueu una decisió que mantindríeu com a docents i una que cediríeu al grup.</tspan></text>
 <text x="80" y="211" data-width="545" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">El docent revisa la proposta de la IA</text>
 <text x="682" y="211" data-width="530" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">L’alumnat orienta la recerca</text>
 <line x1="637" y1="189" x2="637" y2="537" stroke="#D4D4D4" stroke-width="2"/>
@@ -11,16 +11,13 @@
 <line x1="104" y1="288" x2="168" y2="288" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="104" y1="299" x2="168" y2="299" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="104" y1="310" x2="144.8" y2="310" stroke="#D4D4D4" stroke-width="3"/>
-<text x="210" y="302" data-width="395" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Tothom mesurarà el sòl</text>
-<text x="210" y="332" data-width="395" font-family="Inter" font-size="22" font-weight="400" fill="#111111">a les nou.»</text>
+<text x="210" y="302" data-width="395" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="210" y="302">"Tothom mesurarà el sòl</tspan> <tspan x="210" y="332">a les nou."</tspan></text>
 <line x1="120" y1="385" x2="136" y2="401" stroke="#111111" stroke-width="4"/>
 <line x1="136" y1="385" x2="120" y2="401" stroke="#111111" stroke-width="4"/>
-<text x="210" y="405" data-width="401" font-family="Inter" font-size="21" font-weight="400" fill="#111111">L’horari no permet comparar</text>
-<text x="210" y="433" data-width="401" font-family="Inter" font-size="21" font-weight="400" fill="#111111">el matí i la tarda.</text>
+<text x="210" y="405" data-width="401" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="210" y="405">L’horari no permet comparar</tspan> <tspan x="210" y="433">el matí i la tarda.</tspan></text>
 <line x1="118" y1="487" x2="125" y2="495" stroke="#BE123C" stroke-width="4"/>
 <line x1="125" y1="495" x2="141" y2="477" stroke="#BE123C" stroke-width="4"/>
-<text x="210" y="480" data-width="408" font-family="Inter" font-size="21" font-weight="700" fill="#111111">El docent obre la tria</text>
-<text x="210" y="508" data-width="408" font-family="Inter" font-size="21" font-weight="700" fill="#111111">dels moments de mesura.</text>
+<text x="210" y="480" data-width="408" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="210" y="480">El docent obre la tria</tspan> <tspan x="210" y="508">dels moments de mesura.</tspan></text>
 <circle cx="717" cy="274" r="7" fill="#BE123C"/>
 <line x1="717" y1="284" x2="717" y2="301" stroke="#BE123C" stroke-width="6"/>
 <line x1="706" y1="291" x2="728" y2="291" stroke="#BE123C" stroke-width="4"/>
@@ -32,12 +29,8 @@
 <line x1="717" y1="473" x2="709" y2="486" stroke="#111111" stroke-width="4"/>
 <line x1="717" y1="473" x2="725" y2="486" stroke="#111111" stroke-width="4"/>
 <line x1="717" y1="319" x2="717" y2="429" stroke="#D4D4D4" stroke-width="3"/>
-<text x="765" y="283" data-width="438" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«A la tarda el pati ja és a</text>
-<text x="765" y="313" data-width="438" font-family="Inter" font-size="22" font-weight="400" fill="#111111">l’ombra. Ho comprovem?»</text>
+<text x="765" y="283" data-width="438" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="765" y="283">"A la tarda el pati ja és a</tspan> <tspan x="765" y="313">l’ombra. Ho comprovem?"</tspan></text>
 <rect rx="8" x="761" y="355" width="433" height="59" fill="#FFF0F4"/>
 <text x="777" y="392" data-width="409" font-family="Inter" font-size="20" font-weight="700" fill="#111111">El grup canvia el pla de treball.</text>
-<text x="765" y="469" data-width="440" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Tornem al mateix lloc després</text>
-<text x="765" y="497" data-width="440" font-family="Inter" font-size="21" font-weight="400" fill="#111111">de dinar i repetim la mesura.»</text>
-<rect rx="8" x="80" y="564" width="1120" height="62" fill="#FFF0F4"/>
-<text x="99" y="603" data-width="1084" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Identifiqueu una decisió que mantindríeu com a docents i una que cediríeu al grup.</text>
+<text x="765" y="469" data-width="440" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="765" y="469">"Tornem al mateix lloc després</tspan> <tspan x="765" y="497">de dinar i repetim la mesura."</tspan></text>
 </svg>

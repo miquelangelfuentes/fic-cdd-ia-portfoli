@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D8</title>
 <desc>Compareu dues traduccions de la mateixa frase. Localitzeu on es perd la relació amb l’original i poseu nom al fenomen.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">En traducció automàtica, què passa si la frase sona natural però deixa de correspondre a l’original?</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">En traducció automàtica, què passa si la frase sona natural però deixa de correspondre</tspan> <tspan x="80" y="161">a l’original? Quina frase descartaríeu? Justifiqueu-ho amb les paraules de l’original.</tspan></text>
 <rect rx="8" x="80" y="181" width="634" height="381" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="183" width="630" height="377" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="183" width="630" height="46" fill="#F4F4F4"/>
@@ -23,13 +23,8 @@
 <line x1="762" y1="215" x2="762" y2="426" stroke="#A21CAF" stroke-width="3"/>
 <circle cx="762" cy="215" r="11" fill="#A21CAF"/>
 <text x="794" y="223" data-width="416" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Recerca en traducció</text>
-<text x="794" y="270" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El 2018, un estudi va descriure</text>
-<text x="794" y="298" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111">traduccions que perdien tota</text>
-<text x="794" y="326" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111">relació amb el text de partida.</text>
+<text x="794" y="270" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="794" y="270">El 2018, un estudi va descriure</tspan> <tspan x="794" y="298">traduccions que perdien tota</tspan> <tspan x="794" y="326">relació amb el text de partida.</tspan></text>
 <circle cx="762" cy="417" r="11" fill="#A21CAF"/>
 <text x="794" y="425" data-width="416" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">El terme en català</text>
-<text x="794" y="472" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El TERMCAT recull «al·lucinació»</text>
-<text x="794" y="500" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i «confabulació» per descriure</text>
-<text x="794" y="528" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111">contingut incorrecte o fictici.</text>
-<text x="80" y="610" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Quina frase descartaríeu? Justifiqueu-ho amb les paraules de l’original.</text>
+<text x="794" y="472" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="794" y="472">El TERMCAT recull "al·lucinació"</tspan> <tspan x="794" y="500">i "confabulació" per descriure</tspan> <tspan x="794" y="528">contingut incorrecte o fictici.</tspan></text>
 </svg>

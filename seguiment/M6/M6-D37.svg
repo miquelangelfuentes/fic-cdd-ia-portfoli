@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D37</title>
 <desc>Seleccioneu dos dies d’un registre simulat. Justifiqueu la tria i expliqueu què quedaria pendent de comprovar.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Partiu d’una activitat o del cas de la font. Conserveu el criteri i obriu una decisió que afecti la recerca.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Obriu una decisió sense canviar el criteri. Compareu la nova activitat</tspan> <tspan x="80" y="161">amb la fitxa inicial i expliqueu quina aportació de la IA heu aprofitat.</tspan></text>
 <text x="80" y="210" data-width="660" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Set dies a la font (registre simulat)</text>
 <text x="80" y="257" data-width="642" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Transparència observada</text>
 <text x="223" y="524" data-width="68" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Dl</text>
@@ -36,12 +36,7 @@
 <text x="80" y="581" data-width="140" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Pluja</text>
 <line x1="720" y1="184" x2="720" y2="608" stroke="#D4D4D4" stroke-width="2"/>
 <text x="758" y="212" data-width="454" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Criteri del cas</text>
-<text x="758" y="255" data-width="453" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Justificar una comparació</text>
-<text x="758" y="285" data-width="453" font-family="Inter" font-size="22" font-weight="400" fill="#111111">amb les dades del registre.</text>
+<text x="758" y="255" data-width="453" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="758" y="255">Justificar una comparació</tspan> <tspan x="758" y="285">amb les dades del registre.</tspan></text>
 <text x="758" y="365" data-width="452" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Nova consigna</text>
-<text x="758" y="410" data-width="453" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Trieu dos dies. Justifiqueu la tria</text>
-<text x="758" y="440" data-width="453" font-family="Inter" font-size="22" font-weight="400" fill="#111111">i compareu la transparència.</text>
-<text x="758" y="470" data-width="453" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Què us falta per poder atribuir</text>
-<text x="758" y="500" data-width="453" font-family="Inter" font-size="22" font-weight="400" fill="#111111">el canvi a la pluja?</text>
-<text x="80" y="649" data-width="1124" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Mostreu què ha canviat respecte de la fitxa inicial i expliqueu quina aportació de la IA heu aprofitat.</text>
+<text x="758" y="410" data-width="453" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="758" y="410">Trieu dos dies. Justifiqueu la tria</tspan> <tspan x="758" y="440">i compareu la transparència.</tspan> <tspan x="758" y="470">Què us falta per poder atribuir</tspan> <tspan x="758" y="500">el canvi a la pluja?</tspan></text>
 </svg>

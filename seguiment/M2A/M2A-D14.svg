@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2A, D14</title>
 <desc>Relacioneu cada material amb una operació i una comprovació concreta, com ara tornar a comptar les respostes originals.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Trieu una tasca. Tapeu la darrera columna i decidiu com comprovareu el resultat abans de fer-lo servir.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu una tasca. Tapeu la darrera columna i decidiu com comprovareu el resultat abans de fer-lo servir.</text>
 <text x="80" y="213" data-width="330" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Material de partida</text>
 <text x="473" y="213" data-width="340" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Què demaneu a la IA</text>
 <text x="863" y="213" data-width="350" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Què reviseu vosaltres</text>
@@ -13,8 +13,7 @@
 <line x1="95" y1="310" x2="114" y2="310" stroke="#D4D4D4" stroke-width="3"/>
 <text x="168" y="301" data-width="304" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Avís a les famílies</text>
 <text x="473" y="291" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Simplifica el redactat.</text>
-<text x="863" y="291" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La data límit continua</text>
-<text x="863" y="319" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111">sent la mateixa?</text>
+<text x="863" y="291" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="863" y="291">La data límit continua</tspan> <tspan x="863" y="319">sent la mateixa?</tspan></text>
 <line x1="80" y1="347" x2="1200" y2="347" stroke="#D4D4D4" stroke-width="2"/>
 <rect x="88" y="374" width="43" height="54" fill="#3730A3"/>
 <rect x="90" y="376" width="39" height="50" fill="#FFFFFF"/>
@@ -22,10 +21,8 @@
 <line x1="95" y1="399" x2="124" y2="399" stroke="#3730A3" stroke-width="3"/>
 <line x1="95" y1="411" x2="114" y2="411" stroke="#D4D4D4" stroke-width="3"/>
 <text x="168" y="402" data-width="304" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Text de ciències</text>
-<text x="473" y="392" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Prepara una pregunta</text>
-<text x="473" y="420" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111">sobre la mitosi.</text>
-<text x="863" y="392" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Es pot respondre amb</text>
-<text x="863" y="420" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111">el text?</text>
+<text x="473" y="392" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="473" y="392">Prepara una pregunta</tspan> <tspan x="473" y="420">sobre la mitosi.</tspan></text>
+<text x="863" y="392" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="863" y="392">Es pot respondre amb</tspan> <tspan x="863" y="420">el text?</tspan></text>
 <line x1="80" y1="448" x2="1200" y2="448" stroke="#D4D4D4" stroke-width="2"/>
 <rect x="102" y="467" width="43" height="54" fill="#3730A3"/>
 <rect x="104" y="469" width="39" height="50" fill="#FFFFFF"/>
@@ -38,17 +35,13 @@
 <line x1="95" y1="500" x2="124" y2="500" stroke="#3730A3" stroke-width="3"/>
 <line x1="95" y1="512" x2="114" y2="512" stroke="#D4D4D4" stroke-width="3"/>
 <text x="168" y="503" data-width="304" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Dues guies de centre</text>
-<text x="473" y="493" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Marca els canvis</text>
-<text x="473" y="521" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111">entre les dues versions.</text>
-<text x="863" y="493" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Localitzeu cada canvi</text>
-<text x="863" y="521" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111">a la pàgina original.</text>
+<text x="473" y="493" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="473" y="493">Marca els canvis</tspan> <tspan x="473" y="521">entre les dues versions.</tspan></text>
+<text x="863" y="493" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="863" y="493">Localitzeu cada canvi</tspan> <tspan x="863" y="521">a la pàgina original.</tspan></text>
 <line x1="80" y1="549" x2="1200" y2="549" stroke="#D4D4D4" stroke-width="2"/>
 <rect x="90" y="575" width="50" height="10" fill="#3730A3"/>
 <rect x="90" y="593" width="28" height="10" fill="#3730A3"/>
 <rect x="90" y="611" width="40" height="10" fill="#3730A3"/>
 <text x="168" y="604" data-width="304" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Respostes anònimes</text>
-<text x="473" y="594" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Agrupa les respostes</text>
-<text x="473" y="622" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111">per temes.</text>
-<text x="863" y="594" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Comproveu el recompte</text>
-<text x="863" y="622" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111">amb les respostes inicials.</text>
+<text x="473" y="594" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="473" y="594">Agrupa les respostes</tspan> <tspan x="473" y="622">per temes.</tspan></text>
+<text x="863" y="594" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="863" y="594">Comproveu el recompte</tspan> <tspan x="863" y="622">amb les respostes inicials.</tspan></text>
 </svg>

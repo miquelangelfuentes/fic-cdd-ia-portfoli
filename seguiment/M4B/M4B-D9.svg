@@ -1,29 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D9</title>
 <desc>Distingiu un fet contrari a la circular, una atribució sense suport i una dada que sí que consta al text.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Una referència pot existir i no justificar el que diu la resposta. Comproveu el text i la font per separat.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Una referència pot existir i no justificar el que diu la resposta. Comproveu el text i la</tspan> <tspan x="80" y="161">font per separat. Les tres frases sonen segures. Quina es pot enviar a les famílies tal com està?</tspan></text>
 <rect rx="8" x="80" y="198" width="446" height="348" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="200" width="442" height="344" fill="#FFFFFF"/>
 <text x="106" y="247" data-width="391" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Circular de sortida fictícia</text>
 <line x1="106" y1="271" x2="500" y2="271" stroke="#D4D4D4" stroke-width="2"/>
-<text x="108" y="326" data-width="393" font-family="Inter" font-size="24" font-weight="700" fill="#111111">La visita al museu serà</text>
-<text x="108" y="358" data-width="393" font-family="Inter" font-size="24" font-weight="700" fill="#111111">dimecres a les 10 h.</text>
-<text x="108" y="429" data-width="392" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Cada alumne ha de portar</text>
-<text x="108" y="459" data-width="392" font-family="Inter" font-size="22" font-weight="400" fill="#111111">l’esmorzar i una llibreta.</text>
+<text x="108" y="326" data-width="393" font-family="Inter" font-size="24" font-weight="700" fill="#111111"><tspan x="108" y="326">La visita al museu serà</tspan> <tspan x="108" y="358">dimecres a les 10 h.</tspan></text>
+<text x="108" y="429" data-width="392" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="108" y="429">Cada alumne ha de portar</tspan> <tspan x="108" y="459">l’esmorzar i una llibreta.</tspan></text>
 <line x1="108" y1="497" x2="302" y2="497" stroke="#A21CAF" stroke-width="3"/>
 <circle cx="583" cy="227" r="19" fill="#A21CAF"/>
 <text x="576" y="235" data-width="39" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">1</text>
-<text x="625" y="236" data-width="571" font-family="Inter" font-size="22" font-weight="700" fill="#111111">«La visita és dijous.»</text>
+<text x="625" y="236" data-width="571" font-family="Inter" font-size="22" font-weight="700" fill="#111111">"La visita és dijous."</text>
 <text x="625" y="279" data-width="585" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Error factual. El dia no coincideix.</text>
 <line x1="565" y1="315" x2="1200" y2="315" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="583" cy="359" r="19" fill="#111111"/>
 <text x="576" y="367" data-width="39" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">2</text>
-<text x="625" y="368" data-width="571" font-family="Inter" font-size="22" font-weight="700" fill="#111111">«La circular confirma l’autocar.»</text>
+<text x="625" y="368" data-width="571" font-family="Inter" font-size="22" font-weight="700" fill="#111111">"La circular confirma l’autocar."</text>
 <text x="625" y="411" data-width="585" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Citació enganyosa. El transport no hi consta.</text>
 <line x1="565" y1="447" x2="1200" y2="447" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="583" cy="491" r="19" fill="#A21CAF"/>
 <text x="576" y="499" data-width="39" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">3</text>
-<text x="625" y="500" data-width="571" font-family="Inter" font-size="22" font-weight="700" fill="#111111">«Cal portar una llibreta.»</text>
+<text x="625" y="500" data-width="571" font-family="Inter" font-size="22" font-weight="700" fill="#111111">"Cal portar una llibreta."</text>
 <text x="625" y="543" data-width="585" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Dada confirmada pel segon paràgraf.</text>
-<text x="80" y="610" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Les tres frases sonen segures. Quina es pot enviar a les famílies tal com està?</text>
 </svg>

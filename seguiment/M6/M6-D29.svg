@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D29</title>
 <desc>Vegeu per què seguir una pauta o parlar a classe pot deixar intactes totes les decisions importants.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Chen i col·laboradors van estudiar 90 seqüències generades amb tres eines. Fixeu-vos en dos riscos.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Chen i col·laboradors van estudiar 90 seqüències generades amb tres eines. Fixeu-vos</tspan> <tspan x="80" y="161">en dos riscos. En aquests exemples, quina aportació podria canviar la tasca? Expliqueu com.</tspan></text>
 <text x="80" y="214" data-width="520" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Poca iniciativa</text>
 <text x="665" y="214" data-width="534" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Diàleg sense conseqüències</text>
 <rect x="86" y="269" width="24" height="24" fill="#BE123C"/>
@@ -14,7 +14,7 @@
 <line x1="680" y1="279" x2="702" y2="279" stroke="#BE123C" stroke-width="4"/>
 <line x1="691" y1="287" x2="683" y2="300" stroke="#BE123C" stroke-width="4"/>
 <line x1="691" y1="287" x2="699" y2="300" stroke="#BE123C" stroke-width="4"/>
-<text x="738" y="288" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Podríem comparar dos llocs.»</text>
+<text x="738" y="288" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"Podríem comparar dos llocs."</text>
 <line x1="705" y1="279" x2="720" y2="279" stroke="#BE123C" stroke-width="2"/>
 <rect x="86" y="346" width="24" height="24" fill="#BE123C"/>
 <rect x="88" y="348" width="20" height="20" fill="#FFFFFF"/>
@@ -26,7 +26,7 @@
 <line x1="680" y1="356" x2="702" y2="356" stroke="#BE123C" stroke-width="4"/>
 <line x1="691" y1="364" x2="683" y2="377" stroke="#BE123C" stroke-width="4"/>
 <line x1="691" y1="364" x2="699" y2="377" stroke="#BE123C" stroke-width="4"/>
-<text x="738" y="365" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«I si repetim les mesures?»</text>
+<text x="738" y="365" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"I si repetim les mesures?"</text>
 <line x1="705" y1="356" x2="720" y2="356" stroke="#BE123C" stroke-width="2"/>
 <rect x="86" y="423" width="24" height="24" fill="#BE123C"/>
 <rect x="88" y="425" width="20" height="20" fill="#FFFFFF"/>
@@ -38,11 +38,9 @@
 <line x1="680" y1="433" x2="702" y2="433" stroke="#BE123C" stroke-width="4"/>
 <line x1="691" y1="441" x2="683" y2="454" stroke="#BE123C" stroke-width="4"/>
 <line x1="691" y1="441" x2="699" y2="454" stroke="#BE123C" stroke-width="4"/>
-<text x="738" y="442" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«També hi influeix la pluja.»</text>
+<text x="738" y="442" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"També hi influeix la pluja."</text>
 <line x1="705" y1="433" x2="720" y2="433" stroke="#BE123C" stroke-width="2"/>
 <line x1="80" y1="482" x2="1200" y2="482" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="529" data-width="529" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Tots els passos ja estan fixats.</text>
 <text x="665" y="529" data-width="540" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Després del debat, la fitxa és la mateixa.</text>
-<rect rx="8" x="80" y="564" width="1120" height="62" fill="#FFF0F4"/>
-<text x="99" y="603" data-width="1084" font-family="Inter" font-size="21" font-weight="700" fill="#111111">En aquests exemples, quina aportació podria canviar la tasca? Expliqueu com.</text>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M3, D46</title>
 <desc>Compareu la informació pública necessària per respondre sobre el calendari amb els informes individuals que requereix una proposta de suport.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">El centre estudia dues funcions per al xatbot. Identifiqueu què hauria de consultar per respondre.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">El centre estudia dues funcions per al xatbot. Identifiqueu què hauria de consultar per respondre.</text>
 <text x="80" y="224" data-width="553" font-family="Inter" font-size="24" font-weight="700" fill="#0E7490">A   Quan comença el segon trimestre?</text>
 <text x="681" y="224" data-width="531" font-family="Inter" font-size="24" font-weight="700" fill="#0E7490">B   Quin reforç necessita l’alumne?</text>
 <circle cx="96" cy="300" r="7" fill="#D4D4D4"/>
@@ -32,10 +32,8 @@
 <circle cx="294" cy="332" r="7" fill="#D4D4D4"/>
 <circle cx="294" cy="364" r="7" fill="#D4D4D4"/>
 <circle cx="294" cy="396" r="7" fill="#D4D4D4"/>
-<text x="359" y="323" data-width="259" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Calendari</text>
-<text x="359" y="355" data-width="259" font-family="Inter" font-size="24" font-weight="700" fill="#111111">escolar públic</text>
-<text x="359" y="407" data-width="268" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Una data per a</text>
-<text x="359" y="435" data-width="268" font-family="Inter" font-size="21" font-weight="400" fill="#111111">totes les famílies.</text>
+<text x="359" y="323" data-width="259" font-family="Inter" font-size="24" font-weight="700" fill="#111111"><tspan x="359" y="323">Calendari</tspan> <tspan x="359" y="355">escolar públic</tspan></text>
+<text x="359" y="407" data-width="268" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="359" y="407">Una data per a</tspan> <tspan x="359" y="435">totes les famílies.</tspan></text>
 <text x="681" y="301" data-width="192" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Proves</text>
 <circle cx="871" cy="293" r="7" fill="#0E7490"/>
 <line x1="871" y1="293" x2="974" y2="359" stroke="#0E7490" stroke-width="3"/>
@@ -46,12 +44,9 @@
 <circle cx="871" cy="425" r="7" fill="#0E7490"/>
 <line x1="871" y1="425" x2="974" y2="359" stroke="#0E7490" stroke-width="3"/>
 <circle cx="974" cy="359" r="15" fill="#0E7490"/>
-<text x="1013" y="351" data-width="196" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Suport</text>
-<text x="1013" y="382" data-width="196" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">individual</text>
+<text x="1013" y="351" data-width="196" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490"><tspan x="1013" y="351">Suport</tspan> <tspan x="1013" y="382">individual</tspan></text>
 <text x="80" y="531" data-width="525" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Comproveu el curs i la font.</text>
 <text x="681" y="531" data-width="541" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Justifiqueu l’accés als informes.</text>
-<text x="80" y="590" data-width="515" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El xatbot pot citar el calendari i donar</text>
-<text x="80" y="620" data-width="515" font-family="Inter" font-size="22" font-weight="400" fill="#111111">l’enllaç perquè la família el consulti.</text>
-<text x="681" y="590" data-width="520" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Reviseu les dades necessàries i el pes</text>
-<text x="681" y="620" data-width="520" font-family="Inter" font-size="22" font-weight="400" fill="#111111">de la proposta en la decisió docent.</text>
+<text x="80" y="590" data-width="515" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="590">El xatbot pot citar el calendari i donar</tspan> <tspan x="80" y="620">l’enllaç perquè la família el consulti.</tspan></text>
+<text x="681" y="590" data-width="520" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="681" y="590">Reviseu les dades necessàries i el pes</tspan> <tspan x="681" y="620">de la proposta en la decisió docent.</tspan></text>
 </svg>

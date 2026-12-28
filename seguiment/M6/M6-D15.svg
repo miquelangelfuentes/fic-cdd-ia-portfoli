@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D15</title>
 <desc>Reviseu context, repte, saber i objectiu abans d’acceptar una modificació proposada per la IA.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">En parelles, completeu la taula amb el vostre cas. Demaneu a la IA una alternativa i valoreu-la.</text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">En parelles, completeu la taula amb el vostre cas. Demaneu a la IA una alternativa i valoreu-la.</tspan> <tspan x="80" y="161">Deseu les versions. Marqueu un canvi que accepteu o descarteu i justifiqueu la decisió.</tspan></text>
 <text x="80" y="200" data-width="245" font-family="Inter" font-size="22" font-weight="700" fill="#B45309">Element</text>
 <text x="325" y="200" data-width="463" font-family="Inter" font-size="22" font-weight="700" fill="#B45309">Exemple del pati</text>
 <text x="788" y="200" data-width="412" font-family="Inter" font-size="22" font-weight="700" fill="#B45309">En el vostre cas</text>
@@ -11,19 +11,14 @@
 <text x="788" y="257" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Què ha observat el grup?</text>
 <line x1="80" y1="303" x2="1200" y2="303" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="339" data-width="237" font-family="Inter" font-size="21" font-weight="700" fill="#111111">2   Repte</text>
-<text x="325" y="339" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Protegir les plantes i conservar</text>
-<text x="325" y="367" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">l’espai de joc.</text>
+<text x="325" y="339" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="325" y="339">Protegir les plantes i conservar</tspan> <tspan x="325" y="367">l’espai de joc.</tspan></text>
 <text x="788" y="339" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quina decisió queda oberta?</text>
 <line x1="80" y1="385" x2="1200" y2="385" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="421" data-width="237" font-family="Inter" font-size="21" font-weight="700" fill="#111111">3   Saber</text>
-<text x="325" y="421" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Factors físics i éssers vius</text>
-<text x="325" y="449" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">de l’ecosistema.</text>
+<text x="325" y="421" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="325" y="421">Factors físics i éssers vius</tspan> <tspan x="325" y="449">de l’ecosistema.</tspan></text>
 <text x="788" y="421" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">On ho trobeu al currículum?</text>
 <line x1="80" y1="467" x2="1200" y2="467" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="503" data-width="237" font-family="Inter" font-size="21" font-weight="700" fill="#111111">4   Objectiu</text>
-<text x="325" y="503" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Comparar les zones per proposar</text>
-<text x="325" y="531" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">una millora.</text>
+<text x="325" y="503" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="325" y="503">Comparar les zones per proposar</tspan> <tspan x="325" y="531">una millora.</tspan></text>
 <text x="788" y="503" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Què s’ha d’aprendre i per a què?</text>
-<rect rx="8" x="80" y="559" width="1120" height="62" fill="#FFF4E4"/>
-<text x="99" y="598" data-width="1084" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Deseu les versions. Marqueu un canvi que accepteu o descarteu i justifiqueu la decisió.</text>
 </svg>

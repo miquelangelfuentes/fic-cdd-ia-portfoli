@@ -23,7 +23,7 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 | [M4B](M4B.md) | Revisat | 42 | 12 | 3 | 42/42 | 8, 9, 12, 13, 15, 17, 22, 24, 25, 29, 35, 36 |
 | [M5](M5.md) | Revisat | 42 | 12 | 6 | 42/42 | 7, 9, 10, 11, 13, 14, 15, 18, 22, 25, 28, 36 |
 | [M6](M6.md) | Revisat | 45 | 12 | 4 | 45/45 | 8, 10, 11, 14, 15, 18, 19, 20, 25, 28, 33, 39 |
-| M7 | Pendent | 44 | 12 | 3 | 0/44 | 9, 11, 12, 13, 18, 21, 22, 23, 24, 25, 26, 27 |
+| M7 | En curs | 44 | 12 | 3 | 0/44 | 9, 11, 12, 13, 18, 21, 22, 23, 24, 25, 26, 27 |
 | M9 | Pendent | 50 | 12 | 3 | 0/50 | 8, 11, 12, 15, 26, 29, 33, 34, 44, 47, 48, 49 |
 | M11 | Pendent | 55 | 15 | 3 | 0/55 | 8, 9, 10, 11, 12, 14, 19, 20, 23, 25, 33, 34, 38, 41, 44 |
 | M1 | Referència | 46 | 14 | 8 | — | 10, 11, 13, 15, 18, 19, 21, 30, 32, 34, 35, 36, 40, 44 |
@@ -67,3 +67,5 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 - **Auditoria transversal dels nou mòduls.** [Resultats i límits](AUDITORIA-ESTIL.md). Revisió de 396 diapositives i 163 SVG. D2 i D5 intactes. A la D33 del M2A s’ha substituït una foto amb enllaç trencat. El M7 continua pendent des de la D1.
 
 - **Enllaços de l’auditoria.** L’autor ha confirmat dotze destinacions. A la D16 del M4B, [PubMed](https://pubmed.ncbi.nlm.nih.gov/39838050/) substitueix l’enllaç directe a Nature. [Detall de la verificació](AUDITORIA-ESTIL.md#verificació-dels-enllaços).
+
+- **M7 en curs.** Revisió de les 44 diapositives a partir de la còpia vigent i del control transversal de la v4.13.

@@ -1,6 +1,8 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Següent mòdul: M7.** Comenceu per la D1 de la còpia vigent i llegiu les 44 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
+**Auditoria retroactiva en curs.** M10, M2A, M2B, M2C, M3, M4A, M4B, M5 i M6. El M7 queda en pausa.
+
+**Després de l’auditoria: M7.** Comenceu per la D1 de la còpia vigent i llegiu les 44 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
 
 **Control de text.** Eviteu el punt volat com a separador també dins dels grups i als SVG. Preserveu la ela geminada. [Comprovació i resultats dels nou mòduls](PUNTS-VOLATS.md).
 

@@ -18,7 +18,7 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 | [M4A](M4A.md) | Revisat | 38 | 12 | 3 | 38/38 | 9, 10, 11, 12, 13, 14, 17, 18, 20, 23, 31, 32 |
 | [M4B](M4B.md) | Revisat | 42 | 12 | 3 | 42/42 | 8, 9, 12, 13, 15, 17, 22, 24, 25, 29, 35, 36 |
 | [M5](M5.md) | Revisat | 42 | 12 | 6 | 42/42 | 7, 9, 10, 11, 13, 14, 15, 18, 22, 25, 28, 36 |
-| M6 | Pendent | 45 | 12 | 4 | 0/45 | 8, 10, 11, 14, 15, 18, 19, 20, 25, 28, 33, 39 |
+| M6 | En curs | 45 | 12 | 4 | 0/45 | 8, 10, 11, 14, 15, 18, 19, 20, 25, 28, 33, 39 |
 | M7 | Pendent | 44 | 12 | 3 | 0/44 | 9, 11, 12, 13, 18, 21, 22, 23, 24, 25, 26, 27 |
 | M9 | Pendent | 50 | 12 | 3 | 0/50 | 8, 11, 12, 15, 26, 29, 33, 34, 44, 47, 48, 49 |
 | M11 | Pendent | 55 | 15 | 3 | 0/55 | 8, 9, 10, 11, 12, 14, 19, 20, 23, 25, 33, 34, 38, 41, 44 |
@@ -57,3 +57,5 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 - **M4B revisat.** [Fitxa i SVG](M4B.md). 42 diapositives revisades i 22 gràfics amb 1076 elements natius. Les tres fotografies tenen llicència Unsplash gratuïta verificada. Repreneu la revisió a la D1 del M5. Manteniu com a referències el M1, el M8, el M9 i el M4A revisat. Compareu també les D11, D13, D22, D24, D26 i D35 del M4B.
 
 - **M5 revisat.** [Fitxa i SVG](M5.md). 42 diapositives revisades i 20 gràfics amb 1.021 elements natius. Cinc fotografies gratuïtes amb llicència Unsplash. La cronologia de la D17 substitueix una fotografia sense confirmació de gratuïtat. Queden 43 fotos a l’inventari. Continueu a la D1 del M6. Consulteu també les D9, D10, D14, D20, D25 i D36 del M5.
+
+- **M6 en curs.** Revisió de la còpia vigent des de la D1. Primer SVG i després formes natives.

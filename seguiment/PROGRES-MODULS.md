@@ -1,6 +1,6 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Següent mòdul: M2A.** Comenceu per la D1 de la còpia vigent i reviseu les 42 diapositives abans de dissenyar els gràfics. Compareu-les amb M1, M8, M9 i [M10](M10.md).
+**Mòdul en curs: M2A.** Comenceu per la D1 de la còpia vigent i reviseu les 42 diapositives abans de dissenyar els gràfics. Compareu-les amb M1, M8, M9 i [M10](M10.md).
 
 ## Punt de partida del 28 de desembre de 2026
 
@@ -11,7 +11,7 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 | Mòdul | Estat | Diapositives | Amb gràfic inicial | Fotos inicials | Revisió visual nova | D amb gràfic al punt de partida |
 |---|---|---:|---:|---:|---:|---|
 | [M10](M10.md) | Revisat | 52 | 14 | 3 | 52/52 | 8, 10, 12, 17, 19, 24, 25, 27, 36, 40, 41, 43, 44, 46 |
-| M2A | Pendent | 42 | 12 | 5 | 0/42 | 11, 13, 14, 19, 20, 21, 22, 23, 35, 36, 39, 40 |
+| M2A | En curs | 42 | 12 | 5 | 0/42 | 11, 13, 14, 19, 20, 21, 22, 23, 35, 36, 39, 40 |
 | M2B | Pendent | 37 | 12 | 0 | 0/37 | 8, 12, 16, 18, 25, 27, 30, 31, 33, 34, 35, 36 |
 | M2C | Pendent | 39 | 12 | 0 | 0/39 | 8, 10, 12, 15, 17, 20, 23, 26, 29, 36, 37, 38 |
 | M3 | Pendent | 59 | 12 | 5 | 0/59 | 8, 12, 13, 14, 15, 16, 20, 24, 43, 46, 49, 52 |

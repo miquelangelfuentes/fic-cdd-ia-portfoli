@@ -65,3 +65,5 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 - **M6 revisat.** [Fitxa i SVG](M6.md). Revisió de 45 diapositives i 24 gràfics amb 920 elements editables. Quatre fotografies gratuïtes verificades sense canvis a l’inventari. Vegeu les D8, D13, D20, D25, D37 i D39. S’han corregit també els separadors als vuit mòduls anteriors. Continueu a la D1 del M7.
 
 - **Auditoria transversal dels nou mòduls.** [Resultats i límits](AUDITORIA-ESTIL.md). Revisió de 396 diapositives i 163 SVG. D2 i D5 intactes. A la D33 del M2A s’ha substituït una foto amb enllaç trencat. El M7 continua pendent des de la D1.
+
+- **Enllaços de l’auditoria.** L’autor ha confirmat dotze destinacions. A la D16 del M4B, [PubMed](https://pubmed.ncbi.nlm.nih.gov/39838050/) substitueix l’enllaç directe a Nature. [Detall de la verificació](AUDITORIA-ESTIL.md#verificació-dels-enllaços).

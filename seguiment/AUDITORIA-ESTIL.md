@@ -40,9 +40,13 @@ Les columnes de puntuació i Arial compten capses i fragments de format detectat
 - M5 #c026d3 (4.71:1), #6d28d9 (7.10:1), #881337 (9.57:1)
 - M6 #b45309 (5.02:1), #9a3412 (7.31:1), #be123c (6.29:1)
 
-## Comprovacions pendents
+## Verificació dels enllaços
 
-De 156 destinacions úniques, s’han obert els tres documents de treball a Drive. De les 153 adreces públiques, 140 han respost amb HTTP 200, comptant la substitució de la foto. Les següents necessiten una comprovació manual. Una resposta de bloqueig no demostra que l’enllaç hagi caducat.
+S’han revisat 156 destinacions úniques. S’han obert els tres documents de Drive. De les 153 adreces públiques, 140 van respondre amb HTTP 200 i l’autor ha confirmat manualment les dotze de la llista següent. Els codis reflecteixen la prova automàtica inicial.
+
+A la D16 del M4B s’ha canviat l’enllaç de Nature per la [fitxa de PubMed](https://pubmed.ncbi.nlm.nih.gov/39838050/). Europe PMC confirma que el PMID 39838050 correspon al DOI 10.1038/d41586-025-00068-5. El crèdit de la revista es conserva.
+
+### Dotze destinacions confirmades per l’autor
 
 - [raco.cat](https://raco.cat/) HTTP 403
 - [www.nfer.ac.uk](https://www.nfer.ac.uk/publications/lesson-planning-using-ai-lesson-assistant-aila-a-teacher-choices-trial/) HTTP 403
@@ -50,13 +54,14 @@ De 156 destinacions úniques, s’han obert els tres documents de treball a Driv
 - [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02024R1689-20260727) HTTP 202
 - [www.science.org](https://www.science.org/doi/10.1126/science.aaf2654) HTTP 403
 - [termcat.cat](https://termcat.cat/ca/diccionaris-en-linia/347) HTTP 401
-- [www.nature.com](https://www.nature.com/articles/d41586-025-00068-5) HTTP 503
 - [www.washingtonpost.com](https://www.washingtonpost.com/technology/interactive/2023/ai-generated-images-bias-racism-sexism-stereotypes/) sense resposta
 - [www.bloomberg.com](https://www.bloomberg.com/graphics/2023-generative-ai-bias/) HTTP 403
 - [www.termcat.cat](https://www.termcat.cat/ca/diccionaris-en-linia/347/fitxa/NDg3NDU0OA%3D%3D) HTTP 401
 - [www.termcat.cat](https://www.termcat.cat/ca/cercaterm/fitxa/NTA4NTkyMA%3D%3D) HTTP 403
 - [doi.org](https://doi.org/10.1080/00405841.2019.1702393) HTTP 403
 - [www.tandfonline.com](https://www.tandfonline.com/doi/abs/10.1080/00405841.2019.1702393) HTTP 403
+
+## Comprovacions pendents
 
 Falten les proves amb lector de pantalla real, l’ordre anunciat dels grups, el recorregut complet de teclat al visor de Slides i la projecció física. Les captures i imatges de tercers es mantenen com a documentació, sense alterar-ne el text incrustat. Les comprovacions automàtiques no validen per si soles la comprensió del material.
 

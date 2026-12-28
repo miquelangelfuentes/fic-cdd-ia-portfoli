@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4B · D12</title>
+<desc>Seguiu tres continuacions possibles d’una frase i distingiu una hipòtesi lingüística d’una dada documentada.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">El model genera continuacions plausibles. Observeu què canvia quan la pregunta pressuposa un fet.</text>
+<text x="80" y="214" data-width="537" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Predicció de text · Exemple fictici</text>
+<text x="80" y="326" data-width="322" font-family="Inter" font-size="26" font-weight="700" fill="#111111">«Hi anirem amb…»</text>
+<line x1="339" y1="319" x2="407" y2="313" stroke="#A21CAF" stroke-width="3"/>
+<circle cx="407" cy="313" r="7" fill="#A21CAF"/>
+<text x="433" y="320" data-width="213" font-family="Inter" font-size="23" font-weight="400" fill="#111111">autocar</text>
+<line x1="339" y1="319" x2="407" y2="397" stroke="#A21CAF" stroke-width="3"/>
+<circle cx="407" cy="397" r="7" fill="#A21CAF"/>
+<text x="433" y="404" data-width="213" font-family="Inter" font-size="23" font-weight="400" fill="#111111">tren</text>
+<line x1="339" y1="319" x2="407" y2="481" stroke="#A21CAF" stroke-width="3"/>
+<circle cx="407" cy="481" r="7" fill="#A21CAF"/>
+<text x="433" y="488" data-width="213" font-family="Inter" font-size="23" font-weight="400" fill="#111111">bicicleta</text>
+<text x="80" y="545" data-width="540" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Les tres opcions encaixen a la frase.</text>
+<text x="80" y="573" data-width="540" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Cap no figura a la circular.</text>
+<rect rx="8" x="662" y="181" width="536" height="383" fill="#D4D4D4"/>
+<rect rx="6" x="664" y="183" width="532" height="379" fill="#FFFFFF"/>
+<rect rx="6" x="664" y="183" width="532" height="46" fill="#F4F4F4"/>
+<circle cx="683" cy="205" r="5" fill="#A21CAF"/>
+<circle cx="701" cy="205" r="5" fill="#969696"/>
+<circle cx="719" cy="205" r="5" fill="#969696"/>
+<text x="748" y="212" data-width="441" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Consulta sobre la sortida</text>
+<line x1="662" y1="228" x2="1198" y2="228" stroke="#D4D4D4" stroke-width="1"/>
+<rect rx="8" x="689" y="249" width="481" height="89" fill="#FAEDFB"/>
+<text x="709" y="284" data-width="450" font-family="Inter" font-size="22" font-weight="700" fill="#111111">«A quina hora surt l’autocar</text>
+<text x="709" y="314" data-width="450" font-family="Inter" font-size="22" font-weight="700" fill="#111111">de la visita al museu?»</text>
+<text x="687" y="391" data-width="477" font-family="Inter" font-size="21" font-weight="700" fill="#A21CAF">Què pressuposa la pregunta?</text>
+<text x="687" y="435" data-width="484" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Que hi haurà un autocar. Demaneu</text>
+<text x="687" y="463" data-width="484" font-family="Inter" font-size="21" font-weight="400" fill="#111111">si la circular especifica el transport</text>
+<text x="687" y="491" data-width="484" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i feu que citi el passatge.</text>
+<text x="80" y="613" data-width="1110" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Reformuleu la consulta perquè el model pugui indicar quina informació falta.</text>
+</svg>

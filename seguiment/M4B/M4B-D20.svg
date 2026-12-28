@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4B · D20</title>
+<desc>Feu una evocació individual abans de mirar les dades. Agrupeu els dibuixos segons un tret compartit i conserveu els casos dubtosos.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Dibuixeu una sabata sense mirar cap exemple. Després compareu els dibuixos del grup.</text>
+<text x="80" y="224" data-width="459" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Dibuix individual</text>
+<text x="658" y="224" data-width="507" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Recompte del grup</text>
+<circle cx="294" cy="402" r="131" fill="#581C87"/>
+<circle cx="294" cy="402" r="127" fill="#FFFFFF"/>
+<line x1="294" y1="287" x2="294" y2="301" stroke="#581C87" stroke-width="4"/>
+<line x1="306" y1="288" x2="305" y2="294" stroke="#581C87" stroke-width="2"/>
+<line x1="318" y1="290" x2="317" y2="295" stroke="#581C87" stroke-width="2"/>
+<line x1="330" y1="293" x2="328" y2="298" stroke="#581C87" stroke-width="2"/>
+<line x1="341" y1="297" x2="338" y2="302" stroke="#581C87" stroke-width="2"/>
+<line x1="351" y1="302" x2="344" y2="315" stroke="#581C87" stroke-width="4"/>
+<line x1="362" y1="309" x2="358" y2="314" stroke="#581C87" stroke-width="2"/>
+<line x1="371" y1="317" x2="367" y2="321" stroke="#581C87" stroke-width="2"/>
+<line x1="379" y1="325" x2="375" y2="329" stroke="#581C87" stroke-width="2"/>
+<line x1="387" y1="334" x2="382" y2="338" stroke="#581C87" stroke-width="2"/>
+<line x1="394" y1="344" x2="381" y2="351" stroke="#D4D4D4" stroke-width="4"/>
+<line x1="399" y1="355" x2="394" y2="358" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="403" y1="366" x2="398" y2="368" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="406" y1="378" x2="401" y2="379" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="408" y1="390" x2="402" y2="391" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="409" y1="402" x2="395" y2="402" stroke="#D4D4D4" stroke-width="4"/>
+<line x1="408" y1="414" x2="402" y2="413" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="406" y1="426" x2="401" y2="425" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="403" y1="438" x2="398" y2="436" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="399" y1="449" x2="394" y2="446" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="394" y1="459" x2="381" y2="452" stroke="#D4D4D4" stroke-width="4"/>
+<line x1="387" y1="470" x2="382" y2="466" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="379" y1="479" x2="375" y2="475" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="371" y1="487" x2="367" y2="483" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="362" y1="495" x2="358" y2="490" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="351" y1="502" x2="344" y2="489" stroke="#D4D4D4" stroke-width="4"/>
+<line x1="341" y1="507" x2="338" y2="502" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="330" y1="511" x2="328" y2="506" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="318" y1="514" x2="317" y2="509" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="306" y1="516" x2="305" y2="510" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="294" y1="517" x2="294" y2="503" stroke="#D4D4D4" stroke-width="4"/>
+<line x1="282" y1="516" x2="283" y2="510" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="270" y1="514" x2="271" y2="509" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="258" y1="511" x2="260" y2="506" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="247" y1="507" x2="250" y2="502" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="237" y1="502" x2="244" y2="489" stroke="#D4D4D4" stroke-width="4"/>
+<line x1="226" y1="495" x2="230" y2="490" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="217" y1="487" x2="221" y2="483" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="209" y1="479" x2="213" y2="475" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="201" y1="470" x2="206" y2="466" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="194" y1="460" x2="207" y2="453" stroke="#D4D4D4" stroke-width="4"/>
+<line x1="189" y1="449" x2="194" y2="446" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="185" y1="438" x2="190" y2="436" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="182" y1="426" x2="187" y2="425" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="180" y1="414" x2="186" y2="413" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="179" y1="402" x2="193" y2="402" stroke="#D4D4D4" stroke-width="4"/>
+<line x1="180" y1="390" x2="186" y2="391" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="182" y1="378" x2="187" y2="379" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="185" y1="366" x2="190" y2="368" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="189" y1="355" x2="194" y2="358" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="194" y1="344" x2="207" y2="351" stroke="#D4D4D4" stroke-width="4"/>
+<line x1="201" y1="334" x2="206" y2="338" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="209" y1="325" x2="213" y2="329" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="217" y1="317" x2="221" y2="321" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="226" y1="309" x2="230" y2="314" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="237" y1="302" x2="244" y2="315" stroke="#D4D4D4" stroke-width="4"/>
+<line x1="247" y1="297" x2="250" y2="302" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="258" y1="293" x2="260" y2="298" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="270" y1="290" x2="271" y2="295" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="282" y1="288" x2="283" y2="294" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="294" cy="271" r="5" fill="#111111"/>
+<circle cx="308" cy="272" r="5" fill="#111111"/>
+<circle cx="321" cy="274" r="5" fill="#111111"/>
+<circle cx="334" cy="277" r="5" fill="#111111"/>
+<circle cx="347" cy="282" r="5" fill="#111111"/>
+<circle cx="359" cy="289" r="5" fill="#111111"/>
+<circle cx="371" cy="296" r="5" fill="#111111"/>
+<circle cx="382" cy="305" r="5" fill="#111111"/>
+<circle cx="391" cy="314" r="5" fill="#111111"/>
+<circle cx="400" cy="325" r="5" fill="#111111"/>
+<circle cx="407" cy="336" r="5" fill="#111111"/>
+<text x="222" y="424" data-width="200" font-family="Inter" font-size="62" font-weight="700" fill="#111111">10 s</text>
+<text x="659" y="291" data-width="519" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Quina forma predomina?</text>
+<line x1="658" y1="340" x2="1191" y2="340" stroke="#D4D4D4" stroke-width="2"/>
+<text x="659" y="400" data-width="519" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Quins trets es repeteixen?</text>
+<line x1="658" y1="449" x2="1191" y2="449" stroke="#D4D4D4" stroke-width="2"/>
+<text x="659" y="509" data-width="519" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Quins casos costen de classificar?</text>
+<line x1="658" y1="558" x2="1191" y2="558" stroke="#D4D4D4" stroke-width="2"/>
+<rect rx="8" x="80" y="592" width="1120" height="66" fill="#F3EEFC"/>
+<text x="104" y="635" data-width="1084" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Guardeu el recompte. El fareu servir per comparar el grup amb una mostra de Quick, Draw!</text>
+</svg>

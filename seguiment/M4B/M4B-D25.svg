@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4B · D25</title>
+<desc>Diferencieu la varietat que admet una escena inventada dels trets que s’han de documentar en una reconstrucció històrica.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">El 2024, Gemini va generar imatges amb errors històrics. Compareu què cal verificar en dos encàrrecs.</text>
+<text x="80" y="216" data-width="525" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Escena oberta</text>
+<text x="671" y="216" data-width="536" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Reconstrucció històrica</text>
+<text x="80" y="270" data-width="550" font-family="Inter" font-size="22" font-weight="700" fill="#111111">«Dibuixa persones passejant un gos.»</text>
+<text x="671" y="270" data-width="540" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Representa un papa concret del segle XVI.»</text>
+<circle cx="120" cy="351" r="7" fill="#581C87"/>
+<line x1="120" y1="361" x2="120" y2="385" stroke="#581C87" stroke-width="6"/>
+<line x1="109" y1="368" x2="131" y2="368" stroke="#581C87" stroke-width="4"/>
+<line x1="120" y1="383" x2="112" y2="415" stroke="#581C87" stroke-width="4"/>
+<line x1="120" y1="383" x2="128" y2="415" stroke="#581C87" stroke-width="4"/>
+<line x1="130" y1="367" x2="164" y2="395" stroke="#111111" stroke-width="2"/>
+<rect x="163" y="387" width="40" height="16" fill="#581C87"/>
+<circle cx="166" cy="383" r="10" fill="#581C87"/>
+<line x1="201" y1="391" x2="214" y2="378" stroke="#581C87" stroke-width="4"/>
+<line x1="169" y1="399" x2="169" y2="414" stroke="#581C87" stroke-width="5"/>
+<line x1="196" y1="399" x2="196" y2="414" stroke="#581C87" stroke-width="5"/>
+<line x1="91" y1="418" x2="231" y2="418" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="287" cy="351" r="7" fill="#111111"/>
+<line x1="287" y1="361" x2="287" y2="385" stroke="#111111" stroke-width="6"/>
+<line x1="276" y1="368" x2="298" y2="368" stroke="#111111" stroke-width="4"/>
+<line x1="287" y1="383" x2="279" y2="415" stroke="#111111" stroke-width="4"/>
+<line x1="287" y1="383" x2="295" y2="415" stroke="#111111" stroke-width="4"/>
+<line x1="297" y1="367" x2="331" y2="395" stroke="#111111" stroke-width="2"/>
+<rect x="330" y="387" width="40" height="16" fill="#581C87"/>
+<circle cx="333" cy="383" r="10" fill="#581C87"/>
+<line x1="368" y1="391" x2="381" y2="378" stroke="#581C87" stroke-width="4"/>
+<line x1="336" y1="399" x2="336" y2="414" stroke="#581C87" stroke-width="5"/>
+<line x1="363" y1="399" x2="363" y2="414" stroke="#581C87" stroke-width="5"/>
+<line x1="258" y1="418" x2="398" y2="418" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="454" cy="351" r="7" fill="#581C87"/>
+<line x1="454" y1="361" x2="454" y2="385" stroke="#581C87" stroke-width="6"/>
+<line x1="443" y1="368" x2="465" y2="368" stroke="#581C87" stroke-width="4"/>
+<line x1="454" y1="383" x2="446" y2="415" stroke="#581C87" stroke-width="4"/>
+<line x1="454" y1="383" x2="462" y2="415" stroke="#581C87" stroke-width="4"/>
+<line x1="464" y1="367" x2="498" y2="395" stroke="#111111" stroke-width="2"/>
+<rect x="497" y="387" width="40" height="16" fill="#581C87"/>
+<circle cx="500" cy="383" r="10" fill="#581C87"/>
+<line x1="535" y1="391" x2="548" y2="378" stroke="#581C87" stroke-width="4"/>
+<line x1="503" y1="399" x2="503" y2="414" stroke="#581C87" stroke-width="5"/>
+<line x1="530" y1="399" x2="530" y2="414" stroke="#581C87" stroke-width="5"/>
+<line x1="425" y1="418" x2="565" y2="418" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="436" y1="352" x2="473" y2="352" stroke="#111111" stroke-width="4"/>
+<rect x="445" y="339" width="19" height="12" fill="#111111"/>
+<rect x="685" y="318" width="80" height="96" fill="#581C87"/>
+<rect x="687" y="320" width="76" height="92" fill="#FFFFFF"/>
+<line x1="694" y1="331" x2="755" y2="331" stroke="#581C87" stroke-width="3"/>
+<line x1="694" y1="342" x2="755" y2="342" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="694" y1="353" x2="755" y2="353" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="694" y1="364" x2="733" y2="364" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="783" y1="368" x2="825" y2="368" stroke="#581C87" stroke-width="3"/>
+<text x="845" y="342" data-width="350" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Retrat datat</text>
+<text x="845" y="381" data-width="344" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Identitat, indumentària</text>
+<text x="845" y="408" data-width="344" font-family="Inter" font-size="20" font-weight="400" fill="#111111">i context de l’època</text>
+<text x="80" y="493" data-width="522" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Hi ha moltes respostes possibles.</text>
+<text x="80" y="523" data-width="522" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Observeu qui apareix i qui hi falta.</text>
+<text x="671" y="493" data-width="527" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Contrasteu els detalls amb fonts d’arxiu.</text>
+<text x="671" y="521" data-width="527" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La versemblança visual és insuficient.</text>
+<text x="80" y="604" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#581C87">Quina informació de la segona imatge hauria de provenir d’una font històrica?</text>
+</svg>

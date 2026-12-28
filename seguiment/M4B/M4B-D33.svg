@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4B · D33</title>
+<desc>Seguiu les cites fins a l’origen per detectar una cadena de còpies i distingir-la d’una segona investigació.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Un assistent cita tres pàgines que repeteixen la mateixa dada. Quantes fonts independents tenim?</text>
+<text x="80" y="213" data-width="580" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">Cas simulat · Tres enllaços a la resposta</text>
+<text x="818" y="214" data-width="383" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">Traça de les cites</text>
+<rect x="83" y="252" width="63" height="69" fill="#9D174D"/>
+<rect x="85" y="254" width="59" height="65" fill="#FFFFFF"/>
+<line x1="92" y1="265" x2="136" y2="265" stroke="#9D174D" stroke-width="3"/>
+<line x1="92" y1="276" x2="136" y2="276" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="92" y1="287" x2="136" y2="287" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="92" y1="298" x2="120.8" y2="298" stroke="#D4D4D4" stroke-width="3"/>
+<text x="167" y="290" data-width="109" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Web A</text>
+<line x1="281" y1="283" x2="374" y2="398" stroke="#9D174D" stroke-width="3"/>
+<rect x="83" y="367" width="63" height="69" fill="#9D174D"/>
+<rect x="85" y="369" width="59" height="65" fill="#FFFFFF"/>
+<line x1="92" y1="380" x2="136" y2="380" stroke="#9D174D" stroke-width="3"/>
+<line x1="92" y1="391" x2="136" y2="391" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="92" y1="402" x2="136" y2="402" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="92" y1="413" x2="120.8" y2="413" stroke="#D4D4D4" stroke-width="3"/>
+<text x="167" y="405" data-width="109" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Web B</text>
+<line x1="281" y1="398" x2="374" y2="398" stroke="#9D174D" stroke-width="3"/>
+<rect x="83" y="482" width="63" height="69" fill="#9D174D"/>
+<rect x="85" y="484" width="59" height="65" fill="#FFFFFF"/>
+<line x1="92" y1="495" x2="136" y2="495" stroke="#9D174D" stroke-width="3"/>
+<line x1="92" y1="506" x2="136" y2="506" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="92" y1="517" x2="136" y2="517" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="92" y1="528" x2="120.8" y2="528" stroke="#D4D4D4" stroke-width="3"/>
+<text x="167" y="520" data-width="109" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Web C</text>
+<line x1="281" y1="513" x2="374" y2="398" stroke="#9D174D" stroke-width="3"/>
+<circle cx="374" cy="398" r="9" fill="#9D174D"/>
+<line x1="383" y1="398" x2="459" y2="398" stroke="#9D174D" stroke-width="3"/>
+<line x1="459" y1="398" x2="448" y2="405" stroke="#9D174D" stroke-width="3"/>
+<line x1="459" y1="398" x2="448" y2="391" stroke="#9D174D" stroke-width="3"/>
+<rect x="477" y="344" width="103" height="114" fill="#111111"/>
+<rect x="479" y="346" width="99" height="110" fill="#FFFFFF"/>
+<line x1="486" y1="357" x2="570" y2="357" stroke="#111111" stroke-width="3"/>
+<line x1="486" y1="368" x2="570" y2="368" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="486" y1="379" x2="570" y2="379" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="486" y1="390" x2="538.8" y2="390" stroke="#D4D4D4" stroke-width="3"/>
+<text x="468" y="504" data-width="232" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Butlletí original</text>
+<text x="461" y="539" data-width="301" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Una sola afirmació</text>
+<text x="818" y="282" data-width="382" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Les tres pàgines remeten</text>
+<text x="818" y="312" data-width="382" font-family="Inter" font-size="22" font-weight="400" fill="#111111">al mateix butlletí. Cap no</text>
+<text x="818" y="342" data-width="382" font-family="Inter" font-size="22" font-weight="400" fill="#111111">aporta dades pròpies.</text>
+<text x="818" y="439" data-width="384" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">Què hi falta?</text>
+<text x="818" y="486" data-width="385" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Una comprovació independent</text>
+<text x="818" y="514" data-width="385" font-family="Inter" font-size="21" font-weight="400" fill="#111111">o les dades que sustenten</text>
+<text x="818" y="542" data-width="385" font-family="Inter" font-size="21" font-weight="400" fill="#111111">l’afirmació inicial.</text>
+<rect rx="8" x="80" y="589" width="1120" height="66" fill="#FCEDF2"/>
+<text x="101" y="631" data-width="1083" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Afegiu una quarta font que aporti una prova nova. Expliqueu què canvia en el veredicte.</text>
+</svg>

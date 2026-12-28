@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4B · D22</title>
+<desc>Distingiu un taló alt d’una sola plana i registreu per separat els casos dubtosos sense excloure’ls del total.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Fixeu un criteri de classificació abans de comptar. Apliqueu-lo a vint dibuixos seguits de «shoe».</text>
+<line x1="82" y1="223" x2="101" y2="228" stroke="#581C87" stroke-width="3"/>
+<line x1="101" y1="228" x2="114" y2="214" stroke="#581C87" stroke-width="3"/>
+<line x1="114" y1="214" x2="141" y2="235" stroke="#581C87" stroke-width="3"/>
+<line x1="141" y1="235" x2="170" y2="241" stroke="#581C87" stroke-width="3"/>
+<line x1="170" y1="241" x2="178" y2="250" stroke="#581C87" stroke-width="3"/>
+<line x1="178" y1="250" x2="176" y2="260" stroke="#581C87" stroke-width="3"/>
+<line x1="176" y1="260" x2="82" y2="260" stroke="#581C87" stroke-width="3"/>
+<line x1="82" y1="260" x2="82" y2="223" stroke="#581C87" stroke-width="3"/>
+<line x1="82" y1="251" x2="177" y2="251" stroke="#581C87" stroke-width="3"/>
+<line x1="110" y1="230" x2="119" y2="222" stroke="#581C87" stroke-width="3"/>
+<line x1="118" y1="234" x2="127" y2="227" stroke="#581C87" stroke-width="3"/>
+<line x1="126" y1="238" x2="135" y2="232" stroke="#581C87" stroke-width="3"/>
+<text x="200" y="233" data-width="238" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Sola plana</text>
+<text x="200" y="268" data-width="237" font-family="Inter" font-size="18" font-weight="400" fill="#111111">Recompte</text>
+<line x1="307" y1="272" x2="404" y2="272" stroke="#581C87" stroke-width="2"/>
+<line x1="458" y1="215" x2="470" y2="209" stroke="#581C87" stroke-width="3"/>
+<line x1="470" y1="209" x2="500" y2="241" stroke="#581C87" stroke-width="3"/>
+<line x1="500" y1="241" x2="537" y2="245" stroke="#581C87" stroke-width="3"/>
+<line x1="537" y1="245" x2="550" y2="256" stroke="#581C87" stroke-width="3"/>
+<line x1="550" y1="256" x2="545" y2="260" stroke="#581C87" stroke-width="3"/>
+<line x1="545" y1="260" x2="502" y2="260" stroke="#581C87" stroke-width="3"/>
+<line x1="502" y1="260" x2="479" y2="234" stroke="#581C87" stroke-width="3"/>
+<line x1="479" y1="234" x2="472" y2="260" stroke="#581C87" stroke-width="3"/>
+<line x1="472" y1="260" x2="465" y2="260" stroke="#581C87" stroke-width="3"/>
+<line x1="465" y1="260" x2="463" y2="235" stroke="#581C87" stroke-width="3"/>
+<line x1="463" y1="235" x2="458" y2="215" stroke="#581C87" stroke-width="3"/>
+<text x="576" y="233" data-width="238" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Taló alt</text>
+<text x="576" y="268" data-width="237" font-family="Inter" font-size="18" font-weight="400" fill="#111111">Recompte</text>
+<line x1="683" y1="272" x2="780" y2="272" stroke="#581C87" stroke-width="2"/>
+<line x1="834" y1="209" x2="854" y2="214" stroke="#581C87" stroke-width="3"/>
+<line x1="854" y1="214" x2="850" y2="242" stroke="#581C87" stroke-width="3"/>
+<line x1="850" y1="242" x2="894" y2="245" stroke="#581C87" stroke-width="3"/>
+<line x1="894" y1="245" x2="906" y2="254" stroke="#581C87" stroke-width="3"/>
+<line x1="906" y1="254" x2="904" y2="261" stroke="#581C87" stroke-width="3"/>
+<line x1="904" y1="261" x2="834" y2="261" stroke="#581C87" stroke-width="3"/>
+<line x1="834" y1="261" x2="834" y2="209" stroke="#581C87" stroke-width="3"/>
+<text x="952" y="233" data-width="238" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Altres o dubtes</text>
+<text x="952" y="268" data-width="237" font-family="Inter" font-size="18" font-weight="400" fill="#111111">Recompte</text>
+<line x1="1059" y1="272" x2="1156" y2="272" stroke="#581C87" stroke-width="2"/>
+<line x1="80" y1="317" x2="1197" y2="317" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="104" cy="353" r="21" fill="#581C87"/>
+<text x="97" y="361" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">1</text>
+<text x="144" y="359" data-width="294" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Trieu la mostra</text>
+<text x="451" y="359" data-width="741" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Deseu la mateixa captura per a totes dues persones.</text>
+<line x1="80" y1="395" x2="1197" y2="395" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="104" cy="431" r="21" fill="#581C87"/>
+<text x="97" y="439" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">2</text>
+<text x="144" y="437" data-width="294" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Compteu per separat</text>
+<text x="451" y="437" data-width="741" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Classifiqueu cada dibuix una sola vegada. El total ha de ser 20.</text>
+<line x1="80" y1="473" x2="1197" y2="473" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="104" cy="509" r="21" fill="#581C87"/>
+<text x="97" y="517" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">3</text>
+<text x="144" y="515" data-width="294" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Compareu els dubtes</text>
+<text x="451" y="515" data-width="741" font-family="Inter" font-size="21" font-weight="400" fill="#111111">En quins dibuixos no coincidiu? Acordeu com els comptareu.</text>
+<line x1="80" y1="551" x2="1197" y2="551" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="104" cy="587" r="21" fill="#581C87"/>
+<text x="97" y="595" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">4</text>
+<text x="144" y="593" data-width="294" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Proposeu una prova</text>
+<text x="451" y="593" data-width="741" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Com sabríeu si el model reconeix igual de bé cada tipus?</text>
+<text x="80" y="650" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#581C87">Els tres dibuixos són exemples. Feu el recompte sobre la captura que heu triat.</text>
+</svg>

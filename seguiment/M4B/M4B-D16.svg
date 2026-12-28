@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4B · D16</title>
+<desc>Compareu una pregunta que pressuposa una hora amb una petició limitada a la font i comproveu el passatge citat.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Reviseu la indicació i la resposta per separat. Assenyaleu la dada que us impedeix enviar l’avís.</text>
+<rect rx="8" x="80" y="177" width="605" height="393" fill="#D4D4D4"/>
+<rect rx="6" x="82" y="179" width="601" height="389" fill="#FFFFFF"/>
+<rect rx="6" x="82" y="179" width="601" height="46" fill="#F4F4F4"/>
+<circle cx="101" cy="201" r="5" fill="#A21CAF"/>
+<circle cx="119" cy="201" r="5" fill="#969696"/>
+<circle cx="137" cy="201" r="5" fill="#969696"/>
+<text x="166" y="208" data-width="510" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Esborrany per a les famílies</text>
+<line x1="80" y1="224" x2="685" y2="224" stroke="#D4D4D4" stroke-width="1"/>
+<text x="102" y="269" data-width="520" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Primera consulta</text>
+<text x="102" y="310" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«A quina hora surt l’autocar?»</text>
+<line x1="624" y1="292" x2="640" y2="308" stroke="#111111" stroke-width="4"/>
+<line x1="640" y1="292" x2="624" y2="308" stroke="#111111" stroke-width="4"/>
+<rect rx="8" x="102" y="340" width="559" height="118" fill="#FAEDFB"/>
+<text x="120" y="375" data-width="527" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Fes servir només la circular. Cita el text</text>
+<text x="120" y="403" data-width="527" font-family="Inter" font-size="21" font-weight="400" fill="#111111">que indica l’hora de sortida. Si hi falta,</text>
+<text x="120" y="431" data-width="527" font-family="Inter" font-size="21" font-weight="400" fill="#111111">escriu “No consta”.»</text>
+<text x="105" y="504" data-width="522" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Resposta simulada</text>
+<text x="105" y="543" data-width="532" font-family="Inter" font-size="21" font-weight="700" fill="#A21CAF">«L’hora de sortida no consta.»</text>
+<text x="730" y="217" data-width="472" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Comprovació docent</text>
+<circle cx="750" cy="273" r="17" fill="#A21CAF"/>
+<line x1="740" y1="273" x2="747" y2="281" stroke="#FFFFFF" stroke-width="4"/>
+<line x1="747" y1="281" x2="763" y2="263" stroke="#FFFFFF" stroke-width="4"/>
+<text x="787" y="280" data-width="420" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Obriu la circular original.</text>
+<line x1="729" y1="335" x2="1192" y2="335" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="750" cy="373" r="17" fill="#A21CAF"/>
+<line x1="740" y1="373" x2="747" y2="381" stroke="#FFFFFF" stroke-width="4"/>
+<line x1="747" y1="381" x2="763" y2="363" stroke="#FFFFFF" stroke-width="4"/>
+<text x="787" y="380" data-width="420" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Distingiu les 10 h de la visita</text>
+<text x="787" y="408" data-width="420" font-family="Inter" font-size="21" font-weight="400" fill="#111111">de l’hora de sortida.</text>
+<line x1="729" y1="435" x2="1192" y2="435" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="750" cy="473" r="17" fill="#A21CAF"/>
+<line x1="740" y1="473" x2="747" y2="481" stroke="#FFFFFF" stroke-width="4"/>
+<line x1="747" y1="481" x2="763" y2="463" stroke="#FFFFFF" stroke-width="4"/>
+<text x="787" y="480" data-width="420" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Consulteu la reserva i anoteu</text>
+<text x="787" y="508" data-width="420" font-family="Inter" font-size="21" font-weight="400" fill="#111111">qui ha confirmat l’horari.</text>
+<text x="80" y="610" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Indiqueu quin fragment de l’avís deixareu pendent fins que arribi la confirmació.</text>
+</svg>

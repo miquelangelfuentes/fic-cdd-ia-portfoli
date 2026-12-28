@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4B · D8</title>
+<desc>Compareu dues traduccions de la mateixa frase. Localitzeu on es perd la relació amb l’original i poseu nom al fenomen.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">En traducció automàtica, què passa si la frase sona natural però deixa de correspondre a l’original?</text>
+<rect rx="8" x="80" y="181" width="634" height="381" fill="#D4D4D4"/>
+<rect rx="6" x="82" y="183" width="630" height="377" fill="#FFFFFF"/>
+<rect rx="6" x="82" y="183" width="630" height="46" fill="#F4F4F4"/>
+<circle cx="101" cy="205" r="5" fill="#A21CAF"/>
+<circle cx="119" cy="205" r="5" fill="#969696"/>
+<circle cx="137" cy="205" r="5" fill="#969696"/>
+<text x="166" y="212" data-width="539" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Traducció automàtica  /  Exemple fictici</text>
+<line x1="80" y1="228" x2="714" y2="228" stroke="#D4D4D4" stroke-width="1"/>
+<text x="106" y="276" data-width="539" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Original en anglès</text>
+<rect rx="8" x="103" y="297" width="582" height="59" fill="#FAEDFB"/>
+<text x="122" y="336" data-width="546" font-family="Inter" font-size="24" font-weight="700" fill="#111111">The school trip is on Wednesday.</text>
+<line x1="120" y1="408" x2="127" y2="416" stroke="#A21CAF" stroke-width="4"/>
+<line x1="127" y1="416" x2="143" y2="398" stroke="#A21CAF" stroke-width="4"/>
+<text x="166" y="415" data-width="524" font-family="Inter" font-size="23" font-weight="400" fill="#111111">La sortida és dimecres.</text>
+<line x1="106" y1="456" x2="686" y2="456" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="122" y1="493" x2="138" y2="509" stroke="#111111" stroke-width="4"/>
+<line x1="138" y1="493" x2="122" y2="509" stroke="#111111" stroke-width="4"/>
+<text x="166" y="508" data-width="524" font-family="Inter" font-size="23" font-weight="400" fill="#111111">La biblioteca tanca a les cinc.</text>
+<line x1="762" y1="215" x2="762" y2="426" stroke="#A21CAF" stroke-width="3"/>
+<circle cx="762" cy="215" r="11" fill="#A21CAF"/>
+<text x="794" y="223" data-width="416" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Recerca en traducció</text>
+<text x="794" y="270" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El 2018, un estudi va descriure</text>
+<text x="794" y="298" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111">traduccions que perdien tota</text>
+<text x="794" y="326" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111">relació amb el text de partida.</text>
+<circle cx="762" cy="417" r="11" fill="#A21CAF"/>
+<text x="794" y="425" data-width="416" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">El terme en català</text>
+<text x="794" y="472" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El TERMCAT recull «al·lucinació»</text>
+<text x="794" y="500" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i «confabulació» per descriure</text>
+<text x="794" y="528" data-width="413" font-family="Inter" font-size="21" font-weight="400" fill="#111111">contingut incorrecte o fictici.</text>
+<text x="80" y="610" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Quina frase descartaríeu? Justifiqueu-ho amb les paraules de l’original.</text>
+</svg>

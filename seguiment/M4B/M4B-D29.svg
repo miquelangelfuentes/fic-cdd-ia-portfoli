@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4B · D29</title>
+<desc>Reconstruïu la seqüència del 28 de febrer a l’1 de març de 2026 i distingiu les repeticions del rumor de la verificació periodística.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">3CatInfo va reconstruir com Grok va repetir un rumor sobre l’atac a l’escola de Minab, a l’Iran.</text>
+<text x="80" y="213" data-width="504" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">28 de febrer de 2026</text>
+<text x="783" y="213" data-width="431" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">1 de març de 2026</text>
+<line x1="93" y1="252" x2="1172" y2="252" stroke="#D4D4D4" stroke-width="4"/>
+<circle cx="98" cy="252" r="10" fill="#9D174D"/>
+<circle cx="443" cy="252" r="10" fill="#9D174D"/>
+<circle cx="803" cy="252" r="10" fill="#9D174D"/>
+<circle cx="102" cy="304" r="14" fill="#9D174D"/>
+<circle cx="102" cy="300" r="4" fill="#FFFFFF"/>
+<line x1="96" y1="309" x2="108" y2="309" stroke="#FFFFFF" stroke-width="4"/>
+<line x1="130" y1="297" x2="242" y2="297" stroke="#111111" stroke-width="3"/>
+<line x1="130" y1="310" x2="186" y2="310" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="262" y1="304" x2="351" y2="353" stroke="#9D174D" stroke-width="2"/>
+<circle cx="102" cy="353" r="14" fill="#9D174D"/>
+<circle cx="102" cy="349" r="4" fill="#FFFFFF"/>
+<line x1="96" y1="358" x2="108" y2="358" stroke="#FFFFFF" stroke-width="4"/>
+<line x1="130" y1="346" x2="224" y2="346" stroke="#111111" stroke-width="3"/>
+<line x1="130" y1="359" x2="202" y2="359" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="262" y1="353" x2="351" y2="353" stroke="#9D174D" stroke-width="2"/>
+<circle cx="102" cy="402" r="14" fill="#9D174D"/>
+<circle cx="102" cy="398" r="4" fill="#FFFFFF"/>
+<line x1="96" y1="407" x2="108" y2="407" stroke="#FFFFFF" stroke-width="4"/>
+<line x1="130" y1="395" x2="206" y2="395" stroke="#111111" stroke-width="3"/>
+<line x1="130" y1="408" x2="218" y2="408" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="262" y1="402" x2="351" y2="353" stroke="#9D174D" stroke-width="2"/>
+<line x1="351" y1="353" x2="403" y2="353" stroke="#9D174D" stroke-width="3"/>
+<line x1="403" y1="353" x2="392" y2="360" stroke="#9D174D" stroke-width="3"/>
+<line x1="403" y1="353" x2="392" y2="346" stroke="#9D174D" stroke-width="3"/>
+<rect rx="8" x="419" y="291" width="301" height="126" fill="#FCEDF2"/>
+<text x="438" y="328" data-width="275" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Resposta de Grok</text>
+<text x="438" y="366" data-width="272" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Repeteix l’atribució</text>
+<text x="438" y="393" data-width="272" font-family="Inter" font-size="20" font-weight="400" fill="#111111">falsa a Kabul.</text>
+<rect x="809" y="304" width="68" height="88" fill="#111111"/>
+<rect x="811" y="306" width="64" height="84" fill="#FFFFFF"/>
+<line x1="818" y1="317" x2="867" y2="317" stroke="#111111" stroke-width="3"/>
+<line x1="818" y1="328" x2="867" y2="328" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="818" y1="339" x2="867" y2="339" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="818" y1="350" x2="849.8" y2="350" stroke="#D4D4D4" stroke-width="3"/>
+<rect x="902" y="304" width="68" height="88" fill="#111111"/>
+<rect x="904" y="306" width="64" height="84" fill="#FFFFFF"/>
+<line x1="911" y1="317" x2="960" y2="317" stroke="#111111" stroke-width="3"/>
+<line x1="911" y1="328" x2="960" y2="328" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="911" y1="339" x2="960" y2="339" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="911" y1="350" x2="942.8" y2="350" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="981" y1="349" x2="1037" y2="349" stroke="#111111" stroke-width="3"/>
+<circle cx="1090" cy="348" r="42" fill="#9D174D"/>
+<circle cx="1090" cy="348" r="37" fill="#FFFFFF"/>
+<line x1="1119" y1="378" x2="1154" y2="413" stroke="#9D174D" stroke-width="9"/>
+<line x1="1067" y1="345" x2="1083" y2="362" stroke="#9D174D" stroke-width="5"/>
+<line x1="1083" y1="362" x2="1113" y2="328" stroke="#9D174D" stroke-width="5"/>
+<text x="80" y="464" data-width="332" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Diversos comptes d’X</text>
+<text x="80" y="492" data-width="332" font-family="Inter" font-size="21" font-weight="400" fill="#111111">atribueixen les imatges</text>
+<text x="80" y="520" data-width="332" font-family="Inter" font-size="21" font-weight="400" fill="#111111">a Kabul el 2021.</text>
+<text x="424" y="464" data-width="324" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Moltes repeticions</text>
+<text x="424" y="492" data-width="324" font-family="Inter" font-size="21" font-weight="400" fill="#111111">poden tenir un únic</text>
+<text x="424" y="520" data-width="324" font-family="Inter" font-size="21" font-weight="400" fill="#111111">origen.</text>
+<text x="781" y="464" data-width="429" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Grok rectifica i recull que</text>
+<text x="781" y="492" data-width="429" font-family="Inter" font-size="21" font-weight="400" fill="#111111">diversos mitjans han verificat</text>
+<text x="781" y="520" data-width="429" font-family="Inter" font-size="21" font-weight="400" fill="#111111">l’atac a Minab.</text>
+<text x="80" y="605" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Quina font obriríeu abans d’utilitzar les imatges en una activitat de classe?</text>
+</svg>

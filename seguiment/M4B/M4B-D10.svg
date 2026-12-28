@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4B · D10</title>
+<desc>Llegiu tres indicadors de la mateixa auditoria i expliqueu per què no es poden sumar els percentatges.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">La Unió Europea de Radiodifusió va avaluar més de 3.000 respostes sobre notícies el 2025.</text>
+<text x="80" y="211" data-width="698" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Respostes amb problemes</text>
+<text x="876" y="212" data-width="336" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Escala de 0 a 100 %</text>
+<text x="80" y="298" data-width="382" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Algun problema significatiu</text>
+<rect x="478" y="267" width="598" height="42" fill="#D4D4D4"/>
+<rect x="478" y="267" width="269.1" height="42" fill="#111111"/>
+<text x="1100" y="298" data-width="105" font-family="Inter" font-size="24" font-weight="700" fill="#111111">45 %</text>
+<text x="80" y="383" data-width="382" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Problemes greus amb les fonts</text>
+<rect x="478" y="352" width="598" height="42" fill="#D4D4D4"/>
+<rect x="478" y="352" width="185.38000000000002" height="42" fill="#A21CAF"/>
+<text x="1100" y="383" data-width="105" font-family="Inter" font-size="24" font-weight="700" fill="#111111">31 %</text>
+<text x="80" y="468" data-width="382" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Problemes greus de precisió</text>
+<rect x="478" y="437" width="598" height="42" fill="#D4D4D4"/>
+<rect x="478" y="437" width="119.60000000000001" height="42" fill="#A21CAF"/>
+<text x="1100" y="468" data-width="105" font-family="Inter" font-size="24" font-weight="700" fill="#111111">20 %</text>
+<rect rx="8" x="80" y="527" width="1120" height="87" fill="#FAEDFB"/>
+<text x="102" y="563" data-width="1070" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Una mateixa resposta pot citar malament una font i equivocar-se en una data.</text>
+<text x="102" y="595" data-width="1068" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Per què seria un error sumar el 31 % i el 20 % per obtenir el total?</text>
+<a href="https://www.ebu.ch/files/live/sites/ebu/files/Publications/MIS/open/EBU-MIS-BBC_News_Integrity_in_AI_Assistants_Report_2025.pdf"><text x="743" y="677" data-width="445" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Informe de la UER i la BBC (2025)</text></a>
+</svg>

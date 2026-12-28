@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4B · D14</title>
+<desc>Seguiu els canvis en falsedats i abstencions amb la mateixa escala i eviteu confondre una associació amb una causa.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">NewsGuard va avaluar deu assistents amb preguntes sobre notícies. Compareu els dos anys.</text>
+<text x="80" y="214" data-width="670" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Percentatge de respostes de l’auditoria</text>
+<text x="86" y="520" data-width="83" font-family="Inter" font-size="18" font-weight="400" fill="#111111">0 %</text>
+<line x1="166" y1="513" x2="658" y2="513" stroke="#D4D4D4" stroke-width="1"/>
+<text x="86" y="458" data-width="83" font-family="Inter" font-size="18" font-weight="400" fill="#111111">10 %</text>
+<line x1="166" y1="451" x2="658" y2="451" stroke="#D4D4D4" stroke-width="1"/>
+<text x="86" y="396" data-width="83" font-family="Inter" font-size="18" font-weight="400" fill="#111111">20 %</text>
+<line x1="166" y1="389" x2="658" y2="389" stroke="#D4D4D4" stroke-width="1"/>
+<text x="86" y="334" data-width="83" font-family="Inter" font-size="18" font-weight="400" fill="#111111">30 %</text>
+<line x1="166" y1="327" x2="658" y2="327" stroke="#D4D4D4" stroke-width="1"/>
+<text x="86" y="272" data-width="83" font-family="Inter" font-size="18" font-weight="400" fill="#111111">40 %</text>
+<line x1="166" y1="265" x2="658" y2="265" stroke="#D4D4D4" stroke-width="1"/>
+<line x1="228" y1="401" x2="583" y2="296" stroke="#A21CAF" stroke-width="5"/>
+<circle cx="228" cy="401" r="10" fill="#A21CAF"/>
+<text x="207" y="380" data-width="85" font-family="Inter" font-size="20" font-weight="700" fill="#A21CAF">18 %</text>
+<circle cx="583" cy="296" r="10" fill="#A21CAF"/>
+<text x="562" y="275" data-width="85" font-family="Inter" font-size="20" font-weight="700" fill="#A21CAF">35 %</text>
+<text x="708" y="296" data-width="499" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Repetien una falsedat</text>
+<text x="708" y="344" data-width="494" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Del 18 % al 35 %. La diferència és</text>
+<text x="708" y="372" data-width="494" font-family="Inter" font-size="21" font-weight="400" fill="#111111">de 17 punts percentuals.</text>
+<line x1="228" y1="321" x2="583" y2="513" stroke="#111111" stroke-width="5"/>
+<circle cx="228" cy="321" r="10" fill="#111111"/>
+<text x="207" y="300" data-width="85" font-family="Inter" font-size="20" font-weight="700" fill="#111111">31 %</text>
+<circle cx="583" cy="513" r="10" fill="#111111"/>
+<text x="591" y="492" data-width="85" font-family="Inter" font-size="20" font-weight="700" fill="#111111">0 %</text>
+<text x="708" y="454" data-width="499" font-family="Inter" font-size="23" font-weight="700" fill="#111111">No responien</text>
+<text x="708" y="502" data-width="494" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Del 31 % al 0 % en aquesta prova.</text>
+<text x="708" y="530" data-width="494" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Què mesura aquesta baixada?</text>
+<text x="173" y="554" data-width="198" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Agost 2024</text>
+<text x="527" y="554" data-width="199" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Agost 2025</text>
+<text x="80" y="611" data-width="1113" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Aquestes dades mostren dos canvis simultanis. Podem saber si un va causar l’altre?</text>
+</svg>

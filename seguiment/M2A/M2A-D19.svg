@@ -10,14 +10,14 @@
 <circle cx="488" cy="334" r="12" fill="#2563EB"/>
 <text x="443" y="300" data-width="155" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">12 NOV</text>
 <text x="433" y="394" data-width="195" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Sortida</text>
-<rect x="635" y="196" width="565" height="249" fill="#D4D4D4"/>
-<rect x="637" y="198" width="561" height="245" fill="#FFFFFF"/>
+<rect x="635" y="196" width="565" height="249" rx="8" fill="#D4D4D4"/>
+<rect x="637" y="198" width="561" height="245" rx="6" fill="#FFFFFF"/>
 <text x="660" y="242" data-width="506" font-family="Inter" font-size="20" font-weight="700" fill="#2563EB">Docent</text>
 <text x="660" y="282" data-width="515" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Fes l’avís més breu.»</text>
 <line x1="660" y1="311" x2="1174" y2="311" stroke="#D4D4D4" stroke-width="2"/>
 <text x="660" y="351" data-width="507" font-family="Inter" font-size="20" font-weight="700" fill="#2563EB">Resposta de la IA</text>
 <text x="660" y="393" data-width="521" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Porteu l’autorització per al 12 de novembre.»</text>
-<rect x="80" y="502" width="1120" height="119" fill="#F4F4F4"/>
+<rect x="80" y="502" width="1120" height="119" rx="8" fill="#F4F4F4"/>
 <text x="104" y="548" data-width="316" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">Torn següent</text>
 <text x="375" y="548" data-width="808" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Distingeix la data de la sortida del termini per lliurar</text>
 <text x="375" y="583" data-width="810" font-family="Inter" font-size="23" font-weight="400" fill="#111111">l’autorització. Conserva l’expressió “abans del 5”.»</text>

@@ -1,25 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M3 · D16</title>
-<desc>Llegiu el resum i el model genèric. Substituïu els detalls del cas per instruccions sobre el to, la reunió i el contingut.</desc>
+<desc>El filtre conserva el to, la reunió i la prudència. El grup, l’antiguitat i el lloc de l’incident es queden fora.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Compareu les dues indicacions. Quina podríeu reutilitzar per respondre a una altra família?</text>
-<text x="80" y="227" data-width="555" font-family="Inter" font-size="24" font-weight="700" fill="#075985">Resum que encara dona pistes</text>
-<rect x="80" y="263" width="537" height="203" fill="#D4D4D4"/>
-<rect x="82" y="265" width="533" height="199" fill="#FFFFFF"/>
-<text x="99" y="312" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Respon a la mare de l’única alumna</text>
-<text x="99" y="342" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111">nova de 2n B. Està amoïnada pel que</text>
-<text x="99" y="372" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111">va passar al segon pati, a la pista.»</text>
-<text x="80" y="527" data-width="538" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què hi sobra?</text>
-<text x="80" y="577" data-width="535" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El grup, la incorporació recent i el lloc</text>
-<text x="80" y="607" data-width="535" font-family="Inter" font-size="22" font-weight="400" fill="#111111">permeten relacionar el text amb un cas.</text>
-<text x="661" y="227" data-width="555" font-family="Inter" font-size="24" font-weight="700" fill="#075985">Encàrrec general</text>
-<rect x="661" y="263" width="537" height="203" fill="#075985"/>
-<rect x="663" y="265" width="533" height="199" fill="#FFFFFF"/>
-<text x="680" y="312" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Redacta un missatge breu i respectuós.</text>
-<text x="680" y="342" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Agraeix a la família que ens hagi escrit i</text>
-<text x="680" y="372" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111">proposa una reunió sense avançar</text>
-<text x="680" y="402" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111">conclusions sobre els fets.»</text>
-<text x="661" y="527" data-width="538" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què hi guanyem?</text>
-<text x="661" y="577" data-width="535" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El model sap quin to ha de fer servir</text>
-<text x="661" y="607" data-width="535" font-family="Inter" font-size="22" font-weight="400" fill="#111111">i què ha de proposar.</text>
-<text x="80" y="669" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#075985">Completeu la resposta personalment dins del canal institucional.</text>
+<text x="80" y="222" data-width="515" font-family="Inter" font-size="23" font-weight="700" fill="#075985">Detalls que identifiquen la família</text>
+<text x="754" y="222" data-width="450" font-family="Inter" font-size="23" font-weight="700" fill="#075985">Encàrrec reutilitzable</text>
+<text x="80" y="303" data-width="390" font-family="Inter" font-size="23" font-weight="400" fill="#111111">L’única alumna nova</text>
+<line x1="391" y1="295" x2="470" y2="295" stroke="#D4D4D4" stroke-width="3"/>
+<circle cx="470" cy="295" r="6" fill="#111111"/>
+<text x="80" y="373" data-width="390" font-family="Inter" font-size="23" font-weight="400" fill="#111111">El grup de 2n B</text>
+<line x1="391" y1="365" x2="470" y2="365" stroke="#D4D4D4" stroke-width="3"/>
+<circle cx="470" cy="365" r="6" fill="#111111"/>
+<text x="80" y="443" data-width="390" font-family="Inter" font-size="23" font-weight="400" fill="#111111">El segon pati, a la pista</text>
+<line x1="391" y1="435" x2="470" y2="435" stroke="#D4D4D4" stroke-width="3"/>
+<circle cx="470" cy="435" r="6" fill="#111111"/>
+<line x1="480" y1="256" x2="592" y2="350" stroke="#075985" stroke-width="5"/>
+<line x1="480" y1="474" x2="592" y2="380" stroke="#075985" stroke-width="5"/>
+<line x1="592" y1="350" x2="693" y2="350" stroke="#075985" stroke-width="5"/>
+<line x1="592" y1="380" x2="693" y2="380" stroke="#075985" stroke-width="5"/>
+<text x="752" y="290" data-width="450" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Redacta un missatge breu i</text>
+<text x="752" y="321" data-width="450" font-family="Inter" font-size="23" font-weight="400" fill="#111111">respectuós. Agraeix a la família</text>
+<text x="752" y="352" data-width="450" font-family="Inter" font-size="23" font-weight="400" fill="#111111">que ens hagi escrit i proposa</text>
+<text x="752" y="383" data-width="450" font-family="Inter" font-size="23" font-weight="400" fill="#111111">una reunió sense avançar</text>
+<text x="752" y="414" data-width="450" font-family="Inter" font-size="23" font-weight="400" fill="#111111">conclusions sobre els fets.»</text>
+<text x="80" y="540" data-width="540" font-family="Inter" font-size="23" font-weight="700" fill="#075985">Prescindiu del relat de l’incident.</text>
+<text x="752" y="540" data-width="463" font-family="Inter" font-size="23" font-weight="700" fill="#075985">Conserveu el to i la finalitat.</text>
+<text x="80" y="625" data-width="1120" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Completeu la resposta personalment dins del canal institucional.</text>
 </svg>

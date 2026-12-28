@@ -1,6 +1,6 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Següent mòdul: M4A.** Comenceu per la D1 de la còpia vigent i llegiu les 38 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables.
+**Següent mòdul: M4A.** Comenceu per la D1 de la còpia vigent i llegiu les 38 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
 
 ## Punt de partida del 28 de desembre de 2026
 
@@ -48,4 +48,6 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 
 - **M2C revisat.** [Fitxa i SVG](M2C.md). 39 diapositives comprovades. 16 composicions noves amb 499 elements natius. Cap canvi de fotografies. Següent mòdul, M3.
 
-- **M3 revisat.** [Fitxa i SVG](M3.md). 59 diapositives comprovades. 18 composicions amb 466 elements natius. Es conserven les cinc fotografies. Repreneu la revisió a la D1 del M4A.
+- **M3 revisat.** [Fitxa i SVG](M3.md). 59 diapositives comprovades. 21 composicions amb 597 elements natius. Dues fotos amb llicència Unsplash confirmada i tres substituïdes per gràfics. L’inventari actiu queda en 44 fotografies. Repreneu la revisió a la D1 del M4A.
+
+- **Retoc de M2A, M2B i M2C.** Cantonades lleugerament arrodonides i comprovació visual de 30 diapositives. Fitxes i fonts SVG actualitzades.

@@ -52,7 +52,7 @@
 <line x1="1086" y1="290" x2="1115" y2="290" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="1086" y1="302" x2="1115" y2="302" stroke="#0F766E" stroke-width="3"/>
 <line x1="1086" y1="314" x2="1105" y2="314" stroke="#D4D4D4" stroke-width="3"/>
-<rect x="890" y="328" width="253" height="59" fill="#0F766E"/>
+<rect x="890" y="328" width="253" height="59" rx="8" fill="#0F766E"/>
 <text x="968" y="367" data-width="151" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">4 fonts</text>
 <text x="848" y="443" data-width="366" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Materials de lectura</text>
 <text x="848" y="493" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Voleu comparar una guia,</text>

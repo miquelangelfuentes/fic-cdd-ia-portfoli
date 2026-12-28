@@ -2,7 +2,7 @@
 <title>M2B · D18</title>
 <desc>Manteniu la pregunta constant i contrasteu si una font descriu la pràctica o n’avalua els resultats.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Feu la mateixa consulta amb totes dues funcions. Compareu les proves que aporten a la resposta.</text>
-<rect x="80" y="194" width="1120" height="91" fill="#1D4ED8"/>
+<rect x="80" y="194" width="1120" height="91" rx="8" fill="#1D4ED8"/>
 <text x="107" y="250" data-width="1091" font-family="Inter" font-size="25" font-weight="700" fill="#FFFFFF">«Quines proves hi ha que la lectura en parella ajuda a comprendre un text?»</text>
 <text x="80" y="357" data-width="535" font-family="Inter" font-size="24" font-weight="700" fill="#1D4ED8">Cerca amb fonts</text>
 <text x="80" y="410" data-width="540" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Obriu la primera font citada.</text>

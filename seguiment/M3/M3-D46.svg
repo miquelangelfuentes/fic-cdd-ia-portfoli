@@ -2,32 +2,56 @@
 <title>M3 · D46</title>
 <desc>Compareu la informació pública necessària per respondre sobre el calendari amb els informes individuals que requereix una proposta de suport.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">El centre estudia dues funcions per al xatbot. Identifiqueu què hauria de consultar per respondre.</text>
-<text x="80" y="218" data-width="530" font-family="Inter" font-size="24" font-weight="700" fill="#0E7490">A   Calendari escolar</text>
-<rect x="80" y="253" width="534" height="308" fill="#D4D4D4"/>
-<rect x="82" y="255" width="530" height="304" fill="#FFFFFF"/>
-<rect x="97" y="274" width="500" height="65" fill="#F4F4F4"/>
-<text x="113" y="315" data-width="481" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Quan comença el segon trimestre?»</text>
-<rect x="106" y="373" width="43" height="54" fill="#0E7490"/>
-<rect x="108" y="375" width="39" height="50" fill="#FFFFFF"/>
-<line x1="113" y1="386" x2="142" y2="386" stroke="#D4D4D4" stroke-width="3"/>
-<line x1="113" y1="398" x2="142" y2="398" stroke="#0E7490" stroke-width="3"/>
-<line x1="113" y1="410" x2="132" y2="410" stroke="#D4D4D4" stroke-width="3"/>
-<text x="169" y="405" data-width="435" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Calendari publicat</text>
-<line x1="102" y1="459" x2="587" y2="459" stroke="#D4D4D4" stroke-width="2"/>
-<text x="104" y="514" data-width="507" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Data i enllaç al calendari oficial.</text>
-<text x="80" y="617" data-width="541" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Comproveu el curs i la font.</text>
-<text x="663" y="218" data-width="530" font-family="Inter" font-size="24" font-weight="700" fill="#0E7490">B   Suport individual</text>
-<rect x="663" y="253" width="534" height="308" fill="#D4D4D4"/>
-<rect x="665" y="255" width="530" height="304" fill="#FFFFFF"/>
-<rect x="680" y="274" width="500" height="65" fill="#F4F4F4"/>
-<text x="696" y="315" data-width="481" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Quin reforç necessita aquest alumne?»</text>
-<rect x="689" y="373" width="43" height="54" fill="#0E7490"/>
-<rect x="691" y="375" width="39" height="50" fill="#FFFFFF"/>
-<line x1="696" y1="386" x2="725" y2="386" stroke="#D4D4D4" stroke-width="3"/>
-<line x1="696" y1="398" x2="725" y2="398" stroke="#0E7490" stroke-width="3"/>
-<line x1="696" y1="410" x2="715" y2="410" stroke="#D4D4D4" stroke-width="3"/>
-<text x="752" y="405" data-width="435" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Informes individuals</text>
-<line x1="685" y1="459" x2="1170" y2="459" stroke="#D4D4D4" stroke-width="2"/>
-<text x="687" y="514" data-width="507" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Proposta que pot orientar una decisió.</text>
-<text x="663" y="617" data-width="541" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Cal justificar l’accés i analitzar l’impacte.</text>
+<text x="80" y="224" data-width="553" font-family="Inter" font-size="24" font-weight="700" fill="#0E7490">A   Quan comença el segon trimestre?</text>
+<text x="681" y="224" data-width="531" font-family="Inter" font-size="24" font-weight="700" fill="#0E7490">B   Quin reforç necessita l’alumne?</text>
+<circle cx="96" cy="300" r="7" fill="#D4D4D4"/>
+<circle cx="96" cy="332" r="7" fill="#D4D4D4"/>
+<circle cx="96" cy="364" r="7" fill="#D4D4D4"/>
+<circle cx="96" cy="396" r="7" fill="#D4D4D4"/>
+<circle cx="129" cy="300" r="7" fill="#D4D4D4"/>
+<circle cx="129" cy="332" r="7" fill="#D4D4D4"/>
+<circle cx="129" cy="364" r="7" fill="#D4D4D4"/>
+<circle cx="129" cy="396" r="7" fill="#D4D4D4"/>
+<circle cx="162" cy="300" r="7" fill="#D4D4D4"/>
+<circle cx="162" cy="332" r="7" fill="#D4D4D4"/>
+<circle cx="162" cy="364" r="7" fill="#D4D4D4"/>
+<circle cx="162" cy="396" r="7" fill="#D4D4D4"/>
+<circle cx="195" cy="300" r="7" fill="#D4D4D4"/>
+<circle cx="195" cy="332" r="14" fill="#0E7490"/>
+<circle cx="195" cy="364" r="7" fill="#D4D4D4"/>
+<circle cx="195" cy="396" r="7" fill="#D4D4D4"/>
+<circle cx="228" cy="300" r="7" fill="#D4D4D4"/>
+<circle cx="228" cy="332" r="7" fill="#D4D4D4"/>
+<circle cx="228" cy="364" r="7" fill="#D4D4D4"/>
+<circle cx="228" cy="396" r="7" fill="#D4D4D4"/>
+<circle cx="261" cy="300" r="7" fill="#D4D4D4"/>
+<circle cx="261" cy="332" r="7" fill="#D4D4D4"/>
+<circle cx="261" cy="364" r="7" fill="#D4D4D4"/>
+<circle cx="261" cy="396" r="7" fill="#D4D4D4"/>
+<circle cx="294" cy="300" r="7" fill="#D4D4D4"/>
+<circle cx="294" cy="332" r="7" fill="#D4D4D4"/>
+<circle cx="294" cy="364" r="7" fill="#D4D4D4"/>
+<circle cx="294" cy="396" r="7" fill="#D4D4D4"/>
+<text x="359" y="323" data-width="259" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Calendari</text>
+<text x="359" y="355" data-width="259" font-family="Inter" font-size="24" font-weight="700" fill="#111111">escolar públic</text>
+<text x="359" y="407" data-width="268" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Una data per a</text>
+<text x="359" y="435" data-width="268" font-family="Inter" font-size="21" font-weight="400" fill="#111111">totes les famílies.</text>
+<text x="681" y="301" data-width="192" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Proves</text>
+<circle cx="871" cy="293" r="7" fill="#0E7490"/>
+<line x1="871" y1="293" x2="974" y2="359" stroke="#0E7490" stroke-width="3"/>
+<text x="681" y="367" data-width="192" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Informes</text>
+<circle cx="871" cy="359" r="7" fill="#0E7490"/>
+<line x1="871" y1="359" x2="974" y2="359" stroke="#0E7490" stroke-width="3"/>
+<text x="681" y="433" data-width="192" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Observacions</text>
+<circle cx="871" cy="425" r="7" fill="#0E7490"/>
+<line x1="871" y1="425" x2="974" y2="359" stroke="#0E7490" stroke-width="3"/>
+<circle cx="974" cy="359" r="15" fill="#0E7490"/>
+<text x="1013" y="351" data-width="196" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Suport</text>
+<text x="1013" y="382" data-width="196" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">individual</text>
+<text x="80" y="531" data-width="525" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Comproveu el curs i la font.</text>
+<text x="681" y="531" data-width="541" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Justifiqueu l’accés als informes.</text>
+<text x="80" y="590" data-width="515" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El xatbot pot citar el calendari i donar</text>
+<text x="80" y="620" data-width="515" font-family="Inter" font-size="22" font-weight="400" fill="#111111">l’enllaç perquè la família el consulti.</text>
+<text x="681" y="590" data-width="520" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Reviseu les dades necessàries i el pes</text>
+<text x="681" y="620" data-width="520" font-family="Inter" font-size="22" font-weight="400" fill="#111111">de la proposta en la decisió docent.</text>
 </svg>

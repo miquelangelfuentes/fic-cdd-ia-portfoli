@@ -18,10 +18,10 @@
 <text x="393" y="606" data-width="818" font-family="Inter" font-size="20" font-weight="400" fill="#111111">El model pot conservar els termes i ometre una idea. Demaneu a un company</text>
 <text x="393" y="633" data-width="818" font-family="Inter" font-size="20" font-weight="400" fill="#111111">que comprovi si encara s’explica què es divideix.</text>
 <text x="393" y="378" data-width="287" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Adapta aquest text a</text>
-<rect x="622" y="348" width="116" height="43" fill="#111111"/>
+<rect x="622" y="348" width="116" height="43" rx="8" fill="#111111"/>
 <text x="638" y="378" data-width="102" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">[nivell]</text>
 <text x="753" y="378" data-width="326" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i conserva els termes</text>
-<rect x="984" y="348" width="193" height="43" fill="#111111"/>
+<rect x="984" y="348" width="193" height="43" rx="8" fill="#111111"/>
 <text x="1000" y="378" data-width="182" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">[llista de mots].</text>
 <text x="393" y="429" data-width="810" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Explica cada concepte amb una frase breu.»</text>
 </svg>

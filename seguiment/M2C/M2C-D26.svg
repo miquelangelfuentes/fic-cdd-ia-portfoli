@@ -3,7 +3,7 @@
 <desc>Per comparar nivells cal veure l’escala. Per seguir una narració cal sentir les paraules. Cada prova demana un ajust diferent.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Trieu el format segons la tasca de l’alumnat. Proveu la primera versió amb una parella.</text>
 <text x="80" y="225" data-width="547" font-family="Inter" font-size="25" font-weight="700" fill="#3730A3">Comparar nivells</text>
-<rect x="80" y="262" width="528" height="168" fill="#F4F4F4"/>
+<rect x="80" y="262" width="528" height="168" rx="8" fill="#F4F4F4"/>
 <text x="102" y="312" data-width="246" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Imatge</text>
 <rect x="320" y="281" width="85" height="127" fill="#111111"/>
 <rect x="322" y="283" width="81" height="123" fill="#FFFFFF"/>
@@ -37,12 +37,12 @@
 <line x1="80" y1="536" x2="608" y2="536" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="587" data-width="542" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Si es confonen, reviseu l’escala.</text>
 <text x="664" y="225" data-width="547" font-family="Inter" font-size="25" font-weight="700" fill="#3730A3">Escoltar una pregunta</text>
-<rect x="664" y="262" width="528" height="168" fill="#F4F4F4"/>
+<rect x="664" y="262" width="528" height="168" rx="8" fill="#F4F4F4"/>
 <text x="686" y="312" data-width="246" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Àudio</text>
 <line x1="801" y1="313" x2="883" y2="313" stroke="#3730A3" stroke-width="5"/>
 <line x1="883" y1="313" x2="937" y2="391" stroke="#3730A3" stroke-width="5"/>
 <line x1="937" y1="391" x2="1162" y2="391" stroke="#3730A3" stroke-width="5"/>
-<rect x="937" y="294" width="225" height="59" fill="#3730A3"/>
+<rect x="937" y="294" width="225" height="59" rx="8" fill="#3730A3"/>
 <text x="955" y="332" data-width="209" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Entra la veu</text>
 <text x="664" y="500" data-width="531" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Demaneu que repeteixin la primera frase.</text>
 <line x1="664" y1="536" x2="1192" y2="536" stroke="#D4D4D4" stroke-width="2"/>

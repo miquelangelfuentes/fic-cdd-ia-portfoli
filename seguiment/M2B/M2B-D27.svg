@@ -24,7 +24,7 @@
 <line x1="89" y1="546" x2="108" y2="546" stroke="#D4D4D4" stroke-width="3"/>
 <text x="148" y="527" data-width="391" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Rúbrica de lectura</text>
 <text x="148" y="566" data-width="411" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Criteris de fluïdesa i comprensió.</text>
-<rect x="578" y="185" width="622" height="449" fill="#F4F4F4"/>
+<rect x="578" y="185" width="622" height="449" rx="8" fill="#F4F4F4"/>
 <text x="601" y="233" data-width="557" font-family="Inter" font-size="22" font-weight="700" fill="#0F766E">Consulta A  ·  Reconstruir l’avís</text>
 <text x="601" y="282" data-width="560" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Quin dia vam comunicar al setembre?</text>
 <rect x="602" y="313" width="24" height="24" fill="#0F766E"/>

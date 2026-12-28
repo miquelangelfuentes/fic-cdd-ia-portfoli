@@ -14,7 +14,7 @@
 <text x="1128" y="283" data-width="88" font-family="Inter" font-size="19" font-weight="400" fill="#111111">20 s</text>
 <line x1="1140" y1="306" x2="1140" y2="517" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="364" data-width="203" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Narració</text>
-<rect x="510" y="326" width="630" height="58" fill="#3730A3"/>
+<rect x="510" y="326" width="630" height="58" rx="8" fill="#3730A3"/>
 <text x="532" y="364" data-width="603" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">«Què ha passat amb l’aigua del recipient?»</text>
 <text x="80" y="481" data-width="211" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Música</text>
 <line x1="300" y1="424" x2="426" y2="424" stroke="#3730A3" stroke-width="6"/>

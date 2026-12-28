@@ -6,7 +6,7 @@
 <text x="453" y="216" data-width="66" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">A</text>
 <text x="560" y="216" data-width="66" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">B</text>
 <text x="667" y="216" data-width="66" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">C</text>
-<rect x="797" y="185" width="403" height="422" fill="#F4F4F4"/>
+<rect x="797" y="185" width="403" height="422" rx="8" fill="#F4F4F4"/>
 <text x="820" y="235" data-width="370" font-family="Inter" font-size="22" font-weight="700" fill="#2563EB">Prova amb la versió C</text>
 <text x="820" y="298" data-width="361" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El model escriu «Benvolgudes</text>
 <text x="820" y="326" data-width="361" font-family="Inter" font-size="21" font-weight="400" fill="#111111">famílies» i afegeix una</text>

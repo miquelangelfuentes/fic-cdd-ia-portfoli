@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M3 · D11</title>
+<desc>Abans d’enviar dades, el centre ha d’haver autoritzat l’ús i cal conèixer les garanties del servei. Si hi ha dubtes, atureu l’enviament.</desc>
+<text x="680" y="142" data-width="505" font-family="Inter" font-size="26" font-weight="700" fill="#075985">Abans d’enviar el missatge</text>
+<line x1="757" y1="265" x2="911" y2="390" stroke="#075985" stroke-width="4"/>
+<circle cx="757" cy="249" r="51" fill="#075985"/>
+<circle cx="757" cy="249" r="47" fill="#FFFFFF"/>
+<line x1="734" y1="248" x2="752" y2="266" stroke="#075985" stroke-width="6"/>
+<line x1="752" y1="266" x2="782" y2="231" stroke="#075985" stroke-width="6"/>
+<text x="671" y="185" data-width="235" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Ús autoritzat</text>
+<line x1="1064" y1="265" x2="911" y2="390" stroke="#075985" stroke-width="4"/>
+<circle cx="1064" cy="249" r="51" fill="#075985"/>
+<circle cx="1064" cy="249" r="47" fill="#FFFFFF"/>
+<line x1="1041" y1="248" x2="1059" y2="266" stroke="#075985" stroke-width="6"/>
+<line x1="1059" y1="266" x2="1089" y2="231" stroke="#075985" stroke-width="6"/>
+<text x="978" y="185" data-width="235" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Garanties clares</text>
+<circle cx="911" cy="390" r="19" fill="#075985"/>
+<circle cx="911" cy="390" r="9" fill="#FFFFFF"/>
+<line x1="911" y1="411" x2="911" y2="453" stroke="#075985" stroke-width="3"/>
+<text x="701" y="494" data-width="505" font-family="Inter" font-size="25" font-weight="700" fill="#075985">Si falta una comprovació,</text>
+<text x="701" y="534" data-width="490" font-family="Inter" font-size="24" font-weight="400" fill="#111111">atureu l’enviament i consulteu</text>
+<text x="701" y="566" data-width="490" font-family="Inter" font-size="24" font-weight="400" fill="#111111">el responsable del centre.</text>
+</svg>

@@ -23,7 +23,7 @@
 <rect x="503" y="382" width="93" height="179" fill="#0369A1"/>
 <text x="527" y="421" data-width="75" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">70</text>
 <text x="516" y="606" data-width="116" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Dia 3</text>
-<rect x="678" y="194" width="522" height="441" fill="#F4F4F4"/>
+<rect x="678" y="194" width="522" height="441" rx="8" fill="#F4F4F4"/>
 <text x="703" y="245" data-width="473" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Resposta simulada</text>
 <text x="703" y="301" data-width="473" font-family="Inter" font-size="24" font-weight="400" fill="#111111">«S’han perdut 30 mL d’aigua</text>
 <text x="703" y="333" data-width="473" font-family="Inter" font-size="24" font-weight="400" fill="#111111">perquè ha fet més calor.»</text>

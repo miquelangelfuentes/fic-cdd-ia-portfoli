@@ -25,7 +25,7 @@
 <rect x="479" y="442" width="106" height="81" fill="#E7F5F3"/>
 <text x="495" y="491" data-width="99" font-family="Inter" font-size="18" font-weight="700" fill="#0F766E">30 cm³</text>
 <text x="148" y="561" data-width="439" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Volum total de 120 cm³</text>
-<rect x="662" y="191" width="538" height="437" fill="#F4F4F4"/>
+<rect x="662" y="191" width="538" height="437" rx="8" fill="#F4F4F4"/>
 <text x="688" y="242" data-width="479" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Pistes per al diàleg</text>
 <text x="689" y="306" data-width="483" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què és igual en tots dos blocs?</text>
 <text x="689" y="353" data-width="479" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Assenyala les dades de massa.</text>

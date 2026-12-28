@@ -4,7 +4,7 @@
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Opció 1. Proveu una entrada oral i deseu una mostra que ajudi un altre docent a triar la modalitat.</text>
 <text x="80" y="218" data-width="525" font-family="Inter" font-size="25" font-weight="700" fill="#111111">Dictat</text>
 <text x="80" y="265" data-width="530" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Consigna per al grup</text>
-<rect x="80" y="305" width="536" height="211" fill="#F4F4F4"/>
+<rect x="80" y="305" width="536" height="211" rx="8" fill="#F4F4F4"/>
 <text x="97" y="353" data-width="506" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Dibuixeu el cicle de l’aigua…»</text>
 <text x="98" y="418" data-width="128" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Abans</text>
 <text x="216" y="418" data-width="396" font-family="Inter" font-size="20" font-weight="400" fill="#111111">amb etiquetes</text>
@@ -14,7 +14,7 @@
 <text x="80" y="560" data-width="542" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Deseu el text transcrit i la correcció.</text>
 <text x="663" y="218" data-width="525" font-family="Inter" font-size="25" font-weight="700" fill="#111111">Conversa per veu</text>
 <text x="663" y="265" data-width="530" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Assaig d’una explicació</text>
-<rect x="663" y="305" width="536" height="211" fill="#F4F4F4"/>
+<rect x="663" y="305" width="536" height="211" rx="8" fill="#F4F4F4"/>
 <text x="680" y="353" data-width="506" font-family="Inter" font-size="21" font-weight="700" fill="#111111">«Quan s’evapora l’aigua?»</text>
 <text x="681" y="418" data-width="128" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Abans</text>
 <text x="799" y="418" data-width="396" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Quan bull.</text>

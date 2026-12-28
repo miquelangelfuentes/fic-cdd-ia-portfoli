@@ -19,7 +19,7 @@
 <line x1="144" y1="504" x2="596" y2="504" stroke="#0369A1" stroke-width="3"/>
 <line x1="596" y1="466" x2="596" y2="504" stroke="#0369A1" stroke-width="3"/>
 <text x="232" y="560" data-width="377" font-family="Inter" font-size="24" font-weight="700" fill="#0369A1">Canvi total de −30 mL</text>
-<rect x="715" y="191" width="485" height="433" fill="#F4F4F4"/>
+<rect x="715" y="191" width="485" height="433" rx="8" fill="#F4F4F4"/>
 <text x="742" y="246" data-width="428" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Frase que cal revisar</text>
 <text x="742" y="307" data-width="433" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Entre els dies 2 i 3, el volum</text>
 <text x="742" y="338" data-width="433" font-family="Inter" font-size="23" font-weight="400" fill="#111111">baixa 30 mL.»</text>

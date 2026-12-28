@@ -5,15 +5,15 @@
 <text x="80" y="215" data-width="615" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Cas simulat  ·  Pla lector i horari</text>
 <text x="80" y="277" data-width="614" font-family="Inter" font-size="24" font-weight="700" fill="#111111">«Quant de temps dediquem a la lectura</text>
 <text x="80" y="309" data-width="614" font-family="Inter" font-size="24" font-weight="700" fill="#111111">en parella cada setmana?»</text>
-<rect x="80" y="365" width="510" height="111" fill="#D4D4D4"/>
-<rect x="82" y="367" width="506" height="107" fill="#FFFFFF"/>
+<rect x="80" y="365" width="510" height="111" rx="8" fill="#D4D4D4"/>
+<rect x="82" y="367" width="506" height="107" rx="6" fill="#FFFFFF"/>
 <text x="101" y="406" data-width="472" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Pla lector  ·  p. 3</text>
 <text x="101" y="447" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Cada sessió dura 15 minuts.</text>
-<rect x="80" y="501" width="510" height="111" fill="#D4D4D4"/>
-<rect x="82" y="503" width="506" height="107" fill="#FFFFFF"/>
+<rect x="80" y="501" width="510" height="111" rx="8" fill="#D4D4D4"/>
+<rect x="82" y="503" width="506" height="107" rx="6" fill="#FFFFFF"/>
 <text x="101" y="542" data-width="472" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Horari del grup</text>
 <text x="101" y="583" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Dimarts i dijous, lectura en parella.</text>
-<rect x="638" y="182" width="562" height="449" fill="#F4F4F4"/>
+<rect x="638" y="182" width="562" height="449" rx="8" fill="#F4F4F4"/>
 <text x="661" y="232" data-width="511" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Resposta del quadern</text>
 <text x="661" y="292" data-width="520" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«30 minuts a la setmana [Pla lector].»</text>
 <line x1="663" y1="326" x2="1173" y2="326" stroke="#111111" stroke-width="2"/>

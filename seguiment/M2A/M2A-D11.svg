@@ -2,9 +2,9 @@
 <title>M2A · D11</title>
 <desc>Compareu el text de partida amb la resposta i detecteu que s’ha omès la divisió del nucli.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Distingiu què demana el docent de què diu el text. Comproveu si la resposta conserva les dues idees.</text>
-<rect x="80" y="202" width="530" height="408" fill="#D4D4D4"/>
-<rect x="82" y="204" width="526" height="404" fill="#FFFFFF"/>
-<rect x="80" y="202" width="530" height="48" fill="#2563EB"/>
+<rect x="80" y="202" width="530" height="408" rx="8" fill="#D4D4D4"/>
+<rect x="82" y="204" width="526" height="404" rx="6" fill="#FFFFFF"/>
+<rect x="80" y="202" width="530" height="48" rx="8" fill="#2563EB"/>
 <text x="95" y="234" data-width="510" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Entrada al model</text>
 <text x="104" y="299" data-width="470" font-family="Inter" font-size="21" font-weight="700" fill="#2563EB">Indicació</text>
 <text x="104" y="337" data-width="490" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Adapta el text a 2n d’ESO. Mantén els</text>
@@ -15,7 +15,7 @@
 <text x="104" y="523" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111">còpies dels cromosomes es reparteixen</text>
 <text x="104" y="553" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111">entre els dos nuclis resultants.</text>
 <text x="682" y="234" data-width="510" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">Resposta simulada</text>
-<rect x="681" y="263" width="519" height="144" fill="#F4F4F4"/>
+<rect x="681" y="263" width="519" height="144" rx="8" fill="#F4F4F4"/>
 <text x="704" y="307" data-width="486" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«En la mitosi, les còpies dels</text>
 <text x="704" y="338" data-width="486" font-family="Inter" font-size="23" font-weight="400" fill="#111111">cromosomes es reparteixen entre</text>
 <text x="704" y="369" data-width="486" font-family="Inter" font-size="23" font-weight="400" fill="#111111">els dos nuclis nous.»</text>

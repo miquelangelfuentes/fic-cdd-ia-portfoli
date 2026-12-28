@@ -40,7 +40,7 @@
 <line x1="316" y1="340" x2="442" y2="340" stroke="#777777" stroke-width="2"/>
 <line x1="316" y1="400" x2="442" y2="400" stroke="#777777" stroke-width="2"/>
 <line x1="380" y1="340" x2="380" y2="400" stroke="#3730A3" stroke-width="3"/>
-<rect x="723" y="190" width="477" height="435" fill="#F4F4F4"/>
+<rect x="723" y="190" width="477" height="435" rx="8" fill="#F4F4F4"/>
 <text x="750" y="246" data-width="423" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Què ha de variar?</text>
 <text x="750" y="302" data-width="415" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Només el nivell de l’aigua.</text>
 <text x="750" y="381" data-width="420" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Què ha de quedar igual?</text>

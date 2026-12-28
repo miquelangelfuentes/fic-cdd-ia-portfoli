@@ -2,16 +2,16 @@
 <title>M3 · D8</title>
 <desc>Separeu la petició de reunió dels noms, els detalls de l’incident i les dades de salut. Redacteu l’encàrrec sense copiar el missatge.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Llegiu el correu fictici anterior. Què necessita saber la IA per redactar una resposta genèrica?</text>
-<rect x="80" y="202" width="566" height="415" fill="#D4D4D4"/>
-<rect x="82" y="204" width="562" height="411" fill="#FFFFFF"/>
-<rect x="80" y="202" width="566" height="48" fill="#075985"/>
+<rect rx="8" x="80" y="202" width="566" height="415" fill="#D4D4D4"/>
+<rect rx="6" x="82" y="204" width="562" height="411" fill="#FFFFFF"/>
+<rect rx="8" x="80" y="202" width="566" height="48" fill="#075985"/>
 <text x="95" y="234" data-width="546" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Fragments del correu fictici</text>
 <text x="105" y="303" data-width="516" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Soc la mare de la Laia Rovira, de 2n B.»</text>
 <line x1="104" y1="335" x2="620" y2="335" stroke="#D4D4D4" stroke-width="2"/>
 <text x="105" y="388" data-width="510" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Ahir, al segon pati, al costat de la pista…»</text>
 <line x1="104" y1="422" x2="620" y2="422" stroke="#D4D4D4" stroke-width="2"/>
 <text x="105" y="475" data-width="512" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Ha faltat alguns matins per visites mèdiques.»</text>
-<rect x="102" y="516" width="523" height="71" fill="#EAF4F9"/>
+<rect rx="8" x="102" y="516" width="523" height="71" fill="#EAF4F9"/>
 <text x="117" y="561" data-width="503" font-family="Inter" font-size="22" font-weight="700" fill="#075985">«Podem reunir-nos aquesta setmana?»</text>
 <text x="708" y="236" data-width="496" font-family="Inter" font-size="23" font-weight="700" fill="#075985">Treball per parelles</text>
 <text x="708" y="302" data-width="492" font-family="Inter" font-size="23" font-weight="400" fill="#111111">Una persona localitza les dades</text>

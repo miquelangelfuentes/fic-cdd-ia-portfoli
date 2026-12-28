@@ -13,7 +13,7 @@
 <text x="145" y="515" data-width="410" font-family="Inter" font-size="21" font-weight="700" fill="#1D4ED8">9 de maig</text>
 <text x="145" y="558" data-width="460" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Rectificació oficial</text>
 <text x="145" y="597" data-width="465" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El termini s’amplia fins al 20 de maig.</text>
-<rect x="662" y="191" width="538" height="429" fill="#F4F4F4"/>
+<rect x="662" y="191" width="538" height="429" rx="8" fill="#F4F4F4"/>
 <text x="689" y="241" data-width="476" font-family="Inter" font-size="23" font-weight="700" fill="#1D4ED8">Recerca aprofundida</text>
 <text x="689" y="299" data-width="483" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Ara voleu comparar els criteris de</text>
 <text x="689" y="330" data-width="483" font-family="Inter" font-size="23" font-weight="700" fill="#111111">selecció de tres convocatòries.</text>

@@ -19,7 +19,7 @@
 <text x="244" y="503" data-width="48" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">2</text>
 <text x="442" y="503" data-width="52" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">4</text>
 <text x="605" y="504" data-width="95" font-family="Inter" font-size="22" font-weight="700" fill="#111111">6/10</text>
-<rect x="721" y="189" width="479" height="408" fill="#F4F4F4"/>
+
 <text x="745" y="241" data-width="436" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Decisió automàtica</text>
 <text x="745" y="300" data-width="433" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El sistema envia els dos alumnes</text>
 <text x="745" y="330" data-width="433" font-family="Inter" font-size="22" font-weight="400" fill="#111111">al mateix grup de reforç.</text>

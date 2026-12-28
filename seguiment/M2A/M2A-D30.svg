@@ -2,7 +2,7 @@
 <title>M2A · D30</title>
 <desc>Separeu una resposta literal de la inferència que relaciona un paraigua moll i els bassals amb la pluja.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Voleu cinc preguntes de comprensió. Llegiu el text i compareu una pregunta de cada prova.</text>
-<rect x="80" y="189" width="1120" height="92" fill="#F4F4F4"/>
+<rect x="80" y="189" width="1120" height="92" rx="8" fill="#F4F4F4"/>
 <text x="100" y="246" data-width="1090" font-family="Inter" font-size="23" font-weight="700" fill="#111111">«La Jana va deixar el paraigua moll a l’entrada. Els bassals reflectien els fanals.»</text>
 <text x="80" y="346" data-width="538" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Primera indicació</text>
 <text x="80" y="393" data-width="539" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Crea cinc preguntes sobre el text.»</text>

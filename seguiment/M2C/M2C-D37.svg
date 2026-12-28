@@ -18,8 +18,8 @@
 <line x1="440" y1="525" x2="669" y2="525" stroke="#111111" stroke-width="4"/>
 <circle cx="440" cy="525" r="8" fill="#111111"/>
 <text x="454" y="485" data-width="175" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Narració</text>
-<rect x="716" y="184" width="484" height="428" fill="#D4D4D4"/>
-<rect x="718" y="186" width="480" height="424" fill="#FFFFFF"/>
+<rect x="716" y="184" width="484" height="428" rx="8" fill="#D4D4D4"/>
+<rect x="718" y="186" width="480" height="424" rx="6" fill="#FFFFFF"/>
 <text x="739" y="241" data-width="436" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Canvi que cal documentar</text>
 <text x="739" y="300" data-width="438" font-family="Inter" font-size="22" font-weight="400" fill="#111111">A la segona prova, la música</text>
 <text x="739" y="330" data-width="438" font-family="Inter" font-size="22" font-weight="400" fill="#111111">ja ha baixat quan entra la veu.</text>

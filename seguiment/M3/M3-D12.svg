@@ -22,7 +22,7 @@
 <text x="667" y="385" data-width="533" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Si hi ha una transferència, identifiqueu</text>
 <text x="667" y="415" data-width="533" font-family="Inter" font-size="22" font-weight="400" fill="#111111">el mecanisme aplicable, com ara una</text>
 <text x="667" y="445" data-width="533" font-family="Inter" font-size="22" font-weight="400" fill="#111111">decisió d’adequació o clàusules tipus.</text>
-<rect x="80" y="505" width="1120" height="98" fill="#F4F4F4"/>
+<rect rx="8" x="80" y="505" width="1120" height="98" fill="#F4F4F4"/>
 <text x="101" y="545" data-width="1082" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Una clàusula no demostra que les dades es quedin a l’Espai Econòmic Europeu (EEE).</text>
 <text x="101" y="582" data-width="1084" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Si el contracte no ho aclareix, consulteu el delegat de protecció de dades del centre.</text>
 </svg>

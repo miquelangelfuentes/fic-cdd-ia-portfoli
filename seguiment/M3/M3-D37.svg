@@ -4,17 +4,17 @@
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Quina informació acompanya el fitxer i què han de saber les persones que el veuran?</text>
 <text x="80" y="221" data-width="526" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Proveïdor del sistema</text>
 <text x="675" y="221" data-width="529" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Centre que difon el vídeo</text>
-<rect x="80" y="255" width="515" height="155" fill="#D4D4D4"/>
-<rect x="82" y="257" width="511" height="151" fill="#FFFFFF"/>
+
+
 <rect x="107" y="305" width="43" height="54" fill="#0E7490"/>
 <rect x="109" y="307" width="39" height="50" fill="#FFFFFF"/>
 <line x1="114" y1="318" x2="143" y2="318" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="114" y1="330" x2="143" y2="330" stroke="#0E7490" stroke-width="3"/>
 <line x1="114" y1="342" x2="133" y2="342" stroke="#D4D4D4" stroke-width="3"/>
 <text x="179" y="304" data-width="393" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Fitxer de vídeo sintètic</text>
-<rect x="178" y="332" width="383" height="51" fill="#F4F4F4"/>
+<rect rx="8" x="178" y="332" width="383" height="51" fill="#F4F4F4"/>
 <text x="190" y="365" data-width="364" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Marca detectable per programari</text>
-<rect x="676" y="255" width="524" height="155" fill="#0E7490"/>
+<rect rx="8" x="676" y="255" width="524" height="155" fill="#0E7490"/>
 <text x="703" y="309" data-width="469" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">«Aquest vídeo s’ha generat amb IA.</text>
 <text x="703" y="339" data-width="469" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">La persona que hi apareix no va fer</text>
 <text x="703" y="369" data-width="469" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">aquestes declaracions.»</text>

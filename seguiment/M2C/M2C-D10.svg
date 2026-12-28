@@ -14,7 +14,7 @@
 <text x="137" y="541" data-width="541" font-family="Inter" font-size="20" font-weight="700" fill="#0369A1">Docent</text>
 <text x="137" y="585" data-width="558" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Tens raó. L’aigua també pot passar a vapor</text>
 <text x="137" y="615" data-width="558" font-family="Inter" font-size="22" font-weight="400" fill="#111111">a temperatura ambient.»</text>
-<rect x="737" y="199" width="463" height="428" fill="#F4F4F4"/>
+<rect x="737" y="199" width="463" height="428" rx="8" fill="#F4F4F4"/>
 <text x="760" y="255" data-width="424" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Què ha revelat el dubte?</text>
 <text x="760" y="316" data-width="420" font-family="Inter" font-size="22" font-weight="400" fill="#111111">La primera frase pot fer pensar</text>
 <text x="760" y="346" data-width="420" font-family="Inter" font-size="22" font-weight="400" fill="#111111">que l’aigua només s’evapora</text>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M5 · D18</title>
+<desc>Compareu beneficis, costos i capacitat de decisió amb tres intervencions simulades. Demaneu una prova per a cadascuna.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Poseu en comú les notícies. Indiqueu a qui afecta cada decisió i quina dada cal contrastar.</text>
+<text x="80" y="216" data-width="293" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Veus simulades</text>
+<text x="386" y="216" data-width="412" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Argument</text>
+<text x="850" y="216" data-width="351" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Prova que falta</text>
+<line x1="80" y1="251" x2="1195" y2="251" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="108" cy="286" r="7" fill="#C026D3"/>
+<line x1="108" y1="296" x2="108" y2="313" stroke="#C026D3" stroke-width="6"/>
+<line x1="97" y1="303" x2="119" y2="303" stroke="#C026D3" stroke-width="4"/>
+<line x1="108" y1="311" x2="100" y2="324" stroke="#C026D3" stroke-width="4"/>
+<line x1="108" y1="311" x2="116" y2="324" stroke="#C026D3" stroke-width="4"/>
+<text x="149" y="308" data-width="223" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Empresa</text>
+<text x="386" y="301" data-width="431" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«El projecte crearà feina</text>
+<text x="386" y="329" data-width="431" font-family="Inter" font-size="21" font-weight="400" fill="#111111">a la comarca.»</text>
+<text x="850" y="301" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Quants llocs de treball estables</text>
+<text x="850" y="328" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111">hi haurà un cop acabada l’obra?</text>
+<line x1="80" y1="365" x2="1195" y2="365" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="108" cy="400" r="7" fill="#C026D3"/>
+<line x1="108" y1="410" x2="108" y2="427" stroke="#C026D3" stroke-width="6"/>
+<line x1="97" y1="417" x2="119" y2="417" stroke="#C026D3" stroke-width="4"/>
+<line x1="108" y1="425" x2="100" y2="438" stroke="#C026D3" stroke-width="4"/>
+<line x1="108" y1="425" x2="116" y2="438" stroke="#C026D3" stroke-width="4"/>
+<text x="149" y="422" data-width="223" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Veïnat</text>
+<text x="386" y="415" data-width="431" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Ens preocupa l’aigua que</text>
+<text x="386" y="443" data-width="431" font-family="Inter" font-size="21" font-weight="400" fill="#111111">caldrà durant la sequera.»</text>
+<text x="850" y="415" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Quina és la previsió de consum</text>
+<text x="850" y="442" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111">d’aigua en els mesos secs?</text>
+<line x1="80" y1="479" x2="1195" y2="479" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="108" cy="514" r="7" fill="#C026D3"/>
+<line x1="108" y1="524" x2="108" y2="541" stroke="#C026D3" stroke-width="6"/>
+<line x1="97" y1="531" x2="119" y2="531" stroke="#C026D3" stroke-width="4"/>
+<line x1="108" y1="539" x2="100" y2="552" stroke="#C026D3" stroke-width="4"/>
+<line x1="108" y1="539" x2="116" y2="552" stroke="#C026D3" stroke-width="4"/>
+<text x="149" y="536" data-width="223" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Ajuntament</text>
+<text x="386" y="529" data-width="431" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Volem escoltar les persones</text>
+<text x="386" y="557" data-width="431" font-family="Inter" font-size="21" font-weight="400" fill="#111111">afectades abans de decidir.»</text>
+<text x="850" y="529" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Qui hi podrà intervenir i com</text>
+<text x="850" y="556" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111">es recolliran les al·legacions?</text>
+<rect rx="8" x="80" y="593" width="1120" height="62" fill="#FAEDFB"/>
+<text x="100" y="633" data-width="1085" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Abans de recomanar res, indiqueu què sabeu, què falta comprovar i qui pot respondre.</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M5 · D32</title>
+<desc>Compareu la indicació amb una simulació de resposta incorrecta. Comproveu que la pista permeti raonar i tornar-ho a provar.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Adapteu la indicació al vostre grup. Compareu el resultat amb la simulació de la dreta.</text>
+<text x="80" y="212" data-width="511" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Indicació per copiar i adaptar</text>
+<text x="80" y="270" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Crea una activitat web en català per a</text>
+<text x="80" y="300" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111">cinquè sobre el cicle de l’aigua. Dibuixa</text>
+<text x="80" y="330" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111">com puja el vapor i com cau la pluja.</text>
+<text x="80" y="389" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Pregunta què representen les fletxes</text>
+<text x="80" y="419" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111">ascendents. Ofereix dues opcions. Explica</text>
+<text x="80" y="449" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111">l’encert i, si hi ha un error, dona una pista</text>
+<text x="80" y="479" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111">i deixa que ho tornin a provar.</text>
+<text x="80" y="550" data-width="551" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Reserva un espai de crèdits per als textos</text>
+<text x="80" y="580" data-width="551" font-family="Inter" font-size="22" font-weight="400" fill="#111111">i els dibuixos (CC BY-SA 4.0) i un altre per</text>
+<text x="80" y="610" data-width="551" font-family="Inter" font-size="22" font-weight="400" fill="#111111">al codi propi (GPLv3).»</text>
+<rect rx="8" x="671" y="181" width="523" height="454" fill="#D4D4D4"/>
+<rect rx="6" x="673" y="183" width="519" height="450" fill="#FFFFFF"/>
+<rect rx="6" x="673" y="183" width="519" height="46" fill="#F4F4F4"/>
+<circle cx="692" cy="205" r="5" fill="#881337"/>
+<circle cx="710" cy="205" r="5" fill="#969696"/>
+<circle cx="728" cy="205" r="5" fill="#969696"/>
+<text x="757" y="212" data-width="428" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Simulació  /  Primer intent</text>
+<line x1="671" y1="228" x2="1194" y2="228" stroke="#D4D4D4" stroke-width="1"/>
+<rect rx="8" x="694" y="249" width="476" height="197" fill="#FCEDF2"/>
+<circle cx="769" cy="301" r="24" fill="#881337"/>
+<line x1="800" y1="301" x2="812" y2="301" stroke="#881337" stroke-width="3"/>
+<line x1="791" y1="323" x2="799" y2="331" stroke="#881337" stroke-width="3"/>
+<line x1="769" y1="332" x2="769" y2="344" stroke="#881337" stroke-width="3"/>
+<line x1="747" y1="323" x2="739" y2="331" stroke="#881337" stroke-width="3"/>
+<line x1="738" y1="301" x2="726" y2="301" stroke="#881337" stroke-width="3"/>
+<line x1="747" y1="279" x2="739" y2="271" stroke="#881337" stroke-width="3"/>
+<line x1="769" y1="270" x2="769" y2="258" stroke="#881337" stroke-width="3"/>
+<line x1="791" y1="279" x2="799" y2="271" stroke="#881337" stroke-width="3"/>
+<circle cx="976" cy="313" r="23" fill="#881337"/>
+<circle cx="1006" cy="298" r="31" fill="#881337"/>
+<circle cx="1036" cy="313" r="23" fill="#881337"/>
+<rect x="976" y="313" width="60" height="23" fill="#881337"/>
+<line x1="969" y1="349" x2="960" y2="370" stroke="#111111" stroke-width="3"/>
+<line x1="983" y1="373" x2="974" y2="394" stroke="#111111" stroke-width="3"/>
+<line x1="1002" y1="349" x2="993" y2="370" stroke="#111111" stroke-width="3"/>
+<line x1="1016" y1="373" x2="1007" y2="394" stroke="#111111" stroke-width="3"/>
+<line x1="1035" y1="349" x2="1026" y2="370" stroke="#111111" stroke-width="3"/>
+<line x1="1049" y1="373" x2="1040" y2="394" stroke="#111111" stroke-width="3"/>
+<line x1="818" y1="395" x2="818" y2="327" stroke="#881337" stroke-width="3"/>
+<line x1="818" y1="327" x2="825" y2="338" stroke="#881337" stroke-width="3"/>
+<line x1="818" y1="327" x2="811" y2="338" stroke="#881337" stroke-width="3"/>
+<line x1="855" y1="395" x2="855" y2="334" stroke="#881337" stroke-width="3"/>
+<line x1="855" y1="334" x2="862" y2="345" stroke="#881337" stroke-width="3"/>
+<line x1="855" y1="334" x2="848" y2="345" stroke="#881337" stroke-width="3"/>
+<line x1="892" y1="395" x2="892" y2="341" stroke="#881337" stroke-width="3"/>
+<line x1="892" y1="341" x2="899" y2="352" stroke="#881337" stroke-width="3"/>
+<line x1="892" y1="341" x2="885" y2="352" stroke="#881337" stroke-width="3"/>
+<line x1="725" y1="413" x2="1138" y2="413" stroke="#881337" stroke-width="4"/>
+<line x1="725" y1="424" x2="1138" y2="424" stroke="#881337" stroke-width="4"/>
+<text x="693" y="487" data-width="491" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Què indiquen les fletxes que pugen?</text>
+<text x="693" y="534" data-width="466" font-family="Inter" font-size="21" font-weight="700" fill="#881337">Heu triat «Precipitació».</text>
+<text x="693" y="580" data-width="481" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Pista: quan plou, les gotes pugen o baixen?</text>
+<text x="693" y="607" data-width="481" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Torneu-ho a provar.</text>
+</svg>

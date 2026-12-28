@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M5 · D9</title>
+<desc>Identifiqueu l’entrada d’electricitat, els servidors que treballen en paral·lel i la sortida de calor cap al sistema de refrigeració.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Seguiu el recorregut d’una consulta dins del centre de dades. Què passa amb la calor dels equips?</text>
+<text x="80" y="213" data-width="321" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Xarxa elèctrica</text>
+<text x="424" y="213" data-width="491" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Sala de servidors</text>
+<text x="957" y="213" data-width="266" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Refrigeració</text>
+<line x1="110" y1="433" x2="179" y2="266" stroke="#111111" stroke-width="4"/>
+<line x1="179" y1="266" x2="248" y2="433" stroke="#111111" stroke-width="4"/>
+<line x1="248" y1="433" x2="131" y2="384" stroke="#111111" stroke-width="4"/>
+<line x1="131" y1="384" x2="224" y2="384" stroke="#111111" stroke-width="4"/>
+<line x1="224" y1="384" x2="148" y2="336" stroke="#111111" stroke-width="4"/>
+<line x1="148" y1="336" x2="210" y2="336" stroke="#111111" stroke-width="4"/>
+<line x1="210" y1="336" x2="180" y2="267" stroke="#111111" stroke-width="4"/>
+<line x1="119" y1="311" x2="238" y2="311" stroke="#111111" stroke-width="4"/>
+<line x1="99" y1="352" x2="258" y2="352" stroke="#111111" stroke-width="4"/>
+<line x1="267" y1="353" x2="373" y2="353" stroke="#C026D3" stroke-width="3"/>
+<line x1="373" y1="353" x2="362" y2="360" stroke="#C026D3" stroke-width="3"/>
+<line x1="373" y1="353" x2="362" y2="346" stroke="#C026D3" stroke-width="3"/>
+<rect x="386" y="265" width="134" height="178" fill="#111111"/>
+<rect x="395" y="276" width="116" height="32" fill="#454545"/>
+<circle cx="409" cy="291" r="5" fill="#FFFFFF"/>
+<line x1="444" y1="284" x2="499" y2="284" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="444" y1="291" x2="499" y2="291" stroke="#F2A5F7" stroke-width="2"/>
+<line x1="444" y1="298" x2="499" y2="298" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="395" y="316" width="116" height="32" fill="#454545"/>
+<circle cx="409" cy="331" r="5" fill="#FFFFFF"/>
+<line x1="444" y1="324" x2="499" y2="324" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="444" y1="331" x2="499" y2="331" stroke="#F2A5F7" stroke-width="2"/>
+<line x1="444" y1="338" x2="499" y2="338" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="395" y="356" width="116" height="32" fill="#454545"/>
+<circle cx="409" cy="371" r="5" fill="#FFFFFF"/>
+<line x1="444" y1="364" x2="499" y2="364" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="444" y1="371" x2="499" y2="371" stroke="#F2A5F7" stroke-width="2"/>
+<line x1="444" y1="378" x2="499" y2="378" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="395" y="396" width="116" height="32" fill="#454545"/>
+<circle cx="409" cy="411" r="5" fill="#FFFFFF"/>
+<line x1="444" y1="404" x2="499" y2="404" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="444" y1="411" x2="499" y2="411" stroke="#F2A5F7" stroke-width="2"/>
+<line x1="444" y1="418" x2="499" y2="418" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="553" y="265" width="134" height="178" fill="#111111"/>
+<rect x="562" y="276" width="116" height="32" fill="#454545"/>
+<circle cx="576" cy="291" r="5" fill="#FFFFFF"/>
+<line x1="611" y1="284" x2="666" y2="284" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="611" y1="291" x2="666" y2="291" stroke="#F2A5F7" stroke-width="2"/>
+<line x1="611" y1="298" x2="666" y2="298" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="562" y="316" width="116" height="32" fill="#454545"/>
+<circle cx="576" cy="331" r="5" fill="#FFFFFF"/>
+<line x1="611" y1="324" x2="666" y2="324" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="611" y1="331" x2="666" y2="331" stroke="#F2A5F7" stroke-width="2"/>
+<line x1="611" y1="338" x2="666" y2="338" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="562" y="356" width="116" height="32" fill="#454545"/>
+<circle cx="576" cy="371" r="5" fill="#FFFFFF"/>
+<line x1="611" y1="364" x2="666" y2="364" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="611" y1="371" x2="666" y2="371" stroke="#F2A5F7" stroke-width="2"/>
+<line x1="611" y1="378" x2="666" y2="378" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="562" y="396" width="116" height="32" fill="#454545"/>
+<circle cx="576" cy="411" r="5" fill="#FFFFFF"/>
+<line x1="611" y1="404" x2="666" y2="404" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="611" y1="411" x2="666" y2="411" stroke="#F2A5F7" stroke-width="2"/>
+<line x1="611" y1="418" x2="666" y2="418" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="720" y="265" width="134" height="178" fill="#111111"/>
+<rect x="729" y="276" width="116" height="32" fill="#454545"/>
+<circle cx="743" cy="291" r="5" fill="#FFFFFF"/>
+<line x1="778" y1="284" x2="833" y2="284" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="778" y1="291" x2="833" y2="291" stroke="#F2A5F7" stroke-width="2"/>
+<line x1="778" y1="298" x2="833" y2="298" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="729" y="316" width="116" height="32" fill="#454545"/>
+<circle cx="743" cy="331" r="5" fill="#FFFFFF"/>
+<line x1="778" y1="324" x2="833" y2="324" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="778" y1="331" x2="833" y2="331" stroke="#F2A5F7" stroke-width="2"/>
+<line x1="778" y1="338" x2="833" y2="338" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="729" y="356" width="116" height="32" fill="#454545"/>
+<circle cx="743" cy="371" r="5" fill="#FFFFFF"/>
+<line x1="778" y1="364" x2="833" y2="364" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="778" y1="371" x2="833" y2="371" stroke="#F2A5F7" stroke-width="2"/>
+<line x1="778" y1="378" x2="833" y2="378" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="729" y="396" width="116" height="32" fill="#454545"/>
+<circle cx="743" cy="411" r="5" fill="#FFFFFF"/>
+<line x1="778" y1="404" x2="833" y2="404" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="778" y1="411" x2="833" y2="411" stroke="#F2A5F7" stroke-width="2"/>
+<line x1="778" y1="418" x2="833" y2="418" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="866" y1="311" x2="958" y2="311" stroke="#C026D3" stroke-width="3"/>
+<line x1="958" y1="311" x2="947" y2="318" stroke="#C026D3" stroke-width="3"/>
+<line x1="958" y1="311" x2="947" y2="304" stroke="#C026D3" stroke-width="3"/>
+<line x1="866" y1="355" x2="958" y2="355" stroke="#C026D3" stroke-width="3"/>
+<line x1="958" y1="355" x2="947" y2="362" stroke="#C026D3" stroke-width="3"/>
+<line x1="958" y1="355" x2="947" y2="348" stroke="#C026D3" stroke-width="3"/>
+<line x1="866" y1="399" x2="958" y2="399" stroke="#C026D3" stroke-width="3"/>
+<line x1="958" y1="399" x2="947" y2="406" stroke="#C026D3" stroke-width="3"/>
+<line x1="958" y1="399" x2="947" y2="392" stroke="#C026D3" stroke-width="3"/>
+<circle cx="1064" cy="355" r="80" fill="#111111"/>
+<circle cx="1064" cy="355" r="73" fill="#FFFFFF"/>
+<circle cx="1023" cy="355" r="21" fill="#C026D3"/>
+<circle cx="1064" cy="314" r="21" fill="#C026D3"/>
+<circle cx="1105" cy="355" r="21" fill="#C026D3"/>
+<circle cx="1064" cy="396" r="21" fill="#C026D3"/>
+<circle cx="1064" cy="355" r="11" fill="#111111"/>
+<text x="80" y="494" data-width="308" font-family="Inter" font-size="21" font-weight="400" fill="#111111">L’electricitat alimenta</text>
+<text x="80" y="522" data-width="308" font-family="Inter" font-size="21" font-weight="400" fill="#111111">els processadors i els</text>
+<text x="80" y="550" data-width="308" font-family="Inter" font-size="21" font-weight="400" fill="#111111">equips auxiliars.</text>
+<text x="423" y="494" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Els servidors processen dades.</text>
+<text x="423" y="522" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Durant el funcionament, els</text>
+<text x="423" y="550" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111">components desprenen calor.</text>
+<text x="924" y="494" data-width="308" font-family="Inter" font-size="21" font-weight="400" fill="#111111">L’aire o un líquid</text>
+<text x="924" y="522" data-width="308" font-family="Inter" font-size="21" font-weight="400" fill="#111111">transporten la calor</text>
+<text x="924" y="550" data-width="308" font-family="Inter" font-size="21" font-weight="400" fill="#111111">fora dels equips.</text>
+<text x="80" y="612" data-width="1112" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Escolteu el reportatge i identifiqueu quin sistema utilitza el centre de Sant Cugat.</text>
+</svg>

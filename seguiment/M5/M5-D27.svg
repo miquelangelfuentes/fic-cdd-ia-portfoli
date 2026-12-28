@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M5 · D27</title>
+<desc>Comproveu quins avisos s’han de conservar i en quin cas distribuir una versió compilada implica facilitar també el codi font corresponent.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Una escola modifica el vostre programa i en distribueix còpies. Què ha de facilitar a qui les rep?</text>
+<text x="80" y="215" data-width="493" font-family="Inter" font-size="23" font-weight="700" fill="#881337">MIT</text>
+<text x="667" y="215" data-width="495" font-family="Inter" font-size="23" font-weight="700" fill="#881337">GNU GPL v3</text>
+<rect x="80" y="250" width="86" height="80" fill="#111111"/>
+<rect x="82" y="252" width="82" height="76" fill="#FFFFFF"/>
+<line x1="89" y1="263" x2="156" y2="263" stroke="#111111" stroke-width="3"/>
+<line x1="89" y1="274" x2="156" y2="274" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="89" y1="285" x2="156" y2="285" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="89" y1="296" x2="131.6" y2="296" stroke="#D4D4D4" stroke-width="3"/>
+<text x="80" y="364" data-width="151" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Programa</text>
+<rect x="241" y="250" width="86" height="80" fill="#881337"/>
+<rect x="243" y="252" width="82" height="76" fill="#FFFFFF"/>
+<line x1="250" y1="263" x2="317" y2="263" stroke="#881337" stroke-width="3"/>
+<line x1="250" y1="274" x2="317" y2="274" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="250" y1="285" x2="317" y2="285" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="250" y1="296" x2="292.6" y2="296" stroke="#D4D4D4" stroke-width="3"/>
+<text x="241" y="364" data-width="151" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Llicència</text>
+<rect x="667" y="250" width="86" height="80" fill="#111111"/>
+<rect x="669" y="252" width="82" height="76" fill="#FFFFFF"/>
+<line x1="676" y1="263" x2="743" y2="263" stroke="#111111" stroke-width="3"/>
+<line x1="676" y1="274" x2="743" y2="274" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="676" y1="285" x2="743" y2="285" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="676" y1="296" x2="718.6" y2="296" stroke="#D4D4D4" stroke-width="3"/>
+<text x="667" y="364" data-width="151" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Programa</text>
+<rect x="828" y="250" width="86" height="80" fill="#881337"/>
+<rect x="830" y="252" width="82" height="76" fill="#FFFFFF"/>
+<line x1="837" y1="263" x2="904" y2="263" stroke="#881337" stroke-width="3"/>
+<line x1="837" y1="274" x2="904" y2="274" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="837" y1="285" x2="904" y2="285" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="837" y1="296" x2="879.6" y2="296" stroke="#D4D4D4" stroke-width="3"/>
+<text x="828" y="364" data-width="151" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Llicència</text>
+<rect x="989" y="250" width="86" height="80" fill="#881337"/>
+<rect x="991" y="252" width="82" height="76" fill="#FFFFFF"/>
+<line x1="998" y1="263" x2="1065" y2="263" stroke="#881337" stroke-width="3"/>
+<line x1="998" y1="274" x2="1065" y2="274" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="998" y1="285" x2="1065" y2="285" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="998" y1="296" x2="1040.6" y2="296" stroke="#D4D4D4" stroke-width="3"/>
+<text x="989" y="364" data-width="151" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Codi font</text>
+<text x="80" y="426" data-width="536" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Conserveu l’avís de drets d’autor i el text</text>
+<text x="80" y="454" data-width="536" font-family="Inter" font-size="21" font-weight="400" fill="#111111">de la llicència MIT a les còpies o parts</text>
+<text x="80" y="482" data-width="536" font-family="Inter" font-size="21" font-weight="400" fill="#111111">substancials del programa.</text>
+<text x="80" y="539" data-width="534" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La llicència MIT permet distribuir la versió</text>
+<text x="80" y="567" data-width="534" font-family="Inter" font-size="21" font-weight="400" fill="#111111">modificada sense publicar-ne el codi font.</text>
+<text x="667" y="425" data-width="545" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Indiqueu els canvis i la data. Distribuïu l’obra</text>
+<text x="667" y="453" data-width="545" font-family="Inter" font-size="21" font-weight="400" fill="#111111">derivada sota la GPLv3 i incloeu la llicència.</text>
+<text x="667" y="513" data-width="542" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Si distribuïu el programa compilat, faciliteu</text>
+<text x="667" y="541" data-width="542" font-family="Inter" font-size="21" font-weight="400" fill="#111111">el codi font corresponent segons una de les</text>
+<text x="667" y="569" data-width="542" font-family="Inter" font-size="21" font-weight="400" fill="#111111">opcions de la secció 6.</text>
+<a href="https://opensource.org/license/mit"><text x="80" y="655" data-width="530" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">Open Source Initiative · MIT</text></a>
+<a href="https://www.gnu.org/licenses/gpl-3.0.html"><text x="667" y="655" data-width="530" font-family="Inter" font-size="17" font-weight="400" fill="#111111" text-decoration="underline">GNU GPL v3 · Seccions 4, 5 i 6</text></a>
+</svg>

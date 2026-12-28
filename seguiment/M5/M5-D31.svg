@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M5 · D31</title>
+<desc>Identifiqueu què s’ha de poder mostrar després de definir l’objectiu, provar la interacció, exportar l’esborrany i revisar els drets.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Prepareu una pregunta interactiva sobre evaporació. Recolliu una prova de cada pas.</text>
+<text x="80" y="213" data-width="322" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Pas</text>
+<text x="401" y="213" data-width="414" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Acció</text>
+<text x="862" y="213" data-width="320" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Evidència</text>
+<line x1="80" y1="244" x2="1200" y2="244" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="104" cy="287" r="21" fill="#881337"/>
+<text x="97" y="295" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">1</text>
+<text x="144" y="294" data-width="245" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Fixeu l’objectiu</text>
+<text x="401" y="282" data-width="426" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Distingir l’evaporació de la</text>
+<text x="401" y="310" data-width="426" font-family="Inter" font-size="21" font-weight="400" fill="#111111">precipitació en un esquema.</text>
+<text x="862" y="282" data-width="348" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Una pregunta amb dues</text>
+<text x="862" y="309" data-width="348" font-family="Inter" font-size="20" font-weight="400" fill="#111111">opcions plausibles.</text>
+<line x1="80" y1="342" x2="1200" y2="342" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="104" cy="385" r="21" fill="#881337"/>
+<text x="97" y="393" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">2</text>
+<text x="144" y="392" data-width="245" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Creeu i proveu</text>
+<text x="401" y="380" data-width="426" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Proveu una resposta correcta</text>
+<text x="401" y="408" data-width="426" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i una d’incorrecta a Gemini.</text>
+<text x="862" y="380" data-width="348" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Una explicació de l’encert</text>
+<text x="862" y="407" data-width="348" font-family="Inter" font-size="20" font-weight="400" fill="#111111">i una pista per revisar l’error.</text>
+<line x1="80" y1="440" x2="1200" y2="440" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="104" cy="483" r="21" fill="#881337"/>
+<text x="97" y="491" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">3</text>
+<text x="144" y="490" data-width="245" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Exporteu a Sites</text>
+<text x="401" y="478" data-width="426" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Obriu la pàgina nova i comproveu</text>
+<text x="401" y="506" data-width="426" font-family="Inter" font-size="21" font-weight="400" fill="#111111">que encara és privada.</text>
+<text x="862" y="478" data-width="348" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Una vista prèvia amb la</text>
+<text x="862" y="505" data-width="348" font-family="Inter" font-size="20" font-weight="400" fill="#111111">interacció operativa.</text>
+<line x1="80" y1="538" x2="1200" y2="538" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="104" cy="581" r="21" fill="#881337"/>
+<text x="97" y="589" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">4</text>
+<text x="144" y="588" data-width="245" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Reviseu els drets</text>
+<text x="401" y="576" data-width="426" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Separeu els continguts, el codi</text>
+<text x="401" y="604" data-width="426" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i les aportacions de tercers.</text>
+<text x="862" y="576" data-width="348" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Crèdits visibles i enllaços</text>
+<text x="862" y="603" data-width="348" font-family="Inter" font-size="20" font-weight="400" fill="#111111">que es poden obrir.</text>
+</svg>

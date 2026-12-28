@@ -6,6 +6,10 @@
 
 **Control de text.** Eviteu el punt volat com a separador també dins dels grups i als SVG. Preserveu la ela geminada. [Comprovació i resultats dels nou mòduls](PUNTS-VOLATS.md).
 
+## Auditoria final de les 14 presentacions
+
+[Informe, diapositives i prioritats de retoc](AUDITORIA-FINAL.md). S’han auditat 654 diapositives. La producció dels mòduls està completada i hi ha incidències gràfiques obertes al M8, al M11 i en les figures repetides d’altres mòduls. Aquesta passada no ha modificat les presentacions.
+
 ## Punt de partida del 28 de desembre de 2026
 
 Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar 179 diapositives amb gràfics editables, 138 de les quals van rebre SVG nous. Hi havia [49 fotografies d’Unsplash diferents](UNSPLASH.csv). Es van revisar les previsualitzacions de Google Slides i es van reajustar 129 composicions. El recompte inicial serveix per localitzar el material. La revisió de varietat gràfica queda oberta perquè es van repetir massa les seqüències d’icones, les fletxes i les composicions de gràfic superior amb text a sota.

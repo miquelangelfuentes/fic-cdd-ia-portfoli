@@ -2,6 +2,8 @@
 
 ## Referència vigent: v4.13
 
+[Seguiment de la revisió per mòduls](seguiment/PROGRES-MODULS.md) · [Inventari de fotografies d’Unsplash](seguiment/UNSPLASH.csv)
+
 [Portfoli web](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/) | [Llibre d'estil v4.13](llibre_d_estil_formacio_modular_cdd_ia_v4_13.md) | [Matriu cromàtica v4.8](objectius-v4.8.json) | [M8 v2](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8) | [Flux de treball](FLUX_TREBALL.md)
 
 10 mostres editorials del M8 v2; 140 mostres de mòdul i 37 de catàleg. Mostres simplificades, amb enllaç a Google Slides. El favicon és la icona original Presentation de Lucide (llicència a LUCIDE-LICENSE.txt).

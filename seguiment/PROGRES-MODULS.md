@@ -1,0 +1,39 @@
+# Seguiment de la revisió gràfica per mòduls
+
+**Següent mòdul: M10.** Comenceu llegint les 52 diapositives de la còpia de treball. Compareu-les amb el M8 i el M1 abans de dibuixar cap gràfic.
+
+## Punt de partida del 28 de desembre de 2026
+
+Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar 179 diapositives amb gràfics editables, 138 de les quals van rebre SVG nous. Hi ha [49 fotografies d’Unsplash diferents](UNSPLASH.csv). Es van revisar les previsualitzacions de Google Slides i es van reajustar 129 composicions. El recompte inicial serveix per localitzar el material. La revisió de varietat gràfica queda oberta perquè es van repetir massa les seqüències d’icones, les fletxes i les composicions de gràfic superior amb text a sota.
+
+**Nova revisió: 0 de 12 mòduls completats.** M1 i M8 són models de consulta. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
+
+| Mòdul | Estat | Diapositives | Amb gràfic inicial | Fotos inicials | Revisió visual nova | D amb gràfic al punt de partida |
+|---|---|---:|---:|---:|---:|---|
+| M10 | Pendent | 52 | 14 | 3 | 0/52 | 8, 10, 12, 17, 19, 24, 25, 27, 36, 40, 41, 43, 44, 46 |
+| M2A | Pendent | 42 | 12 | 5 | 0/42 | 11, 13, 14, 19, 20, 21, 22, 23, 35, 36, 39, 40 |
+| M2B | Pendent | 37 | 12 | 0 | 0/37 | 8, 12, 16, 18, 25, 27, 30, 31, 33, 34, 35, 36 |
+| M2C | Pendent | 39 | 12 | 0 | 0/39 | 8, 10, 12, 15, 17, 20, 23, 26, 29, 36, 37, 38 |
+| M3 | Pendent | 59 | 12 | 5 | 0/59 | 8, 12, 13, 14, 15, 16, 20, 24, 43, 46, 49, 52 |
+| M4A | Pendent | 38 | 12 | 3 | 0/38 | 9, 10, 11, 12, 13, 14, 17, 18, 20, 23, 31, 32 |
+| M4B | Pendent | 42 | 12 | 3 | 0/42 | 8, 9, 12, 13, 15, 17, 22, 24, 25, 29, 35, 36 |
+| M5 | Pendent | 42 | 12 | 6 | 0/42 | 7, 9, 10, 11, 13, 14, 15, 18, 22, 25, 28, 36 |
+| M6 | Pendent | 45 | 12 | 4 | 0/45 | 8, 10, 11, 14, 15, 18, 19, 20, 25, 28, 33, 39 |
+| M7 | Pendent | 44 | 12 | 3 | 0/44 | 9, 11, 12, 13, 18, 21, 22, 23, 24, 25, 26, 27 |
+| M9 | Pendent | 50 | 12 | 3 | 0/50 | 8, 11, 12, 15, 26, 29, 33, 34, 44, 47, 48, 49 |
+| M11 | Pendent | 55 | 15 | 3 | 0/55 | 8, 9, 10, 11, 12, 14, 19, 20, 23, 25, 33, 34, 38, 41, 44 |
+| M1 | Referència | 46 | 14 | 8 | — | 10, 11, 13, 15, 18, 19, 21, 30, 32, 34, 35, 36, 40, 44 |
+| M8 | Referència | 59 | 16 | 3 | — | 9, 10, 14, 18, 23, 27, 28, 29, 31, 32, 39, 40, 44, 45, 48, 52 |
+
+## Com mantenir el registre
+
+1. Llegiu [el portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/), el [llibre vigent indicat al README](../README.md), les [decisions](../DECISIONS.md), el [flux](../FLUX_TREBALL.md), les [composicions](../COMPOSICIONS.md) i els [controls de qualitat](../QA.md). Apliqueu les decisions posteriors del projecte quan precisin normes anteriors.
+2. En començar, marqueu el mòdul **En curs**. En interrompre la feina, deixeu per escrit l’última diapositiva comprovada i la següent acció. Actualitzeu el registre després de cada sessió de treball.
+3. Per a cada mòdul, creeu una fitxa a `seguiment/Mxx.md` i enllaceu-la des de la taula. Registreu la funció didàctica de cada canvi, el fitxer SVG, la composició triada, la conversió a formes, la comprovació a Google Slides i les incidències. Anoteu les repeticions deliberades i què permeten comparar.
+4. Manteniu el recompte inicial com a històric. A la fitxa, indiqueu el recompte final de diapositives diferents amb gràfics justificats, les fotografies substituïdes i els resultats de la comprovació. Actualitzeu [l’inventari global](UNSPLASH.csv) quan una foto canviï. Reviseu també els retalls d’una mateixa imatge.
+5. Marqueu **Revisat** després de comprovar totes les diapositives del mòdul a Google Slides, almenys 12 amb gràfics significatius i editables, l’ordre de lectura, les fonts, els enllaços, les dues diapositives comunes i les notes buides. Reserveu **Validat per l’autor** per a una confirmació explícita. Si hi ha un impediment, descriviu-lo i manteniu l’estat **En curs**.
+6. Actualitzeu el següent mòdul i el total de mòduls revisats. Deseu un commit identificable per mòdul i comproveu-ne el contingut a la branca principal. Els enllaços privats de Drive es mantenen al document de treball de l’autor.
+
+## Historial
+
+- **28/12/2026.** Inventari inicial verificat. La revisió específica de varietat comença pel M10. La D8 ja mostra el contrast entre una citació i el document original. La D19 compara durades amb barres. Reviseu amb especial atenció les D10, 12, 17, 24, 36, 40, 43, 44 i 46 per valorar si la representació actual explica alguna cosa que el text sol no mostri.

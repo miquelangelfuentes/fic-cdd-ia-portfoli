@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10, D22</title>
+<desc>La mostra relaciona un apartat de la formació amb un comentari revisat. El docent explica el canvi i programa una nova prova.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Obriu una activitat de Formació Oberta. Deseu una mostra del que heu après i decidiu com continuareu.</text>
+<text x="80" y="210" data-width="520" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Què triareu del curs?</text>
+<circle cx="100" cy="270" r="20" fill="#15803D"/>
+<text x="93" y="277" data-width="32" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">1</text>
+<text x="145" y="277" data-width="440" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Localitzeu una activitat</text>
+<text x="145" y="319" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Anoteu el títol del curs i l’enllaç.</text>
+<circle cx="100" cy="392" r="20" fill="#15803D"/>
+<text x="93" y="399" data-width="32" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">2</text>
+<text x="145" y="399" data-width="440" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Proveu una proposta</text>
+<text x="145" y="441" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Apliqueu-la a un escrit fictici.</text>
+<circle cx="100" cy="514" r="20" fill="#15803D"/>
+<text x="93" y="521" data-width="32" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">3</text>
+<text x="145" y="521" data-width="440" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Deseu el resultat</text>
+<text x="145" y="563" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="145" y="563">Expliqueu què heu après i quan</tspan> <tspan x="145" y="591">ho tornareu a provar.</tspan></text>
+<rect rx="8" x="635" y="214" width="548" height="379" fill="#D4D4D4"/>
+<rect rx="8" x="652" y="197" width="548" height="379" fill="#F5F5F5"/>
+<rect rx="8" x="652" y="197" width="548" height="48" fill="#15803D"/>
+<text x="679" y="230" data-width="485" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Mostra per a la carpeta d’aprenentatge</text>
+<text x="680" y="296" data-width="481" font-family="Inter" font-size="20" font-weight="700" fill="#15803D">Abans</text>
+<text x="680" y="331" data-width="481" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"Amplia la resposta."</text>
+<text x="680" y="388" data-width="481" font-family="Inter" font-size="20" font-weight="700" fill="#15803D">Després</text>
+<text x="680" y="425" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"Quina raó explica la teva opinió?"</text>
+<line x1="680" y1="461" x2="1170" y2="461" stroke="#D4D4D4" stroke-width="2"/>
+<text x="680" y="502" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="680" y="502">Ara demano una raó concreta. Divendres</tspan> <tspan x="680" y="530">provaré la pregunta amb un altre text.</tspan></text>
+</svg>

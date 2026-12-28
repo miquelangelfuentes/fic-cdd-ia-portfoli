@@ -1,28 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M10, D27</title>
-<desc>Compareu la posició del verb modal a l’original amb el buit de la traducció i restituïu la possibilitat a la versió corregida.</desc>
-<text x="80" y="224" data-width="515" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Original en anglès</text>
-<text x="685" y="224" data-width="470" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Traducció proposada per la IA</text>
-<rect x="80" y="250" width="522" height="156" fill="#D4D4D4"/>
-<rect x="82" y="252" width="518" height="152" fill="#FFFFFF"/>
-<rect x="683" y="250" width="517" height="156" fill="#D4D4D4"/>
-<rect x="685" y="252" width="513" height="152" fill="#FFFFFF"/>
-<text x="104" y="301" data-width="473" font-family="Inter" font-size="26" font-weight="400" fill="#111111">Peer assessment</text>
-<rect x="104" y="325" width="83" height="52" fill="#15803D"/>
-<text x="117" y="360" data-width="87" font-family="Inter" font-size="25" font-weight="700" fill="#FFFFFF">may</text>
-<text x="205" y="360" data-width="375" font-family="Inter" font-size="26" font-weight="400" fill="#111111">improve writing.</text>
-<text x="707" y="301" data-width="450" font-family="Inter" font-size="26" font-weight="400" fill="#111111">La coavaluació</text>
-<rect x="707" y="325" width="83" height="52" fill="#15803D"/>
-<rect x="709" y="327" width="79" height="48" fill="#FFFFFF"/>
-<text x="807" y="360" data-width="365" font-family="Inter" font-size="26" font-weight="400" fill="#111111">millora l’escriptura.</text>
-<line x1="146" y1="377" x2="146" y2="449" stroke="#15803D" stroke-width="2"/>
-<line x1="146" y1="449" x2="748" y2="449" stroke="#15803D" stroke-width="2"/>
-<line x1="748" y1="377" x2="748" y2="449" stroke="#15803D" stroke-width="2"/>
-<rect x="264" y="426" width="393" height="46" fill="#FFFFFF"/>
-<text x="277" y="457" data-width="388" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">S’ha perdut la possibilitat</text>
-<text x="80" y="535" data-width="396" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Versió revisada</text>
-<text x="391" y="535" data-width="272" font-family="Inter" font-size="27" font-weight="400" fill="#111111">La coavaluació</text>
-<text x="601" y="535" data-width="190" font-family="Inter" font-size="27" font-weight="700" fill="#15803D">pot millorar</text>
-<text x="789" y="535" data-width="310" font-family="Inter" font-size="27" font-weight="400" fill="#111111">l’escriptura.</text>
-<text x="391" y="591" data-width="806" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Sense "pot", el lector entén que la millora és segura.</text>
+<desc>En resumir el text, la IA omet el verb pot i amplia la conclusió a tot l’alumnat. La revisió recupera tant el grau de certesa com el grup estudiat.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Llegiu l’original i el resum de la IA. Quina paraula ha desaparegut i com canvia la conclusió?</text>
+<text x="80" y="211" data-width="520" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Fragment original fictici</text>
+<text x="674" y="211" data-width="510" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Resum de la IA</text>
+<line x1="630" y1="188" x2="630" y2="404" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="277" data-width="516" font-family="Inter" font-size="26" font-weight="700" fill="#111111"><tspan x="80" y="277">"En aquest grup, la coavaluació</tspan> <tspan x="80" y="312">pot millorar la justificació de les</tspan> <tspan x="80" y="347">opinions."</tspan></text>
+<text x="674" y="277" data-width="520" font-family="Inter" font-size="26" font-weight="700" fill="#111111"><tspan x="674" y="277">"La coavaluació millora la</tspan> <tspan x="674" y="312">justificació de les opinions</tspan> <tspan x="674" y="347">de tot l’alumnat."</tspan></text>
+<line x1="80" y1="406" x2="1200" y2="406" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="112" cy="467" r="22" fill="#15803D"/>
+<circle cx="112" cy="467" r="18" fill="#FFFFFF"/>
+<line x1="127" y1="482" x2="146" y2="501" stroke="#15803D" stroke-width="6"/>
+<text x="173" y="460" data-width="440" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Grau de certesa</text>
+<text x="173" y="502" data-width="440" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="173" y="502">Sense "pot", una possibilitat</tspan> <tspan x="173" y="530">es presenta com un fet.</tspan></text>
+<circle cx="706" cy="467" r="22" fill="#15803D"/>
+<circle cx="706" cy="467" r="18" fill="#FFFFFF"/>
+<line x1="721" y1="482" x2="740" y2="501" stroke="#15803D" stroke-width="6"/>
+<text x="765" y="460" data-width="425" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Abast de la conclusió</text>
+<text x="765" y="502" data-width="435" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="765" y="502">Un resultat d’un grup s’estén</tspan> <tspan x="765" y="530">a tot l’alumnat.</tspan></text>
+<rect rx="8" x="80" y="580" width="1120" height="73" fill="#F5F5F5"/>
+<text x="105" y="625" data-width="1070" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Reescriviu el resum en català. Conserveu qui hi participa i què es pot concloure.</text>
 </svg>

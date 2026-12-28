@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10, D13</title>
+<desc>El centre vol millorar la justificació de les opinions. Un guió per revisar arguments respon més directament a aquesta prioritat que un model de presentació.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Compareu dos recursos de la XTEC. Trieu-ne un i formuleu una pregunta de recerca.</text>
+<text x="80" y="213" data-width="1100" font-family="Inter" font-size="23" font-weight="700" fill="#578016">Prioritat del centre</text>
+<text x="80" y="266" data-width="1120" font-family="Inter" font-size="30" font-weight="700" fill="#111111">L’alumnat expressa opinions, però sovint no les justifica.</text>
+<rect x="80" y="327" width="54" height="67" fill="#111111"/>
+<rect x="82" y="329" width="50" height="63" fill="#FFFFFF"/>
+<line x1="90" y1="341" x2="124" y2="341" stroke="#111111" stroke-width="3"/>
+<line x1="90" y1="353" x2="124" y2="353" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="90" y1="365" x2="124" y2="365" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="90" y1="377" x2="112" y2="377" stroke="#D4D4D4" stroke-width="3"/>
+<text x="162" y="354" data-width="450" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Model de presentació</text>
+<text x="162" y="394" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Orienta el format i la distribució.</text>
+<line x1="80" y1="435" x2="606" y2="435" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="477" data-width="530" font-family="Inter" font-size="21" font-weight="700" fill="#111111">És útil per ordenar les idees.</text>
+<rect x="660" y="327" width="54" height="67" fill="#578016"/>
+<rect x="662" y="329" width="50" height="63" fill="#FFFFFF"/>
+<line x1="670" y1="341" x2="704" y2="341" stroke="#578016" stroke-width="3"/>
+<line x1="670" y1="353" x2="704" y2="353" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="670" y1="365" x2="704" y2="365" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="670" y1="377" x2="692" y2="377" stroke="#D4D4D4" stroke-width="3"/>
+<text x="742" y="354" data-width="450" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Guió de coavaluació</text>
+<text x="742" y="394" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Demana assenyalar una raó al text.</text>
+<line x1="660" y1="435" x2="1186" y2="435" stroke="#D4D4D4" stroke-width="2"/>
+<text x="660" y="477" data-width="530" font-family="Inter" font-size="21" font-weight="700" fill="#578016">Permet comprovar si hi ha arguments.</text>
+<rect rx="8" x="80" y="530" width="1120" height="116" fill="#F5F5F5"/>
+<circle cx="127" cy="580" r="22" fill="#578016"/>
+<circle cx="127" cy="580" r="18" fill="#FFFFFF"/>
+<line x1="142" y1="595" x2="161" y2="614" stroke="#578016" stroke-width="6"/>
+<text x="188" y="570" data-width="975" font-family="Inter" font-size="21" font-weight="700" fill="#578016">Pregunta de recerca</text>
+<text x="188" y="614" data-width="980" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Com ens pot ajudar la IA a revisar si el guió demana proves concretes?</text>
+</svg>

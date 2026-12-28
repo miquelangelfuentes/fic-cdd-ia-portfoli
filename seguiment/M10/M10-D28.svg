@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10, D28</title>
+<desc>Una pregunta sobre els rols duu a una resposta massa general. La citació remet a la guia, que limita la recomanació a una activitat.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu fonts que pugueu llegir. Comproveu si la resposta del quadern respecta el que diu cada document.</text>
+<rect rx="8" x="80" y="193" width="670" height="400" fill="#D4D4D4"/>
+<rect rx="8" x="82" y="195" width="666" height="396" fill="#FFFFFF"/>
+<rect rx="8" x="82" y="195" width="666" height="46" fill="#F5F5F5"/>
+<circle cx="104" cy="218" r="6" fill="#15803D"/>
+<circle cx="125" cy="218" r="6" fill="#111111"/>
+<circle cx="146" cy="218" r="6" fill="#111111"/>
+<text x="185" y="225" data-width="520" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Exemple de conversa amb el quadern</text>
+<rect rx="8" x="199" y="267" width="521" height="72" fill="#F5F5F5"/>
+<text x="221" y="311" data-width="480" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Quan hem de canviar de portaveu?</text>
+<text x="111" y="396" data-width="565" font-family="Inter" font-size="20" font-weight="700" fill="#15803D">Resposta del quadern</text>
+<text x="111" y="443" data-width="565" font-family="Inter" font-size="23" font-weight="400" fill="#111111">"Cal canviar de portaveu a cada sessió."</text>
+<circle cx="679" cy="433" r="18" fill="#15803D"/>
+<text x="673" y="440" data-width="28" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">1</text>
+<line x1="697" y1="433" x2="804" y2="433" stroke="#15803D" stroke-width="3"/>
+<text x="111" y="533" data-width="590" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Obriu la citació i llegiu el paràgraf complet.</text>
+<rect x="806" y="195" width="54" height="67" fill="#15803D"/>
+<rect x="808" y="197" width="50" height="63" fill="#FFFFFF"/>
+<line x1="816" y1="209" x2="850" y2="209" stroke="#15803D" stroke-width="3"/>
+<line x1="816" y1="221" x2="850" y2="221" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="816" y1="233" x2="850" y2="233" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="816" y1="245" x2="838" y2="245" stroke="#D4D4D4" stroke-width="3"/>
+<text x="884" y="236" data-width="315" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Guia fictícia</text>
+<text x="805" y="315" data-width="395" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="805" y="315">"En aquesta activitat, els grups</tspan> <tspan x="805" y="345">canvien de portaveu a cada</tspan> <tspan x="805" y="375">sessió."</tspan></text>
+<line x1="805" y1="433" x2="1200" y2="433" stroke="#15803D" stroke-width="3"/>
+<text x="805" y="490" data-width="395" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Què cal matisar?</text>
+<text x="805" y="535" data-width="395" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="805" y="535">La guia descriu una activitat.</tspan> <tspan x="805" y="563">No estableix una norma general.</tspan></text>
+</svg>

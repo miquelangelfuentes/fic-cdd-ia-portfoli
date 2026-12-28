@@ -24,7 +24,7 @@
 <text x="123" y="536" data-width="593" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Ha proposat una idea.</text>
 <circle cx="96" cy="581" r="12" fill="#0E7C80"/>
 <text x="123" y="589" data-width="610" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El text final incorpora la seva idea.</text>
-<rect x="787" y="186" width="413" height="424" fill="#F4F4F4"/>
+<rect rx="8" x="787" y="186" width="413" height="424" fill="#F4F4F4"/>
 <text x="809" y="235" data-width="380" font-family="Inter" font-size="24" font-weight="700" fill="#0E7C80">Segona trobada</text>
 <text x="809" y="297" data-width="364" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="809" y="297">Els tres alumnes han parlat</tspan> <tspan x="809" y="327">en totes dues sessions.</tspan></text>
 <text x="809" y="395" data-width="370" font-family="Inter" font-size="23" font-weight="700" fill="#111111"><tspan x="809" y="395">Quantes veus reconeixeu</tspan> <tspan x="809" y="426">en cada text?</tspan></text>

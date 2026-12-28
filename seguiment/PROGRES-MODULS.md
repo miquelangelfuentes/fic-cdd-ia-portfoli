@@ -1,6 +1,6 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**En curs: segona revisió del M10 en català.** Després, M11. Comenceu per la D1 de la còpia vigent i llegiu les 55 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
+**Següent mòdul: M11.** Comenceu per la D1 de la còpia vigent i llegiu les 55 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
 
 **Auditoria prèvia obligatòria.** Llegiu el llibre vigent i contrasteu els punts de la [llista de control i auditoria dels nou mòduls](AUDITORIA-ESTIL.md). Apliqueu cometes dobles rectes, també dins dels grups i als SVG. Cada paràgraf ha de tenir una sola capsa editable. Integreu la síntesi al text inicial i conserveu fonts i activitats.
 
@@ -73,3 +73,5 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 - **M9 de treball revisat.** [Gràfics i acabats](M9.md). Revisió visual de les 50 diapositives, amb intervenció centrada en els 12 gràfics indicats i les cantonades. Continueu a la D1 del M11.
 
 - **M1, revisió específica de referència.** [Gràfics i acabats](M1.md). Revisades les 46 diapositives i els 14 gràfics. Es manté el còmput d’11 de 12 mòduls. El M11 queda pendent.
+
+- **M10, nova revisió en català.** [Fitxa i fonts](M10.md). 52 diapositives revisades, 21 SVG amb 709 peces natives i dos gràfics previs conservats. Les D25 i D27 treballen en català. El M11 continua pendent des de la D1.

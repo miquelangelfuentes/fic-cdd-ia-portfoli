@@ -13,9 +13,9 @@
 <text x="165" y="457" data-width="53" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">No</text>
 <text x="234" y="445" data-width="429" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Llegiu el cas de la dreta.</text>
 <text x="234" y="490" data-width="443" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="234" y="490">Feu la pràctica en paper. Reserveu</tspan> <tspan x="234" y="518">la cerca per a una altra sessió.</tspan></text>
-<rect x="727" y="185" width="473" height="419" fill="#D4D4D4"/>
-<rect x="729" y="187" width="469" height="415" fill="#FFFFFF"/>
-<rect x="727" y="185" width="473" height="48" fill="#0E7C80"/>
+<rect rx="8" x="727" y="185" width="473" height="419" fill="#D4D4D4"/>
+<rect rx="8" x="729" y="187" width="469" height="415" fill="#FFFFFF"/>
+<rect rx="8" x="727" y="185" width="473" height="48" fill="#0E7C80"/>
 <text x="742" y="217" data-width="453" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Participant pendent de validació</text>
 <text x="750" y="281" data-width="438" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Cas per treballar sense accés</text>
 <text x="750" y="325" data-width="429" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="750" y="325">"Quan demano arguments, la IA</tspan> <tspan x="750" y="353">reescriu tot el text de l’alumne."</tspan></text>

@@ -20,8 +20,8 @@
 <circle cx="322" cy="457" r="13" fill="#111111"/>
 <circle cx="322" cy="457" r="6" fill="#FFFFFF"/>
 <text x="345" y="463" data-width="213" font-family="Inter" font-size="20" font-weight="700" fill="#111111">RecercAULA</text>
-<rect x="832" y="220" width="366" height="372" fill="#578016"/>
-<rect x="834" y="222" width="362" height="368" fill="#FFFFFF"/>
+<rect rx="8" x="832" y="220" width="366" height="372" fill="#578016"/>
+<rect rx="8" x="834" y="222" width="362" height="368" fill="#FFFFFF"/>
 <text x="855" y="269" data-width="326" font-family="Inter" font-size="24" font-weight="700" fill="#578016">La nostra tria</text>
 <text x="855" y="324" data-width="330" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="855" y="324">Recuperem la pauta de</tspan> <tspan x="855" y="352">la Xarxa de Competències.</tspan></text>
 <text x="855" y="408" data-width="325" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="855" y="408">Ja la coneixem i podem</tspan> <tspan x="855" y="436">provar-la demà mateix.</tspan></text>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10, D16</title>
+<desc>En el curs, el docent contrasta criteris amb altres persones. Tot sol, adapta la pauta i en comprova el resultat amb dos textos.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Combineu un curs i una prova pel vostre compte. Decidiu què us aporta cada modalitat.</text>
+<text x="80" y="217" data-width="510" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Formació organitzada</text>
+<circle cx="125" cy="290" r="8" fill="#111111"/>
+<line x1="125" y1="302" x2="125" y2="325" stroke="#111111" stroke-width="4"/>
+<line x1="110" y1="310" x2="140" y2="310" stroke="#111111" stroke-width="4"/>
+<line x1="125" y1="325" x2="113" y2="340" stroke="#111111" stroke-width="4"/>
+<line x1="125" y1="325" x2="137" y2="340" stroke="#111111" stroke-width="4"/>
+<circle cx="195" cy="290" r="8" fill="#15803D"/>
+<line x1="195" y1="302" x2="195" y2="325" stroke="#15803D" stroke-width="4"/>
+<line x1="180" y1="310" x2="210" y2="310" stroke="#15803D" stroke-width="4"/>
+<line x1="195" y1="325" x2="183" y2="340" stroke="#15803D" stroke-width="4"/>
+<line x1="195" y1="325" x2="207" y2="340" stroke="#15803D" stroke-width="4"/>
+<circle cx="265" cy="290" r="8" fill="#111111"/>
+<line x1="265" y1="302" x2="265" y2="325" stroke="#111111" stroke-width="4"/>
+<line x1="250" y1="310" x2="280" y2="310" stroke="#111111" stroke-width="4"/>
+<line x1="265" y1="325" x2="253" y2="340" stroke="#111111" stroke-width="4"/>
+<line x1="265" y1="325" x2="277" y2="340" stroke="#111111" stroke-width="4"/>
+<line x1="80" y1="353" x2="308" y2="353" stroke="#111111" stroke-width="4"/>
+<rect x="380" y="270" width="54" height="67" fill="#15803D"/>
+<rect x="382" y="272" width="50" height="63" fill="#FFFFFF"/>
+<line x1="390" y1="284" x2="424" y2="284" stroke="#15803D" stroke-width="3"/>
+<line x1="390" y1="296" x2="424" y2="296" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="390" y1="308" x2="424" y2="308" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="390" y1="320" x2="412" y2="320" stroke="#D4D4D4" stroke-width="3"/>
+<rect x="398" y="283" width="54" height="67" fill="#111111"/>
+<rect x="400" y="285" width="50" height="63" fill="#FFFFFF"/>
+<line x1="408" y1="297" x2="442" y2="297" stroke="#111111" stroke-width="3"/>
+<line x1="408" y1="309" x2="442" y2="309" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="408" y1="321" x2="442" y2="321" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="408" y1="333" x2="430" y2="333" stroke="#D4D4D4" stroke-width="3"/>
+<text x="80" y="414" data-width="515" font-family="Inter" font-size="23" font-weight="700" fill="#111111">En un curs o seminari</text>
+<text x="80" y="460" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="460">Compareu comentaris amb altres docents</tspan> <tspan x="80" y="488">i acordeu quan una pista és útil.</tspan></text>
+<line x1="80" y1="525" x2="588" y2="525" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="570" data-width="512" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="570">Consulteu el calendari, el tipus de suport</tspan> <tspan x="80" y="598">i les condicions per obtenir el certificat.</tspan></text>
+<text x="670" y="217" data-width="510" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Aprenentatge autònom</text>
+<circle cx="710" cy="283" r="8" fill="#15803D"/>
+<line x1="710" y1="295" x2="710" y2="318" stroke="#15803D" stroke-width="4"/>
+<line x1="695" y1="303" x2="725" y2="303" stroke="#15803D" stroke-width="4"/>
+<line x1="710" y1="318" x2="698" y2="333" stroke="#15803D" stroke-width="4"/>
+<line x1="710" y1="318" x2="722" y2="333" stroke="#15803D" stroke-width="4"/>
+<rect x="821" y="271" width="54" height="67" fill="#111111"/>
+<rect x="823" y="273" width="50" height="63" fill="#FFFFFF"/>
+<line x1="831" y1="285" x2="865" y2="285" stroke="#111111" stroke-width="3"/>
+<line x1="831" y1="297" x2="865" y2="297" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="831" y1="309" x2="865" y2="309" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="831" y1="321" x2="853" y2="321" stroke="#D4D4D4" stroke-width="3"/>
+<rect x="926" y="271" width="54" height="67" fill="#15803D"/>
+<rect x="928" y="273" width="50" height="63" fill="#FFFFFF"/>
+<line x1="936" y1="285" x2="970" y2="285" stroke="#15803D" stroke-width="3"/>
+<line x1="936" y1="297" x2="970" y2="297" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="936" y1="309" x2="970" y2="309" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="936" y1="321" x2="958" y2="321" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="1010" y1="308" x2="1018" y2="316" stroke="#15803D" stroke-width="4"/>
+<line x1="1018" y1="316" x2="1034" y2="296" stroke="#15803D" stroke-width="4"/>
+<line x1="670" y1="354" x2="1071" y2="354" stroke="#111111" stroke-width="4"/>
+<text x="670" y="414" data-width="515" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Al vostre ritme</text>
+<text x="670" y="460" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="670" y="460">Trieu un material obert, adapteu la pauta</tspan> <tspan x="670" y="488">i proveu-la amb dos textos ficticis.</tspan></text>
+<line x1="670" y1="525" x2="1178" y2="525" stroke="#D4D4D4" stroke-width="2"/>
+<text x="670" y="570" data-width="512" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="670" y="570">Conserveu els dos textos i expliqueu</tspan> <tspan x="670" y="598">què heu canviat després de la prova.</tspan></text>
+</svg>

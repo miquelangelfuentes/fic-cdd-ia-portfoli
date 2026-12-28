@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10, D23</title>
+<desc>El calendari diferencia quan es fa el curs, quan es prova una pauta i quan es revisa la feina. La mostra final conserva el comentari inicial i el revisat.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Planifiqueu la formació a partir de la vostra pregunta. Fixeu una data per revisar una mostra de feina.</text>
+<text x="80" y="212" data-width="1110" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Objectiu del pla</text>
+<text x="80" y="262" data-width="1120" font-family="Inter" font-size="28" font-weight="700" fill="#111111">Valorar si els comentaris de la IA ajuden a millorar un escrit.</text>
+<text x="392" y="335" data-width="196" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Setmana 1</text>
+<line x1="392" y1="353" x2="392" y2="531" stroke="#D4D4D4" stroke-width="2"/>
+<text x="594" y="335" data-width="196" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Setmana 2</text>
+<line x1="594" y1="353" x2="594" y2="531" stroke="#D4D4D4" stroke-width="2"/>
+<text x="796" y="335" data-width="196" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Setmana 3</text>
+<line x1="796" y1="353" x2="796" y2="531" stroke="#D4D4D4" stroke-width="2"/>
+<text x="998" y="335" data-width="196" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Setmana 4</text>
+<line x1="998" y1="353" x2="998" y2="531" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="388" data-width="300" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Curs i lectura de la guia</text>
+<line x1="392" y1="381" x2="1180" y2="381" stroke="#D4D4D4" stroke-width="2"/>
+<rect x="392" y="368" width="381" height="26" fill="#15803D"/>
+<text x="80" y="448" data-width="300" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Prova amb un escrit</text>
+<line x1="392" y1="441" x2="1180" y2="441" stroke="#D4D4D4" stroke-width="2"/>
+<rect x="796" y="428" width="179" height="26" fill="#15803D"/>
+<text x="80" y="508" data-width="300" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Revisió dels comentaris</text>
+<line x1="392" y1="501" x2="1180" y2="501" stroke="#D4D4D4" stroke-width="2"/>
+<rect x="998" y="488" width="179" height="26" fill="#15803D"/>
+<rect x="80" y="573" width="54" height="67" fill="#15803D"/>
+<rect x="82" y="575" width="50" height="63" fill="#FFFFFF"/>
+<line x1="90" y1="587" x2="124" y2="587" stroke="#15803D" stroke-width="3"/>
+<line x1="90" y1="599" x2="124" y2="599" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="90" y1="611" x2="124" y2="611" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="90" y1="623" x2="112" y2="623" stroke="#D4D4D4" stroke-width="3"/>
+<text x="165" y="597" data-width="1000" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Què guardareu a la carpeta?</text>
+<text x="165" y="635" data-width="1010" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Deseu el comentari original, la versió revisada i una justificació del canvi.</text>
+</svg>

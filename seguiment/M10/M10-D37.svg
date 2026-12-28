@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10, D37</title>
+<desc>La font A canvia els rols a cada sessió i la B els manté. Cap de les dues mesura la participació. L’activitat separa les normes del grup dels efectes observats.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Contrasteu dues afirmacions amb les fonts A i B. Decidiu què mantindríeu, què matisaríeu i què corregiríeu.</text>
+<text x="80" y="213" data-width="392" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Afirmació del quadern</text>
+<text x="492" y="213" data-width="392" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Què diuen les fonts?</text>
+<text x="883" y="213" data-width="392" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Decisió docent</text>
+<line x1="80" y1="250" x2="1200" y2="250" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="304" data-width="375" font-family="Inter" font-size="23" font-weight="700" fill="#111111"><tspan x="80" y="304">"El portaveu canvia</tspan> <tspan x="80" y="335">a cada sessió."</tspan></text>
+<text x="492" y="304" data-width="350" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="492" y="304">La font A ho indica. La B</tspan> <tspan x="492" y="332">manté el mateix portaveu</tspan> <tspan x="492" y="360">durant tot el projecte.</tspan></text>
+<text x="883" y="298" data-width="315" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Matiseu-la</text>
+<text x="883" y="340" data-width="317" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="883" y="340">Especifiqueu en quina</tspan> <tspan x="883" y="367">activitat canvia el rol.</tspan></text>
+<line x1="80" y1="414" x2="1200" y2="414" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="468" data-width="375" font-family="Inter" font-size="23" font-weight="700" fill="#111111"><tspan x="80" y="468">"Si canvien els rols,</tspan> <tspan x="80" y="499">tothom participa més."</tspan></text>
+<text x="492" y="468" data-width="350" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="492" y="468">Les fonts descriuen els</tspan> <tspan x="492" y="496">rols. Cap de les dues</tspan> <tspan x="492" y="524">compta intervencions.</tspan></text>
+<text x="883" y="462" data-width="315" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Corregiu-la</text>
+<text x="883" y="504" data-width="317" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="883" y="504">Presenteu la millora com</tspan> <tspan x="883" y="531">una hipòtesi per provar.</tspan></text>
+<rect rx="8" x="80" y="590" width="1120" height="65" fill="#F5F5F5"/>
+<text x="103" y="632" data-width="1080" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Torneu al vostre quadern. Deseu cada afirmació, el fragment citat i la versió revisada.</text>
+</svg>

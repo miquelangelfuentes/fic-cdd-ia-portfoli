@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M10, D9</title>
+<desc>Un comentari general es transforma en una pregunta que ajuda a justificar una opinió. El docent revisa el suggeriment de la IA.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu una dificultat de l’autoavaluació. Què hauríeu d’aprendre a fer per resoldre-la?</text>
+<rect rx="8" x="80" y="190" width="515" height="400" fill="#D4D4D4"/>
+<rect rx="8" x="82" y="192" width="511" height="396" fill="#FFFFFF"/>
+<rect x="108" y="217" width="54" height="67" fill="#578016"/>
+<rect x="110" y="219" width="50" height="63" fill="#FFFFFF"/>
+<line x1="118" y1="231" x2="152" y2="231" stroke="#578016" stroke-width="3"/>
+<line x1="118" y1="243" x2="152" y2="243" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="118" y1="255" x2="152" y2="255" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="118" y1="267" x2="140" y2="267" stroke="#D4D4D4" stroke-width="3"/>
+<text x="188" y="256" data-width="375" font-family="Inter" font-size="23" font-weight="700" fill="#578016">Esborrany de l’alumne</text>
+<text x="110" y="338" data-width="460" font-family="Inter" font-size="27" font-weight="700" fill="#111111">"Al pati hi falten arbres."</text>
+<line x1="110" y1="360" x2="470" y2="360" stroke="#578016" stroke-width="3"/>
+<line x1="470" y1="360" x2="514" y2="410" stroke="#578016" stroke-width="2"/>
+<rect rx="8" x="108" y="411" width="457" height="142" fill="#F5F5F5"/>
+<text x="128" y="452" data-width="410" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Comentari de la IA</text>
+<text x="128" y="502" data-width="410" font-family="Inter" font-size="24" font-weight="400" fill="#111111">"Argumenta millor."</text>
+<text x="655" y="222" data-width="545" font-family="Inter" font-size="23" font-weight="700" fill="#578016">Què hi falta?</text>
+<text x="655" y="272" data-width="540" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="655" y="272">L’alumne sap que ha de millorar, però</tspan> <tspan x="655" y="300">encara no sap com revisar el text.</tspan></text>
+<text x="655" y="373" data-width="540" font-family="Inter" font-size="23" font-weight="700" fill="#578016">Una pregunta per avançar</text>
+<text x="655" y="421" data-width="540" font-family="Inter" font-size="22" font-weight="700" fill="#111111"><tspan x="655" y="421">"Què passa al pati quan fa sol? Explica</tspan> <tspan x="655" y="451">per què hi voldries més arbres."</tspan></text>
+<line x1="655" y1="490" x2="1200" y2="490" stroke="#D4D4D4" stroke-width="2"/>
+<text x="655" y="535" data-width="540" font-family="Inter" font-size="21" font-weight="700" fill="#578016">El meu objectiu de millora</text>
+<text x="655" y="576" data-width="545" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="655" y="576">Aprendre a convertir els comentaris de la IA</tspan> <tspan x="655" y="604">en preguntes que ajudin a revisar cada text.</tspan></text>
+</svg>

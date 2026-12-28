@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M10, D10</title>
 <desc>Un mateix comentari admet quatre intervencions. Seguiu la branca que correspon a la dificultat del vostre alumnat.</desc>
-<rect x="80" y="237" width="352" height="286" fill="#D4D4D4"/>
-<rect x="82" y="239" width="348" height="282" fill="#FFFFFF"/>
-<rect x="80" y="237" width="352" height="48" fill="#578016"/>
+<rect rx="8" x="80" y="237" width="352" height="286" fill="#D4D4D4"/>
+<rect rx="8" x="82" y="239" width="348" height="282" fill="#FFFFFF"/>
+<rect rx="8" x="80" y="237" width="352" height="48" fill="#578016"/>
 <text x="95" y="269" data-width="332" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Esborrany de l’alumne</text>
 <text x="103" y="339" data-width="317" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="103" y="339">"Al pati hi falten arbres.</tspan> <tspan x="103" y="370">N’hauríem de plantar."</tspan></text>
 <line x1="101" y1="405" x2="410" y2="405" stroke="#D4D4D4" stroke-width="2"/>

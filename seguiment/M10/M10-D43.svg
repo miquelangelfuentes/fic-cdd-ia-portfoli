@@ -5,13 +5,13 @@
 <text x="80" y="276" data-width="345" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="276">Registreu-vos amb el correu</tspan> <tspan x="80" y="304">XTEC i espereu la validació</tspan> <tspan x="80" y="332">manual del compte.</tspan></text>
 <text x="80" y="422" data-width="355" font-family="Inter" font-size="22" font-weight="700" fill="#0E7C80">Quan hi tingueu accés</text>
 <text x="80" y="474" data-width="347" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="474">Cerqueu una conversa sobre</tspan> <tspan x="80" y="502">IA fora del vostre grup.</tspan> <tspan x="80" y="530">Quina etiqueta us hi porta?</tspan></text>
-<rect x="470" y="182" width="730" height="424" fill="#D4D4D4"/>
-<rect x="472" y="184" width="726" height="420" fill="#FFFFFF"/>
-<rect x="472" y="184" width="726" height="66" fill="#F4F4F4"/>
+<rect rx="8" x="470" y="182" width="730" height="424" fill="#D4D4D4"/>
+<rect rx="8" x="472" y="184" width="726" height="420" fill="#FFFFFF"/>
+<rect rx="8" x="472" y="184" width="726" height="66" fill="#F4F4F4"/>
 <text x="490" y="227" data-width="661" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Exemple simulat de converses a Nus</text>
 <text x="497" y="304" data-width="166" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Llengua</text>
 <text x="691" y="304" data-width="414" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Revisió d’esborranys</text>
-<rect x="691" y="319" width="277" height="40" fill="#0E7C80"/>
+<rect rx="8" x="691" y="319" width="277" height="40" fill="#0E7C80"/>
 <text x="707" y="347" data-width="261" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">#intel·ligència-artificial</text>
 <line x1="485" y1="377" x2="1158" y2="377" stroke="#D4D4D4" stroke-width="2"/>
 <text x="497" y="414" data-width="166" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Llengua</text>
@@ -20,7 +20,7 @@
 <line x1="485" y1="487" x2="1158" y2="487" stroke="#D4D4D4" stroke-width="2"/>
 <text x="497" y="524" data-width="166" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Ciències</text>
 <text x="691" y="524" data-width="414" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Contrast d’hipòtesis</text>
-<rect x="691" y="539" width="277" height="40" fill="#0E7C80"/>
+<rect rx="8" x="691" y="539" width="277" height="40" fill="#0E7C80"/>
 <text x="707" y="567" data-width="261" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">#intel·ligència-artificial</text>
 <line x1="968" y1="339" x2="1134" y2="339" stroke="#0E7C80" stroke-width="3"/>
 <line x1="1134" y1="339" x2="1134" y2="559" stroke="#0E7C80" stroke-width="3"/>

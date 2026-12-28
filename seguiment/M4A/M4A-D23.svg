@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4A · D23</title>
+<desc>Vegeu com els vint minuts guanyats en preparar es redueixen a deu quan es té en compte la revisió.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Mesureu quant trigueu a preparar i revisar una activitat amb IA i sense.</text>
+<text x="80" y="210" data-width="512" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Prova simulada · Temps en minuts</text>
+<rect x="80" y="249" width="21" height="21" fill="#A21CAF"/>
+<text x="117" y="267" data-width="204" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Preparació</text>
+<rect x="286" y="249" width="21" height="21" fill="#111111"/>
+<text x="323" y="267" data-width="205" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Revisió</text>
+<line x1="221" y1="306" x2="221" y2="524" stroke="#D4D4D4" stroke-width="2"/>
+<text x="213" y="558" data-width="61" font-family="Inter" font-size="19" font-weight="400" fill="#111111">0</text>
+<line x1="369" y1="306" x2="369" y2="524" stroke="#D4D4D4" stroke-width="2"/>
+<text x="361" y="558" data-width="61" font-family="Inter" font-size="19" font-weight="400" fill="#111111">10</text>
+<line x1="517" y1="306" x2="517" y2="524" stroke="#D4D4D4" stroke-width="2"/>
+<text x="509" y="558" data-width="61" font-family="Inter" font-size="19" font-weight="400" fill="#111111">20</text>
+<line x1="665" y1="306" x2="665" y2="524" stroke="#D4D4D4" stroke-width="2"/>
+<text x="657" y="558" data-width="61" font-family="Inter" font-size="19" font-weight="400" fill="#111111">30</text>
+<line x1="813" y1="306" x2="813" y2="524" stroke="#D4D4D4" stroke-width="2"/>
+<text x="805" y="558" data-width="61" font-family="Inter" font-size="19" font-weight="400" fill="#111111">40</text>
+<text x="80" y="367" data-width="143" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Sense IA</text>
+<rect x="221" y="328" width="473.6" height="58" fill="#A21CAF"/>
+<text x="447.8" y="366" data-width="74" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">32</text>
+<rect x="694.6" y="328" width="118.4" height="58" fill="#111111"/>
+<text x="743.8000000000001" y="366" data-width="74" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">8</text>
+<text x="80" y="483" data-width="143" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Amb IA</text>
+<rect x="221" y="444" width="177.60000000000002" height="58" fill="#A21CAF"/>
+<text x="299.8" y="482" data-width="74" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">12</text>
+<rect x="398.6" y="444" width="266.40000000000003" height="58" fill="#111111"/>
+<text x="521.8000000000001" y="482" data-width="74" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">18</text>
+<line x1="665" y1="437" x2="665" y2="423" stroke="#A21CAF" stroke-width="3"/>
+<line x1="813" y1="437" x2="813" y2="423" stroke="#A21CAF" stroke-width="3"/>
+<line x1="665" y1="423" x2="813" y2="423" stroke="#A21CAF" stroke-width="3"/>
+<text x="686" y="481" data-width="147" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">10 min</text>
+<text x="880" y="233" data-width="324" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Estalvi real de temps</text>
+<text x="881" y="301" data-width="318" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Preparació</text>
+<text x="881" y="341" data-width="305" font-family="Inter" font-size="23" font-weight="700" fill="#111111">32 − 12 = 20 min</text>
+<text x="881" y="404" data-width="316" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Revisió addicional</text>
+<text x="881" y="444" data-width="311" font-family="Inter" font-size="23" font-weight="700" fill="#111111">18 − 8 = 10 min</text>
+<line x1="880" y1="477" x2="1185" y2="477" stroke="#D4D4D4" stroke-width="2"/>
+<text x="881" y="530" data-width="320" font-family="Inter" font-size="25" font-weight="700" fill="#A21CAF">20 − 10 = 10 min</text>
+<text x="80" y="637" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què revisaríeu de la qualitat de les dues activitats abans de pagar el servei?</text>
+</svg>

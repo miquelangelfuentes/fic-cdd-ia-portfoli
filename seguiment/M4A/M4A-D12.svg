@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4A · D12</title>
+<desc>Creueu l’autoria dels exemples amb la responsabilitat de corregir. Canvieu una sola decisió i localitzeu la nova posició.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Situeu la vostra activitat al mapa. Compareu qui proposa les fraccions i qui valida les respostes.</text>
+<text x="80" y="214" data-width="566" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Qui valida les respostes?</text>
+<rect x="187" y="257" width="414" height="140" fill="#F0EBFD"/>
+<text x="83" y="337" data-width="100" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Docent</text>
+<rect x="187" y="401" width="414" height="140" fill="#F4F4F4"/>
+<text x="83" y="481" data-width="100" font-family="Inter" font-size="21" font-weight="700" fill="#111111">IA</text>
+<line x1="394" y1="256" x2="394" y2="544" stroke="#FFFFFF" stroke-width="5"/>
+<line x1="187" y1="544" x2="187" y2="236" stroke="#111111" stroke-width="3"/>
+<line x1="187" y1="236" x2="194" y2="247" stroke="#111111" stroke-width="3"/>
+<line x1="187" y1="236" x2="180" y2="247" stroke="#111111" stroke-width="3"/>
+<line x1="187" y1="544" x2="631" y2="544" stroke="#111111" stroke-width="3"/>
+<line x1="631" y1="544" x2="620" y2="551" stroke="#111111" stroke-width="3"/>
+<line x1="631" y1="544" x2="620" y2="537" stroke="#111111" stroke-width="3"/>
+<circle cx="291" cy="327" r="30" fill="#6D28D9"/>
+<text x="282" y="336" data-width="43" font-family="Inter" font-size="25" font-weight="700" fill="#FFFFFF">B</text>
+<circle cx="498" cy="327" r="30" fill="#6D28D9"/>
+<text x="489" y="336" data-width="43" font-family="Inter" font-size="25" font-weight="700" fill="#FFFFFF">C</text>
+<circle cx="291" cy="471" r="30" fill="#111111"/>
+<text x="282" y="480" data-width="43" font-family="Inter" font-size="25" font-weight="700" fill="#FFFFFF">A</text>
+<circle cx="498" cy="471" r="30" fill="#111111"/>
+<text x="489" y="480" data-width="43" font-family="Inter" font-size="25" font-weight="700" fill="#FFFFFF">D</text>
+<text x="273" y="581" data-width="92" font-family="Inter" font-size="21" font-weight="400" fill="#111111">IA</text>
+<text x="456" y="581" data-width="128" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Docent</text>
+<text x="191" y="632" data-width="491" font-family="Inter" font-size="22" font-weight="700" fill="#6D28D9">Qui proposa els exemples?</text>
+<circle cx="709" cy="222" r="19" fill="#111111"/>
+<text x="701" y="229" data-width="36" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">A</text>
+<text x="751" y="228" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La IA escriu i corregeix els exercicis.</text>
+<text x="751" y="256" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El docent publica directament.</text>
+<circle cx="709" cy="321" r="19" fill="#6D28D9"/>
+<text x="701" y="328" data-width="36" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">B</text>
+<text x="751" y="327" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La IA genera exemples. El docent</text>
+<text x="751" y="355" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">comprova totes les equivalències.</text>
+<circle cx="709" cy="420" r="19" fill="#6D28D9"/>
+<text x="701" y="427" data-width="36" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">C</text>
+<text x="751" y="426" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El docent escriu les preguntes i revisa</text>
+<text x="751" y="454" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">les solucions. La IA dona format.</text>
+<circle cx="709" cy="519" r="19" fill="#111111"/>
+<text x="701" y="526" data-width="36" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">D</text>
+<text x="751" y="525" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El docent tria les fraccions i deixa</text>
+<text x="751" y="553" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">la correcció en mans de la IA.</text>
+<text x="687" y="628" data-width="518" font-family="Inter" font-size="22" font-weight="700" fill="#6D28D9">Què canvia quan passeu de D a C?</text>
+</svg>

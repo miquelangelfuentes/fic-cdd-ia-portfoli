@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4A · D9</title>
+<desc>Apliqueu tres formes de suport al mateix fragment i trieu la pregunta que demana inferir una causa.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Voleu treballar la inferència. Compareu qui tria la pregunta i qui comprova què exigeix a l’alumnat.</text>
+<rect rx="8" x="80" y="182" width="1120" height="82" fill="#F0EBFD"/>
+<text x="104" y="234" data-width="1076" font-family="Inter" font-size="25" font-weight="700" fill="#111111">«Quan va veure els bassals al pati, la Jana va tornar a buscar les botes.»</text>
+<text x="80" y="322" data-width="245" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Externalització</text>
+<text x="80" y="355" data-width="254" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Recordar</text>
+<rect x="368" y="302" width="55" height="61" fill="#6D28D9"/>
+<rect x="370" y="304" width="51" height="57" fill="#FFFFFF"/>
+<line x1="377" y1="315" x2="413" y2="315" stroke="#6D28D9" stroke-width="3"/>
+<line x1="377" y1="326" x2="413" y2="326" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="377" y1="337" x2="413" y2="337" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="377" y1="348" x2="401" y2="348" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="355" y1="313" x2="355" y2="370" stroke="#6D28D9" stroke-width="3"/>
+<line x1="355" y1="370" x2="407" y2="370" stroke="#6D28D9" stroke-width="3"/>
+<text x="482" y="322" data-width="712" font-family="Inter" font-size="21" font-weight="700" fill="#111111">L’eina desa el fragment que heu triat.</text>
+<text x="482" y="359" data-width="718" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Vosaltres decidiu què haurà de deduir el grup.</text>
+<line x1="80" y1="389" x2="1200" y2="389" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="430" data-width="245" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Delegació</text>
+<text x="80" y="463" data-width="254" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Deixar triar</text>
+<circle cx="392" cy="436" r="30" fill="#6D28D9"/>
+<text x="377" y="444" data-width="60" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">IA</text>
+<text x="482" y="430" data-width="712" font-family="Inter" font-size="21" font-weight="700" fill="#111111">L’eina proposa «Què va veure la Jana?».</text>
+<text x="482" y="467" data-width="718" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Si l’accepteu, n’hi ha prou de copiar dues paraules.</text>
+<line x1="80" y1="497" x2="1200" y2="497" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="538" data-width="245" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Augmentació</text>
+<text x="80" y="571" data-width="254" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Ampliar opcions</text>
+<line x1="353" y1="544" x2="419" y2="521" stroke="#6D28D9" stroke-width="3"/>
+<circle cx="419" cy="521" r="8" fill="#6D28D9"/>
+<line x1="353" y1="544" x2="419" y2="567" stroke="#6D28D9" stroke-width="3"/>
+<circle cx="419" cy="567" r="8" fill="#6D28D9"/>
+<circle cx="353" cy="544" r="7" fill="#6D28D9"/>
+<text x="482" y="538" data-width="712" font-family="Inter" font-size="21" font-weight="700" fill="#111111">L’eina afegeix «Per què va tornar a buscar les botes?»</text>
+<text x="482" y="575" data-width="718" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Trieu la pregunta que obliga a relacionar les dues accions.</text>
+</svg>

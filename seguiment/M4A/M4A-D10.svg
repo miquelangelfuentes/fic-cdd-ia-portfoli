@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4A · D10</title>
+<desc>Detecteu una correcció inconsistent i dissenyeu una tercera prova que permeti reproduir l’error.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Una web de repàs rebutja una solució correcta. Proveu la mateixa quantitat escrita de tres maneres.</text>
+<rect rx="8" x="80" y="185" width="603" height="401" fill="#D4D4D4"/>
+<rect rx="6" x="82" y="187" width="599" height="397" fill="#FFFFFF"/>
+<rect rx="6" x="82" y="187" width="599" height="46" fill="#F4F4F4"/>
+<circle cx="101" cy="209" r="5" fill="#6D28D9"/>
+<circle cx="119" cy="209" r="5" fill="#969696"/>
+<circle cx="137" cy="209" r="5" fill="#969696"/>
+<text x="166" y="216" data-width="508" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Web de repàs  /  Prova simulada</text>
+<line x1="80" y1="232" x2="683" y2="232" stroke="#D4D4D4" stroke-width="1"/>
+<text x="107" y="282" data-width="557" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Quina fracció de la barra està pintada?</text>
+<rect x="109" y="318" width="258" height="42" fill="#D4D4D4"/>
+<rect x="109" y="318" width="129" height="42" fill="#6D28D9"/>
+<line x1="238" y1="318" x2="238" y2="360" stroke="#FFFFFF" stroke-width="3"/>
+<rect rx="8" x="391" y="316" width="85" height="47" fill="#F0EBFD"/>
+<text x="413" y="347" data-width="68" font-family="Inter" font-size="22" font-weight="700" fill="#111111">1/2</text>
+<line x1="499" y1="337" x2="506" y2="345" stroke="#6D28D9" stroke-width="4"/>
+<line x1="506" y1="345" x2="522" y2="327" stroke="#6D28D9" stroke-width="4"/>
+<text x="530" y="346" data-width="145" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Correcta</text>
+<rect x="109" y="406" width="258" height="42" fill="#D4D4D4"/>
+<rect x="109" y="406" width="129" height="42" fill="#6D28D9"/>
+<line x1="173.5" y1="406" x2="173.5" y2="448" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="238" y1="406" x2="238" y2="448" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="302.5" y1="406" x2="302.5" y2="448" stroke="#FFFFFF" stroke-width="3"/>
+<rect rx="8" x="391" y="404" width="85" height="47" fill="#F0EBFD"/>
+<text x="413" y="435" data-width="68" font-family="Inter" font-size="22" font-weight="700" fill="#111111">2/4</text>
+<line x1="501" y1="417" x2="517" y2="433" stroke="#111111" stroke-width="4"/>
+<line x1="517" y1="417" x2="501" y2="433" stroke="#111111" stroke-width="4"/>
+<text x="530" y="434" data-width="145" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Incorrecta</text>
+<rect x="109" y="494" width="258" height="42" fill="#D4D4D4"/>
+<rect x="109" y="494" width="129" height="42" fill="#6D28D9"/>
+<line x1="152" y1="494" x2="152" y2="536" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="195" y1="494" x2="195" y2="536" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="238" y1="494" x2="238" y2="536" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="281" y1="494" x2="281" y2="536" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="324" y1="494" x2="324" y2="536" stroke="#FFFFFF" stroke-width="3"/>
+<rect rx="8" x="391" y="492" width="85" height="47" fill="#F0EBFD"/>
+<text x="413" y="523" data-width="68" font-family="Inter" font-size="22" font-weight="700" fill="#111111">3/6</text>
+<text x="530" y="522" data-width="145" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Per provar</text>
+<text x="737" y="220" data-width="468" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Diagnòstic docent</text>
+<text x="737" y="272" data-width="472" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Les tres barres tenen pintada</text>
+<text x="737" y="302" data-width="472" font-family="Inter" font-size="22" font-weight="400" fill="#111111">la mateixa superfície. Per què</text>
+<text x="737" y="332" data-width="472" font-family="Inter" font-size="22" font-weight="400" fill="#111111">la web rebutja 2/4?</text>
+<text x="737" y="397" data-width="470" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Hipòtesi per comprovar</text>
+<text x="737" y="444" data-width="470" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Potser el programa només accepta</text>
+<text x="737" y="474" data-width="470" font-family="Inter" font-size="22" font-weight="400" fill="#111111">el text «1/2». Proveu 3/6 i anoteu</text>
+<text x="737" y="504" data-width="470" font-family="Inter" font-size="22" font-weight="400" fill="#111111">què hauria de passar i què passa.</text>
+<text x="80" y="643" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Abans de publicar, reviseu també el codi, l’accés amb teclat i les dades que desa la web.</text>
+</svg>

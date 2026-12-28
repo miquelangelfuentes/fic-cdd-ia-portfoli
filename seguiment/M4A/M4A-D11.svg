@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M4A · D11</title>
+<desc>Useu un cas de fraccions per concretar la tasca, el criteri, l’ajuda i el límit que cal justificar.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Trieu una tasca habitual. Completeu la darrera columna abans de consultar cap assistent.</text>
+<text x="80" y="215" data-width="334" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Decisió</text>
+<text x="428" y="215" data-width="452" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Exemple de matemàtiques</text>
+<text x="902" y="215" data-width="286" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">La vostra tasca</text>
+<line x1="80" y1="250" x2="1200" y2="250" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="104" cy="292" r="21" fill="#6D28D9"/>
+<text x="97" y="300" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">1</text>
+<text x="150" y="299" data-width="259" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Trieu la tasca</text>
+<text x="429" y="298" data-width="437" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Preparar una fitxa de fraccions.</text>
+<rect rx="8" x="894" y="268" width="298" height="64" fill="#F0EBFD"/>
+<line x1="911" y1="313" x2="1171" y2="313" stroke="#6D28D9" stroke-width="1"/>
+<line x1="80" y1="348" x2="1200" y2="348" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="104" cy="390" r="21" fill="#6D28D9"/>
+<text x="97" y="398" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">2</text>
+<text x="150" y="397" data-width="259" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Fixeu el criteri</text>
+<text x="429" y="396" data-width="437" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Acceptar fraccions equivalents.</text>
+<rect rx="8" x="894" y="366" width="298" height="64" fill="#F0EBFD"/>
+<line x1="911" y1="411" x2="1171" y2="411" stroke="#6D28D9" stroke-width="1"/>
+<line x1="80" y1="446" x2="1200" y2="446" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="104" cy="488" r="21" fill="#6D28D9"/>
+<text x="97" y="496" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">3</text>
+<text x="150" y="495" data-width="259" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Delimiteu l’ajuda</text>
+<text x="429" y="494" data-width="437" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Demanar tres respostes possibles.</text>
+<rect rx="8" x="894" y="464" width="298" height="64" fill="#F0EBFD"/>
+<line x1="911" y1="509" x2="1171" y2="509" stroke="#6D28D9" stroke-width="1"/>
+<line x1="80" y1="544" x2="1200" y2="544" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="104" cy="586" r="21" fill="#6D28D9"/>
+<text x="97" y="594" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">4</text>
+<text x="150" y="593" data-width="259" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Justifiqueu el límit</text>
+<text x="429" y="592" data-width="437" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Revisar el retorn per evitar que</text>
+<text x="429" y="620" data-width="437" font-family="Inter" font-size="21" font-weight="400" fill="#111111">es penalitzi una resposta correcta.</text>
+<rect rx="8" x="894" y="562" width="298" height="64" fill="#F0EBFD"/>
+<line x1="911" y1="607" x2="1171" y2="607" stroke="#6D28D9" stroke-width="1"/>
+</svg>

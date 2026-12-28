@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D19</title>
+<desc>Dos grups contrasten la resposta a una acusació. Si falten esborranys, proposen escoltar l’alumne i buscar altres evidències.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Presenteu la decisió del grup. Un altre grup haurà de posar-la a prova amb una situació diferent.</text>
+<rect rx="8" x="80" y="207" width="82" height="52" fill="#6D28D9"/>
+<circle cx="102" cy="233" r="4" fill="#FFFFFF"/>
+<circle cx="121" cy="233" r="4" fill="#FFFFFF"/>
+<circle cx="140" cy="233" r="4" fill="#FFFFFF"/>
+<line x1="99" y1="258" x2="92" y2="272" stroke="#6D28D9" stroke-width="5"/>
+<line x1="92" y1="272" x2="116" y2="257" stroke="#6D28D9" stroke-width="5"/>
+<rect rx="8" x="1118" y="207" width="82" height="52" fill="#111111"/>
+<circle cx="1140" cy="233" r="4" fill="#FFFFFF"/>
+<circle cx="1159" cy="233" r="4" fill="#FFFFFF"/>
+<circle cx="1178" cy="233" r="4" fill="#FFFFFF"/>
+<line x1="1137" y1="258" x2="1130" y2="272" stroke="#111111" stroke-width="5"/>
+<line x1="1130" y1="272" x2="1154" y2="257" stroke="#111111" stroke-width="5"/>
+<text x="188" y="241" data-width="390" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Proposta del primer grup</text>
+<text x="702" y="241" data-width="410" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Objecció del segon grup</text>
+<text x="80" y="341" data-width="482" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="341">"Abans de qüestionar l’autoria, el docent</tspan> <tspan x="80" y="369">revisarà els esborranys amb l’alumne."</tspan></text>
+<text x="703" y="341" data-width="498" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="703" y="341">"I si ha escrit a mà i no ha conservat</tspan> <tspan x="703" y="369">els esborranys?"</tspan></text>
+<line x1="314" y1="406" x2="314" y2="450" stroke="#6D28D9" stroke-width="3"/>
+<line x1="949" y1="406" x2="949" y2="450" stroke="#6D28D9" stroke-width="3"/>
+<line x1="314" y1="450" x2="949" y2="450" stroke="#6D28D9" stroke-width="3"/>
+<line x1="631" y1="450" x2="631" y2="499" stroke="#6D28D9" stroke-width="3"/>
+<line x1="631" y1="499" x2="624" y2="488" stroke="#6D28D9" stroke-width="3"/>
+<line x1="631" y1="499" x2="638" y2="488" stroke="#6D28D9" stroke-width="3"/>
+<rect rx="8" x="80" y="509" width="1120" height="126" fill="#F5F5F5"/>
+<text x="105" y="554" data-width="1080" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Acord revisat per protegir el dret a una avaluació justa</text>
+<text x="105" y="602" data-width="1070" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Escoltem l’alumne i contrastem altres mostres. Expliquem el procediment abans de la tasca.</text>
+</svg>

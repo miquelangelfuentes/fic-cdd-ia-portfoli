@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D44</title>
+<desc>Cada fase aporta un document al banc del centre. Els resultats de la prova permeten revisar l’acord i iniciar el cicle següent.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Seguiu un acord des de la primera proposta fins a la revisió. Què hi afegiríeu després de provar-lo?</text>
+<circle cx="110" cy="207" r="19" fill="#881337"/>
+<text x="104" y="214" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">1</text>
+<text x="146" y="214" data-width="470" font-family="Inter" font-size="22" font-weight="700" fill="#881337">Orientacions i criteris d’ús</text>
+<text x="146" y="257" data-width="478" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="146" y="257">Acordeu qui revisarà els comentaris</tspan> <tspan x="146" y="284">i demaneu la validació del centre.</tspan></text>
+<circle cx="668" cy="207" r="19" fill="#881337"/>
+<text x="662" y="214" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">2</text>
+<text x="704" y="214" data-width="470" font-family="Inter" font-size="22" font-weight="700" fill="#881337">Aplicació dels acords</text>
+<text x="704" y="257" data-width="478" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="704" y="257">Proveu la pauta validada en dos grups.</tspan> <tspan x="704" y="284">Anoteu quines instruccions creen dubtes.</tspan></text>
+<circle cx="668" cy="501" r="19" fill="#881337"/>
+<text x="662" y="508" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">3</text>
+<text x="704" y="508" data-width="470" font-family="Inter" font-size="22" font-weight="700" fill="#881337">Aprenentatge organitzatiu</text>
+<text x="704" y="551" data-width="478" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="704" y="551">Compartiu una mostra sense dades personals</tspan> <tspan x="704" y="578">i identifiqueu què cal practicar.</tspan></text>
+<circle cx="110" cy="501" r="19" fill="#881337"/>
+<text x="104" y="508" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">4</text>
+<text x="146" y="508" data-width="470" font-family="Inter" font-size="22" font-weight="700" fill="#881337">Avaluació i millora contínua</text>
+<text x="146" y="551" data-width="478" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="146" y="551">Reviseu si la pauta ajuda a corregir errors.</tspan> <tspan x="146" y="578">Ajusteu-la i torneu-la a provar.</tspan></text>
+<rect rx="8" x="81" y="336" width="1118" height="98" fill="#F5F5F5"/>
+<rect x="105" y="351" width="54" height="67" fill="#881337"/>
+<rect x="107" y="353" width="50" height="63" fill="#FFFFFF"/>
+<line x1="115" y1="365" x2="149" y2="365" stroke="#881337" stroke-width="3"/>
+<line x1="115" y1="377" x2="149" y2="377" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="115" y1="389" x2="149" y2="389" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="115" y1="401" x2="137" y2="401" stroke="#D4D4D4" stroke-width="3"/>
+<text x="187" y="392" data-width="344" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Banc de recursos del centre</text>
+<text x="565" y="392" data-width="611" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Pauta inicial, mostres de la prova i versió revisada</text>
+<line x1="562" y1="209" x2="617" y2="209" stroke="#881337" stroke-width="3"/>
+<line x1="617" y1="209" x2="607" y2="200" stroke="#881337" stroke-width="3"/>
+<line x1="617" y1="209" x2="607" y2="218" stroke="#881337" stroke-width="3"/>
+<line x1="1167" y1="278" x2="1167" y2="323" stroke="#881337" stroke-width="3"/>
+<line x1="1167" y1="323" x2="1158" y2="312" stroke="#881337" stroke-width="3"/>
+<line x1="1167" y1="323" x2="1176" y2="312" stroke="#881337" stroke-width="3"/>
+<line x1="665" y1="602" x2="610" y2="602" stroke="#881337" stroke-width="3"/>
+<line x1="610" y1="602" x2="621" y2="593" stroke="#881337" stroke-width="3"/>
+<line x1="610" y1="602" x2="621" y2="611" stroke="#881337" stroke-width="3"/>
+<line x1="106" y1="477" x2="106" y2="452" stroke="#881337" stroke-width="3"/>
+<line x1="106" y1="452" x2="97" y2="463" stroke="#881337" stroke-width="3"/>
+<line x1="106" y1="452" x2="115" y2="463" stroke="#881337" stroke-width="3"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D53</title>
+<desc>Una pregunta de comprensió revela la resposta. El docent la reformula i posa a prova una pauta de revisió amb altres materials.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Prepareu una pauta per revisar materials creats amb IA. Proveu-la abans de decidir on la guardareu.</text>
+<rect rx="8" x="80" y="190" width="500" height="351" fill="#D4D4D4"/>
+<rect rx="8" x="82" y="192" width="496" height="347" fill="#FFFFFF"/>
+<rect rx="8" x="82" y="192" width="496" height="52" fill="#F5F5F5"/>
+<text x="103" y="226" data-width="460" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Exemple de material</text>
+<text x="104" y="295" data-width="443" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Pregunta inicial</text>
+<text x="104" y="342" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="104" y="342">"Si la causa és la sequera, quina</tspan> <tspan x="104" y="370">és la causa de la falta d’aigua?"</tspan></text>
+<line x1="145" y1="351" x2="358" y2="351" stroke="#111111" stroke-width="3"/>
+<text x="104" y="439" data-width="445" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Pregunta revisada</text>
+<text x="104" y="480" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="104" y="480">"Quina causa identifica el text?</tspan> <tspan x="104" y="508">Copia la frase que ho demostra."</tspan></text>
+<text x="637" y="221" data-width="558" font-family="Inter" font-size="23" font-weight="700" fill="#111111">La vostra pauta</text>
+<rect x="638" y="269" width="27" height="27" fill="#111111"/>
+<rect x="641" y="272" width="21" height="21" fill="#FFFFFF"/>
+<line x1="642" y1="282" x2="650" y2="290" stroke="#111111" stroke-width="4"/>
+<line x1="650" y1="290" x2="666" y2="270" stroke="#111111" stroke-width="4"/>
+<text x="687" y="291" data-width="515" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Trieu un material i preciseu què avalua.</text>
+<rect x="638" y="341" width="27" height="27" fill="#111111"/>
+<rect x="641" y="344" width="21" height="21" fill="#FFFFFF"/>
+<line x1="642" y1="354" x2="650" y2="362" stroke="#111111" stroke-width="4"/>
+<line x1="650" y1="362" x2="666" y2="342" stroke="#111111" stroke-width="4"/>
+<text x="687" y="363" data-width="515" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Comproveu la font i la privadesa.</text>
+<rect x="638" y="413" width="27" height="27" fill="#111111"/>
+<rect x="641" y="416" width="21" height="21" fill="#FFFFFF"/>
+<text x="687" y="435" data-width="515" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Reviseu si la consigna dona la resposta.</text>
+<rect x="638" y="485" width="27" height="27" fill="#111111"/>
+<rect x="641" y="488" width="21" height="21" fill="#FFFFFF"/>
+<text x="687" y="507" data-width="515" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Proveu una millora i expliqueu el canvi.</text>
+<rect rx="8" x="80" y="585" width="1120" height="64" fill="#F5F5F5"/>
+<text x="102" y="625" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Afegiu la declaració MMM per tasques. Quina part podria reutilitzar un altre docent?</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D13</title>
+<desc>El centre selecciona l’eina i el docent comprova el resultat. Una incidència pot requerir tant una rectificació docent com una correcció tècnica.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Si una eina no reconeix els exemples que aporta l’alumnat, qui pot intervenir i què ha de fer?</text>
+<rect rx="8" x="118" y="214" width="253" height="125" fill="#F5F5F5"/>
+<text x="140" y="294" data-width="204" font-family="Inter" font-size="32" font-weight="700" fill="#6D28D9">{   codi   }</text>
+<line x1="128" y1="318" x2="340" y2="318" stroke="#111111" stroke-width="4"/>
+<text x="80" y="397" data-width="359" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Proveïdor</text>
+<text x="80" y="443" data-width="349" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="80" y="443">Prova la seguretat i el</tspan> <tspan x="80" y="470">funcionament del sistema.</tspan></text>
+<line x1="531" y1="337" x2="731" y2="337" stroke="#6D28D9" stroke-width="5"/>
+<line x1="538" y1="329" x2="724" y2="329" stroke="#6D28D9" stroke-width="5"/>
+<line x1="545" y1="321" x2="717" y2="321" stroke="#6D28D9" stroke-width="5"/>
+<rect x="558" y="258" width="8" height="61" fill="#6D28D9"/>
+<line x1="552" y1="261" x2="572" y2="261" stroke="#6D28D9" stroke-width="4"/>
+<rect x="606" y="258" width="8" height="61" fill="#6D28D9"/>
+<line x1="600" y1="261" x2="620" y2="261" stroke="#6D28D9" stroke-width="4"/>
+<rect x="654" y="258" width="8" height="61" fill="#6D28D9"/>
+<line x1="648" y1="261" x2="668" y2="261" stroke="#6D28D9" stroke-width="4"/>
+<rect x="702" y="258" width="8" height="61" fill="#6D28D9"/>
+<line x1="696" y1="261" x2="716" y2="261" stroke="#6D28D9" stroke-width="4"/>
+<line x1="531" y1="248" x2="631" y2="199" stroke="#6D28D9" stroke-width="6"/>
+<line x1="631" y1="199" x2="731" y2="248" stroke="#6D28D9" stroke-width="6"/>
+<line x1="531" y1="248" x2="731" y2="248" stroke="#6D28D9" stroke-width="5"/>
+<circle cx="631" cy="228" r="9" fill="#6D28D9"/>
+<text x="465" y="397" data-width="359" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Administració i centre</text>
+<text x="465" y="443" data-width="349" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="465" y="443">Valoren si l’eina és adequada</tspan> <tspan x="465" y="470">i en fixen les condicions d’ús.</tspan></text>
+<rect x="946" y="225" width="54" height="67" fill="#6D28D9"/>
+<rect x="948" y="227" width="50" height="63" fill="#FFFFFF"/>
+<line x1="956" y1="239" x2="990" y2="239" stroke="#6D28D9" stroke-width="3"/>
+<line x1="956" y1="251" x2="990" y2="251" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="956" y1="263" x2="990" y2="263" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="956" y1="275" x2="978" y2="275" stroke="#D4D4D4" stroke-width="3"/>
+<rect x="1022" y="238" width="54" height="67" fill="#111111"/>
+<rect x="1024" y="240" width="50" height="63" fill="#FFFFFF"/>
+<line x1="1032" y1="252" x2="1066" y2="252" stroke="#111111" stroke-width="3"/>
+<line x1="1032" y1="264" x2="1066" y2="264" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="1032" y1="276" x2="1066" y2="276" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="1032" y1="288" x2="1054" y2="288" stroke="#D4D4D4" stroke-width="3"/>
+<circle cx="1077" cy="304" r="22" fill="#6D28D9"/>
+<circle cx="1077" cy="304" r="18" fill="#FFFFFF"/>
+<line x1="1092" y1="319" x2="1111" y2="338" stroke="#6D28D9" stroke-width="6"/>
+<text x="850" y="397" data-width="359" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Docent</text>
+<text x="850" y="443" data-width="349" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="850" y="443">Contrasta la proposta amb</tspan> <tspan x="850" y="470">el text i rectifica la nota.</tspan></text>
+<line x1="250" y1="526" x2="1010" y2="526" stroke="#6D28D9" stroke-width="3"/>
+<circle cx="250" cy="526" r="8" fill="#6D28D9"/>
+<circle cx="630" cy="526" r="8" fill="#6D28D9"/>
+<circle cx="1010" cy="526" r="8" fill="#6D28D9"/>
+<text x="80" y="588" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Seguiment. El docent registra l’error i el centre valora si cal comunicar-lo al proveïdor.</text>
+</svg>

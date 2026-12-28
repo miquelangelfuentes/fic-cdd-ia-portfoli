@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D45</title>
+<desc>Una orientació general es concreta amb un responsable, un termini, dues comprovacions i una actuació si hi ha dubtes.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Cinc minuts abans de classe arriba un material fet amb IA. Quin acord us ajuda a decidir si l’utilitzeu?</text>
+<text x="80" y="214" data-width="500" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Orientació inicial</text>
+<text x="80" y="277" data-width="515" font-family="Inter" font-size="25" font-weight="700" fill="#111111"><tspan x="80" y="277">"Cal fer un ús responsable dels</tspan> <tspan x="80" y="311">materials generats amb IA."</tspan></text>
+<circle cx="112" cy="399" r="22" fill="#881337"/>
+<circle cx="112" cy="399" r="18" fill="#FFFFFF"/>
+<line x1="127" y1="414" x2="146" y2="433" stroke="#881337" stroke-width="6"/>
+<text x="176" y="390" data-width="425" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què queda per decidir?</text>
+<text x="176" y="437" data-width="416" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="176" y="437">Qui revisa el material? Què passa</tspan> <tspan x="176" y="465">si no hi ha temps per fer-ho?</tspan></text>
+<line x1="604" y1="186" x2="604" y2="559" stroke="#D4D4D4" stroke-width="2"/>
+<text x="655" y="214" data-width="537" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Proposta de criteri</text>
+<line x1="658" y1="273" x2="666" y2="281" stroke="#881337" stroke-width="4"/>
+<line x1="666" y1="281" x2="682" y2="261" stroke="#881337" stroke-width="4"/>
+<text x="701" y="277" data-width="494" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Qui i quan</text>
+<text x="701" y="313" data-width="494" font-family="Inter" font-size="20" font-weight="400" fill="#111111">El docent responsable, abans de la classe.</text>
+<line x1="658" y1="383" x2="666" y2="391" stroke="#881337" stroke-width="4"/>
+<line x1="666" y1="391" x2="682" y2="371" stroke="#881337" stroke-width="4"/>
+<text x="701" y="387" data-width="494" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Què comprova</text>
+<text x="701" y="423" data-width="494" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="701" y="423">Contrasta les dades amb la font i verifica</tspan> <tspan x="701" y="450">que l’activitat treballa l’objectiu previst.</tspan></text>
+<line x1="658" y1="493" x2="666" y2="501" stroke="#881337" stroke-width="4"/>
+<line x1="666" y1="501" x2="682" y2="481" stroke="#881337" stroke-width="4"/>
+<text x="701" y="497" data-width="494" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Si no ho pot comprovar</text>
+<text x="701" y="533" data-width="494" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="701" y="533">Ajornarà l’ús del material o farà servir</tspan> <tspan x="701" y="560">una activitat ja revisada.</tspan></text>
+<rect rx="8" x="80" y="594" width="1120" height="64" fill="#F5F5F5"/>
+<text x="102" y="634" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Proveu el criteri amb una altra situació. Dos docents arribarien a la mateixa decisió?</text>
+</svg>

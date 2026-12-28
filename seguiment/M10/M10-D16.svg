@@ -3,21 +3,21 @@
 <desc>En el curs, el docent contrasta criteris amb altres persones. Tot sol, adapta la pauta i en comprova el resultat amb dos textos.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Combineu un curs i una prova pel vostre compte. Decidiu què us aporta cada modalitat.</text>
 <text x="80" y="217" data-width="510" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Formació organitzada</text>
-<circle cx="125" cy="290" r="8" fill="#111111"/>
-<line x1="125" y1="302" x2="125" y2="325" stroke="#111111" stroke-width="4"/>
-<line x1="110" y1="310" x2="140" y2="310" stroke="#111111" stroke-width="4"/>
-<line x1="125" y1="325" x2="113" y2="340" stroke="#111111" stroke-width="4"/>
-<line x1="125" y1="325" x2="137" y2="340" stroke="#111111" stroke-width="4"/>
-<circle cx="195" cy="290" r="8" fill="#15803D"/>
-<line x1="195" y1="302" x2="195" y2="325" stroke="#15803D" stroke-width="4"/>
-<line x1="180" y1="310" x2="210" y2="310" stroke="#15803D" stroke-width="4"/>
-<line x1="195" y1="325" x2="183" y2="340" stroke="#15803D" stroke-width="4"/>
-<line x1="195" y1="325" x2="207" y2="340" stroke="#15803D" stroke-width="4"/>
-<circle cx="265" cy="290" r="8" fill="#111111"/>
-<line x1="265" y1="302" x2="265" y2="325" stroke="#111111" stroke-width="4"/>
-<line x1="250" y1="310" x2="280" y2="310" stroke="#111111" stroke-width="4"/>
-<line x1="265" y1="325" x2="253" y2="340" stroke="#111111" stroke-width="4"/>
-<line x1="265" y1="325" x2="277" y2="340" stroke="#111111" stroke-width="4"/>
+<rect rx="8" x="98" y="244" width="179" height="93" fill="#D4D4D4"/>
+<rect rx="8" x="100" y="246" width="175" height="89" fill="#FFFFFF"/>
+<rect rx="8" x="99" y="245" width="177" height="20" fill="#15803D"/>
+<rect x="111" y="274" width="22" height="20" fill="#D4D4D4"/>
+<rect x="111" y="304" width="22" height="20" fill="#D4D4D4"/>
+<rect x="143" y="274" width="22" height="20" fill="#D4D4D4"/>
+<rect x="143" y="304" width="22" height="20" fill="#D4D4D4"/>
+<rect x="175" y="274" width="22" height="20" fill="#15803D"/>
+<rect x="175" y="304" width="22" height="20" fill="#15803D"/>
+<rect x="207" y="274" width="22" height="20" fill="#D4D4D4"/>
+<rect x="207" y="304" width="22" height="20" fill="#D4D4D4"/>
+<rect x="239" y="274" width="22" height="20" fill="#D4D4D4"/>
+<rect x="239" y="304" width="22" height="20" fill="#D4D4D4"/>
+<line x1="125" y1="236" x2="125" y2="253" stroke="#111111" stroke-width="5"/>
+<line x1="240" y1="236" x2="240" y2="253" stroke="#111111" stroke-width="5"/>
 <line x1="80" y1="353" x2="308" y2="353" stroke="#111111" stroke-width="4"/>
 <rect x="380" y="270" width="54" height="67" fill="#15803D"/>
 <rect x="382" y="272" width="50" height="63" fill="#FFFFFF"/>
@@ -36,11 +36,12 @@
 <line x1="80" y1="525" x2="588" y2="525" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="570" data-width="512" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="570">Consulteu el calendari, el tipus de suport</tspan> <tspan x="80" y="598">i les condicions per obtenir el certificat.</tspan></text>
 <text x="670" y="217" data-width="510" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Aprenentatge autònom</text>
-<circle cx="710" cy="283" r="8" fill="#15803D"/>
-<line x1="710" y1="295" x2="710" y2="318" stroke="#15803D" stroke-width="4"/>
-<line x1="695" y1="303" x2="725" y2="303" stroke="#15803D" stroke-width="4"/>
-<line x1="710" y1="318" x2="698" y2="333" stroke="#15803D" stroke-width="4"/>
-<line x1="710" y1="318" x2="722" y2="333" stroke="#15803D" stroke-width="4"/>
+<circle cx="710" cy="303" r="41" fill="#15803D"/>
+<circle cx="710" cy="303" r="37" fill="#FFFFFF"/>
+<line x1="692" y1="325" x2="728" y2="281" stroke="#111111" stroke-width="5"/>
+<line x1="728" y1="281" x2="724" y2="299" stroke="#111111" stroke-width="4"/>
+<line x1="728" y1="281" x2="711" y2="287" stroke="#111111" stroke-width="4"/>
+<circle cx="710" cy="303" r="6" fill="#15803D"/>
 <rect x="821" y="271" width="54" height="67" fill="#111111"/>
 <rect x="823" y="273" width="50" height="63" fill="#FFFFFF"/>
 <line x1="831" y1="285" x2="865" y2="285" stroke="#111111" stroke-width="3"/>

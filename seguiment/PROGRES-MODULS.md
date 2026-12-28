@@ -1,6 +1,6 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**En curs: M11.** Comenceu per la D1 de la còpia vigent i llegiu les 55 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
+**Revisió completada.** Els 12 mòduls de treball estan revisats. M1 i M8 són les referències. El M11 té 59 diapositives després d’ampliar el bloc de pràctiques. No queda cap mòdul pendent.
 
 **Auditoria prèvia obligatòria.** Llegiu el llibre vigent i contrasteu els punts de la [llista de control i auditoria dels nou mòduls](AUDITORIA-ESTIL.md). Apliqueu cometes dobles rectes, també dins dels grups i als SVG. Cada paràgraf ha de tenir una sola capsa editable. Integreu la síntesi al text inicial i conserveu fonts i activitats.
 
@@ -10,7 +10,7 @@
 
 Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar 179 diapositives amb gràfics editables, 138 de les quals van rebre SVG nous. Hi havia [49 fotografies d’Unsplash diferents](UNSPLASH.csv). Es van revisar les previsualitzacions de Google Slides i es van reajustar 129 composicions. El recompte inicial serveix per localitzar el material. La revisió de varietat gràfica queda oberta perquè es van repetir massa les seqüències d’icones, les fletxes i les composicions de gràfic superior amb text a sota.
 
-**Nova revisió: 11 de 12 mòduls completats.** M1 i M8 són models de consulta. El M9 de referència també orienta el disseny gràfic. Consulteu-ne les D14, D24, D32 i D43. El M9 de treball és un fitxer diferent. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
+**Nova revisió: 12 de 12 mòduls completats.** M1 i M8 són models de consulta. El M9 de referència també orienta el disseny gràfic. Consulteu-ne les D14, D24, D32 i D43. El M9 de treball és un fitxer diferent. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
 
 | Mòdul | Estat | Diapositives | Amb gràfic inicial | Fotos inicials | Revisió visual nova | D amb gràfic al punt de partida |
 |---|---|---:|---:|---:|---:|---|
@@ -25,7 +25,7 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 | [M6](M6.md) | Revisat | 45 | 12 | 4 | 45/45 | 8, 10, 11, 14, 15, 18, 19, 20, 25, 28, 33, 39 |
 | [M7](M7.md) | Revisat | 44 | 12 | 3 | 44/44 | 9, 11, 12, 13, 18, 21, 22, 23, 24, 25, 26, 27 |
 | [M9](M9.md) | Revisat | 50 | 12 | 3 | 50/50 | 8, 11, 12, 15, 26, 29, 33, 34, 44, 47, 48, 49 |
-| M11 | En curs | 55 | 15 | 3 | 0/55 | 8, 9, 10, 11, 12, 14, 19, 20, 23, 25, 33, 34, 38, 41, 44 |
+| [M11](M11.md) | Revisat | 55 | 15 | 3 | 59/59 | 8, 9, 10, 11, 12, 14, 19, 20, 23, 25, 33, 34, 38, 41, 44 |
 | [M1](M1.md) | Referència | 46 | 14 | 8 | 46/46 | 10, 11, 13, 15, 18, 19, 21, 30, 32, 34, 35, 36, 40, 44 |
 | M8 | Referència | 59 | 16 | 3 | — | 9, 10, 14, 18, 23, 27, 28, 29, 31, 32, 39, 40, 44, 45, 48, 52 |
 
@@ -70,8 +70,11 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 
 - **M7 revisat.** [Fitxa i SVG](M7.md). 44 diapositives revisades i 28 gràfics amb 1151 elements natius. Tres fotos gratuïtes amb llicència Unsplash. Continueu a la D1 de les 50 del M9 de treball. Conserveu intacte el M9 de referència.
 
-- **M9 de treball revisat.** [Gràfics i acabats](M9.md). Revisió visual de les 50 diapositives, amb intervenció centrada en els 12 gràfics indicats i les cantonades. Continueu a la D1 del M11.
+- **M9 de treball revisat.** [Gràfics i acabats](M9.md). Revisió visual de les 50 diapositives, amb intervenció centrada en els 12 gràfics indicats i les cantonades.
 
-- **M1, revisió específica de referència.** [Gràfics i acabats](M1.md). Revisades les 46 diapositives i els 14 gràfics. Es manté el còmput d’11 de 12 mòduls. El M11 queda pendent.
+- **M1, revisió específica de referència.** [Gràfics i acabats](M1.md). Revisades les 46 diapositives i els 14 gràfics.
 
-- **M10, nova revisió en català.** [Fitxa i fonts](M10.md). 52 diapositives revisades, 21 SVG amb 709 peces natives i dos gràfics previs conservats. Les D25 i D27 treballen en català. El M11 continua pendent des de la D1.
+- **M10, nova revisió en català.** [Fitxa i fonts](M10.md). 52 diapositives revisades, 21 SVG amb 709 peces natives i dos gràfics previs conservats. Les D25 i D27 treballen en català.
+
+- **M11 revisat.** [Fitxa i SVG](M11.md). 55 diapositives inicials i 59 finals. 27 gràfics amb 1044 peces natives. Les D55 a D58 distingeixen les evidències per a la carpeta personal de les aportacions a l’estratègia digital del centre. Actualitzada la foto de D50. Les dues notícies d’Associated Press de D17 han bloquejat la comprovació automàtica.
+- **Ajust gràfic transversal sol·licitat.** Al [M7](M7.md) s’han substituït les figures humanes repetides a D9, D12, D14, D19, D27 i D41. Al [M10](M10.md), a D16 i D49. S’han conservat la resta de diapositives i les destinacions dels enllaços. El M8 queda intacte.

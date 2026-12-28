@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D52</title>
+<desc>Una correcció lingüística i la generació d’una resposta completa exigeixen explicacions diferents. El grup revisa què ha de declarar l’autor.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Proveu el mateix acord amb dos casos. Si el grup discrepa, localitzeu la paraula que falta concretar.</text>
+<rect rx="8" x="80" y="188" width="203" height="46" fill="#111111"/>
+<text x="96" y="219" data-width="177" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Acord de prova</text>
+<text x="312" y="220" data-width="884" font-family="Inter" font-size="24" font-weight="700" fill="#111111">"Expliqueu com heu utilitzat la IA i quina part heu revisat."</text>
+<rect x="80" y="300" width="54" height="67" fill="#111111"/>
+<rect x="82" y="302" width="50" height="63" fill="#FFFFFF"/>
+<line x1="90" y1="314" x2="124" y2="314" stroke="#111111" stroke-width="3"/>
+<line x1="90" y1="326" x2="124" y2="326" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="90" y1="338" x2="124" y2="338" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="90" y1="350" x2="112" y2="350" stroke="#D4D4D4" stroke-width="3"/>
+<text x="165" y="325" data-width="413" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Cas A. Correcció</text>
+<text x="165" y="367" data-width="427" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="165" y="367">L’alumne redacta el text. La IA</tspan> <tspan x="165" y="395">hi detecta faltes.</tspan></text>
+<line x1="80" y1="442" x2="605" y2="442" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="495" data-width="530" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què ha decidit l’alumne?</text>
+<text x="80" y="540" data-width="522" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="540">Demaneu un exemple de correcció</tspan> <tspan x="80" y="568">que hagi acceptat o descartat.</tspan></text>
+<rect x="663" y="300" width="54" height="67" fill="#111111"/>
+<rect x="665" y="302" width="50" height="63" fill="#FFFFFF"/>
+<line x1="673" y1="314" x2="707" y2="314" stroke="#111111" stroke-width="3"/>
+<line x1="673" y1="326" x2="707" y2="326" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="673" y1="338" x2="707" y2="338" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="673" y1="350" x2="695" y2="350" stroke="#D4D4D4" stroke-width="3"/>
+<text x="748" y="325" data-width="413" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Cas B. Primer esborrany</text>
+<text x="748" y="367" data-width="427" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="748" y="367">La IA escriu el text. L’alumne</tspan> <tspan x="748" y="395">canvia el títol.</tspan></text>
+<line x1="663" y1="442" x2="1188" y2="442" stroke="#D4D4D4" stroke-width="2"/>
+<text x="663" y="495" data-width="530" font-family="Inter" font-size="22" font-weight="700" fill="#111111">La tasca demanava redactar?</text>
+<text x="663" y="540" data-width="522" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="663" y="540">Reviseu si hi ha proves suficients per</tspan> <tspan x="663" y="568">valorar l’escriptura de l’alumne.</tspan></text>
+<rect rx="8" x="80" y="597" width="1120" height="64" fill="#F5F5F5"/>
+<text x="102" y="637" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Concreteu què es permet, què cal declarar i qui revisarà els casos dubtosos.</text>
+</svg>

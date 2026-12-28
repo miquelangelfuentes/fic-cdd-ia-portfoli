@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D41</title>
+<desc>Vuit àmbits convergeixen en un cas. Els quatre de l’esquerra orienten la preparació i els de la dreta ajuden a revisar la pràctica.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Un docent vol fer servir IA per comentar escrits. Quins acords del centre ha de consultar?</text>
+<text x="80" y="212" data-width="385" font-family="Inter" font-size="21" font-weight="700" fill="#881337">Ús segur de la IA</text>
+<text x="80" y="249" data-width="393" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Quines dades compartim?</text>
+<line x1="481" y1="220" x2="633" y2="389" stroke="#D4D4D4" stroke-width="3"/>
+<circle cx="481" cy="220" r="7" fill="#881337"/>
+<text x="80" y="321" data-width="385" font-family="Inter" font-size="21" font-weight="700" fill="#881337">Ús ètic i crític de la IA</text>
+<text x="80" y="358" data-width="393" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Qui podria quedar en desavantatge?</text>
+<line x1="481" y1="329" x2="633" y2="389" stroke="#D4D4D4" stroke-width="3"/>
+<circle cx="481" cy="329" r="7" fill="#881337"/>
+<text x="80" y="430" data-width="385" font-family="Inter" font-size="21" font-weight="700" fill="#881337"><tspan x="80" y="430">Agència humana i</tspan> <tspan x="80" y="458">rendició de comptes</tspan></text>
+<text x="80" y="490" data-width="393" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Qui respon de la decisió?</text>
+<line x1="481" y1="438" x2="633" y2="389" stroke="#D4D4D4" stroke-width="3"/>
+<circle cx="481" cy="438" r="7" fill="#881337"/>
+<text x="80" y="539" data-width="385" font-family="Inter" font-size="21" font-weight="700" fill="#881337">Disseny didàctic amb IA</text>
+<text x="80" y="576" data-width="393" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Què ha de fer l’alumne?</text>
+<line x1="481" y1="547" x2="633" y2="389" stroke="#D4D4D4" stroke-width="3"/>
+<circle cx="481" cy="547" r="7" fill="#881337"/>
+<text x="810" y="212" data-width="385" font-family="Inter" font-size="21" font-weight="700" fill="#881337">Transparència i autoria</text>
+<text x="810" y="249" data-width="393" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Com expliquem l’ús de la IA?</text>
+<line x1="785" y1="220" x2="633" y2="389" stroke="#D4D4D4" stroke-width="3"/>
+<circle cx="785" cy="220" r="7" fill="#881337"/>
+<text x="810" y="321" data-width="385" font-family="Inter" font-size="21" font-weight="700" fill="#881337">Personalització de l’aprenentatge</text>
+<text x="810" y="358" data-width="393" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Quins suports podem adaptar?</text>
+<line x1="785" y1="329" x2="633" y2="389" stroke="#D4D4D4" stroke-width="3"/>
+<circle cx="785" cy="329" r="7" fill="#881337"/>
+<text x="810" y="430" data-width="385" font-family="Inter" font-size="21" font-weight="700" fill="#881337">Desenvolupament professional</text>
+<text x="810" y="467" data-width="393" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Què ens cal aprendre?</text>
+<line x1="785" y1="438" x2="633" y2="389" stroke="#D4D4D4" stroke-width="3"/>
+<circle cx="785" cy="438" r="7" fill="#881337"/>
+<text x="810" y="539" data-width="385" font-family="Inter" font-size="21" font-weight="700" fill="#881337">Avaluació i analítica de dades</text>
+<text x="810" y="576" data-width="393" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Què justifica la nota?</text>
+<line x1="785" y1="547" x2="633" y2="389" stroke="#D4D4D4" stroke-width="3"/>
+<circle cx="785" cy="547" r="7" fill="#881337"/>
+<circle cx="633" cy="389" r="118" fill="#881337"/>
+<circle cx="633" cy="389" r="110" fill="#FFFFFF"/>
+<rect x="602" y="313" width="54" height="67" fill="#881337"/>
+<rect x="604" y="315" width="50" height="63" fill="#FFFFFF"/>
+<line x1="612" y1="327" x2="646" y2="327" stroke="#881337" stroke-width="3"/>
+<line x1="612" y1="339" x2="646" y2="339" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="612" y1="351" x2="646" y2="351" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="612" y1="363" x2="634" y2="363" stroke="#D4D4D4" stroke-width="3"/>
+<text x="551" y="423" data-width="182" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Comentaris</text>
+<text x="559" y="451" data-width="180" font-family="Inter" font-size="22" font-weight="700" fill="#111111">als escrits</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D12</title>
+<desc>El docent decideix si usa l’eina, comprova la proposta, assumeix la decisió i explica com es pot revisar.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">La IA proposa un 6 perquè no troba cap exemple. El docent en localitza un al segon paràgraf.</text>
+<rect rx="8" x="80" y="195" width="483" height="395" fill="#D4D4D4"/>
+<rect rx="8" x="82" y="197" width="479" height="391" fill="#FFFFFF"/>
+<rect rx="8" x="82" y="197" width="479" height="52" fill="#F5F5F5"/>
+<text x="103" y="231" data-width="443" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Fragment fictici de l’escrit</text>
+<text x="108" y="300" data-width="428" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"Necessitem més ombra al pati."</text>
+<rect rx="8" x="105" y="335" width="432" height="108" fill="#F5F5F5"/>
+<text x="123" y="378" data-width="404" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="123" y="378">"Per exemple, al migdia ningú pot</tspan> <tspan x="123" y="405">seure al banc perquè hi toca el sol."</tspan></text>
+<line x1="108" y1="481" x2="530" y2="481" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="115" y1="522" x2="133" y2="540" stroke="#111111" stroke-width="4"/>
+<line x1="115" y1="540" x2="133" y2="522" stroke="#111111" stroke-width="4"/>
+<text x="153" y="539" data-width="384" font-family="Inter" font-size="21" font-weight="700" fill="#111111">La IA diu que falten exemples.</text>
+<circle cx="633" cy="210" r="19" fill="#6D28D9"/>
+<text x="627" y="217" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">1</text>
+<text x="671" y="217" data-width="529" font-family="Inter" font-size="22" font-weight="700" fill="#6D28D9">Agència humana</text>
+<text x="671" y="255" data-width="529" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Decidiu si necessiteu la IA per a la tasca.</text>
+<circle cx="633" cy="319" r="19" fill="#6D28D9"/>
+<text x="627" y="326" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">2</text>
+<text x="671" y="326" data-width="529" font-family="Inter" font-size="22" font-weight="700" fill="#6D28D9">Supervisió humana</text>
+<text x="671" y="364" data-width="529" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Rellegiu el text i contrasteu-lo amb la rúbrica.</text>
+<circle cx="633" cy="428" r="19" fill="#6D28D9"/>
+<text x="627" y="435" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">3</text>
+<text x="671" y="435" data-width="529" font-family="Inter" font-size="22" font-weight="700" fill="#6D28D9">Responsabilitat</text>
+<text x="671" y="473" data-width="529" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Determineu la nota i justifiqueu-la amb proves.</text>
+<circle cx="633" cy="537" r="19" fill="#6D28D9"/>
+<text x="627" y="544" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">4</text>
+<text x="671" y="544" data-width="529" font-family="Inter" font-size="22" font-weight="700" fill="#6D28D9">Rendició de comptes</text>
+<text x="671" y="582" data-width="529" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Expliqueu la decisió i com es pot reclamar.</text>
+</svg>

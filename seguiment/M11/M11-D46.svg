@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D46</title>
+<desc>Quatre carpetes vinculen els àmbits amb els grups de treball. Cada grup prioritza una necessitat i comparteix el criteri que proposa.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Repartiu els vuit àmbits entre quatre grups. Cada grup proposarà un o dos criteris a partir de la diagnosi.</text>
+<rect rx="8" x="80" y="204" width="54.9" height="34" fill="#111111"/>
+<rect rx="8" x="80" y="225" width="122" height="88" fill="#111111"/>
+<rect rx="8" x="86" y="231" width="110" height="76" fill="#FFFFFF"/>
+<rect x="98" y="244" width="46" height="39" fill="#D4D4D4"/>
+<rect x="100" y="246" width="42" height="35" fill="#FFFFFF"/>
+<rect x="117" y="253" width="46" height="39" fill="#D4D4D4"/>
+<rect x="119" y="255" width="42" height="35" fill="#FFFFFF"/>
+<rect x="136" y="262" width="46" height="39" fill="#D4D4D4"/>
+<rect x="138" y="264" width="42" height="35" fill="#FFFFFF"/>
+<rect rx="8" x="80" y="259.59000000000003" width="122" height="53.41" fill="#111111"/>
+<text x="130" y="298" data-width="46" font-family="Inter" font-size="26" font-weight="700" fill="#FFFFFF">1</text>
+<text x="231" y="232" data-width="395" font-family="Inter" font-size="22" font-weight="700" fill="#881337">Ús segur i ètic</text>
+<text x="231" y="278" data-width="383" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Seguretat i ús ètic i crític de la IA.</text>
+<rect rx="8" x="666" y="204" width="54.9" height="34" fill="#881337"/>
+<rect rx="8" x="666" y="225" width="122" height="88" fill="#881337"/>
+<rect rx="8" x="672" y="231" width="110" height="76" fill="#FFFFFF"/>
+<rect x="684" y="244" width="46" height="39" fill="#D4D4D4"/>
+<rect x="686" y="246" width="42" height="35" fill="#FFFFFF"/>
+<rect x="703" y="253" width="46" height="39" fill="#D4D4D4"/>
+<rect x="705" y="255" width="42" height="35" fill="#FFFFFF"/>
+<rect x="722" y="262" width="46" height="39" fill="#D4D4D4"/>
+<rect x="724" y="264" width="42" height="35" fill="#FFFFFF"/>
+<rect rx="8" x="666" y="259.59000000000003" width="122" height="53.41" fill="#881337"/>
+<text x="716" y="298" data-width="46" font-family="Inter" font-size="26" font-weight="700" fill="#FFFFFF">2</text>
+<text x="817" y="232" data-width="395" font-family="Inter" font-size="22" font-weight="700" fill="#881337">Ús per part de l’alumnat</text>
+<text x="817" y="278" data-width="383" font-family="Inter" font-size="19" font-weight="400" fill="#111111"><tspan x="817" y="278">Disseny didàctic i personalització</tspan> <tspan x="817" y="304">de l’aprenentatge.</tspan></text>
+<rect rx="8" x="80" y="389" width="54.9" height="34" fill="#881337"/>
+<rect rx="8" x="80" y="410" width="122" height="88" fill="#881337"/>
+<rect rx="8" x="86" y="416" width="110" height="76" fill="#FFFFFF"/>
+<rect x="98" y="429" width="46" height="39" fill="#D4D4D4"/>
+<rect x="100" y="431" width="42" height="35" fill="#FFFFFF"/>
+<rect x="117" y="438" width="46" height="39" fill="#D4D4D4"/>
+<rect x="119" y="440" width="42" height="35" fill="#FFFFFF"/>
+<rect x="136" y="447" width="46" height="39" fill="#D4D4D4"/>
+<rect x="138" y="449" width="42" height="35" fill="#FFFFFF"/>
+<rect rx="8" x="80" y="444.59000000000003" width="122" height="53.41" fill="#881337"/>
+<text x="130" y="483" data-width="46" font-family="Inter" font-size="26" font-weight="700" fill="#FFFFFF">3</text>
+<text x="231" y="417" data-width="395" font-family="Inter" font-size="22" font-weight="700" fill="#881337">Pràctica docent</text>
+<text x="231" y="463" data-width="383" font-family="Inter" font-size="19" font-weight="400" fill="#111111"><tspan x="231" y="463">Agència humana i rendició de comptes.</tspan> <tspan x="231" y="489">Avaluació i analítica de dades.</tspan></text>
+<rect rx="8" x="666" y="389" width="54.9" height="34" fill="#111111"/>
+<rect rx="8" x="666" y="410" width="122" height="88" fill="#111111"/>
+<rect rx="8" x="672" y="416" width="110" height="76" fill="#FFFFFF"/>
+<rect x="684" y="429" width="46" height="39" fill="#D4D4D4"/>
+<rect x="686" y="431" width="42" height="35" fill="#FFFFFF"/>
+<rect x="703" y="438" width="46" height="39" fill="#D4D4D4"/>
+<rect x="705" y="440" width="42" height="35" fill="#FFFFFF"/>
+<rect x="722" y="447" width="46" height="39" fill="#D4D4D4"/>
+<rect x="724" y="449" width="42" height="35" fill="#FFFFFF"/>
+<rect rx="8" x="666" y="444.59000000000003" width="122" height="53.41" fill="#111111"/>
+<text x="716" y="483" data-width="46" font-family="Inter" font-size="26" font-weight="700" fill="#FFFFFF">4</text>
+<text x="817" y="417" data-width="395" font-family="Inter" font-size="22" font-weight="700" fill="#881337">Cultura de centre</text>
+<text x="817" y="463" data-width="383" font-family="Inter" font-size="19" font-weight="400" fill="#111111"><tspan x="817" y="463">Transparència i autoria.</tspan> <tspan x="817" y="489">Desenvolupament professional.</tspan></text>
+<rect rx="8" x="80" y="579" width="1120" height="64" fill="#F5F5F5"/>
+<text x="102" y="619" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Anoteu la proposta a la fitxa següent. Quin problema resol i com comprovareu si funciona?</text>
+</svg>

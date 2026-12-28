@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D48</title>
+<desc>La proposta es registra en un document compartit. Després de la validació, s’explica a la comunitat i se’n revisa l’aplicació.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Passeu de les propostes dels grups a un acord que es pugui aplicar i revisar al centre.</text>
+<text x="80" y="214" data-width="302" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Fase</text>
+<text x="398" y="214" data-width="412" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Acció</text>
+<text x="826" y="214" data-width="378" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Evidència</text>
+<line x1="80" y1="242" x2="1200" y2="242" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="280" data-width="296" font-family="Inter" font-size="20" font-weight="700" fill="#111111">1. Recollida</text>
+<text x="398" y="280" data-width="406" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="398" y="280">Reuniu les propostes i assenyaleu</tspan> <tspan x="398" y="307">els punts de desacord.</tspan></text>
+<text x="826" y="280" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="826" y="280">Document compartit amb les</tspan> <tspan x="826" y="307">versions de cada grup.</tspan></text>
+<line x1="80" y1="341" x2="1200" y2="341" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="379" data-width="296" font-family="Inter" font-size="20" font-weight="700" fill="#111111">2. Validació</text>
+<text x="398" y="379" data-width="406" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="398" y="379">Presenteu la proposta als òrgans</tspan> <tspan x="398" y="406">competents del centre.</tspan></text>
+<text x="826" y="379" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="826" y="379">Acord validat o canvis que</tspan> <tspan x="826" y="406">encara cal introduir.</tspan></text>
+<line x1="80" y1="440" x2="1200" y2="440" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="478" data-width="296" font-family="Inter" font-size="20" font-weight="700" fill="#111111">3. Aplicació</text>
+<text x="398" y="478" data-width="406" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="398" y="478">Expliqueu l’acord a la comunitat</tspan> <tspan x="398" y="505">i assageu-lo amb un cas.</tspan></text>
+<text x="826" y="478" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="826" y="478">Exemple resolt i persona</tspan> <tspan x="826" y="505">de contacte per als dubtes.</tspan></text>
+<line x1="80" y1="539" x2="1200" y2="539" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="577" data-width="296" font-family="Inter" font-size="20" font-weight="700" fill="#111111">4. Seguiment</text>
+<text x="398" y="577" data-width="406" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="398" y="577">Fixeu una data per revisar els casos</tspan> <tspan x="398" y="604">que han generat dubtes.</tspan></text>
+<text x="826" y="577" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="826" y="577">Canvis en la pauta i necessitats</tspan> <tspan x="826" y="604">de formació.</tspan></text>
+</svg>

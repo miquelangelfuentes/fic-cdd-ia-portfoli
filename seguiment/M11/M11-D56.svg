@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D56</title>
+<desc>La graella creua dues decisions. Els quatre exemples mostren les opcions de tria. El potencial per al centre requereix contrastar la necessitat amb altres docents.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Situeu cada pràctica a la graella. Compareu la tria amb un company i justifiqueu-la amb una evidència.</text>
+<text x="80" y="214" data-width="278" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Mostra el meu progrés?</text>
+<text x="388" y="214" data-width="791" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Respon a una necessitat de l’estratègia digital del centre?</text>
+<text x="399" y="270" data-width="330" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Encara no</text>
+<text x="829" y="270" data-width="300" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Sí</text>
+<line x1="80" y1="291" x2="1200" y2="291" stroke="#111111" stroke-width="2"/>
+<line x1="342" y1="251" x2="342" y2="575" stroke="#111111" stroke-width="2"/>
+<line x1="766" y1="251" x2="766" y2="575" stroke="#111111" stroke-width="2"/>
+<line x1="80" y1="433" x2="1200" y2="433" stroke="#111111" stroke-width="2"/>
+<text x="84" y="347" data-width="243" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Sí</text>
+<text x="84" y="387" data-width="245" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Puc explicar el canvi.</text>
+<text x="84" y="488" data-width="243" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Encara no</text>
+<text x="84" y="528" data-width="245" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Falta una prova pròpia.</text>
+<text x="369" y="337" data-width="390" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Carpeta personal</text>
+<text x="369" y="376" data-width="382" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="369" y="376">Dos comentaris meus mostren</tspan> <tspan x="369" y="403">com he après a donar pistes.</tspan></text>
+<text x="793" y="337" data-width="390" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Totes dues finalitats</text>
+<text x="793" y="376" data-width="382" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="793" y="376">He provat una pauta que també</tspan> <tspan x="793" y="403">necessiten altres cicles.</tspan></text>
+<text x="369" y="479" data-width="390" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Pendent de revisió</text>
+<text x="369" y="518" data-width="382" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="369" y="518">Tinc un esborrany sense provar</tspan> <tspan x="369" y="545">ni vincular a cap necessitat.</tspan></text>
+<text x="793" y="479" data-width="390" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Proposta per al centre</text>
+<text x="793" y="518" data-width="382" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="793" y="518">Una plantilla útil per al claustre</tspan> <tspan x="793" y="545">que encara no he aplicat.</tspan></text>
+<rect rx="8" x="80" y="594" width="1120" height="64" fill="#F5F5F5"/>
+<text x="102" y="634" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">La tria és provisional. Quina prova o conversa us faria canviar una pràctica de lloc?</text>
+</svg>

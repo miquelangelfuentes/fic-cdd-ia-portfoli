@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D58</title>
+<desc>El grup relaciona una pauta de revisió amb un objectiu del centre. Acorda una prova, un responsable i un indicador abans de proposar-ne la incorporació.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu una pràctica vinculada a l’estratègia digital del centre i proposeu com provar-la.</text>
+<text x="80" y="211" data-width="522" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Prioritat compartida</text>
+<text x="80" y="260" data-width="500" font-family="Inter" font-size="24" font-weight="700" fill="#111111"><tspan x="80" y="260">Millorar la revisió dels materials</tspan> <tspan x="80" y="292">creats amb IA.</tspan></text>
+<line x1="84" y1="488" x2="284" y2="488" stroke="#111111" stroke-width="5"/>
+<line x1="91" y1="480" x2="277" y2="480" stroke="#111111" stroke-width="5"/>
+<line x1="98" y1="472" x2="270" y2="472" stroke="#111111" stroke-width="5"/>
+<rect x="111" y="409" width="8" height="61" fill="#111111"/>
+<line x1="105" y1="412" x2="125" y2="412" stroke="#111111" stroke-width="4"/>
+<rect x="159" y="409" width="8" height="61" fill="#111111"/>
+<line x1="153" y1="412" x2="173" y2="412" stroke="#111111" stroke-width="4"/>
+<rect x="207" y="409" width="8" height="61" fill="#111111"/>
+<line x1="201" y1="412" x2="221" y2="412" stroke="#111111" stroke-width="4"/>
+<rect x="255" y="409" width="8" height="61" fill="#111111"/>
+<line x1="249" y1="412" x2="269" y2="412" stroke="#111111" stroke-width="4"/>
+<line x1="84" y1="399" x2="184" y2="350" stroke="#111111" stroke-width="6"/>
+<line x1="184" y1="350" x2="284" y2="399" stroke="#111111" stroke-width="6"/>
+<line x1="84" y1="399" x2="284" y2="399" stroke="#111111" stroke-width="5"/>
+<circle cx="184" cy="379" r="9" fill="#111111"/>
+<rect x="424" y="384" width="54" height="67" fill="#111111"/>
+<rect x="426" y="386" width="50" height="63" fill="#FFFFFF"/>
+<line x1="434" y1="398" x2="468" y2="398" stroke="#111111" stroke-width="3"/>
+<line x1="434" y1="410" x2="468" y2="410" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="434" y1="422" x2="468" y2="422" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="434" y1="434" x2="456" y2="434" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="407" y1="420" x2="311" y2="420" stroke="#111111" stroke-width="3"/>
+<line x1="311" y1="420" x2="322" y2="413" stroke="#111111" stroke-width="3"/>
+<line x1="311" y1="420" x2="322" y2="427" stroke="#111111" stroke-width="3"/>
+<text x="80" y="550" data-width="497" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="550">Proposem una pauta sense dades</tspan> <tspan x="80" y="578">personals ni reflexions privades.</tspan></text>
+<line x1="616" y1="191" x2="616" y2="575" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="673" cy="213" r="19" fill="#111111"/>
+<text x="667" y="220" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">1</text>
+<text x="711" y="220" data-width="489" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Vinculeu-la a la diagnosi</text>
+<text x="711" y="258" data-width="489" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Quins equips han detectat el problema?</text>
+<circle cx="673" cy="344" r="19" fill="#111111"/>
+<text x="667" y="351" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">2</text>
+<text x="711" y="351" data-width="489" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Acordeu una prova</text>
+<text x="711" y="389" data-width="489" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="711" y="389">Dos equips revisaran materials amb la pauta</tspan> <tspan x="711" y="416">un mes. La coordinació en farà el seguiment.</tspan></text>
+<circle cx="673" cy="475" r="19" fill="#111111"/>
+<text x="667" y="482" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">3</text>
+<text x="711" y="482" data-width="489" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Definiu què observareu</text>
+<text x="711" y="520" data-width="489" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="711" y="520">Compteu quants errors s’han corregit abans</tspan> <tspan x="711" y="547">d’utilitzar els materials i quins han passat per alt.</tspan></text>
+<rect rx="8" x="80" y="598" width="1120" height="64" fill="#F5F5F5"/>
+<text x="102" y="638" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Els òrgans competents valoraran la proposta i decidiran si s’incorpora a l’estratègia digital.</text>
+</svg>

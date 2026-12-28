@@ -3,11 +3,10 @@
 <desc>Una resposta correcta sense justificació indica quina pista convé mantenir. La prova següent permet revisar la decisió.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Intercanvieu les tres bastides. Proveu-ne una amb un exemple nou i acordeu un canvi a partir del que observeu.</text>
 <text x="80" y="211" data-width="515" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Resposta simulada</text>
-<circle cx="118" cy="291" r="7" fill="#C2410C"/>
-<line x1="118" y1="301" x2="118" y2="318" stroke="#C2410C" stroke-width="6"/>
-<line x1="107" y1="308" x2="129" y2="308" stroke="#C2410C" stroke-width="4"/>
-<line x1="118" y1="316" x2="110" y2="329" stroke="#C2410C" stroke-width="4"/>
-<line x1="118" y1="316" x2="126" y2="329" stroke="#C2410C" stroke-width="4"/>
+<line x1="104" y1="323" x2="129" y2="290" stroke="#C2410C" stroke-width="12"/>
+<line x1="125" y1="297" x2="134" y2="304" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="101" y1="327" x2="98" y2="335" stroke="#111111" stroke-width="5"/>
+<line x1="114" y1="334" x2="139" y2="334" stroke="#111111" stroke-width="3"/>
 <rect rx="8" x="167" y="253" width="394" height="110" fill="#FFF0E8"/>
 <text x="185" y="297" data-width="368" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="185" y="297">"El peix és consumidor</tspan> <tspan x="185" y="327">perquè és un peix."</tspan></text>
 <text x="80" y="448" data-width="499" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què ha pogut fer sol?</text>

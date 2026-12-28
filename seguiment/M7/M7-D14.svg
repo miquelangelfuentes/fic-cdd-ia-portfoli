@@ -1,23 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M7, D14</title>
-<desc>El primer estudi recull la confiança percebuda. El segon avalua planificacions i no permet atribuir la diferència exclusivament a la IA.</desc>
+<desc>Un qüestionari recull la confiança percebuda. L’altre estudi analitza plans de classe. Cap dels dos mesura directament què ha après l’alumnat.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Els dos estudis avaluen la formació docent. Quina dada faltaria per saber si l’alumnat aprèn més?</text>
 <text x="80" y="213" data-width="535" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Primària. Confiança docent</text>
-<circle cx="129" cy="286" r="7" fill="#B35B05"/>
-<line x1="129" y1="296" x2="129" y2="313" stroke="#B35B05" stroke-width="6"/>
-<line x1="118" y1="303" x2="140" y2="303" stroke="#B35B05" stroke-width="4"/>
-<line x1="129" y1="311" x2="121" y2="324" stroke="#B35B05" stroke-width="4"/>
-<line x1="129" y1="311" x2="137" y2="324" stroke="#B35B05" stroke-width="4"/>
-<circle cx="214" cy="286" r="7" fill="#111111"/>
-<line x1="214" y1="296" x2="214" y2="313" stroke="#111111" stroke-width="6"/>
-<line x1="203" y1="303" x2="225" y2="303" stroke="#111111" stroke-width="4"/>
-<line x1="214" y1="311" x2="206" y2="324" stroke="#111111" stroke-width="4"/>
-<line x1="214" y1="311" x2="222" y2="324" stroke="#111111" stroke-width="4"/>
-<circle cx="299" cy="286" r="7" fill="#B35B05"/>
-<line x1="299" y1="296" x2="299" y2="313" stroke="#B35B05" stroke-width="6"/>
-<line x1="288" y1="303" x2="310" y2="303" stroke="#B35B05" stroke-width="4"/>
-<line x1="299" y1="311" x2="291" y2="324" stroke="#B35B05" stroke-width="4"/>
-<line x1="299" y1="311" x2="307" y2="324" stroke="#B35B05" stroke-width="4"/>
+<rect x="93" y="268" width="21" height="21" fill="#B35B05"/>
+<rect x="95" y="270" width="17" height="17" fill="#FFFFFF"/>
+<line x1="130" y1="278" x2="300" y2="278" stroke="#111111" stroke-width="4"/>
+<rect x="93" y="302" width="21" height="21" fill="#B35B05"/>
+<rect x="95" y="304" width="17" height="17" fill="#FFFFFF"/>
+<line x1="96" y1="312" x2="104" y2="320" stroke="#B35B05" stroke-width="4"/>
+<line x1="104" y1="320" x2="120" y2="300" stroke="#B35B05" stroke-width="4"/>
+<line x1="130" y1="312" x2="272" y2="312" stroke="#111111" stroke-width="4"/>
+<rect x="93" y="336" width="21" height="21" fill="#B35B05"/>
+<rect x="95" y="338" width="17" height="17" fill="#FFFFFF"/>
+<line x1="130" y1="346" x2="244" y2="346" stroke="#111111" stroke-width="4"/>
 <line x1="364" y1="260" x2="364" y2="338" stroke="#D4D4D4" stroke-width="2"/>
 <rect x="435" y="259" width="76" height="84" fill="#B35B05"/>
 <rect x="437" y="261" width="72" height="80" fill="#FFFFFF"/>

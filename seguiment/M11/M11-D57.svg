@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11, D57</title>
+<desc>Una entrada de la carpeta combina dues mostres i una reflexió personal. L’exemple transforma un comentari genèric en una pregunta que demana una evidència.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Escolliu una pràctica que mostri un canvi en la vostra manera d’ensenyar. Compareu dues versions.</text>
+<rect rx="8" x="80" y="200" width="478" height="54" fill="#111111"/>
+<rect rx="8" x="80" y="226" width="1120" height="382" fill="#111111"/>
+<text x="105" y="235" data-width="445" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Carpeta personal d’aprenentatge</text>
+<rect rx="8" x="86" y="251" width="1108" height="350" fill="#FFFFFF"/>
+<rect x="117" y="283" width="54" height="67" fill="#111111"/>
+<rect x="119" y="285" width="50" height="63" fill="#FFFFFF"/>
+<line x1="127" y1="297" x2="161" y2="297" stroke="#111111" stroke-width="3"/>
+<line x1="127" y1="309" x2="161" y2="309" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="127" y1="321" x2="161" y2="321" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="127" y1="333" x2="149" y2="333" stroke="#D4D4D4" stroke-width="3"/>
+<text x="196" y="324" data-width="418" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Abans de la formació</text>
+<text x="117" y="399" data-width="490" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"Argumenta millor."</text>
+<rect x="661" y="283" width="54" height="67" fill="#111111"/>
+<rect x="663" y="285" width="50" height="63" fill="#FFFFFF"/>
+<line x1="671" y1="297" x2="705" y2="297" stroke="#111111" stroke-width="3"/>
+<line x1="671" y1="309" x2="705" y2="309" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="671" y1="321" x2="705" y2="321" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="671" y1="333" x2="693" y2="333" stroke="#D4D4D4" stroke-width="3"/>
+<text x="740" y="324" data-width="418" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Després de la prova</text>
+<text x="661" y="399" data-width="490" font-family="Inter" font-size="23" font-weight="700" fill="#111111"><tspan x="661" y="399">"Quina frase del text dona suport</tspan> <tspan x="661" y="430">a la teva opinió?"</tspan></text>
+<line x1="118" y1="467" x2="1155" y2="467" stroke="#D4D4D4" stroke-width="3"/>
+<text x="117" y="510" data-width="1034" font-family="Inter" font-size="21" font-weight="700" fill="#111111">La meva reflexió</text>
+<text x="117" y="551" data-width="1037" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="117" y="551">He après a demanar una prova concreta. A la pròxima tasca comprovaré si l’alumne</tspan> <tspan x="117" y="579">la pot trobar sense que jo li indiqui on és.</tspan></text>
+<text x="82" y="654" data-width="1118" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Conserveu les mostres que expliquen el canvi. Decidiu què voleu continuar practicant.</text>
+</svg>

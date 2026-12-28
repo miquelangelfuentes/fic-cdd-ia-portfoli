@@ -1,6 +1,6 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Següent mòdul: M4A.** Comenceu per la D1 de la còpia vigent i llegiu les 38 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
+**En curs: M4A.** Comenceu per la D1 de la còpia vigent i llegiu les 38 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
 
 ## Punt de partida del 28 de desembre de 2026
 
@@ -15,7 +15,7 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 | [M2B](M2B.md) | Revisat | 37 | 12 | 0 | 37/37 | 8, 12, 16, 18, 25, 27, 30, 31, 33, 34, 35, 36 |
 | [M2C](M2C.md) | Revisat | 39 | 12 | 0 | 39/39 | 8, 10, 12, 15, 17, 20, 23, 26, 29, 36, 37, 38 |
 | [M3](M3.md) | Revisat | 59 | 12 | 5 | 59/59 | 8, 12, 13, 14, 15, 16, 20, 24, 43, 46, 49, 52 |
-| M4A | Pendent | 38 | 12 | 3 | 0/38 | 9, 10, 11, 12, 13, 14, 17, 18, 20, 23, 31, 32 |
+| M4A | En curs | 38 | 12 | 3 | 0/38 | 9, 10, 11, 12, 13, 14, 17, 18, 20, 23, 31, 32 |
 | M4B | Pendent | 42 | 12 | 3 | 0/42 | 8, 9, 12, 13, 15, 17, 22, 24, 25, 29, 35, 36 |
 | M5 | Pendent | 42 | 12 | 6 | 0/42 | 7, 9, 10, 11, 13, 14, 15, 18, 22, 25, 28, 36 |
 | M6 | Pendent | 45 | 12 | 4 | 0/45 | 8, 10, 11, 14, 15, 18, 19, 20, 25, 28, 33, 39 |

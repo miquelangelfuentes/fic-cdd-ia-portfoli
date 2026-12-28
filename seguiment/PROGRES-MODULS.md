@@ -1,6 +1,6 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Següent mòdul: M9 de treball.** Comenceu per la D1 de la còpia vigent i llegiu les 50 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
+**En curs: M9 de treball. Revisió dels gràfics nous i de les cantonades.** Comenceu per la D1 de la còpia vigent i llegiu les 50 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
 
 **Auditoria prèvia obligatòria.** Llegiu el llibre vigent i contrasteu els punts de la [llista de control i auditoria dels nou mòduls](AUDITORIA-ESTIL.md). Apliqueu cometes dobles rectes, també dins dels grups i als SVG. Cada paràgraf ha de tenir una sola capsa editable. Integreu la síntesi al text inicial i conserveu fonts i activitats.
 
@@ -24,7 +24,7 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 | [M5](M5.md) | Revisat | 42 | 12 | 6 | 42/42 | 7, 9, 10, 11, 13, 14, 15, 18, 22, 25, 28, 36 |
 | [M6](M6.md) | Revisat | 45 | 12 | 4 | 45/45 | 8, 10, 11, 14, 15, 18, 19, 20, 25, 28, 33, 39 |
 | [M7](M7.md) | Revisat | 44 | 12 | 3 | 44/44 | 9, 11, 12, 13, 18, 21, 22, 23, 24, 25, 26, 27 |
-| M9 | Pendent | 50 | 12 | 3 | 0/50 | 8, 11, 12, 15, 26, 29, 33, 34, 44, 47, 48, 49 |
+| M9 | En curs | 50 | 12 | 3 | 0/50 | 8, 11, 12, 15, 26, 29, 33, 34, 44, 47, 48, 49 |
 | M11 | Pendent | 55 | 15 | 3 | 0/55 | 8, 9, 10, 11, 12, 14, 19, 20, 23, 25, 33, 34, 38, 41, 44 |
 | M1 | Referència | 46 | 14 | 8 | — | 10, 11, 13, 15, 18, 19, 21, 30, 32, 34, 35, 36, 40, 44 |
 | M8 | Referència | 59 | 16 | 3 | — | 9, 10, 14, 18, 23, 27, 28, 29, 31, 32, 39, 40, 44, 45, 48, 52 |

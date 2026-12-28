@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2A · D13</title>
+<desc>Classifiqueu una tasca segons si modifica el llenguatge o organitza informació i si parteix d’un document o de més d’un.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Expliqueu un ús real de la IA i situeu-lo al mapa. Podeu recollir abans les respostes amb Mentimeter.</text>
+<text x="376" y="231" data-width="350" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Canviar la redacció</text>
+<text x="801" y="231" data-width="413" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Organitzar informació</text>
+<line x1="80" y1="258" x2="1200" y2="258" stroke="#3730A3" stroke-width="2"/>
+<line x1="752" y1="270" x2="752" y2="611" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="80" y1="425" x2="1200" y2="425" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="316" data-width="279" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Un document</text>
+<text x="376" y="316" data-width="361" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Reescriure un avís</text>
+<text x="376" y="363" data-width="367" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Explica aquest avís a les</text>
+<text x="376" y="391" data-width="367" font-family="Inter" font-size="21" font-weight="400" fill="#111111">famílies amb frases curtes.»</text>
+<text x="801" y="316" data-width="398" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Extreure les dates</text>
+<text x="801" y="363" data-width="400" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Recull tots els terminis</text>
+<text x="801" y="391" data-width="400" font-family="Inter" font-size="21" font-weight="400" fill="#111111">que apareixen a l’avís.»</text>
+<text x="80" y="482" data-width="279" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Diversos documents</text>
+<text x="376" y="482" data-width="361" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Unificar el to</text>
+<text x="376" y="529" data-width="367" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Reescriu els dos avisos</text>
+<text x="376" y="557" data-width="367" font-family="Inter" font-size="21" font-weight="400" fill="#111111">amb el mateix tractament.»</text>
+<text x="801" y="482" data-width="398" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Comparar versions</text>
+<text x="801" y="529" data-width="400" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Marca quins terminis han</text>
+<text x="801" y="557" data-width="400" font-family="Inter" font-size="21" font-weight="400" fill="#111111">canviat entre els dos avisos.»</text>
+</svg>

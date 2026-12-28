@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2A · D35</title>
+<desc>Compareu errors de context, de precisió, de format i d’abast per decidir quan convé obrir una conversa nova.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Identifiqueu el problema que es repeteix i proveu la intervenció corresponent.</text>
+<text x="80" y="222" data-width="381" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Símptoma</text>
+<text x="495" y="222" data-width="287" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Intervenció</text>
+<text x="808" y="222" data-width="390" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Què escriuríeu?</text>
+<line x1="80" y1="255" x2="1200" y2="255" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="300" data-width="374" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Barreja les dates de dues</text>
+<text x="80" y="328" data-width="374" font-family="Inter" font-size="21" font-weight="400" fill="#111111">sortides anteriors.</text>
+<rect x="472" y="274" width="284" height="64" fill="#0F766E"/>
+<text x="493" y="314" data-width="280" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Conversa nova</text>
+<text x="808" y="300" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Enganxeu només l’avís vigent</text>
+<text x="808" y="328" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i la tasca que ha de fer.</text>
+<line x1="80" y1="355" x2="1200" y2="355" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="400" data-width="374" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Canvia «abans del 5»</text>
+<text x="80" y="428" data-width="374" font-family="Inter" font-size="21" font-weight="400" fill="#111111">per «fins al 5».</text>
+<rect x="472" y="374" width="284" height="64" fill="#F2F4F4"/>
+<text x="493" y="414" data-width="280" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Precisió</text>
+<text x="808" y="400" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Copia literalment el termini</text>
+<text x="808" y="428" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111">de lliurament.»</text>
+<line x1="80" y1="455" x2="1200" y2="455" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="500" data-width="374" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Escriu un paràgraf quan</text>
+<text x="80" y="528" data-width="374" font-family="Inter" font-size="21" font-weight="400" fill="#111111">voleu una llista.</text>
+<rect x="472" y="474" width="284" height="64" fill="#F2F4F4"/>
+<text x="493" y="514" data-width="280" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Exemple</text>
+<text x="808" y="500" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Segueix aquest patró per a</text>
+<text x="808" y="528" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111">cada dada: Sortida · 12 nov.»</text>
+<line x1="80" y1="555" x2="1200" y2="555" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="600" data-width="374" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Resumeix i tradueix alhora.</text>
+<text x="80" y="628" data-width="374" font-family="Inter" font-size="21" font-weight="400" fill="#111111">En fer-ho, perd condicions.</text>
+<rect x="472" y="574" width="284" height="64" fill="#F2F4F4"/>
+<text x="493" y="614" data-width="280" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Tasca més curta</text>
+<text x="808" y="600" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Primer extreu les condicions.</text>
+<text x="808" y="628" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Espera que les validi.»</text>
+</svg>

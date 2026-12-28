@@ -1,17 +1,17 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Mòdul en curs: M2A.** Comenceu per la D1 de la còpia vigent i reviseu les 42 diapositives abans de dissenyar els gràfics. Compareu-les amb M1, M8, M9 i [M10](M10.md).
+**Següent mòdul: M2B.** Comenceu per la D1 de la còpia vigent i llegiu les 37 diapositives. Compareu-les amb M1, M8, M9 i les revisions de M10 i M2A. Prepareu primer els SVG i convertiu-los després a formes editables.
 
 ## Punt de partida del 28 de desembre de 2026
 
-Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar 179 diapositives amb gràfics editables, 138 de les quals van rebre SVG nous. Hi ha [49 fotografies d’Unsplash diferents](UNSPLASH.csv). Es van revisar les previsualitzacions de Google Slides i es van reajustar 129 composicions. El recompte inicial serveix per localitzar el material. La revisió de varietat gràfica queda oberta perquè es van repetir massa les seqüències d’icones, les fletxes i les composicions de gràfic superior amb text a sota.
+Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar 179 diapositives amb gràfics editables, 138 de les quals van rebre SVG nous. Hi havia [49 fotografies d’Unsplash diferents](UNSPLASH.csv). Es van revisar les previsualitzacions de Google Slides i es van reajustar 129 composicions. El recompte inicial serveix per localitzar el material. La revisió de varietat gràfica queda oberta perquè es van repetir massa les seqüències d’icones, les fletxes i les composicions de gràfic superior amb text a sota.
 
-**Nova revisió: 1 de 12 mòduls completats.** M1 i M8 són models de consulta. El M9 de referència també orienta el disseny gràfic. Consulteu-ne les D14, D24, D32 i D43. El M9 de treball és un fitxer diferent. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
+**Nova revisió: 2 de 12 mòduls completats.** M1 i M8 són models de consulta. El M9 de referència també orienta el disseny gràfic. Consulteu-ne les D14, D24, D32 i D43. El M9 de treball és un fitxer diferent. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
 
 | Mòdul | Estat | Diapositives | Amb gràfic inicial | Fotos inicials | Revisió visual nova | D amb gràfic al punt de partida |
 |---|---|---:|---:|---:|---:|---|
 | [M10](M10.md) | Revisat | 52 | 14 | 3 | 52/52 | 8, 10, 12, 17, 19, 24, 25, 27, 36, 40, 41, 43, 44, 46 |
-| M2A | En curs | 42 | 12 | 5 | 0/42 | 11, 13, 14, 19, 20, 21, 22, 23, 35, 36, 39, 40 |
+| [M2A](M2A.md) | Revisat | 42 | 12 | 5 | 42/42 | 11, 13, 14, 19, 20, 21, 22, 23, 35, 36, 39, 40 |
 | M2B | Pendent | 37 | 12 | 0 | 0/37 | 8, 12, 16, 18, 25, 27, 30, 31, 33, 34, 35, 36 |
 | M2C | Pendent | 39 | 12 | 0 | 0/39 | 8, 10, 12, 15, 17, 20, 23, 26, 29, 36, 37, 38 |
 | M3 | Pendent | 59 | 12 | 5 | 0/59 | 8, 12, 13, 14, 15, 16, 20, 24, 43, 46, 49, 52 |
@@ -41,3 +41,5 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 - **28/12/2026.** [M10 revisat](M10.md). 14 gràfics comptabilitzats, 12 de nous i 2 de conservats. Revisió visual de les 52 diapositives. Els accessos directes a RACO i ERIC no s’han pogut confirmar automàticament. Següent mòdul, M2A.
 
 - **Segona revisió del M10.** Els dotze SVG s’han redibuixat a partir de casos d’aula i s’han convertit a 394 elements natius. S’han comprovat les dotze diapositives modificades a Slides. Es conserva el recompte inicial.
+
+- **M2A revisat.** [Fitxa i fonts SVG](M2A.md). 42 diapositives comprovades, 17 gràfics nous i 3 fotos conservades. L’inventari actiu passa de 49 a 47 fotografies. Següent mòdul, M2B.

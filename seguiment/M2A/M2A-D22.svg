@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2A · D22</title>
+<desc>Distingiu la informació que el docent ja dona de la que l’assistent ha de demanar abans de preparar una activitat.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Llegiu les quatre files com una sola indicació. Quan haurà de preguntar l’assistent?</text>
+<text x="80" y="213" data-width="322" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">Model R-I-T-A</text>
+<text x="421" y="213" data-width="442" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">Indicació per copiar</text>
+<text x="917" y="213" data-width="290" font-family="Inter" font-size="21" font-weight="700" fill="#2563EB">Funció del fragment</text>
+<line x1="80" y1="249" x2="1200" y2="249" stroke="#D4D4D4" stroke-width="2"/>
+<rect x="80" y="272" width="45" height="45" fill="#2563EB"/>
+<text x="94" y="303" data-width="44" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">R</text>
+<text x="151" y="302" data-width="268" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Rol i context</text>
+<text x="421" y="291" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Actua com a docent de ciències</text>
+<text x="421" y="319" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">de 5è de primària.</text>
+<text x="917" y="291" data-width="294" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Situa el grup.</text>
+<line x1="80" y1="345" x2="1200" y2="345" stroke="#D4D4D4" stroke-width="2"/>
+<rect x="80" y="368" width="45" height="45" fill="#2563EB"/>
+<text x="94" y="399" data-width="44" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">I</text>
+<text x="151" y="398" data-width="268" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Informació</text>
+<text x="421" y="387" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Pregunta’m quin contingut treballarem</text>
+<text x="421" y="415" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i quant de temps tenim.</text>
+<text x="917" y="387" data-width="294" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Obre la conversa.</text>
+<line x1="80" y1="441" x2="1200" y2="441" stroke="#D4D4D4" stroke-width="2"/>
+<rect x="80" y="464" width="45" height="45" fill="#2563EB"/>
+<text x="94" y="495" data-width="44" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">T</text>
+<text x="151" y="494" data-width="268" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Tasca</text>
+<text x="421" y="483" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quan t’hagi respost, proposa</text>
+<text x="421" y="511" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">una activitat breu per al grup.</text>
+<text x="917" y="483" data-width="294" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Defineix què ha</text>
+<text x="917" y="510" data-width="294" font-family="Inter" font-size="20" font-weight="400" fill="#111111">de preparar.</text>
+<line x1="80" y1="537" x2="1200" y2="537" stroke="#D4D4D4" stroke-width="2"/>
+<rect x="80" y="560" width="45" height="45" fill="#2563EB"/>
+<text x="94" y="591" data-width="44" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">A</text>
+<text x="151" y="590" data-width="268" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Adaptabilitat</text>
+<text x="421" y="579" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Si et falta alguna dada per adaptar-la,</text>
+<text x="421" y="607" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">demana-me-la abans de continuar.</text>
+<text x="917" y="579" data-width="294" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Evita que doni per fet</text>
+<text x="917" y="606" data-width="294" font-family="Inter" font-size="20" font-weight="400" fill="#111111">quin material tenim.</text>
+</svg>

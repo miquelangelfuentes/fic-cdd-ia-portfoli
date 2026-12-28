@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2A · D40</title>
+<desc>Compareu dos terminis en un calendari i justifiqueu per què una família que lliura el document el dia 5 pot haver entès malament l’avís.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Mostreu al banc del centre com una decisió de la IA ha canviat el sentit de l’avís.</text>
+<line x1="80" y1="192" x2="1200" y2="192" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="235" data-width="288" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Tasca</text>
+<text x="387" y="235" data-width="825" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Reescriure l’avís de la sortida sense modificar el termini.</text>
+<line x1="80" y1="286" x2="1200" y2="286" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="329" data-width="288" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Decisió de la IA</text>
+<line x1="80" y1="485" x2="1200" y2="485" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="528" data-width="288" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Efecte</text>
+<text x="387" y="528" data-width="825" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La família pot entendre que encara pot presentar l’autorització el dia 5.</text>
+<line x1="80" y1="586" x2="1200" y2="586" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="629" data-width="288" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Instrucció nova</text>
+<text x="387" y="629" data-width="825" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Conserva literalment “abans del 5 de novembre”. No canviïs el termini.»</text>
+<text x="783" y="318" data-width="101" font-family="Inter" font-size="19" font-weight="700" fill="#111111">3 nov.</text>
+<text x="887" y="318" data-width="101" font-family="Inter" font-size="19" font-weight="700" fill="#111111">4 nov.</text>
+<text x="991" y="318" data-width="101" font-family="Inter" font-size="19" font-weight="700" fill="#111111">5 nov.</text>
+<text x="1095" y="318" data-width="101" font-family="Inter" font-size="19" font-weight="700" fill="#111111">6 nov.</text>
+<text x="387" y="374" data-width="355" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Original   «Abans del 5»</text>
+<rect x="787" y="347" width="50" height="40" fill="#111111"/>
+<rect x="789" y="349" width="46" height="36" fill="#111111"/>
+<line x1="799" y1="366" x2="809" y2="375" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="809" y1="375" x2="825" y2="357" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="891" y="347" width="50" height="40" fill="#111111"/>
+<rect x="893" y="349" width="46" height="36" fill="#111111"/>
+<line x1="903" y1="366" x2="913" y2="375" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="913" y1="375" x2="929" y2="357" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="995" y="347" width="50" height="40" fill="#111111"/>
+<rect x="997" y="349" width="46" height="36" fill="#FFFFFF"/>
+<rect x="1099" y="347" width="50" height="40" fill="#111111"/>
+<rect x="1101" y="349" width="46" height="36" fill="#FFFFFF"/>
+<text x="387" y="439" data-width="355" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Resposta   «Fins al 5»</text>
+<rect x="787" y="412" width="50" height="40" fill="#111111"/>
+<rect x="789" y="414" width="46" height="36" fill="#111111"/>
+<line x1="799" y1="431" x2="809" y2="440" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="809" y1="440" x2="825" y2="422" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="891" y="412" width="50" height="40" fill="#111111"/>
+<rect x="893" y="414" width="46" height="36" fill="#111111"/>
+<line x1="903" y1="431" x2="913" y2="440" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="913" y1="440" x2="929" y2="422" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="995" y="412" width="50" height="40" fill="#111111"/>
+<rect x="997" y="414" width="46" height="36" fill="#111111"/>
+<line x1="1007" y1="431" x2="1017" y2="440" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="1017" y1="440" x2="1033" y2="422" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="1099" y="412" width="50" height="40" fill="#111111"/>
+<rect x="1101" y="414" width="46" height="36" fill="#FFFFFF"/>
+</svg>

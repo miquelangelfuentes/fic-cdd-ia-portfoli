@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2B · D27</title>
+<desc>Seleccioneu una sola versió per reconstruir l’avís de setembre i totes dues per identificar què ha canviat.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Una guia té dues versions. Decidiu quins fitxers inclouríeu en cada consulta i per què.</text>
+<text x="80" y="220" data-width="402" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Arxiu del centre  ·  exemple</text>
+<rect x="82" y="273" width="43" height="54" fill="#0F766E"/>
+<rect x="84" y="275" width="39" height="50" fill="#FFFFFF"/>
+<line x1="89" y1="286" x2="118" y2="286" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="89" y1="298" x2="118" y2="298" stroke="#0F766E" stroke-width="3"/>
+<line x1="89" y1="310" x2="108" y2="310" stroke="#D4D4D4" stroke-width="3"/>
+<text x="148" y="291" data-width="391" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Guia de setembre.pdf</text>
+<text x="148" y="330" data-width="411" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Lectura en parella cada dimarts.</text>
+<rect x="82" y="391" width="43" height="54" fill="#0F766E"/>
+<rect x="84" y="393" width="39" height="50" fill="#FFFFFF"/>
+<line x1="89" y1="404" x2="118" y2="404" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="89" y1="416" x2="118" y2="416" stroke="#0F766E" stroke-width="3"/>
+<line x1="89" y1="428" x2="108" y2="428" stroke="#D4D4D4" stroke-width="3"/>
+<text x="148" y="409" data-width="391" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Guia de gener.pdf</text>
+<text x="148" y="448" data-width="411" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Lectura en parella els dijous.</text>
+<rect x="82" y="509" width="43" height="54" fill="#0F766E"/>
+<rect x="84" y="511" width="39" height="50" fill="#FFFFFF"/>
+<line x1="89" y1="522" x2="118" y2="522" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="89" y1="534" x2="118" y2="534" stroke="#0F766E" stroke-width="3"/>
+<line x1="89" y1="546" x2="108" y2="546" stroke="#D4D4D4" stroke-width="3"/>
+<text x="148" y="527" data-width="391" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Rúbrica de lectura</text>
+<text x="148" y="566" data-width="411" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Criteris de fluïdesa i comprensió.</text>
+<rect x="578" y="185" width="622" height="449" fill="#F4F4F4"/>
+<text x="601" y="233" data-width="557" font-family="Inter" font-size="22" font-weight="700" fill="#0F766E">Consulta A  ·  Reconstruir l’avís</text>
+<text x="601" y="282" data-width="560" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Quin dia vam comunicar al setembre?</text>
+<rect x="602" y="313" width="24" height="24" fill="#0F766E"/>
+<rect x="604" y="315" width="20" height="20" fill="#FFFFFF"/>
+<line x1="607" y1="324" x2="612" y2="330" stroke="#0F766E" stroke-width="3"/>
+<line x1="612" y1="330" x2="622" y2="319" stroke="#0F766E" stroke-width="3"/>
+<text x="644" y="334" data-width="529" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Adjunteu només la guia de setembre.</text>
+<line x1="603" y1="382" x2="1171" y2="382" stroke="#D4D4D4" stroke-width="2"/>
+<text x="601" y="439" data-width="573" font-family="Inter" font-size="22" font-weight="700" fill="#0F766E">Consulta B  ·  Explicar el canvi</text>
+<text x="601" y="486" data-width="557" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Què ha canviat entre setembre i gener?</text>
+<rect x="602" y="526" width="24" height="24" fill="#0F766E"/>
+<rect x="604" y="528" width="20" height="20" fill="#FFFFFF"/>
+<line x1="607" y1="537" x2="612" y2="543" stroke="#0F766E" stroke-width="3"/>
+<line x1="612" y1="543" x2="622" y2="532" stroke="#0F766E" stroke-width="3"/>
+<text x="644" y="546" data-width="535" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Seleccioneu les dues guies al quadern.</text>
+<text x="644" y="592" data-width="528" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Expliqueu per què exclouríeu la rúbrica.</text>
+</svg>

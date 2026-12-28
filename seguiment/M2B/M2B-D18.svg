@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2B · D18</title>
+<desc>Manteniu la pregunta constant i contrasteu si una font descriu la pràctica o n’avalua els resultats.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Feu la mateixa consulta amb totes dues funcions. Compareu les proves que aporten a la resposta.</text>
+<rect x="80" y="194" width="1120" height="91" fill="#1D4ED8"/>
+<text x="107" y="250" data-width="1091" font-family="Inter" font-size="25" font-weight="700" fill="#FFFFFF">«Quines proves hi ha que la lectura en parella ajuda a comprendre un text?»</text>
+<text x="80" y="357" data-width="535" font-family="Inter" font-size="24" font-weight="700" fill="#1D4ED8">Cerca amb fonts</text>
+<text x="80" y="410" data-width="540" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Obriu la primera font citada.</text>
+<text x="80" y="464" data-width="533" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Descriu com s’organitzen les parelles</text>
+<text x="80" y="494" data-width="533" font-family="Inter" font-size="22" font-weight="400" fill="#111111">o mesura què ha entès l’alumnat?</text>
+<line x1="80" y1="550" x2="603" y2="550" stroke="#D4D4D4" stroke-width="2"/>
+<text x="663" y="357" data-width="535" font-family="Inter" font-size="24" font-weight="700" fill="#1D4ED8">Recerca aprofundida</text>
+<text x="663" y="410" data-width="540" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Comproveu si hi ha alguna font nova.</text>
+<text x="663" y="464" data-width="533" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Quins grups compara? Anoteu com</text>
+<text x="663" y="494" data-width="533" font-family="Inter" font-size="22" font-weight="400" fill="#111111">s’ha avaluat la comprensió.</text>
+<line x1="663" y1="550" x2="1186" y2="550" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="613" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Justifiqueu la tria amb una font. «Per decidir si ho provarem a l’aula, triaria… perquè…»</text>
+</svg>

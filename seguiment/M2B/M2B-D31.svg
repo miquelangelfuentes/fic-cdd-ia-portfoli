@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2B · D31</title>
+<desc>Trieu una pista segons l’error i comproveu si podeu transferir el raonament a un bloc nou sense ajuda.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Proveu el cas dels dos blocs. Demaneu una pista cada vegada i responeu abans de continuar.</text>
+<text x="80" y="217" data-width="1120" font-family="Inter" font-size="23" font-weight="700" fill="#111111">«Ajuda’m a comparar densitats. Comença preguntant-me què sé i espera la resposta.»</text>
+<line x1="80" y1="274" x2="615" y2="274" stroke="#0F766E" stroke-width="3"/>
+<text x="80" y="326" data-width="550" font-family="Inter" font-size="22" font-weight="700" fill="#0F766E">Si dieu que pesen igual…</text>
+<text x="80" y="386" data-width="542" font-family="Inter" font-size="23" font-weight="700" fill="#111111">«Quin volum ocupa cada bloc?»</text>
+<text x="80" y="438" data-width="542" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Dividiu 120 g entre 60 cm³ i entre 120 cm³.</text>
+<line x1="660" y1="274" x2="1195" y2="274" stroke="#0F766E" stroke-width="3"/>
+<text x="660" y="326" data-width="550" font-family="Inter" font-size="22" font-weight="700" fill="#0F766E">Si ja heu calculat les densitats…</text>
+<text x="660" y="386" data-width="542" font-family="Inter" font-size="23" font-weight="700" fill="#111111">«Què volen dir 2 g/cm³ i 1 g/cm³?»</text>
+<text x="660" y="438" data-width="542" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Expliqueu per què A és més dens que B.</text>
+<rect x="80" y="504" width="1120" height="129" fill="#F4F4F4"/>
+<text x="103" y="555" data-width="303" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Sense pistes</text>
+<text x="349" y="550" data-width="831" font-family="Inter" font-size="23" font-weight="400" fill="#111111">Un tercer bloc té 90 g i ocupa 45 cm³. Té la densitat d’A o de B?</text>
+<text x="349" y="598" data-width="818" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Justifiqueu-ho i anoteu quina pista us ha ajudat a decidir.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2B · D36</title>
+<desc>Creueu la necessitat amb el suport i una prova concreta. Si el compte no ofereix la funció, conserveu el criteri de comprovació.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Trieu el cas que s’assembla més a la vostra tasca i decidiu com revisareu el resultat.</text>
+<rect x="80" y="195" width="1120" height="63" fill="#111111"/>
+<text x="99" y="236" data-width="371" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Necessito…</text>
+<text x="486" y="236" data-width="371" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Provaré…</text>
+<text x="828" y="236" data-width="371" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Ho comprovaré així</text>
+<text x="99" y="303" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Reescriure un avís</text>
+<text x="486" y="303" data-width="327" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Model de conversa</text>
+<text x="828" y="303" data-width="374" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Compararé les dates amb</text>
+<text x="828" y="329" data-width="374" font-family="Inter" font-size="19" font-weight="400" fill="#111111">les de l’original.</text>
+<line x1="80" y1="344" x2="1200" y2="344" stroke="#D4D4D4" stroke-width="2"/>
+<text x="99" y="373" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Trobar el termini vigent</text>
+<text x="486" y="373" data-width="327" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Cerca amb fonts</text>
+<text x="828" y="373" data-width="374" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Obriré la darrera rectificació.</text>
+<line x1="80" y1="414" x2="1200" y2="414" stroke="#D4D4D4" stroke-width="2"/>
+<text x="99" y="443" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Contrastar estudis</text>
+<text x="486" y="443" data-width="327" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Recerca aprofundida</text>
+<text x="828" y="443" data-width="374" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Revisaré les mostres i el mètode.</text>
+<line x1="80" y1="484" x2="1200" y2="484" stroke="#D4D4D4" stroke-width="2"/>
+<text x="99" y="513" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Relacionar documents</text>
+<text x="486" y="513" data-width="327" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Quadern</text>
+<text x="828" y="513" data-width="374" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Verificaré cada citació.</text>
+<line x1="80" y1="554" x2="1200" y2="554" stroke="#D4D4D4" stroke-width="2"/>
+<text x="99" y="583" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Entendre la densitat</text>
+<text x="486" y="583" data-width="327" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Aprenentatge guiat</text>
+<text x="828" y="583" data-width="374" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Resoldré un cas nou sense pistes.</text>
+<text x="80" y="656" data-width="1120" font-family="Inter" font-size="18" font-weight="400" fill="#111111">Si no teniu la funció al compte, expliqueu com faríeu la mateixa comprovació amb altres recursos.</text>
+</svg>

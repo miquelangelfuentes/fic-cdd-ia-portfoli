@@ -1,6 +1,6 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Següent mòdul: M10.** Comenceu llegint les 52 diapositives de la còpia de treball. Compareu-les amb el M8 i el M1 abans de dibuixar cap gràfic.
+**Mòdul en curs: M10.** Comenceu llegint les 52 diapositives de la còpia de treball. Compareu-les amb el M8 i el M1 abans de dibuixar cap gràfic.
 
 ## Punt de partida del 28 de desembre de 2026
 
@@ -10,7 +10,7 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 
 | Mòdul | Estat | Diapositives | Amb gràfic inicial | Fotos inicials | Revisió visual nova | D amb gràfic al punt de partida |
 |---|---|---:|---:|---:|---:|---|
-| M10 | Pendent | 52 | 14 | 3 | 0/52 | 8, 10, 12, 17, 19, 24, 25, 27, 36, 40, 41, 43, 44, 46 |
+| M10 | En curs | 52 | 14 | 3 | 0/52 | 8, 10, 12, 17, 19, 24, 25, 27, 36, 40, 41, 43, 44, 46 |
 | M2A | Pendent | 42 | 12 | 5 | 0/42 | 11, 13, 14, 19, 20, 21, 22, 23, 35, 36, 39, 40 |
 | M2B | Pendent | 37 | 12 | 0 | 0/37 | 8, 12, 16, 18, 25, 27, 30, 31, 33, 34, 35, 36 |
 | M2C | Pendent | 39 | 12 | 0 | 0/39 | 8, 10, 12, 15, 17, 20, 23, 26, 29, 36, 37, 38 |

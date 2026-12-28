@@ -8,29 +8,29 @@
 <text x="103" y="228" data-width="398" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Material per revisar</text>
 <text x="106" y="293" data-width="390" font-family="Inter" font-size="28" font-weight="700" fill="#111111">El pati que volem</text>
 <rect x="116" y="394" width="34" height="47" fill="#111111"/>
-<rect x="168" y="343" width="34" height="98" fill="#A21CAF"/>
+<rect x="168" y="343" width="34" height="98" fill="#C026D3"/>
 <rect x="220" y="373" width="34" height="68" fill="#111111"/>
 <line x1="101" y1="443" x2="275" y2="443" stroke="#111111" stroke-width="3"/>
 <line x1="306" y1="348" x2="480" y2="348" stroke="#D4D4D4" stroke-width="5"/>
 <line x1="306" y1="373" x2="468" y2="373" stroke="#D4D4D4" stroke-width="5"/>
 <line x1="306" y1="398" x2="456" y2="398" stroke="#D4D4D4" stroke-width="5"/>
 <line x1="306" y1="423" x2="444" y2="423" stroke="#D4D4D4" stroke-width="5"/>
-<text x="106" y="511" data-width="391" font-family="Inter" font-size="21" font-weight="700" fill="#A21CAF">Qui ha verificat les dades?</text>
-<text x="563" y="223" data-width="204" font-family="Inter" font-size="19" font-weight="700" fill="#A21CAF">Recerca</text>
+<text x="106" y="511" data-width="391" font-family="Inter" font-size="21" font-weight="700" fill="#C026D3">Qui ha verificat les dades?</text>
+<text x="563" y="223" data-width="204" font-family="Inter" font-size="19" font-weight="700" fill="#C026D3">Recerca</text>
 <text x="777" y="223" data-width="425" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Fonts, verificació i anàlisi de dades</text>
 <line x1="562" y1="249" x2="1200" y2="249" stroke="#D4D4D4" stroke-width="2"/>
-<text x="563" y="289" data-width="204" font-family="Inter" font-size="19" font-weight="700" fill="#A21CAF">Planificació</text>
+<text x="563" y="289" data-width="204" font-family="Inter" font-size="19" font-weight="700" fill="#C026D3">Planificació</text>
 <text x="777" y="289" data-width="425" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Idees i estructura</text>
 <line x1="562" y1="315" x2="1200" y2="315" stroke="#D4D4D4" stroke-width="2"/>
-<text x="563" y="355" data-width="204" font-family="Inter" font-size="19" font-weight="700" fill="#A21CAF">Redacció</text>
+<text x="563" y="355" data-width="204" font-family="Inter" font-size="19" font-weight="700" fill="#C026D3">Redacció</text>
 <text x="777" y="355" data-width="425" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Text, notes i traduccions</text>
 <line x1="562" y1="381" x2="1200" y2="381" stroke="#D4D4D4" stroke-width="2"/>
-<text x="563" y="421" data-width="204" font-family="Inter" font-size="19" font-weight="700" fill="#A21CAF">Recursos visuals</text>
+<text x="563" y="421" data-width="204" font-family="Inter" font-size="19" font-weight="700" fill="#C026D3">Recursos visuals</text>
 <text x="777" y="421" data-width="425" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Imatges, disseny, codi, àudio i vídeo</text>
 <line x1="562" y1="447" x2="1200" y2="447" stroke="#D4D4D4" stroke-width="2"/>
-<text x="563" y="487" data-width="204" font-family="Inter" font-size="19" font-weight="700" fill="#A21CAF">Accessibilitat</text>
+<text x="563" y="487" data-width="204" font-family="Inter" font-size="19" font-weight="700" fill="#C026D3">Accessibilitat</text>
 <text x="777" y="487" data-width="425" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Text alternatiu, subtítols i transcripcions</text>
 <line x1="562" y1="513" x2="1200" y2="513" stroke="#D4D4D4" stroke-width="2"/>
-<text x="563" y="553" data-width="204" font-family="Inter" font-size="19" font-weight="700" fill="#A21CAF">Revisió i exposició</text>
+<text x="563" y="553" data-width="204" font-family="Inter" font-size="19" font-weight="700" fill="#C026D3">Revisió i exposició</text>
 <text x="777" y="553" data-width="425" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Comentaris i torn de preguntes</text>
 </svg>

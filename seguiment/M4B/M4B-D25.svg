@@ -6,11 +6,13 @@
 <text x="671" y="216" data-width="536" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Reconstrucció històrica</text>
 <text x="80" y="270" data-width="550" font-family="Inter" font-size="22" font-weight="700" fill="#111111">"Dibuixa persones passejant un gos."</text>
 <text x="671" y="270" data-width="540" font-family="Inter" font-size="21" font-weight="700" fill="#111111">"Representa un papa concret del segle XVI."</text>
-<circle cx="120" cy="351" r="7" fill="#581C87"/>
-<line x1="120" y1="361" x2="120" y2="385" stroke="#581C87" stroke-width="6"/>
-<line x1="109" y1="368" x2="131" y2="368" stroke="#581C87" stroke-width="4"/>
-<line x1="120" y1="383" x2="112" y2="415" stroke="#581C87" stroke-width="4"/>
-<line x1="120" y1="383" x2="128" y2="415" stroke="#581C87" stroke-width="4"/>
+<circle cx="120" cy="352" r="7" fill="#111111"/>
+<line x1="119" y1="360" x2="117" y2="377" stroke="#581C87" stroke-width="13"/>
+<line x1="117" y1="376" x2="110" y2="394" stroke="#111111" stroke-width="5"/>
+<line x1="118" y1="376" x2="132" y2="394" stroke="#111111" stroke-width="5"/>
+<line x1="119" y1="363" x2="132" y2="372" stroke="#581C87" stroke-width="5"/>
+<line x1="115" y1="363" x2="106" y2="377" stroke="#581C87" stroke-width="4"/>
+<rect x="108" y="362" width="7" height="13" fill="#111111"/>
 <line x1="130" y1="367" x2="164" y2="395" stroke="#111111" stroke-width="2"/>
 <rect x="163" y="387" width="40" height="16" fill="#581C87"/>
 <circle cx="166" cy="383" r="10" fill="#581C87"/>
@@ -18,11 +20,14 @@
 <line x1="169" y1="399" x2="169" y2="414" stroke="#581C87" stroke-width="5"/>
 <line x1="196" y1="399" x2="196" y2="414" stroke="#581C87" stroke-width="5"/>
 <line x1="91" y1="418" x2="231" y2="418" stroke="#D4D4D4" stroke-width="2"/>
-<circle cx="287" cy="351" r="7" fill="#111111"/>
-<line x1="287" y1="361" x2="287" y2="385" stroke="#111111" stroke-width="6"/>
-<line x1="276" y1="368" x2="298" y2="368" stroke="#111111" stroke-width="4"/>
-<line x1="287" y1="383" x2="279" y2="415" stroke="#111111" stroke-width="4"/>
-<line x1="287" y1="383" x2="295" y2="415" stroke="#111111" stroke-width="4"/>
+<circle cx="287" cy="346" r="7" fill="#111111"/>
+<line x1="275" y1="340" x2="299" y2="340" stroke="#111111" stroke-width="3"/>
+<rect x="280" y="333" width="14" height="7" fill="#111111"/>
+<line x1="286" y1="354" x2="284" y2="377" stroke="#111111" stroke-width="13"/>
+<line x1="284" y1="376" x2="277" y2="394" stroke="#111111" stroke-width="5"/>
+<line x1="285" y1="376" x2="291" y2="394" stroke="#111111" stroke-width="5"/>
+<line x1="286" y1="357" x2="299" y2="372" stroke="#111111" stroke-width="5"/>
+<line x1="282" y1="357" x2="273" y2="377" stroke="#111111" stroke-width="4"/>
 <line x1="297" y1="367" x2="331" y2="395" stroke="#111111" stroke-width="2"/>
 <rect x="330" y="387" width="40" height="16" fill="#581C87"/>
 <circle cx="333" cy="383" r="10" fill="#581C87"/>
@@ -30,11 +35,13 @@
 <line x1="336" y1="399" x2="336" y2="414" stroke="#581C87" stroke-width="5"/>
 <line x1="363" y1="399" x2="363" y2="414" stroke="#581C87" stroke-width="5"/>
 <line x1="258" y1="418" x2="398" y2="418" stroke="#D4D4D4" stroke-width="2"/>
-<circle cx="454" cy="351" r="7" fill="#581C87"/>
-<line x1="454" y1="361" x2="454" y2="385" stroke="#581C87" stroke-width="6"/>
-<line x1="443" y1="368" x2="465" y2="368" stroke="#581C87" stroke-width="4"/>
-<line x1="454" y1="383" x2="446" y2="415" stroke="#581C87" stroke-width="4"/>
-<line x1="454" y1="383" x2="462" y2="415" stroke="#581C87" stroke-width="4"/>
+<circle cx="454" cy="357" r="7" fill="#111111"/>
+<circle cx="447" cy="354" r="6" fill="#581C87"/>
+<line x1="453" y1="365" x2="451" y2="377" stroke="#581C87" stroke-width="13"/>
+<line x1="451" y1="376" x2="444" y2="394" stroke="#111111" stroke-width="5"/>
+<line x1="452" y1="376" x2="466" y2="394" stroke="#111111" stroke-width="5"/>
+<line x1="453" y1="368" x2="466" y2="372" stroke="#581C87" stroke-width="5"/>
+<line x1="449" y1="368" x2="440" y2="359" stroke="#581C87" stroke-width="4"/>
 <line x1="464" y1="367" x2="498" y2="395" stroke="#111111" stroke-width="2"/>
 <rect x="497" y="387" width="40" height="16" fill="#581C87"/>
 <circle cx="500" cy="383" r="10" fill="#581C87"/>

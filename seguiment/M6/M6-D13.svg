@@ -27,11 +27,11 @@
 <line x1="360" y1="307" x2="360" y2="259" stroke="#B45309" stroke-width="3"/>
 <line x1="360" y1="259" x2="367" y2="270" stroke="#B45309" stroke-width="3"/>
 <line x1="360" y1="259" x2="353" y2="270" stroke="#B45309" stroke-width="3"/>
-<circle cx="562" cy="348" r="7" fill="#111111"/>
-<line x1="562" y1="358" x2="562" y2="375" stroke="#111111" stroke-width="6"/>
-<line x1="551" y1="365" x2="573" y2="365" stroke="#111111" stroke-width="4"/>
-<line x1="562" y1="373" x2="554" y2="386" stroke="#111111" stroke-width="4"/>
-<line x1="562" y1="373" x2="570" y2="386" stroke="#111111" stroke-width="4"/>
+<circle cx="562" cy="361" r="13" fill="#111111"/>
+<circle cx="562" cy="361" r="10" fill="#FFFFFF"/>
+<circle cx="562" cy="361" r="5" fill="#111111"/>
+<line x1="552" y1="369" x2="562" y2="387" stroke="#111111" stroke-width="3"/>
+<line x1="572" y1="369" x2="562" y2="387" stroke="#111111" stroke-width="3"/>
 <text x="80" y="473" data-width="536" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="80" y="473">Proposem un altre recorregut.</tspan> <tspan x="80" y="504">El faria servir qui travessa el pati?</tspan></text>
 <text x="664" y="206" data-width="535" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">B. Protegir una franja</text>
 <rect rx="8" x="664" y="240" width="532" height="186" fill="#D4D4D4"/>
@@ -62,10 +62,15 @@
 <line x1="1130" y1="383" x2="910" y2="272" stroke="#111111" stroke-width="3"/>
 <line x1="910" y1="272" x2="923" y2="271" stroke="#111111" stroke-width="3"/>
 <line x1="910" y1="272" x2="917" y2="283" stroke="#111111" stroke-width="3"/>
-<circle cx="1146" cy="348" r="7" fill="#111111"/>
-<line x1="1146" y1="358" x2="1146" y2="375" stroke="#111111" stroke-width="6"/>
-<line x1="1135" y1="365" x2="1157" y2="365" stroke="#111111" stroke-width="4"/>
-<line x1="1146" y1="373" x2="1138" y2="386" stroke="#111111" stroke-width="4"/>
-<line x1="1146" y1="373" x2="1154" y2="386" stroke="#111111" stroke-width="4"/>
+<circle cx="1146" cy="361" r="13" fill="#111111"/>
+<circle cx="1146" cy="361" r="10" fill="#FFFFFF"/>
+<circle cx="1146" cy="361" r="5" fill="#111111"/>
+<line x1="1136" y1="369" x2="1146" y2="387" stroke="#111111" stroke-width="3"/>
+<line x1="1156" y1="369" x2="1146" y2="387" stroke="#111111" stroke-width="3"/>
+<line x1="858" y1="249" x2="884" y2="249" stroke="#C2410C" stroke-width="3"/>
+<line x1="858" y1="273" x2="884" y2="273" stroke="#C2410C" stroke-width="3"/>
+<line x1="858" y1="297" x2="884" y2="297" stroke="#C2410C" stroke-width="3"/>
+<line x1="858" y1="321" x2="884" y2="321" stroke="#C2410C" stroke-width="3"/>
+<line x1="858" y1="345" x2="884" y2="345" stroke="#C2410C" stroke-width="3"/>
 <text x="664" y="473" data-width="536" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="664" y="473">Delimitem el parterre. Quin espai</tspan> <tspan x="664" y="504">quedaria lliure per jugar?</tspan></text>
 </svg>

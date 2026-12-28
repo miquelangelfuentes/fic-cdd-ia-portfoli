@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M11, D46</title>
 <desc>Quatre carpetes vinculen els àmbits amb els grups de treball. Cada grup prioritza una necessitat i comparteix el criteri que proposa.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Repartiu els vuit àmbits entre quatre grups. Cada grup proposarà un o dos criteris a partir de la diagnosi.</text>
+<text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Repartiu els vuit àmbits entre quatre grups. Cada grup proposarà un o dos criteris a partir de la diagnosi.</text>
+<text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Anoteu la proposta a la fitxa següent. Quin problema resol i com comprovareu si funciona?</text>
 <rect rx="8" x="80" y="204" width="54.9" height="34" fill="#111111"/>
 <rect rx="8" x="80" y="225" width="122" height="88" fill="#111111"/>
 <rect rx="8" x="86" y="231" width="110" height="76" fill="#FFFFFF"/>
@@ -54,6 +55,4 @@
 <text x="716" y="483" data-width="46" font-family="Inter" font-size="26" font-weight="700" fill="#FFFFFF">4</text>
 <text x="817" y="417" data-width="395" font-family="Inter" font-size="22" font-weight="700" fill="#881337">Cultura de centre</text>
 <text x="817" y="463" data-width="383" font-family="Inter" font-size="19" font-weight="400" fill="#111111"><tspan x="817" y="463">Transparència i autoria.</tspan> <tspan x="817" y="489">Desenvolupament professional.</tspan></text>
-<rect rx="8" x="80" y="579" width="1120" height="64" fill="#F5F5F5"/>
-<text x="102" y="619" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Anoteu la proposta a la fitxa següent. Quin problema resol i com comprovareu si funciona?</text>
 </svg>

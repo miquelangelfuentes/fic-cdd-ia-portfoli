@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M11, D52</title>
 <desc>Una correcció lingüística i la generació d’una resposta completa exigeixen explicacions diferents. El grup revisa què ha de declarar l’autor.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Proveu el mateix acord amb dos casos. Si el grup discrepa, localitzeu la paraula que falta concretar.</text>
+<text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Proveu el mateix acord amb dos casos. Si el grup discrepa, localitzeu la paraula que falta concretar.</text>
+<text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Concreteu què es permet, què cal declarar i qui revisarà els casos dubtosos.</text>
 <rect rx="8" x="80" y="188" width="203" height="46" fill="#111111"/>
 <text x="96" y="219" data-width="177" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Acord de prova</text>
 <text x="312" y="220" data-width="884" font-family="Inter" font-size="24" font-weight="700" fill="#111111">"Expliqueu com heu utilitzat la IA i quina part heu revisat."</text>
@@ -27,6 +28,4 @@
 <line x1="663" y1="442" x2="1188" y2="442" stroke="#D4D4D4" stroke-width="2"/>
 <text x="663" y="495" data-width="530" font-family="Inter" font-size="22" font-weight="700" fill="#111111">La tasca demanava redactar?</text>
 <text x="663" y="540" data-width="522" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="663" y="540">Reviseu si hi ha proves suficients per</tspan> <tspan x="663" y="568">valorar l’escriptura de l’alumne.</tspan></text>
-<rect rx="8" x="80" y="597" width="1120" height="64" fill="#F5F5F5"/>
-<text x="102" y="637" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Concreteu què es permet, què cal declarar i qui revisarà els casos dubtosos.</text>
 </svg>

@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M11, D45</title>
 <desc>Una orientació general es concreta amb un responsable, un termini, dues comprovacions i una actuació si hi ha dubtes.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Cinc minuts abans de classe arriba un material fet amb IA. Quin acord us ajuda a decidir si l’utilitzeu?</text>
+<text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Cinc minuts abans de classe arriba un material fet amb IA. Quin acord us ajuda a decidir si l’utilitzeu?</text>
+<text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Proveu el criteri amb una altra situació. Dos docents arribarien a la mateixa decisió?</text>
 <text x="80" y="214" data-width="500" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Orientació inicial</text>
 <text x="80" y="277" data-width="515" font-family="Inter" font-size="25" font-weight="700" fill="#111111"><tspan x="80" y="277">"Cal fer un ús responsable dels</tspan> <tspan x="80" y="311">materials generats amb IA."</tspan></text>
 <circle cx="112" cy="399" r="22" fill="#881337"/>
@@ -23,6 +24,4 @@
 <line x1="666" y1="501" x2="682" y2="481" stroke="#881337" stroke-width="4"/>
 <text x="701" y="497" data-width="494" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Si no ho pot comprovar</text>
 <text x="701" y="533" data-width="494" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="701" y="533">Ajornarà l’ús del material o farà servir</tspan> <tspan x="701" y="560">una activitat ja revisada.</tspan></text>
-<rect rx="8" x="80" y="594" width="1120" height="64" fill="#F5F5F5"/>
-<text x="102" y="634" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Proveu el criteri amb una altra situació. Dos docents arribarien a la mateixa decisió?</text>
 </svg>

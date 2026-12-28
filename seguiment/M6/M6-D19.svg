@@ -22,18 +22,27 @@
 <text x="185" y="493" data-width="415" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Fitxer de referència</text>
 <text x="185" y="528" data-width="415" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Sabers de medi de primària.pdf</text>
 <text x="707" y="215" data-width="498" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Què canvia a cada conversa?</text>
-<circle cx="726" cy="270" r="7" fill="#9A3412"/>
-<line x1="726" y1="280" x2="726" y2="297" stroke="#9A3412" stroke-width="6"/>
-<line x1="715" y1="287" x2="737" y2="287" stroke="#9A3412" stroke-width="4"/>
-<line x1="726" y1="295" x2="718" y2="308" stroke="#9A3412" stroke-width="4"/>
-<line x1="726" y1="295" x2="734" y2="308" stroke="#9A3412" stroke-width="4"/>
+<rect x="713" y="272" width="29" height="36" fill="#9A3412"/>
+<rect x="715" y="274" width="25" height="32" fill="#FFFFFF"/>
+<line x1="719" y1="281" x2="736" y2="281" stroke="#9A3412" stroke-width="2"/>
+<line x1="719" y1="288" x2="736" y2="288" stroke="#9A3412" stroke-width="2"/>
+<line x1="719" y1="295" x2="729" y2="295" stroke="#9A3412" stroke-width="2"/>
+<circle cx="739" cy="301" r="12" fill="#9A3412"/>
+<text x="733" y="307" data-width="24" font-family="Inter" font-size="17" font-weight="700" fill="#FFFFFF">1</text>
 <text x="766" y="285" data-width="445" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Primera conversa sobre el pati</text>
 <text x="766" y="325" data-width="445" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="766" y="325">"Revisa l’objectiu sobre la</tspan> <tspan x="766" y="353">vegetació del pati de 4t."</tspan></text>
-<circle cx="726" cy="408" r="7" fill="#9A3412"/>
-<line x1="726" y1="418" x2="726" y2="435" stroke="#9A3412" stroke-width="6"/>
-<line x1="715" y1="425" x2="737" y2="425" stroke="#9A3412" stroke-width="4"/>
-<line x1="726" y1="433" x2="718" y2="446" stroke="#9A3412" stroke-width="4"/>
-<line x1="726" y1="433" x2="734" y2="446" stroke="#9A3412" stroke-width="4"/>
+<rect x="705" y="402" width="29" height="36" fill="#9A3412"/>
+<rect x="707" y="404" width="25" height="32" fill="#FFFFFF"/>
+<line x1="711" y1="411" x2="728" y2="411" stroke="#9A3412" stroke-width="2"/>
+<line x1="711" y1="418" x2="728" y2="418" stroke="#9A3412" stroke-width="2"/>
+<line x1="711" y1="425" x2="721" y2="425" stroke="#9A3412" stroke-width="2"/>
+<rect x="713" y="410" width="29" height="36" fill="#9A3412"/>
+<rect x="715" y="412" width="25" height="32" fill="#FFFFFF"/>
+<line x1="719" y1="419" x2="736" y2="419" stroke="#9A3412" stroke-width="2"/>
+<line x1="719" y1="426" x2="736" y2="426" stroke="#9A3412" stroke-width="2"/>
+<line x1="719" y1="433" x2="729" y2="433" stroke="#9A3412" stroke-width="2"/>
+<circle cx="739" cy="439" r="12" fill="#9A3412"/>
+<text x="733" y="445" data-width="24" font-family="Inter" font-size="17" font-weight="700" fill="#FFFFFF">2</text>
 <text x="766" y="423" data-width="445" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Segona conversa sobre l’hort</text>
 <text x="766" y="463" data-width="445" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="766" y="463">"Revisa l’objectiu sobre els</tspan> <tspan x="766" y="491">insectes de l’hort de 3r."</tspan></text>
 </svg>

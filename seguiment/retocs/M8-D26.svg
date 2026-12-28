@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M8, D26</title>
+<line x1="85" y1="280" x2="119" y2="280" stroke="#111111" stroke-width="2"/>
+<line x1="85" y1="288" x2="119" y2="288" stroke="#B91C1C" stroke-width="4"/>
+<line x1="85" y1="296" x2="119" y2="296" stroke="#111111" stroke-width="2"/>
+<line x1="85" y1="304" x2="102" y2="304" stroke="#111111" stroke-width="2"/>
+<line x1="85" y1="292" x2="119" y2="292" stroke="#B91C1C" stroke-width="1"/>
+</svg>

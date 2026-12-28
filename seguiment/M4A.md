@@ -1,6 +1,6 @@
 # M4A, Responsabilitat pedagògica i pensament crític
 
-**[Auditoria retroactiva del llibre d’estil](AUDITORIA-ESTIL.md).** Els 18 gràfics amb SVG tenen ara 736 elements natius. Les taules reflecteixen la revisió. Els recomptes anteriors del relat corresponen a la conversió inicial.
+**[Auditoria retroactiva del llibre d’estil](AUDITORIA-ESTIL.md).** Els 18 gràfics amb SVG tenen ara 737 elements natius. Les taules reflecteixen la revisió. Els recomptes anteriors del relat corresponen a la conversió inicial.
 
 [Seguiment dels mòduls](PROGRES-MODULS.md), Revisat, 38/38 diapositives
 
@@ -26,7 +26,7 @@ La segona proposta amplia les escenes i els instruments de lectura després de c
 | [D14](M4A/M4A-D14.svg) | Abast dels resultats de la recerca | Relacioneu cada afirmació amb l’estudi que la pot sostenir i detecteu les generalitzacions sense evidència. | 34 |
 | [D17](M4A/M4A-D17.svg) | La pausa que proposa Anthropic | Anoteu la notícia com ho faria una redacció. Distingiu qui parla, què sosté i què falta contrastar. | 31 |
 | [D18](M4A/M4A-D18.svg) | Les prioritats d’un sistema d’IA | Compareu una solució amb passos de pagament i una pista interactiva oberta. Identifiqueu qui transforma el mig en quarts. | 68 |
-| [D20](M4A/M4A-D20.svg) | Analitzeu les decisions de Moral Machine | Compareu les dues trajectòries d’un vehicle amb una avaria. Justifiqueu com afecta la decisió als passatgers i als vianants. | 73 |
+| [D20](M4A/M4A-D20.svg) | Analitzeu les decisions de Moral Machine | Compareu les dues trajectòries d’un vehicle amb una avaria. Justifiqueu com afecta la decisió als passatgers i als vianants. | 74 |
 | [D21](M4A/M4A-D21.svg) | L’estudi sobre els cotxes autònoms | Distingiu el 76 % de respostes de l’estudi 1 de les medianes 50 i 19 sobre una escala d’1 a 100 a l’estudi 3. | 49 |
 | [D22](M4A/M4A-D22.svg) | L’estalvi de temps anunciat | Localitzeu el màxim i la mediana de nou observacions simulades. Expliqueu què amagaria un anunci basat només en el màxim. | 40 |
 | [D23](M4A/M4A-D23.svg) | Els interessos comercials de les eines d’IA | Vegeu com els vint minuts guanyats en preparar es redueixen a deu quan es té en compte la revisió. | 37 |

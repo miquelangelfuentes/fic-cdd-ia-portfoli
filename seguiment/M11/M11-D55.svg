@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M11, D55</title>
 <desc>La carpeta personal documenta com ha canviat la pràctica docent. Una aportació al centre respon a una necessitat compartida. Una pràctica pot tenir totes dues destinacions.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Recupereu les pràctiques dels mòduls. Per a cadascuna, preneu dues decisions independents.</text>
+<text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Recupereu les pràctiques dels mòduls. Per a cadascuna, preneu dues decisions independents.</text>
+<text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Una pràctica pot servir per a totes dues finalitats, per a una de sola o necessitar més feina.</text>
 <rect x="548" y="192" width="54" height="67" fill="#111111"/>
 <rect x="550" y="194" width="50" height="63" fill="#FFFFFF"/>
 <line x1="558" y1="206" x2="592" y2="206" stroke="#111111" stroke-width="3"/>
@@ -57,6 +58,4 @@
 <text x="260" y="477" data-width="359" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="260" y="477">Què mostra com ha canviat</tspan> <tspan x="260" y="505">la meva manera de fer?</tspan></text>
 <text x="919" y="390" data-width="286" font-family="Inter" font-size="25" font-weight="700" fill="#111111"><tspan x="919" y="390">Estratègia digital</tspan> <tspan x="919" y="424">del centre</tspan></text>
 <text x="919" y="476" data-width="298" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="919" y="476">Quina necessitat del centre</tspan> <tspan x="919" y="503">pot ajudar a resoldre?</tspan></text>
-<rect rx="8" x="80" y="586" width="1120" height="64" fill="#F5F5F5"/>
-<text x="102" y="626" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Una pràctica pot servir per a totes dues finalitats, per a una de sola o necessitar més feina.</text>
 </svg>

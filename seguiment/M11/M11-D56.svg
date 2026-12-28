@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M11, D56</title>
 <desc>La graella creua dues decisions. Els quatre exemples mostren les opcions de tria. El potencial per al centre requereix contrastar la necessitat amb altres docents.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Situeu cada pràctica a la graella. Compareu la tria amb un company i justifiqueu-la amb una evidència.</text>
+<text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Situeu cada pràctica a la graella. Compareu la tria amb un company i justifiqueu-la amb una evidència.</text>
+<text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">La tria és provisional. Quina prova o conversa us faria canviar una pràctica de lloc?</text>
 <text x="80" y="214" data-width="278" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Mostra el meu progrés?</text>
 <text x="388" y="214" data-width="791" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Respon a una necessitat de l’estratègia digital del centre?</text>
 <text x="399" y="270" data-width="330" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Encara no</text>
@@ -22,6 +23,4 @@
 <text x="369" y="518" data-width="382" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="369" y="518">Tinc un esborrany sense provar</tspan> <tspan x="369" y="545">ni vincular a cap necessitat.</tspan></text>
 <text x="793" y="479" data-width="390" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Proposta per al centre</text>
 <text x="793" y="518" data-width="382" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="793" y="518">Una plantilla útil per al claustre</tspan> <tspan x="793" y="545">que encara no he aplicat.</tspan></text>
-<rect rx="8" x="80" y="594" width="1120" height="64" fill="#F5F5F5"/>
-<text x="102" y="634" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">La tria és provisional. Quina prova o conversa us faria canviar una pràctica de lloc?</text>
 </svg>

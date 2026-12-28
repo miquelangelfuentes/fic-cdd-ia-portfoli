@@ -1,6 +1,6 @@
 # M4B, Errors, biaixos i verificació de continguts
 
-**[Auditoria retroactiva del llibre d’estil](AUDITORIA-ESTIL.md).** Els 22 gràfics amb SVG tenen ara 979 elements natius. Les taules reflecteixen la revisió. Els recomptes anteriors del relat corresponen a la conversió inicial.
+**[Auditoria retroactiva del llibre d’estil](AUDITORIA-ESTIL.md).** Els 22 gràfics amb SVG tenen ara 986 elements natius. Les taules reflecteixen la revisió. Els recomptes anteriors del relat corresponen a la conversió inicial.
 
 [Registre de progrés](PROGRES-MODULS.md), Revisat, 42/42 diapositives
 
@@ -30,7 +30,7 @@ S’han comparat les propostes SVG amb el conjunt del mòdul i amb les jerarquie
 | [D20](M4B/M4B-D20.svg) | Quina sabata us imagineu? | Feu una evocació individual abans de mirar les dades. Agrupeu els dibuixos segons un tret compartit i conserveu els casos dubtosos. | 83 |
 | [D22](M4B/M4B-D22.svg) | Busqueu sabates de taló entre els dibuixos | Distingiu un taló alt d’una sola plana i registreu per separat els casos dubtosos sense excloure’ls del total. | 60 |
 | [D24](M4B/M4B-D24.svg) | L’efecte dels biaixos | Compareu la representació inicial amb els encerts de dues mostres de prova iguals. La diferència és un indici, no una causa demostrada. | 84 |
-| [D25](M4B/M4B-D25.svg) | La diversitat i el context en la generació d’imatges | Diferencieu la varietat que admet una escena inventada dels trets que s’han de documentar en una reconstrucció històrica. | 54 |
+| [D25](M4B/M4B-D25.svg) | La diversitat i el context en la generació d’imatges | Diferencieu la varietat que admet una escena inventada dels trets que s’han de documentar en una reconstrucció històrica. | 61 |
 | [D26](M4B/M4B-D26.svg) | Biaixos en les imatges generades | Distingiu una observació qualitativa sobre habitatges d’una comparació numèrica entre imatges i dades professionals dels Estats Units. | 54 |
 | [D29](M4B/M4B-D29.svg) | El recorregut d’un rumor fins a Grok | Reconstruïu la seqüència del 28 de febrer a l’1 de març de 2026 i distingiu les repeticions del rumor de la verificació periodística. | 54 |
 | [D30](M4B/M4B-D30.svg) | La verificació d’informació obtinguda amb IA | Distingiu entre popularitat i procedència. Relacioneu cada senyal de confiança amb una comprovació concreta. | 40 |

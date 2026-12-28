@@ -2,7 +2,25 @@
 
 [Registre de progrés](PROGRES-MODULS.md) | [Llibre d’estil v4.13](../llibre_d_estil_formacio_modular_cdd_ia_v4_13.md) | [Matriu cromàtica](../objectius-v4.8.json)
 
-**654 diapositives auditades. Hi ha incidències obertes.** La revisió dels dotze mòduls de treball s’ha acabat. El control transversal també inclou M1 i M8. Aquesta auditoria documenta les diferències i conserva intactes les presentacions i els SVG.
+## Tancament de les correccions
+
+S’han modificat 83 diapositives de set presentacions. Els gràfics s’han preparat en SVG i s’han convertit a formes editables de Google Slides. Les captures originals es conserven.
+
+| Presentació | Canvis aplicats |
+|---|---|
+| M1 | Màscares editables de radi aproximat de 8 px sobre les captures de [D12](retocs/M1-D12.svg) i [D22](retocs/M1-D22.svg). S’ha conservat la vora grisa d’1 px. |
+| [M4A](M4A.md) | D20 mostra els tres vianants des de dalt, al pas de zebra. |
+| [M4B](M4B.md) | D25 varia l’alçada, la indumentària i la postura de les persones que passegen un gos. |
+| [M5](M5.md) | D18 identifica empresa, veïnat i ajuntament. D20 relaciona la consulta familiar amb la revisió. D21 mostra els documents que passen a la revisió externa. |
+| [M6](M6.md) | D9 mostra petjades i sol. D13 situa el punt d’observació i la protecció del parterre. D19 diferencia les converses amb fitxes numerades. D28 contrasta l’horari amb la tria de recorregut. D29 representa comparació, repetició i pluja. D31 diferencia objectiu, recompte i canvi de trajecte. |
+| M8 | S’han ajustat 55 números i afegit el 59. S’han conservat D2 i D5. S’han refet 40 contenidors en 13 diapositives, incloses les tres capes de [D51](retocs/M8-D51.svg). A [D26](retocs/M8-D26.svg) el llibre queda a la capçalera i el fragment subratllat identifica el vocabulari. D24 i D54 tenen títols accessibles. |
+| [M11](M11.md) | D23, D25, D33, D34 i D38 recuperen l’accent #C026D3. Les dotze consignes de tancament passen a la introducció. Es mantenen les declaracions MMM i les decisions independents sobre la carpeta personal i l’estratègia digital del centre. |
+
+Els 30 ninots de les 11 diapositives s’han substituït. Les captures dels tres M2 i de M9 D21, D22 i D24 ja mostraven marc. S’han mantingut els patrons de comparació del M2B i les excepcions funcionals descrites a continuació.
+
+**Comprovació posterior.** S’han tornat a llegir i exportar les set presentacions modificades. Es conserven les destinacions dels enllaços de text. El control de límits dels PDF no ha generat alertes. El comprovador d’estil ha retornat zero incidències en 14 presentacions i 227 SVG de contingut. Els [16 SVG de retoc](retocs) representen només les peces que se superposen o substitueixen els fons, sense reproduir la diapositiva completa.
+
+## Diagnosi anterior als retocs
 
 ## Intervencions prioritàries
 
@@ -73,5 +91,3 @@ Les destinacions són els números de diapositiva dels quatre blocs. La columna 
 - **Color.** El contrast calculat dels colors de text cromàtics inspeccionats sobre blanc arriba a 4,5:1. Aquesta comprovació no cobreix les combinacions internes de les captures ni cada fons no uniforme.
 - **Fotografies.** 43 enllaços fotogràfics d’Unsplash amb 43 identificadors diferents a l’inventari. L’absència d’identificadors duplicats no descarta retalls equivalents publicats amb identificadors diferents.
 - **Composició i accessibilitat.** El control automàtic de límits i solapaments de caràcters a les 654 pàgines no ha generat alertes. Revisió visual dirigida als patrons assenyalats i als exemples de referència. No equival a una lectura manual exhaustiva de cada línia ni certifica l’ordre d’anunci amb lector de pantalla o la llegibilitat en projecció real.
-
-**Ordre de retoc proposat.** Començar pel M8, corregir l’accent del M11 i revisar després les il·lustracions del M5 i M6. Fer una exportació nova de cada canvi i sincronitzar les fonts SVG abans de marcar la incidència com a resolta.

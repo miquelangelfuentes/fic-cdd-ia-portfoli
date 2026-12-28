@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M11, D54</title>
 <desc>El compromís de revisar una nota s’acompanya de la prova que es conservarà i d’una via de rectificació.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Redacteu compromisos d’ús responsable de la IA. Relacioneu-los amb un principi i un cas real.</text>
+<text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Redacteu compromisos d’ús responsable de la IA. Relacioneu-los amb un principi i un cas real.</text>
+<text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Afegiu la declaració MMM. Què us serveix a vosaltres i què proposaríeu al centre?</text>
 <text x="80" y="211" data-width="520" font-family="Inter" font-size="23" font-weight="700" fill="#111111">De la intenció al compromís</text>
 <text x="80" y="268" data-width="542" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"Faré un ús responsable de la IA."</text>
 <line x1="80" y1="258" x2="466" y2="258" stroke="#111111" stroke-width="3"/>
@@ -29,6 +30,4 @@
 <line x1="729" y1="460" x2="1163" y2="460" stroke="#D4D4D4" stroke-width="2"/>
 <text x="729" y="500" data-width="437" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Via per demanar una revisió</text>
 <line x1="729" y1="516" x2="1163" y2="516" stroke="#D4D4D4" stroke-width="2"/>
-<rect rx="8" x="80" y="594" width="1120" height="64" fill="#F5F5F5"/>
-<text x="102" y="634" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Afegiu la declaració MMM. Què us serveix a vosaltres i què proposaríeu al centre?</text>
 </svg>

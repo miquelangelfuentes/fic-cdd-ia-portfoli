@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M11, D58</title>
 <desc>El grup relaciona una pauta de revisió amb un objectiu del centre. Acorda una prova, un responsable i un indicador abans de proposar-ne la incorporació.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu una pràctica vinculada a l’estratègia digital del centre i proposeu com provar-la.</text>
+<text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu una pràctica vinculada a l’estratègia digital del centre i proposeu com provar-la.</text>
+<text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Els òrgans competents valoraran la proposta i decidiran si s’incorpora a l’estratègia digital.</text>
 <text x="80" y="211" data-width="522" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Prioritat compartida</text>
 <text x="80" y="260" data-width="500" font-family="Inter" font-size="24" font-weight="700" fill="#111111"><tspan x="80" y="260">Millorar la revisió dels materials</tspan> <tspan x="80" y="292">creats amb IA.</tspan></text>
 <line x1="84" y1="488" x2="284" y2="488" stroke="#111111" stroke-width="5"/>
@@ -42,6 +43,4 @@
 <text x="667" y="482" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">3</text>
 <text x="711" y="482" data-width="489" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Definiu què observareu</text>
 <text x="711" y="520" data-width="489" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="711" y="520">Compteu quants errors s’han corregit abans</tspan> <tspan x="711" y="547">d’utilitzar els materials i quins han passat per alt.</tspan></text>
-<rect rx="8" x="80" y="598" width="1120" height="64" fill="#F5F5F5"/>
-<text x="102" y="638" data-width="1074" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Els òrgans competents valoraran la proposta i decidiran si s’incorpora a l’estratègia digital.</text>
 </svg>

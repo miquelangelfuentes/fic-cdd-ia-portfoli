@@ -8,7 +8,7 @@
 
 ## Auditoria final de les 14 presentacions
 
-[Informe, diapositives i prioritats de retoc](AUDITORIA-FINAL.md). S’han auditat 654 diapositives. La producció dels mòduls està completada i hi ha incidències gràfiques obertes al M8, al M11 i en les figures repetides d’altres mòduls. Aquesta passada no ha modificat les presentacions.
+[Auditoria final i correccions aplicades](AUDITORIA-FINAL.md). S’han revisat 654 diapositives i modificat 83 del M1, M4A, M4B, M5, M6, M8 i M11. S’han substituït les 30 figures repetides, actualitzat 25 SVG i afegit 16 SVG de retoc.
 
 ## Punt de partida del 28 de desembre de 2026
 
@@ -80,5 +80,5 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 
 - **M10, nova revisió en català.** [Fitxa i fonts](M10.md). 52 diapositives revisades, 21 SVG amb 709 peces natives i dos gràfics previs conservats. Les D25 i D27 treballen en català.
 
-- **M11 revisat.** [Fitxa i SVG](M11.md). 55 diapositives inicials i 59 finals. 27 gràfics amb 1044 peces natives. Les D55 a D58 distingeixen les evidències per a la carpeta personal de les aportacions a l’estratègia digital del centre. Actualitzada la foto de D50. L’autor ha comprovat manualment que funcionen els dos enllaços d’Associated Press de la D17. Les 23 destinacions externes del M11 queden verificades.
-- **Ajust gràfic transversal sol·licitat.** Al [M7](M7.md) s’han substituït les figures humanes repetides a D9, D12, D14, D19, D27 i D41. Al [M10](M10.md), a D16 i D49. S’han conservat la resta de diapositives i les destinacions dels enllaços. El M8 queda intacte.
+- **M11 revisat.** [Fitxa i SVG](M11.md). 55 diapositives inicials i 59 finals. 27 gràfics amb 1008 peces natives. Les D55 a D58 distingeixen les evidències per a la carpeta personal de les aportacions a l’estratègia digital del centre. Actualitzada la foto de D50. L’autor ha comprovat manualment que funcionen els dos enllaços d’Associated Press de la D17. Les 23 destinacions externes del M11 queden verificades.
+- **Ajust gràfic transversal sol·licitat.** Al [M7](M7.md) s’han substituït les figures humanes repetides a D9, D12, D14, D19, D27 i D41. Al [M10](M10.md), a D16 i D49. S’han conservat la resta de diapositives i les destinacions dels enllaços. El M8 es va revisar en la passada final.

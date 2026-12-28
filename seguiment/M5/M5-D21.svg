@@ -13,23 +13,28 @@
 <rect x="179" y="329" width="109" height="71" fill="#6D28D9"/>
 <circle cx="234" cy="357" r="9" fill="#FFFFFF"/>
 <line x1="234" y1="357" x2="234" y2="376" stroke="#FFFFFF" stroke-width="6"/>
-<circle cx="502" cy="349" r="7" fill="#6D28D9"/>
-<line x1="502" y1="359" x2="502" y2="376" stroke="#6D28D9" stroke-width="6"/>
-<line x1="491" y1="366" x2="513" y2="366" stroke="#6D28D9" stroke-width="4"/>
-<line x1="502" y1="374" x2="494" y2="387" stroke="#6D28D9" stroke-width="4"/>
-<line x1="502" y1="374" x2="510" y2="387" stroke="#6D28D9" stroke-width="4"/>
+<rect x="488" y="347" width="29" height="36" fill="#6D28D9"/>
+<rect x="490" y="349" width="25" height="32" fill="#FFFFFF"/>
+<line x1="494" y1="356" x2="511" y2="356" stroke="#6D28D9" stroke-width="2"/>
+<line x1="494" y1="363" x2="511" y2="363" stroke="#6D28D9" stroke-width="2"/>
+<line x1="494" y1="370" x2="504" y2="370" stroke="#6D28D9" stroke-width="2"/>
+<rect x="492" y="353" width="21" height="6" fill="#111111"/>
 <line x1="502" y1="327" x2="614" y2="280" stroke="#D4D4D4" stroke-width="3"/>
-<circle cx="604" cy="349" r="7" fill="#111111"/>
-<line x1="604" y1="359" x2="604" y2="376" stroke="#111111" stroke-width="6"/>
-<line x1="593" y1="366" x2="615" y2="366" stroke="#111111" stroke-width="4"/>
-<line x1="604" y1="374" x2="596" y2="387" stroke="#111111" stroke-width="4"/>
-<line x1="604" y1="374" x2="612" y2="387" stroke="#111111" stroke-width="4"/>
+<rect x="590" y="347" width="29" height="36" fill="#111111"/>
+<rect x="592" y="349" width="25" height="32" fill="#FFFFFF"/>
+<line x1="596" y1="356" x2="613" y2="356" stroke="#111111" stroke-width="2"/>
+<line x1="596" y1="363" x2="613" y2="363" stroke="#111111" stroke-width="2"/>
+<line x1="596" y1="370" x2="606" y2="370" stroke="#111111" stroke-width="2"/>
+<rect x="594" y="353" width="21" height="6" fill="#111111"/>
+<rect x="594" y="361" width="19" height="5" fill="#111111"/>
 <line x1="604" y1="327" x2="614" y2="280" stroke="#D4D4D4" stroke-width="3"/>
-<circle cx="706" cy="349" r="7" fill="#6D28D9"/>
-<line x1="706" y1="359" x2="706" y2="376" stroke="#6D28D9" stroke-width="6"/>
-<line x1="695" y1="366" x2="717" y2="366" stroke="#6D28D9" stroke-width="4"/>
-<line x1="706" y1="374" x2="698" y2="387" stroke="#6D28D9" stroke-width="4"/>
-<line x1="706" y1="374" x2="714" y2="387" stroke="#6D28D9" stroke-width="4"/>
+<rect x="692" y="347" width="29" height="36" fill="#6D28D9"/>
+<rect x="694" y="349" width="25" height="32" fill="#FFFFFF"/>
+<line x1="698" y1="356" x2="715" y2="356" stroke="#6D28D9" stroke-width="2"/>
+<line x1="698" y1="363" x2="715" y2="363" stroke="#6D28D9" stroke-width="2"/>
+<line x1="698" y1="370" x2="708" y2="370" stroke="#6D28D9" stroke-width="2"/>
+<rect x="696" y="353" width="21" height="6" fill="#111111"/>
+<rect x="696" y="361" width="19" height="5" fill="#111111"/>
 <line x1="706" y1="327" x2="614" y2="280" stroke="#D4D4D4" stroke-width="3"/>
 <circle cx="614" cy="280" r="14" fill="#111111"/>
 <text x="853" y="310" data-width="247" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Pla anterior</text>

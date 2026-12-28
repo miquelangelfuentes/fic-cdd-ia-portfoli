@@ -2,27 +2,27 @@
 <title>M11, D23</title>
 <desc>La segona declaració diferencia la proposta de la IA de la tria i verificació humanes. Això permet preguntar per les decisions i l’aprenentatge.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Llegiu les dues declaracions. En quina podeu identificar què ha fet la IA i què ha decidit l’autor?</text>
-<text x="80" y="214" data-width="553" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Declaració inicial</text>
+<text x="80" y="214" data-width="553" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Declaració inicial</text>
 <rect rx="8" x="80" y="245" width="518" height="86" fill="#F5F5F5"/>
 <text x="105" y="298" data-width="465" font-family="Inter" font-size="25" font-weight="700" fill="#111111">"He fet servir IA."</text>
-<text x="80" y="395" data-width="548" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Declaració revisada</text>
+<text x="80" y="395" data-width="548" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Declaració revisada</text>
 <rect rx="8" x="80" y="424" width="523" height="167" fill="#D4D4D4"/>
 <rect rx="8" x="82" y="426" width="519" height="163" fill="#FFFFFF"/>
 <text x="104" y="470" data-width="478" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="104" y="470">"La IA ha proposat tres preguntes.</tspan> <tspan x="104" y="498">N’he triat dues, les he contrastat</tspan> <tspan x="104" y="526">amb el text i he reescrit la segona</tspan> <tspan x="104" y="554">perquè donava la solució."</tspan></text>
-<circle cx="672" cy="205" r="19" fill="#A21CAF"/>
+<circle cx="672" cy="205" r="19" fill="#C026D3"/>
 <text x="666" y="212" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">1</text>
-<text x="710" y="212" data-width="490" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Confiança</text>
+<text x="710" y="212" data-width="490" font-family="Inter" font-size="22" font-weight="700" fill="#C026D3">Confiança</text>
 <text x="710" y="250" data-width="490" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Podeu demanar el text que ha consultat.</text>
-<circle cx="672" cy="319" r="19" fill="#A21CAF"/>
+<circle cx="672" cy="319" r="19" fill="#C026D3"/>
 <text x="666" y="326" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">2</text>
-<text x="710" y="326" data-width="490" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Comprensió del procés</text>
+<text x="710" y="326" data-width="490" font-family="Inter" font-size="22" font-weight="700" fill="#C026D3">Comprensió del procés</text>
 <text x="710" y="364" data-width="490" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Distingiu la proposta de la tria final.</text>
-<circle cx="672" cy="433" r="19" fill="#A21CAF"/>
+<circle cx="672" cy="433" r="19" fill="#C026D3"/>
 <text x="666" y="440" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">3</text>
-<text x="710" y="440" data-width="490" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Reflexió sobre l’aprenentatge</text>
+<text x="710" y="440" data-width="490" font-family="Inter" font-size="22" font-weight="700" fill="#C026D3">Reflexió sobre l’aprenentatge</text>
 <text x="710" y="478" data-width="490" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Què ha après en revisar la pregunta?</text>
-<circle cx="672" cy="547" r="19" fill="#A21CAF"/>
+<circle cx="672" cy="547" r="19" fill="#C026D3"/>
 <text x="666" y="554" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">4</text>
-<text x="710" y="554" data-width="490" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Diàleg sobre el treball</text>
+<text x="710" y="554" data-width="490" font-family="Inter" font-size="22" font-weight="700" fill="#C026D3">Diàleg sobre el treball</text>
 <text x="710" y="592" data-width="490" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Com ha canviat la segona pregunta?</text>
 </svg>

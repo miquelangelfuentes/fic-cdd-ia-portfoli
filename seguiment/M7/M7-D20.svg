@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D20</title>
+<desc>Identifiqueu si la dificultat consisteix a entendre el vocabulari, comparar informació o construir una resposta.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu la bastida segons el punt on s’atura l’alumne. Una mateixa lectura pot requerir ajudes diferents.</text>
+<text x="80" y="216" data-width="373" font-family="Inter" font-size="22" font-weight="700" fill="#C2410C">Quan l’alumne diu…</text>
+<text x="453" y="216" data-width="369" font-family="Inter" font-size="22" font-weight="700" fill="#C2410C">Funció de la bastida</text>
+<text x="822" y="216" data-width="378" font-family="Inter" font-size="22" font-weight="700" fill="#C2410C">Ajuda possible</text>
+<line x1="80" y1="237" x2="1200" y2="237" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="273" data-width="365" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="273">"No entenc què vol dir</tspan> <tspan x="80" y="301">consumidor."</tspan></text>
+<text x="453" y="273" data-width="361" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="453" y="273">Recepció. Accedir al significat</tspan> <tspan x="453" y="301">del text.</tspan></text>
+<text x="822" y="273" data-width="370" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="822" y="273">Un glossari contextualitzat,</tspan> <tspan x="822" y="301">una imatge o un àudio.</tspan></text>
+<line x1="80" y1="367" x2="1200" y2="367" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="403" data-width="365" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="403">"Ho entenc, però no sé</tspan> <tspan x="80" y="431">què he de comparar."</tspan></text>
+<text x="453" y="403" data-width="361" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="453" y="403">Transformació. Relacionar</tspan> <tspan x="453" y="431">dues informacions.</tspan></text>
+<text x="822" y="403" data-width="370" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="822" y="403">Una taula amb la mateixa</tspan> <tspan x="822" y="431">pregunta per a cada ésser viu.</tspan></text>
+<line x1="80" y1="497" x2="1200" y2="497" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="533" data-width="365" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="533">"Sé quina diferència hi ha,</tspan> <tspan x="80" y="561">però no sé com explicar-la."</tspan></text>
+<text x="453" y="533" data-width="361" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="453" y="533">Producció. Elaborar una</tspan> <tspan x="453" y="561">resposta pròpia.</tspan></text>
+<text x="822" y="533" data-width="370" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="822" y="533">Un inici de frase o una pauta</tspan> <tspan x="822" y="561">per revisar l’argument.</tspan></text>
+</svg>

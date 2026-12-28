@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D38</title>
+<desc>Un enllaç ambigu es transforma en un text descriptiu. Cal comprovar-ne la destinació amb el teclat i revisar el document final.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu una bastida pròpia sense dades personals. Compareu el document inicial amb la versió corregida.</text>
+<text x="80" y="210" data-width="512" font-family="Inter" font-size="23" font-weight="700" fill="#9F1239">Document inicial</text>
+<text x="80" y="273" data-width="522" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Per veure les dades, feu clic</text>
+<text x="404" y="273" data-width="150" font-family="Inter" font-size="22" font-weight="700" fill="#111111">aquí.</text>
+<line x1="404" y1="281" x2="457" y2="281" stroke="#111111" stroke-width="2"/>
+<text x="80" y="377" data-width="522" font-family="Inter" font-size="23" font-weight="700" fill="#9F1239">Versió revisada</text>
+<text x="80" y="437" data-width="531" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Consulteu la taula de la bassa.</text>
+<line x1="80" y1="446" x2="427" y2="446" stroke="#111111" stroke-width="2"/>
+<text x="80" y="524" data-width="523" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="524">Exemple simulat. El segon enllaç es pot</tspan> <tspan x="80" y="552">entendre fora del paràgraf.</tspan></text>
+<line x1="635" y1="187" x2="635" y2="602" stroke="#D4D4D4" stroke-width="2"/>
+<circle cx="695" cy="218" r="17" fill="#9F1239"/>
+<text x="689" y="225" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">1</text>
+<text x="732" y="225" data-width="471" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Identifiqueu una barrera</text>
+<text x="732" y="268" data-width="476" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="732" y="268">Consulteu la guia de la Generalitat</tspan> <tspan x="732" y="296">i trieu una pauta per al vostre format.</tspan></text>
+<circle cx="695" cy="361" r="17" fill="#9F1239"/>
+<text x="689" y="368" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">2</text>
+<text x="732" y="368" data-width="471" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Demaneu una correcció a la IA</text>
+<text x="732" y="411" data-width="476" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="732" y="411">Adjunteu la pauta i el fragment.</tspan> <tspan x="732" y="439">Demaneu que en preservi el sentit.</tspan></text>
+<circle cx="695" cy="504" r="17" fill="#9F1239"/>
+<text x="689" y="511" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
+<text x="732" y="511" data-width="471" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Comproveu el canvi</text>
+<text x="732" y="554" data-width="476" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="732" y="554">Proveu l’enllaç amb el teclat i deseu</tspan> <tspan x="732" y="582">les dues versions amb una justificació.</tspan></text>
+</svg>

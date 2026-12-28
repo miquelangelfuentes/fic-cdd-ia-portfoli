@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D23</title>
+<desc>Les dues branques presenten la mateixa pregunta sobre la planta i el cargol. Falta comparar les respostes.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Organitzar la informació pot fer visible una diferència. Deixeu que l’alumnat la interpreti i en tregui conclusions.</text>
+<text x="80" y="211" data-width="451" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Dades de la lectura</text>
+<line x1="146" y1="331" x2="122" y2="325" stroke="#C2410C" stroke-width="4"/>
+<line x1="122" y1="325" x2="106" y2="296" stroke="#C2410C" stroke-width="4"/>
+<line x1="106" y1="296" x2="135" y2="302" stroke="#C2410C" stroke-width="4"/>
+<line x1="135" y1="302" x2="146" y2="331" stroke="#C2410C" stroke-width="4"/>
+<line x1="146" y1="331" x2="156" y2="296" stroke="#C2410C" stroke-width="4"/>
+<line x1="156" y1="296" x2="188" y2="279" stroke="#C2410C" stroke-width="4"/>
+<line x1="188" y1="279" x2="177" y2="316" stroke="#C2410C" stroke-width="4"/>
+<line x1="177" y1="316" x2="146" y2="331" stroke="#C2410C" stroke-width="4"/>
+<line x1="146" y1="331" x2="146" y2="362" stroke="#C2410C" stroke-width="4"/>
+<line x1="122" y1="362" x2="172" y2="362" stroke="#111111" stroke-width="3"/>
+<rect rx="8" x="104" y="504" width="88" height="16" fill="#111111"/>
+<circle cx="140" cy="489" r="28" fill="#C2410C"/>
+<circle cx="140" cy="489" r="18" fill="#FFFFFF"/>
+<circle cx="140" cy="489" r="10" fill="#C2410C"/>
+<line x1="180" y1="510" x2="189" y2="483" stroke="#111111" stroke-width="8"/>
+<line x1="189" y1="483" x2="180" y2="468" stroke="#111111" stroke-width="3"/>
+<circle cx="180" cy="468" r="4" fill="#111111"/>
+<line x1="189" y1="483" x2="198" y2="468" stroke="#111111" stroke-width="3"/>
+<circle cx="198" cy="468" r="4" fill="#111111"/>
+<text x="225" y="302" data-width="340" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Planta aquàtica</text>
+<text x="225" y="344" data-width="351" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="225" y="344">Utilitza la llum per</tspan> <tspan x="225" y="374">fabricar aliment.</tspan></text>
+<text x="225" y="471" data-width="335" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Cargol de la bassa</text>
+<text x="225" y="516" data-width="327" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="225" y="516">Menja les fulles</tspan> <tspan x="225" y="546">de la planta.</tspan></text>
+<line x1="526" y1="315" x2="584" y2="315" stroke="#C2410C" stroke-width="4"/>
+<line x1="584" y1="315" x2="642" y2="398" stroke="#C2410C" stroke-width="4"/>
+<line x1="642" y1="398" x2="702" y2="398" stroke="#C2410C" stroke-width="4"/>
+<line x1="526" y1="489" x2="584" y2="489" stroke="#C2410C" stroke-width="4"/>
+<line x1="584" y1="489" x2="642" y2="398" stroke="#C2410C" stroke-width="4"/>
+<text x="736" y="255" data-width="467" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Pregunta comuna</text>
+<text x="736" y="317" data-width="476" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Com obté l’aliment cadascun?</text>
+<line x1="736" y1="374" x2="1198" y2="374" stroke="#D4D4D4" stroke-width="2"/>
+<text x="736" y="432" data-width="456" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="736" y="432">Subratlla un verb de cada frase.</tspan> <tspan x="736" y="463">Què fan de diferent la planta</tspan> <tspan x="736" y="494">i el cargol?</tspan></text>
+<line x1="736" y1="576" x2="1198" y2="576" stroke="#111111" stroke-width="2"/>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D34</title>
+<desc>Un document de mostra permet localitzar el títol, el subtítol, una imatge, la capçalera d’una taula i un enllaç descriptiu.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Utilitzeu els estils i els controls de l’editor. L’aspecte visual per si sol no comunica l’estructura del document.</text>
+<rect rx="8" x="80" y="192" width="486" height="420" fill="#D4D4D4"/>
+<rect rx="6" x="82" y="194" width="482" height="416" fill="#FFFFFF"/>
+<text x="105" y="245" data-width="446" font-family="Inter" font-size="27" font-weight="700" fill="#111111">La bassa de l’escola</text>
+<text x="105" y="294" data-width="438" font-family="Inter" font-size="22" font-weight="700" fill="#9F1239">Els organismes</text>
+<line x1="189" y1="374" x2="165" y2="368" stroke="#9F1239" stroke-width="4"/>
+<line x1="165" y1="368" x2="149" y2="339" stroke="#9F1239" stroke-width="4"/>
+<line x1="149" y1="339" x2="178" y2="345" stroke="#9F1239" stroke-width="4"/>
+<line x1="178" y1="345" x2="189" y2="374" stroke="#9F1239" stroke-width="4"/>
+<line x1="189" y1="374" x2="199" y2="339" stroke="#9F1239" stroke-width="4"/>
+<line x1="199" y1="339" x2="231" y2="322" stroke="#9F1239" stroke-width="4"/>
+<line x1="231" y1="322" x2="220" y2="359" stroke="#9F1239" stroke-width="4"/>
+<line x1="220" y1="359" x2="189" y2="374" stroke="#9F1239" stroke-width="4"/>
+<line x1="189" y1="374" x2="189" y2="405" stroke="#9F1239" stroke-width="4"/>
+<line x1="165" y1="405" x2="215" y2="405" stroke="#111111" stroke-width="3"/>
+<rect rx="8" x="356" y="387" width="88" height="16" fill="#111111"/>
+<circle cx="392" cy="372" r="28" fill="#9F1239"/>
+<circle cx="392" cy="372" r="18" fill="#FFFFFF"/>
+<circle cx="392" cy="372" r="10" fill="#9F1239"/>
+<line x1="432" y1="393" x2="441" y2="366" stroke="#111111" stroke-width="8"/>
+<line x1="441" y1="366" x2="432" y2="351" stroke="#111111" stroke-width="3"/>
+<circle cx="432" cy="351" r="4" fill="#111111"/>
+<line x1="441" y1="366" x2="450" y2="351" stroke="#111111" stroke-width="3"/>
+<circle cx="450" cy="351" r="4" fill="#111111"/>
+<rect rx="8" x="108" y="433" width="423" height="41" fill="#F4F4F4"/>
+<text x="120" y="460" data-width="201" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Organisme</text>
+<text x="327" y="460" data-width="205" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Aliment</text>
+<text x="120" y="506" data-width="185" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Cargol</text>
+<text x="327" y="506" data-width="205" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Fulles</text>
+<text x="110" y="570" data-width="440" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Consulta la guia de la bassa</text>
+<line x1="111" y1="578" x2="390" y2="578" stroke="#111111" stroke-width="2"/>
+<circle cx="634" cy="216" r="17" fill="#9F1239"/>
+<text x="628" y="223" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">1</text>
+<text x="670" y="223" data-width="527" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Estils de títol</text>
+<text x="670" y="256" data-width="536" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Apliqueu els nivells de títol en ordre.</text>
+<circle cx="634" cy="302" r="17" fill="#9F1239"/>
+<text x="628" y="309" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">2</text>
+<text x="670" y="309" data-width="527" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Llegibilitat</text>
+<text x="670" y="342" data-width="536" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Comproveu el contrast i amplieu el text.</text>
+<circle cx="634" cy="388" r="17" fill="#9F1239"/>
+<text x="628" y="395" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
+<text x="670" y="395" data-width="527" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Imatge informativa</text>
+<text x="670" y="428" data-width="536" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Descriviu la informació que aporta el dibuix.</text>
+<circle cx="634" cy="474" r="17" fill="#9F1239"/>
+<text x="628" y="481" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">4</text>
+<text x="670" y="481" data-width="527" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Taula</text>
+<text x="670" y="514" data-width="536" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Marqueu la primera fila com a capçalera.</text>
+<circle cx="634" cy="560" r="17" fill="#9F1239"/>
+<text x="628" y="567" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">5</text>
+<text x="670" y="567" data-width="527" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Text de l’enllaç</text>
+<text x="670" y="600" data-width="536" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Identifiqueu la destinació en lloc de dir "aquí".</text>
+</svg>

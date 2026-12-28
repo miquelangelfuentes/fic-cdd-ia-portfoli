@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D37</title>
+<desc>L’eina pot detectar que hi ha un text alternatiu, però una persona ha de comparar la descripció amb la informació de la imatge.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Una comprovació automàtica pot detectar un text alternatiu absent. Cal llegir-lo per decidir si explica el dibuix.</text>
+<text x="80" y="210" data-width="535" font-family="Inter" font-size="23" font-weight="700" fill="#9F1239">Revisió automàtica</text>
+<text x="669" y="210" data-width="530" font-family="Inter" font-size="23" font-weight="700" fill="#9F1239">Revisió humana</text>
+<rect rx="8" x="80" y="247" width="524" height="223" fill="#D4D4D4"/>
+<rect rx="6" x="82" y="249" width="520" height="219" fill="#FFFFFF"/>
+<rect rx="6" x="82" y="249" width="520" height="46" fill="#F4F4F4"/>
+<circle cx="101" cy="271" r="5" fill="#9F1239"/>
+<circle cx="119" cy="271" r="5" fill="#969696"/>
+<circle cx="137" cy="271" r="5" fill="#969696"/>
+<text x="166" y="278" data-width="429" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Resultat simulat</text>
+<line x1="80" y1="294" x2="604" y2="294" stroke="#D4D4D4" stroke-width="1"/>
+<line x1="110" y1="342" x2="117" y2="350" stroke="#9F1239" stroke-width="4"/>
+<line x1="117" y1="350" x2="133" y2="332" stroke="#9F1239" stroke-width="4"/>
+<text x="154" y="349" data-width="428" font-family="Inter" font-size="21" font-weight="700" fill="#111111">La imatge té text alternatiu.</text>
+<text x="109" y="410" data-width="460" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El text diu "Imatge 1".</text>
+<rect rx="8" x="705" y="336" width="88" height="16" fill="#111111"/>
+<circle cx="741" cy="321" r="28" fill="#9F1239"/>
+<circle cx="741" cy="321" r="18" fill="#FFFFFF"/>
+<circle cx="741" cy="321" r="10" fill="#9F1239"/>
+<line x1="781" y1="342" x2="790" y2="315" stroke="#111111" stroke-width="8"/>
+<line x1="790" y1="315" x2="781" y2="300" stroke="#111111" stroke-width="3"/>
+<circle cx="781" cy="300" r="4" fill="#111111"/>
+<line x1="790" y1="315" x2="799" y2="300" stroke="#111111" stroke-width="3"/>
+<circle cx="799" cy="300" r="4" fill="#111111"/>
+<line x1="924" y1="322" x2="900" y2="316" stroke="#9F1239" stroke-width="4"/>
+<line x1="900" y1="316" x2="884" y2="287" stroke="#9F1239" stroke-width="4"/>
+<line x1="884" y1="287" x2="913" y2="293" stroke="#9F1239" stroke-width="4"/>
+<line x1="913" y1="293" x2="924" y2="322" stroke="#9F1239" stroke-width="4"/>
+<line x1="924" y1="322" x2="934" y2="287" stroke="#9F1239" stroke-width="4"/>
+<line x1="934" y1="287" x2="966" y2="270" stroke="#9F1239" stroke-width="4"/>
+<line x1="966" y1="270" x2="955" y2="307" stroke="#9F1239" stroke-width="4"/>
+<line x1="955" y1="307" x2="924" y2="322" stroke="#9F1239" stroke-width="4"/>
+<line x1="924" y1="322" x2="924" y2="353" stroke="#9F1239" stroke-width="4"/>
+<line x1="900" y1="353" x2="950" y2="353" stroke="#111111" stroke-width="3"/>
+<line x1="700" y1="357" x2="976" y2="357" stroke="#D4D4D4" stroke-width="2"/>
+<text x="671" y="406" data-width="522" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="671" y="406">La descripció no identifica la relació.</tspan> <tspan x="671" y="434">"Un cargol menja les fulles</tspan> <tspan x="671" y="462">d’una planta aquàtica."</tspan></text>
+<a href="https://wave.webaim.org/"><text x="80" y="522" data-width="515" font-family="Inter" font-size="20" font-weight="700" fill="#111111" text-decoration="underline">Obriu WAVE per revisar un web públic</text></a>
+<text x="80" y="565" data-width="523" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="80" y="565">Per a pàgines privades, feu servir l’extensió</tspan> <tspan x="80" y="592">autoritzada al navegador.</tspan></text>
+<text x="670" y="534" data-width="528" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Repetiu la prova després de corregir.</text>
+<text x="670" y="580" data-width="530" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Es pot respondre sense veure el dibuix?</text>
+</svg>

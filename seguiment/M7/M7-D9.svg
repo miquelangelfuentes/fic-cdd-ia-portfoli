@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D9</title>
+<desc>Totes les figures comparteixen el text i l’àudio. Els punts addicionals indiquen una guia que alguns alumnes necessiten durant la lectura.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Les mesures universals arriben a tot el grup. Si cal una altra ajuda, es manté aquesta base comuna.</text>
+<text x="80" y="213" data-width="612" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Lectura compartida a classe</text>
+<circle cx="136" cy="277" r="7" fill="#111111"/>
+<line x1="136" y1="287" x2="136" y2="304" stroke="#111111" stroke-width="6"/>
+<line x1="125" y1="294" x2="147" y2="294" stroke="#111111" stroke-width="4"/>
+<line x1="136" y1="302" x2="128" y2="315" stroke="#111111" stroke-width="4"/>
+<line x1="136" y1="302" x2="144" y2="315" stroke="#111111" stroke-width="4"/>
+<line x1="101" y1="328" x2="171" y2="328" stroke="#B35B05" stroke-width="5"/>
+<circle cx="271" cy="277" r="7" fill="#111111"/>
+<line x1="271" y1="287" x2="271" y2="304" stroke="#111111" stroke-width="6"/>
+<line x1="260" y1="294" x2="282" y2="294" stroke="#111111" stroke-width="4"/>
+<line x1="271" y1="302" x2="263" y2="315" stroke="#111111" stroke-width="4"/>
+<line x1="271" y1="302" x2="279" y2="315" stroke="#111111" stroke-width="4"/>
+<line x1="236" y1="328" x2="306" y2="328" stroke="#B35B05" stroke-width="5"/>
+<circle cx="406" cy="277" r="7" fill="#111111"/>
+<line x1="406" y1="287" x2="406" y2="304" stroke="#111111" stroke-width="6"/>
+<line x1="395" y1="294" x2="417" y2="294" stroke="#111111" stroke-width="4"/>
+<line x1="406" y1="302" x2="398" y2="315" stroke="#111111" stroke-width="4"/>
+<line x1="406" y1="302" x2="414" y2="315" stroke="#111111" stroke-width="4"/>
+<line x1="371" y1="328" x2="441" y2="328" stroke="#B35B05" stroke-width="5"/>
+<circle cx="438" cy="275" r="8" fill="#B35B05"/>
+<circle cx="541" cy="277" r="7" fill="#111111"/>
+<line x1="541" y1="287" x2="541" y2="304" stroke="#111111" stroke-width="6"/>
+<line x1="530" y1="294" x2="552" y2="294" stroke="#111111" stroke-width="4"/>
+<line x1="541" y1="302" x2="533" y2="315" stroke="#111111" stroke-width="4"/>
+<line x1="541" y1="302" x2="549" y2="315" stroke="#111111" stroke-width="4"/>
+<line x1="506" y1="328" x2="576" y2="328" stroke="#B35B05" stroke-width="5"/>
+<circle cx="136" cy="384" r="7" fill="#111111"/>
+<line x1="136" y1="394" x2="136" y2="411" stroke="#111111" stroke-width="6"/>
+<line x1="125" y1="401" x2="147" y2="401" stroke="#111111" stroke-width="4"/>
+<line x1="136" y1="409" x2="128" y2="422" stroke="#111111" stroke-width="4"/>
+<line x1="136" y1="409" x2="144" y2="422" stroke="#111111" stroke-width="4"/>
+<line x1="101" y1="435" x2="171" y2="435" stroke="#B35B05" stroke-width="5"/>
+<circle cx="271" cy="384" r="7" fill="#111111"/>
+<line x1="271" y1="394" x2="271" y2="411" stroke="#111111" stroke-width="6"/>
+<line x1="260" y1="401" x2="282" y2="401" stroke="#111111" stroke-width="4"/>
+<line x1="271" y1="409" x2="263" y2="422" stroke="#111111" stroke-width="4"/>
+<line x1="271" y1="409" x2="279" y2="422" stroke="#111111" stroke-width="4"/>
+<line x1="236" y1="435" x2="306" y2="435" stroke="#B35B05" stroke-width="5"/>
+<circle cx="303" cy="382" r="8" fill="#B35B05"/>
+<circle cx="406" cy="384" r="7" fill="#111111"/>
+<line x1="406" y1="394" x2="406" y2="411" stroke="#111111" stroke-width="6"/>
+<line x1="395" y1="401" x2="417" y2="401" stroke="#111111" stroke-width="4"/>
+<line x1="406" y1="409" x2="398" y2="422" stroke="#111111" stroke-width="4"/>
+<line x1="406" y1="409" x2="414" y2="422" stroke="#111111" stroke-width="4"/>
+<line x1="371" y1="435" x2="441" y2="435" stroke="#B35B05" stroke-width="5"/>
+<circle cx="541" cy="384" r="7" fill="#111111"/>
+<line x1="541" y1="394" x2="541" y2="411" stroke="#111111" stroke-width="6"/>
+<line x1="530" y1="401" x2="552" y2="401" stroke="#111111" stroke-width="4"/>
+<line x1="541" y1="409" x2="533" y2="422" stroke="#111111" stroke-width="4"/>
+<line x1="541" y1="409" x2="549" y2="422" stroke="#111111" stroke-width="4"/>
+<line x1="506" y1="435" x2="576" y2="435" stroke="#B35B05" stroke-width="5"/>
+<circle cx="136" cy="491" r="7" fill="#111111"/>
+<line x1="136" y1="501" x2="136" y2="518" stroke="#111111" stroke-width="6"/>
+<line x1="125" y1="508" x2="147" y2="508" stroke="#111111" stroke-width="4"/>
+<line x1="136" y1="516" x2="128" y2="529" stroke="#111111" stroke-width="4"/>
+<line x1="136" y1="516" x2="144" y2="529" stroke="#111111" stroke-width="4"/>
+<line x1="101" y1="542" x2="171" y2="542" stroke="#B35B05" stroke-width="5"/>
+<circle cx="168" cy="489" r="8" fill="#B35B05"/>
+<circle cx="271" cy="491" r="7" fill="#111111"/>
+<line x1="271" y1="501" x2="271" y2="518" stroke="#111111" stroke-width="6"/>
+<line x1="260" y1="508" x2="282" y2="508" stroke="#111111" stroke-width="4"/>
+<line x1="271" y1="516" x2="263" y2="529" stroke="#111111" stroke-width="4"/>
+<line x1="271" y1="516" x2="279" y2="529" stroke="#111111" stroke-width="4"/>
+<line x1="236" y1="542" x2="306" y2="542" stroke="#B35B05" stroke-width="5"/>
+<circle cx="406" cy="491" r="7" fill="#111111"/>
+<line x1="406" y1="501" x2="406" y2="518" stroke="#111111" stroke-width="6"/>
+<line x1="395" y1="508" x2="417" y2="508" stroke="#111111" stroke-width="4"/>
+<line x1="406" y1="516" x2="398" y2="529" stroke="#111111" stroke-width="4"/>
+<line x1="406" y1="516" x2="414" y2="529" stroke="#111111" stroke-width="4"/>
+<line x1="371" y1="542" x2="441" y2="542" stroke="#B35B05" stroke-width="5"/>
+<circle cx="541" cy="491" r="7" fill="#111111"/>
+<line x1="541" y1="501" x2="541" y2="518" stroke="#111111" stroke-width="6"/>
+<line x1="530" y1="508" x2="552" y2="508" stroke="#111111" stroke-width="4"/>
+<line x1="541" y1="516" x2="533" y2="529" stroke="#111111" stroke-width="4"/>
+<line x1="541" y1="516" x2="549" y2="529" stroke="#111111" stroke-width="4"/>
+<line x1="506" y1="542" x2="576" y2="542" stroke="#B35B05" stroke-width="5"/>
+<line x1="84" y1="599" x2="124" y2="599" stroke="#B35B05" stroke-width="5"/>
+<text x="140" y="606" data-width="280" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Text i àudio</text>
+<circle cx="364" cy="599" r="8" fill="#B35B05"/>
+<text x="385" y="606" data-width="229" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Guia de lectura</text>
+<text x="678" y="213" data-width="525" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Mesura universal</text>
+<text x="678" y="262" data-width="526" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="678" y="262">Tothom pot escoltar el text de la bassa</tspan> <tspan x="678" y="292">mentre el llegeix i consultar el glossari.</tspan></text>
+<text x="678" y="387" data-width="525" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Quan l’ajuda comuna és insuficient</text>
+<text x="678" y="439" data-width="525" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="678" y="439">El docent observa on s’atura la lectura.</tspan> <tspan x="678" y="469">Si costa relacionar dues frases, ofereix</tspan> <tspan x="678" y="499">una guia per trobar què fa cada ésser viu.</tspan></text>
+<text x="678" y="578" data-width="526" font-family="Inter" font-size="21" font-weight="700" fill="#111111">La guia s’afegeix al material compartit.</text>
+</svg>

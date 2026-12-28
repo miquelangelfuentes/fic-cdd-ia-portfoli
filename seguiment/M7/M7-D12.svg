@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D12</title>
+<desc>Tres veus de l’aula exemplifiquen la implicació, la representació i l’acció i expressió. El criteri científic es manté.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">El disseny universal per a l’aprenentatge (DUA) anticipa barreres. Relacioneu cada opció amb una necessitat.</text>
+<circle cx="103" cy="229" r="7" fill="#B35B05"/>
+<line x1="103" y1="239" x2="103" y2="256" stroke="#B35B05" stroke-width="6"/>
+<line x1="92" y1="246" x2="114" y2="246" stroke="#B35B05" stroke-width="4"/>
+<line x1="103" y1="254" x2="95" y2="267" stroke="#B35B05" stroke-width="4"/>
+<line x1="103" y1="254" x2="111" y2="267" stroke="#B35B05" stroke-width="4"/>
+<rect rx="8" x="142" y="190" width="451" height="114" fill="#FFF4E4"/>
+<text x="164" y="235" data-width="415" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="164" y="235">"Què té a veure la bassa</tspan> <tspan x="164" y="265">amb el nostre pati?"</tspan></text>
+<text x="657" y="216" data-width="542" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Implicació</text>
+<text x="657" y="261" data-width="544" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="657" y="261">Partiu d’una fotografia del pati i deixeu</tspan> <tspan x="657" y="289">que el grup triï quin ésser viu observar.</tspan></text>
+<circle cx="103" cy="376" r="7" fill="#111111"/>
+<line x1="103" y1="386" x2="103" y2="403" stroke="#111111" stroke-width="6"/>
+<line x1="92" y1="393" x2="114" y2="393" stroke="#111111" stroke-width="4"/>
+<line x1="103" y1="401" x2="95" y2="414" stroke="#111111" stroke-width="4"/>
+<line x1="103" y1="401" x2="111" y2="414" stroke="#111111" stroke-width="4"/>
+<rect rx="8" x="142" y="337" width="451" height="114" fill="#F4F4F4"/>
+<text x="164" y="382" data-width="415" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="164" y="382">"Llegeixo les paraules, però</tspan> <tspan x="164" y="412">no entenc què volen dir."</tspan></text>
+<text x="657" y="363" data-width="542" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Representació</text>
+<text x="657" y="408" data-width="544" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="657" y="408">Acompanyeu el text amb un esquema</tspan> <tspan x="657" y="436">i una descripció oral de les relacions.</tspan></text>
+<circle cx="103" cy="523" r="7" fill="#B35B05"/>
+<line x1="103" y1="533" x2="103" y2="550" stroke="#B35B05" stroke-width="6"/>
+<line x1="92" y1="540" x2="114" y2="540" stroke="#B35B05" stroke-width="4"/>
+<line x1="103" y1="548" x2="95" y2="561" stroke="#B35B05" stroke-width="4"/>
+<line x1="103" y1="548" x2="111" y2="561" stroke="#B35B05" stroke-width="4"/>
+<rect rx="8" x="142" y="484" width="451" height="114" fill="#FFF4E4"/>
+<text x="164" y="529" data-width="415" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="164" y="529">"Ho sé explicar, però escriure</tspan> <tspan x="164" y="559">em costa molt."</tspan></text>
+<text x="657" y="510" data-width="542" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Acció i expressió</text>
+<text x="657" y="555" data-width="544" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="657" y="555">Permeteu escriure o gravar la justificació.</tspan> <tspan x="657" y="583">Apliqueu el mateix criteri a les dues vies.</tspan></text>
+</svg>

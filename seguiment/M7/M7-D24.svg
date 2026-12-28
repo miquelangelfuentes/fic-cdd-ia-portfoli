@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D24</title>
+<desc>La taula de treball conserva només els encapçalaments i els noms. La parella decideix si els camps orienten la comparació.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Useu un text sense dades personals. Demaneu una taula que guiï la comparació i deixi la conclusió oberta.</text>
+<text x="80" y="214" data-width="1120" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Indicació per generar la pauta</text>
+<text x="80" y="266" data-width="1120" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="266">"Crea una taula per comparar dues formes d’obtenir aliment. Escriu només les capçaleres</tspan> <tspan x="80" y="296">i els noms dels organismes. Deixa espai per citar el text i justificar la diferència."</tspan></text>
+<text x="80" y="379" data-width="372" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Organisme</text>
+<line x1="80" y1="404" x2="1200" y2="404" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="451" data-width="308" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Planta aquàtica</text>
+<line x1="80" y1="489" x2="1200" y2="489" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="536" data-width="308" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Cargol</text>
+<text x="394" y="379" data-width="372" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què diu la lectura?</text>
+<line x1="394" y1="453" x2="726" y2="453" stroke="#111111" stroke-width="2"/>
+<line x1="394" y1="538" x2="726" y2="538" stroke="#111111" stroke-width="2"/>
+<text x="810" y="379" data-width="372" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Com obté aliment?</text>
+<line x1="810" y1="453" x2="1142" y2="453" stroke="#111111" stroke-width="2"/>
+<line x1="810" y1="538" x2="1142" y2="538" stroke="#111111" stroke-width="2"/>
+<text x="80" y="627" data-width="1120" font-family="Inter" font-size="22" font-weight="700" fill="#C2410C">Prova en parelles. Quina diferència podeu explicar després d’omplir la taula?</text>
+</svg>

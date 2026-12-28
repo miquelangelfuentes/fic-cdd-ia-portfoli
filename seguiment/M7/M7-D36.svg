@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D36</title>
+<desc>La indicació separa el repte, les opcions d’ajuda i els requisits d’accés. Les proves de la dreta permeten contrastar el recurs generat.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Adapteu la indicació a la vostra aula. Preveieu un suport opcional i definiu com comprovareu el resultat.</text>
+<text x="80" y="207" data-width="670" font-family="Inter" font-size="23" font-weight="700" fill="#9F1239">Indicació per copiar i adaptar</text>
+<text x="80" y="260" data-width="673" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="260">Crea una activitat web per a 6è sobre la bassa.</tspan> <tspan x="80" y="290">Demana que comparin com obtenen aliment una</tspan> <tspan x="80" y="320">planta i un cargol. Ofereix un glossari opcional i</tspan> <tspan x="80" y="350">una ampliació amb un altre animal.</tspan></text>
+<text x="80" y="417" data-width="680" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="417">Segueix les WCAG 2.2 de nivell AA. Utilitza controls</tspan> <tspan x="80" y="447">amb noms clars i focus visible. Permet l’ús amb</tspan> <tspan x="80" y="477">teclat, l’ampliació del text i la lectura en mòbil.</tspan></text>
+<text x="80" y="552" data-width="678" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="552">Descriu les imatges. Dona pistes en text sense</tspan> <tspan x="80" y="582">revelar la resposta. Evita els efectes decoratius.</tspan></text>
+<line x1="783" y1="186" x2="783" y2="627" stroke="#D4D4D4" stroke-width="2"/>
+<text x="823" y="207" data-width="382" font-family="Inter" font-size="23" font-weight="700" fill="#9F1239">Quan rebeu el recurs</text>
+<rect x="828" y="251" width="24" height="24" fill="#9F1239"/>
+<rect x="830" y="253" width="20" height="20" fill="#FFFFFF"/>
+<line x1="833" y1="262" x2="838" y2="268" stroke="#9F1239" stroke-width="3"/>
+<line x1="838" y1="268" x2="848" y2="257" stroke="#9F1239" stroke-width="3"/>
+<text x="869" y="268" data-width="335" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="869" y="268">Obriu i tanqueu el glossari</tspan> <tspan x="869" y="295">sense ratolí.</tspan></text>
+<rect x="828" y="375" width="24" height="24" fill="#9F1239"/>
+<rect x="830" y="377" width="20" height="20" fill="#FFFFFF"/>
+<line x1="833" y1="386" x2="838" y2="392" stroke="#9F1239" stroke-width="3"/>
+<line x1="838" y1="392" x2="848" y2="381" stroke="#9F1239" stroke-width="3"/>
+<text x="869" y="392" data-width="335" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="869" y="392">Proveu una resposta</tspan> <tspan x="869" y="419">incorrecta i rectifiqueu-la.</tspan></text>
+<rect x="828" y="499" width="24" height="24" fill="#9F1239"/>
+<rect x="830" y="501" width="20" height="20" fill="#FFFFFF"/>
+<line x1="833" y1="510" x2="838" y2="516" stroke="#9F1239" stroke-width="3"/>
+<line x1="838" y1="516" x2="848" y2="505" stroke="#9F1239" stroke-width="3"/>
+<text x="869" y="516" data-width="335" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="869" y="516">Comproveu que tothom</tspan> <tspan x="869" y="543">pot completar la comparació</tspan> <tspan x="869" y="570">sense obrir la pista.</tspan></text>
+</svg>

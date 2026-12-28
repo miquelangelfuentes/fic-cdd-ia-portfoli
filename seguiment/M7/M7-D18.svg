@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D18</title>
+<desc>El tram central representa la zona de desenvolupament pròxim. La pista orienta la comparació, però no dona la justificació.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Una bastida és una ajuda temporal. Observeu què pot resoldre l’alumne sol i què aconsegueix amb una pista.</text>
+<text x="80" y="205" data-width="1110" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Exemple de la bassa</text>
+<rect rx="8" x="438" y="247" width="401" height="133" fill="#FFF0E8"/>
+<text x="481" y="296" data-width="344" font-family="Inter" font-size="23" font-weight="700" fill="#111111"><tspan x="481" y="296">Zona de desenvolupament</tspan> <tspan x="481" y="327">pròxim</tspan></text>
+<line x1="80" y1="402" x2="438" y2="402" stroke="#111111" stroke-width="5"/>
+<circle cx="80" cy="402" r="9" fill="#111111"/>
+<text x="80" y="464" data-width="335" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Sense ajuda</text>
+<text x="80" y="511" data-width="341" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="511">Reconeix la planta i el</tspan> <tspan x="80" y="539">cargol al dibuix.</tspan></text>
+<line x1="458" y1="402" x2="840" y2="402" stroke="#C2410C" stroke-width="5"/>
+<circle cx="458" cy="402" r="9" fill="#C2410C"/>
+<text x="458" y="464" data-width="335" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Amb una pregunta</text>
+<text x="458" y="511" data-width="341" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="458" y="511">Compara els organismes</tspan> <tspan x="458" y="539">quan li preguntem com</tspan> <tspan x="458" y="567">obté aliment cadascun.</tspan></text>
+<line x1="879" y1="402" x2="1196" y2="402" stroke="#111111" stroke-width="5"/>
+<circle cx="879" cy="402" r="9" fill="#111111"/>
+<text x="879" y="464" data-width="335" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Encara necessita més</text>
+<text x="879" y="511" data-width="341" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="879" y="511">Per explicar com la planta</tspan> <tspan x="879" y="539">fabrica aliment cal tornar</tspan> <tspan x="879" y="567">a treballar el procés.</tspan></text>
+<line x1="171" y1="316" x2="147" y2="310" stroke="#C2410C" stroke-width="4"/>
+<line x1="147" y1="310" x2="131" y2="281" stroke="#C2410C" stroke-width="4"/>
+<line x1="131" y1="281" x2="160" y2="287" stroke="#C2410C" stroke-width="4"/>
+<line x1="160" y1="287" x2="171" y2="316" stroke="#C2410C" stroke-width="4"/>
+<line x1="171" y1="316" x2="181" y2="281" stroke="#C2410C" stroke-width="4"/>
+<line x1="181" y1="281" x2="213" y2="264" stroke="#C2410C" stroke-width="4"/>
+<line x1="213" y1="264" x2="202" y2="301" stroke="#C2410C" stroke-width="4"/>
+<line x1="202" y1="301" x2="171" y2="316" stroke="#C2410C" stroke-width="4"/>
+<line x1="171" y1="316" x2="171" y2="347" stroke="#C2410C" stroke-width="4"/>
+<line x1="147" y1="347" x2="197" y2="347" stroke="#111111" stroke-width="3"/>
+<rect rx="8" x="267" y="333" width="88" height="16" fill="#111111"/>
+<circle cx="303" cy="318" r="28" fill="#C2410C"/>
+<circle cx="303" cy="318" r="18" fill="#FFFFFF"/>
+<circle cx="303" cy="318" r="10" fill="#C2410C"/>
+<line x1="343" y1="339" x2="352" y2="312" stroke="#111111" stroke-width="8"/>
+<line x1="352" y1="312" x2="343" y2="297" stroke="#111111" stroke-width="3"/>
+<circle cx="343" cy="297" r="4" fill="#111111"/>
+<line x1="352" y1="312" x2="361" y2="297" stroke="#111111" stroke-width="3"/>
+<circle cx="361" cy="297" r="4" fill="#111111"/>
+<circle cx="1026" cy="309" r="21" fill="#C2410C"/>
+<line x1="1054" y1="309" x2="1067" y2="309" stroke="#C2410C" stroke-width="3"/>
+<line x1="1046" y1="329" x2="1055" y2="338" stroke="#C2410C" stroke-width="3"/>
+<line x1="1026" y1="337" x2="1026" y2="350" stroke="#C2410C" stroke-width="3"/>
+<line x1="1006" y1="329" x2="997" y2="338" stroke="#C2410C" stroke-width="3"/>
+<line x1="998" y1="309" x2="985" y2="309" stroke="#C2410C" stroke-width="3"/>
+<line x1="1006" y1="289" x2="997" y2="280" stroke="#C2410C" stroke-width="3"/>
+<line x1="1026" y1="281" x2="1026" y2="268" stroke="#C2410C" stroke-width="3"/>
+<line x1="1046" y1="289" x2="1055" y2="280" stroke="#C2410C" stroke-width="3"/>
+</svg>

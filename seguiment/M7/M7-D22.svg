@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D22</title>
+<desc>Dues versions del glossari mostren com detectar una resposta que ja classifica l’organisme.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Amb un text propi sense dades personals, demaneu una ajuda de lectura. Comproveu que no resolgui la tasca.</text>
+<text x="80" y="218" data-width="1100" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Indicació per a la IA</text>
+<text x="80" y="270" data-width="1120" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="80" y="270">"Tria dues paraules que puguin dificultar la lectura. Explica-les amb frases curtes.</tspan> <tspan x="80" y="301">Conserva els termes científics i evita identificar els organismes del cas."</tspan></text>
+<line x1="80" y1="356" x2="1200" y2="356" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="88" y1="408" x2="104" y2="424" stroke="#111111" stroke-width="4"/>
+<line x1="104" y1="408" x2="88" y2="424" stroke="#111111" stroke-width="4"/>
+<text x="131" y="424" data-width="475" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Ajuda que dona la solució</text>
+<text x="80" y="492" data-width="525" font-family="Inter" font-size="22" font-weight="400" fill="#111111">"El productor és la planta de la bassa."</text>
+<text x="80" y="575" data-width="530" font-family="Inter" font-size="21" font-weight="700" fill="#C2410C">Què ha deixat de fer l’alumne?</text>
+<text x="80" y="620" data-width="527" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Pot copiar la resposta sense llegir el text.</text>
+<line x1="666" y1="416" x2="673" y2="424" stroke="#C2410C" stroke-width="4"/>
+<line x1="673" y1="424" x2="689" y2="406" stroke="#C2410C" stroke-width="4"/>
+<text x="711" y="424" data-width="475" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Ajuda que manté el repte</text>
+<text x="660" y="492" data-width="525" font-family="Inter" font-size="22" font-weight="400" fill="#111111">"Un productor fabrica el seu aliment."</text>
+<text x="660" y="575" data-width="530" font-family="Inter" font-size="21" font-weight="700" fill="#C2410C">Proveu-la amb una altra parella</text>
+<text x="660" y="620" data-width="527" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Ha de trobar una pista al text per respondre.</text>
+</svg>

@@ -1,6 +1,6 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Següent mòdul: M7.** Comenceu per la D1 de la còpia vigent i llegiu les 44 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
+**Següent mòdul: M9 de treball.** Comenceu per la D1 de la còpia vigent i llegiu les 50 diapositives. Compareu-les amb M1, M8, M9 i els mòduls revisats. Prepareu primer els SVG i convertiu-los després a formes editables. Prioritzeu les formes que expliquen el cas, eviteu capses repetides i arrodoniu subtilment els contenidors. Utilitzeu només fotos explícitament gratuïtes amb llicència Unsplash.
 
 **Auditoria prèvia obligatòria.** Llegiu el llibre vigent i contrasteu els punts de la [llista de control i auditoria dels nou mòduls](AUDITORIA-ESTIL.md). Apliqueu cometes dobles rectes, també dins dels grups i als SVG. Cada paràgraf ha de tenir una sola capsa editable. Integreu la síntesi al text inicial i conserveu fonts i activitats.
 
@@ -10,7 +10,7 @@
 
 Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar 179 diapositives amb gràfics editables, 138 de les quals van rebre SVG nous. Hi havia [49 fotografies d’Unsplash diferents](UNSPLASH.csv). Es van revisar les previsualitzacions de Google Slides i es van reajustar 129 composicions. El recompte inicial serveix per localitzar el material. La revisió de varietat gràfica queda oberta perquè es van repetir massa les seqüències d’icones, les fletxes i les composicions de gràfic superior amb text a sota.
 
-**Nova revisió: 9 de 12 mòduls completats.** M1 i M8 són models de consulta. El M9 de referència també orienta el disseny gràfic. Consulteu-ne les D14, D24, D32 i D43. El M9 de treball és un fitxer diferent. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
+**Nova revisió: 10 de 12 mòduls completats.** M1 i M8 són models de consulta. El M9 de referència també orienta el disseny gràfic. Consulteu-ne les D14, D24, D32 i D43. El M9 de treball és un fitxer diferent. La resta de mòduls es treballen individualment, en l’ordre de la taula si no hi ha una indicació més recent.
 
 | Mòdul | Estat | Diapositives | Amb gràfic inicial | Fotos inicials | Revisió visual nova | D amb gràfic al punt de partida |
 |---|---|---:|---:|---:|---:|---|
@@ -23,7 +23,7 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 | [M4B](M4B.md) | Revisat | 42 | 12 | 3 | 42/42 | 8, 9, 12, 13, 15, 17, 22, 24, 25, 29, 35, 36 |
 | [M5](M5.md) | Revisat | 42 | 12 | 6 | 42/42 | 7, 9, 10, 11, 13, 14, 15, 18, 22, 25, 28, 36 |
 | [M6](M6.md) | Revisat | 45 | 12 | 4 | 45/45 | 8, 10, 11, 14, 15, 18, 19, 20, 25, 28, 33, 39 |
-| M7 | En curs | 44 | 12 | 3 | 0/44 | 9, 11, 12, 13, 18, 21, 22, 23, 24, 25, 26, 27 |
+| [M7](M7.md) | Revisat | 44 | 12 | 3 | 44/44 | 9, 11, 12, 13, 18, 21, 22, 23, 24, 25, 26, 27 |
 | M9 | Pendent | 50 | 12 | 3 | 0/50 | 8, 11, 12, 15, 26, 29, 33, 34, 44, 47, 48, 49 |
 | M11 | Pendent | 55 | 15 | 3 | 0/55 | 8, 9, 10, 11, 12, 14, 19, 20, 23, 25, 33, 34, 38, 41, 44 |
 | M1 | Referència | 46 | 14 | 8 | — | 10, 11, 13, 15, 18, 19, 21, 30, 32, 34, 35, 36, 40, 44 |
@@ -62,10 +62,10 @@ Les 14 presentacions sumen 650 diapositives. L’edició anterior va identificar
 
 - **M5 revisat.** [Fitxa i SVG](M5.md). 42 diapositives revisades i 20 gràfics amb 1.021 elements natius. Cinc fotografies gratuïtes amb llicència Unsplash. La cronologia de la D17 substitueix una fotografia sense confirmació de gratuïtat. Queden 43 fotos a l’inventari. Continueu a la D1 del M6. Consulteu també les D9, D10, D14, D20, D25 i D36 del M5.
 
-- **M6 revisat.** [Fitxa i SVG](M6.md). Revisió de 45 diapositives i 24 gràfics amb 920 elements editables. Quatre fotografies gratuïtes verificades sense canvis a l’inventari. Vegeu les D8, D13, D20, D25, D37 i D39. S’han corregit també els separadors als vuit mòduls anteriors. Continueu a la D1 del M7.
+- **M6 revisat.** [Fitxa i SVG](M6.md). Revisió de 45 diapositives i 24 gràfics amb 920 elements editables. Quatre fotografies gratuïtes verificades sense canvis a l’inventari. Vegeu les D8, D13, D20, D25, D37 i D39. S’han corregit també els separadors als vuit mòduls anteriors.
 
-- **Auditoria transversal dels nou mòduls.** [Resultats i límits](AUDITORIA-ESTIL.md). Revisió de 396 diapositives i 163 SVG. D2 i D5 intactes. A la D33 del M2A s’ha substituït una foto amb enllaç trencat. El M7 continua pendent des de la D1.
+- **Auditoria transversal dels nou mòduls.** [Resultats i límits](AUDITORIA-ESTIL.md). Revisió de 396 diapositives i 163 SVG. D2 i D5 intactes. A la D33 del M2A s’ha substituït una foto amb enllaç trencat.
 
 - **Enllaços de l’auditoria.** L’autor ha confirmat dotze destinacions. A la D16 del M4B, [PubMed](https://pubmed.ncbi.nlm.nih.gov/39838050/) substitueix l’enllaç directe a Nature. [Detall de la verificació](AUDITORIA-ESTIL.md#verificació-dels-enllaços).
 
-- **M7 en curs.** Revisió de les 44 diapositives a partir de la còpia vigent i del control transversal de la v4.13.
+- **M7 revisat.** [Fitxa i SVG](M7.md). 44 diapositives revisades i 28 gràfics amb 1151 elements natius. Tres fotos gratuïtes amb llicència Unsplash. Continueu a la D1 de les 50 del M9 de treball. Conserveu intacte el M9 de referència.

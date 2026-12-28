@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D15</title>
+<desc>La IA proposa una adaptació i una ampliació. Decidiu quina evidència recollireu per provar que es manté l’objectiu.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu una activitat sense dades personals. Anticipeu una barrera i contrasteu-la amb la IA.</text>
+<text x="80" y="212" data-width="527" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Abans de consultar la IA</text>
+<text x="80" y="269" data-width="513" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="269">Llegiu la consigna i marqueu quina part</tspan> <tspan x="80" y="299">pot impedir que algú mostri què sap.</tspan></text>
+<rect rx="8" x="80" y="350" width="506" height="150" fill="#FFF4E4"/>
+<text x="102" y="392" data-width="470" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Exemple de barrera</text>
+<text x="102" y="440" data-width="460" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="102" y="440">"Només acceptem un text escrit,</tspan> <tspan x="102" y="468">però volem valorar la comparació."</tspan></text>
+<a href="https://udlguidelines.cast.org/more/downloads/#v3-0-translations"><text x="80" y="577" data-width="535" font-family="Inter" font-size="20" font-weight="700" fill="#111111" text-decoration="underline">Pautes del DUA 3.0 en diverses llengües</text></a>
+<text x="650" y="212" data-width="552" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Indicació per contrastar la vostra anàlisi</text>
+<text x="650" y="270" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="650" y="270">"Revisa aquesta activitat amb les pautes</tspan> <tspan x="650" y="300">del DUA adjuntes. Detecta una barrera i</tspan> <tspan x="650" y="330">proposa un suport i una ampliació.</tspan> <tspan x="650" y="360">Mantén el criteri d’avaluació. Explica què</tspan> <tspan x="650" y="390">haurà de resoldre l’alumnat en cada cas."</tspan></text>
+<line x1="650" y1="453" x2="1200" y2="453" stroke="#D4D4D4" stroke-width="2"/>
+<text x="650" y="504" data-width="540" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Decisió de la parella</text>
+<text x="650" y="552" data-width="552" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="650" y="552">Conserveu una proposta, descarteu-ne una</tspan> <tspan x="650" y="582">altra i justifiqueu la tria amb el criteri.</tspan></text>
+</svg>

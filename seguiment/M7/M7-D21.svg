@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M7, D21</title>
+<desc>El text descriu la planta i el cargol. El glossari defineix els termes sense classificar els organismes del cas.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">El glossari i el dibuix ajuden a llegir el text. L’alumnat encara ha de decidir quin organisme és productor.</text>
+<rect rx="8" x="80" y="196" width="558" height="401" fill="#D4D4D4"/>
+<rect rx="6" x="82" y="198" width="554" height="397" fill="#FFFFFF"/>
+<text x="108" y="244" data-width="499" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Lectura de la bassa</text>
+<circle cx="167" cy="329" r="21" fill="#C2410C"/>
+<line x1="195" y1="329" x2="208" y2="329" stroke="#C2410C" stroke-width="3"/>
+<line x1="187" y1="349" x2="196" y2="358" stroke="#C2410C" stroke-width="3"/>
+<line x1="167" y1="357" x2="167" y2="370" stroke="#C2410C" stroke-width="3"/>
+<line x1="147" y1="349" x2="138" y2="358" stroke="#C2410C" stroke-width="3"/>
+<line x1="139" y1="329" x2="126" y2="329" stroke="#C2410C" stroke-width="3"/>
+<line x1="147" y1="309" x2="138" y2="300" stroke="#C2410C" stroke-width="3"/>
+<line x1="167" y1="301" x2="167" y2="288" stroke="#C2410C" stroke-width="3"/>
+<line x1="187" y1="309" x2="196" y2="300" stroke="#C2410C" stroke-width="3"/>
+<line x1="328" y1="351" x2="304" y2="345" stroke="#C2410C" stroke-width="4"/>
+<line x1="304" y1="345" x2="288" y2="316" stroke="#C2410C" stroke-width="4"/>
+<line x1="288" y1="316" x2="317" y2="322" stroke="#C2410C" stroke-width="4"/>
+<line x1="317" y1="322" x2="328" y2="351" stroke="#C2410C" stroke-width="4"/>
+<line x1="328" y1="351" x2="338" y2="316" stroke="#C2410C" stroke-width="4"/>
+<line x1="338" y1="316" x2="370" y2="299" stroke="#C2410C" stroke-width="4"/>
+<line x1="370" y1="299" x2="359" y2="336" stroke="#C2410C" stroke-width="4"/>
+<line x1="359" y1="336" x2="328" y2="351" stroke="#C2410C" stroke-width="4"/>
+<line x1="328" y1="351" x2="328" y2="382" stroke="#C2410C" stroke-width="4"/>
+<line x1="304" y1="382" x2="354" y2="382" stroke="#111111" stroke-width="3"/>
+<rect rx="8" x="473" y="366" width="88" height="16" fill="#111111"/>
+<circle cx="509" cy="351" r="28" fill="#C2410C"/>
+<circle cx="509" cy="351" r="18" fill="#FFFFFF"/>
+<circle cx="509" cy="351" r="10" fill="#C2410C"/>
+<line x1="549" y1="372" x2="558" y2="345" stroke="#111111" stroke-width="8"/>
+<line x1="558" y1="345" x2="549" y2="330" stroke="#111111" stroke-width="3"/>
+<circle cx="549" cy="330" r="4" fill="#111111"/>
+<line x1="558" y1="345" x2="567" y2="330" stroke="#111111" stroke-width="3"/>
+<circle cx="567" cy="330" r="4" fill="#111111"/>
+<line x1="112" y1="389" x2="605" y2="389" stroke="#111111" stroke-width="2"/>
+<text x="110" y="449" data-width="510" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="110" y="449">La planta aprofita la llum per fabricar</tspan> <tspan x="110" y="479">el seu aliment. El cargol menja les fulles</tspan> <tspan x="110" y="509">tendres de la planta.</tspan></text>
+<line x1="119" y1="545" x2="119" y2="561" stroke="#C2410C" stroke-width="4"/>
+<line x1="128" y1="534" x2="128" y2="572" stroke="#C2410C" stroke-width="4"/>
+<line x1="137" y1="541" x2="137" y2="565" stroke="#C2410C" stroke-width="4"/>
+<line x1="146" y1="523" x2="146" y2="583" stroke="#C2410C" stroke-width="4"/>
+<line x1="155" y1="531" x2="155" y2="575" stroke="#C2410C" stroke-width="4"/>
+<line x1="164" y1="542" x2="164" y2="564" stroke="#C2410C" stroke-width="4"/>
+<line x1="173" y1="529" x2="173" y2="577" stroke="#C2410C" stroke-width="4"/>
+<line x1="182" y1="545" x2="182" y2="561" stroke="#C2410C" stroke-width="4"/>
+<text x="210" y="559" data-width="400" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Escolta la lectura</text>
+<text x="699" y="220" data-width="500" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Glossari opcional</text>
+<text x="699" y="286" data-width="500" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Productor</text>
+<text x="699" y="332" data-width="500" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="699" y="332">Ésser viu que fabrica el seu aliment.</tspan> <tspan x="699" y="360">Les plantes ho fan amb energia de la llum.</tspan></text>
+<line x1="700" y1="419" x2="1200" y2="419" stroke="#D4D4D4" stroke-width="2"/>
+<text x="699" y="475" data-width="500" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Consumidor</text>
+<text x="699" y="521" data-width="500" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="699" y="521">Ésser viu que obté aliment quan menja</tspan> <tspan x="699" y="549">altres organismes o parts d’aquests.</tspan></text>
+</svg>

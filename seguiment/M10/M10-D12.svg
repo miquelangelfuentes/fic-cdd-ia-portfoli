@@ -1,30 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M10 · D12</title>
-<desc>Llegiu per columnes quins projectes coneixeu i per files quins responen a la prioritat del centre.</desc>
-<text x="82" y="230" data-width="285" font-family="Inter" font-size="23" font-weight="700" fill="#578016">Exemple de centre</text>
-<text x="82" y="276" data-width="280" font-family="Inter" font-size="25" font-weight="400" fill="#111111">L’alumnat ha de</text>
-<text x="82" y="310" data-width="280" font-family="Inter" font-size="25" font-weight="400" fill="#111111">poder revisar els</text>
-<text x="82" y="344" data-width="280" font-family="Inter" font-size="25" font-weight="400" fill="#111111">seus escrits amb</text>
-<text x="82" y="378" data-width="280" font-family="Inter" font-size="25" font-weight="400" fill="#111111">més autonomia.</text>
-<text x="82" y="492" data-width="280" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Situeu els vostres</text>
-<text x="82" y="522" data-width="280" font-family="Inter" font-size="22" font-weight="400" fill="#111111">projectes a la graella.</text>
-<text x="82" y="552" data-width="280" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Quin triaríeu?</text>
-<rect x="610" y="284" width="285" height="150" fill="#F4F4F4"/>
-<rect x="902" y="284" width="293" height="150" fill="#F4F4F4"/>
-<text x="618" y="245" data-width="275" font-family="Inter" font-size="21" font-weight="700" fill="#578016">Ja hi hem participat</text>
-<text x="916" y="245" data-width="285" font-family="Inter" font-size="21" font-weight="700" fill="#578016">Ens interessa provar-lo</text>
-<line x1="896" y1="268" x2="896" y2="590" stroke="#D4D4D4" stroke-width="2"/>
-<line x1="375" y1="438" x2="1195" y2="438" stroke="#578016" stroke-width="2"/>
-<text x="380" y="345" data-width="220" font-family="Inter" font-size="22" font-weight="700" fill="#578016">Respon a la</text>
-<text x="380" y="375" data-width="220" font-family="Inter" font-size="22" font-weight="700" fill="#578016">prioritat</text>
-<text x="380" y="502" data-width="225" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Cal concretar</text>
-<text x="380" y="532" data-width="225" font-family="Inter" font-size="22" font-weight="400" fill="#111111">el vincle</text>
-<text x="627" y="335" data-width="266" font-family="Inter" font-size="19" font-weight="700" fill="#578016">Xarxa de Competències</text>
-<text x="627" y="375" data-width="262" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Revisar la pauta</text>
-<text x="627" y="403" data-width="262" font-family="Inter" font-size="21" font-weight="400" fill="#111111">d’autoavaluació.</text>
-<text x="920" y="335" data-width="260" font-family="Inter" font-size="20" font-weight="700" fill="#578016">DIGITAL</text>
-<text x="920" y="375" data-width="260" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Provar comentaris</text>
-<text x="920" y="403" data-width="260" font-family="Inter" font-size="21" font-weight="400" fill="#111111">generats amb IA.</text>
-<text x="625" y="515" data-width="250" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Què hi canviaríem?</text>
-<text x="920" y="515" data-width="270" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Què ens falta saber?</text>
+<desc>La posició de cada projecte en aquest exemple fictici combina experiència i adequació a la prioritat. Justifiqueu per què en recuperaríeu un.</desc>
+<text x="80" y="212" data-width="695" font-family="Inter" font-size="22" font-weight="700" fill="#578016">Exemple de tria d’un equip docent</text>
+<rect x="502" y="248" width="281" height="140" fill="#F0F5E9"/>
+<line x1="229" y1="247" x2="229" y2="537" stroke="#111111" stroke-width="2"/>
+<line x1="229" y1="537" x2="783" y2="537" stroke="#111111" stroke-width="2"/>
+<line x1="502" y1="250" x2="502" y2="537" stroke="#D4D4D4" stroke-width="2"/>
+<line x1="230" y1="389" x2="783" y2="389" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="288" data-width="145" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Ens ajuda</text>
+<text x="80" y="315" data-width="145" font-family="Inter" font-size="20" font-weight="700" fill="#111111">a revisar</text>
+<text x="80" y="465" data-width="145" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Vincle poc</text>
+<text x="80" y="492" data-width="145" font-family="Inter" font-size="20" font-weight="400" fill="#111111">clar</text>
+<text x="232" y="578" data-width="280" font-family="Inter" font-size="19" font-weight="400" fill="#111111">No el coneixem</text>
+<text x="558" y="578" data-width="262" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Ja l’hem provat</text>
+<circle cx="276" cy="308" r="13" fill="#111111"/>
+<circle cx="276" cy="308" r="6" fill="#FFFFFF"/>
+<text x="299" y="314" data-width="213" font-family="Inter" font-size="20" font-weight="700" fill="#111111">DIGITAL</text>
+<circle cx="540" cy="308" r="13" fill="#578016"/>
+<circle cx="540" cy="308" r="6" fill="#FFFFFF"/>
+<text x="563" y="314" data-width="213" font-family="Inter" font-size="20" font-weight="700" fill="#578016">Xarxa de</text>
+<text x="563" y="341" data-width="213" font-family="Inter" font-size="20" font-weight="700" fill="#578016">Competències</text>
+<circle cx="322" cy="457" r="13" fill="#111111"/>
+<circle cx="322" cy="457" r="6" fill="#FFFFFF"/>
+<text x="345" y="463" data-width="213" font-family="Inter" font-size="20" font-weight="700" fill="#111111">RecercAULA</text>
+<rect x="832" y="220" width="366" height="372" fill="#578016"/>
+<rect x="834" y="222" width="362" height="368" fill="#FFFFFF"/>
+<text x="855" y="269" data-width="326" font-family="Inter" font-size="24" font-weight="700" fill="#578016">La nostra tria</text>
+<text x="855" y="324" data-width="330" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Recuperem la pauta de</text>
+<text x="855" y="352" data-width="330" font-family="Inter" font-size="21" font-weight="700" fill="#111111">la Xarxa de Competències.</text>
+<text x="855" y="408" data-width="325" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Ja la coneixem i podem</text>
+<text x="855" y="436" data-width="325" font-family="Inter" font-size="21" font-weight="400" fill="#111111">provar-la demà mateix.</text>
+<line x1="855" y1="461" x2="1174" y2="461" stroke="#D4D4D4" stroke-width="2"/>
+<text x="855" y="507" data-width="327" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quina part de la pauta</text>
+<text x="855" y="535" data-width="327" font-family="Inter" font-size="21" font-weight="400" fill="#111111">pot aplicar l’alumne</text>
+<text x="855" y="563" data-width="327" font-family="Inter" font-size="21" font-weight="400" fill="#111111">sense ajuda?</text>
 </svg>

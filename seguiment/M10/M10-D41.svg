@@ -1,27 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M10 · D41</title>
-<desc>Distingiu la xarxa de persones, inclosa en l’entorn d’aprenentatge, dels recursos i les eines que també en formen part.</desc>
-<rect x="80" y="202" width="1120" height="420" fill="#F4F4F4"/>
-<text x="106" y="249" data-width="1060" font-family="Inter" font-size="26" font-weight="700" fill="#0E7C80">Entorn personal d’aprenentatge</text>
-<text x="107" y="336" data-width="360" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Recurs</text>
-<text x="107" y="379" data-width="365" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Una pauta d’avaluació</text>
-<text x="107" y="409" data-width="365" font-family="Inter" font-size="22" font-weight="400" fill="#111111">d’un projecte XTEC.</text>
-<text x="107" y="487" data-width="360" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Eina</text>
-<text x="107" y="530" data-width="360" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El quadern on comparo</text>
-<text x="107" y="560" data-width="360" font-family="Inter" font-size="22" font-weight="400" fill="#111111">la pauta amb un estudi.</text>
-<rect x="489" y="279" width="678" height="314" fill="#FFFFFF"/>
-<rect x="489" y="279" width="6" height="314" fill="#0E7C80"/>
-<text x="518" y="323" data-width="615" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">Xarxa personal d’aprenentatge</text>
-<line x1="638" y1="432" x2="903" y2="385" stroke="#0E7C80" stroke-width="2"/>
-<line x1="638" y1="432" x2="903" y2="528" stroke="#0E7C80" stroke-width="2"/>
-<line x1="903" y1="385" x2="903" y2="528" stroke="#0E7C80" stroke-width="2"/>
-<circle cx="638" cy="432" r="15" fill="#0E7C80"/>
-<circle cx="903" cy="385" r="11" fill="#0E7C80"/>
-<circle cx="903" cy="528" r="11" fill="#0E7C80"/>
-<text x="537" y="441" data-width="95" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Jo</text>
-<text x="929" y="392" data-width="230" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La tutora de 2n</text>
-<text x="929" y="522" data-width="230" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Docents del</text>
-<text x="929" y="550" data-width="230" font-family="Inter" font-size="21" font-weight="400" fill="#111111">grup de Nus</text>
-<text x="538" y="526" data-width="210" font-family="Inter" font-size="19" font-weight="700" fill="#0E7C80">Compartim</text>
-<text x="538" y="552" data-width="210" font-family="Inter" font-size="19" font-weight="700" fill="#0E7C80">esborranys</text>
+<desc>La xarxa professional queda dins de l’entorn. Cada persona hi aporta una acció que el document i l’eina no fan per si sols.</desc>
+<rect x="80" y="188" width="1120" height="440" fill="#D4D4D4"/>
+<rect x="82" y="190" width="1116" height="436" fill="#F6F6F6"/>
+<text x="105" y="236" data-width="1020" font-family="Inter" font-size="25" font-weight="700" fill="#0E7C80">El meu entorn personal d’aprenentatge</text>
+<rect x="110" y="292" width="43" height="54" fill="#0E7C80"/>
+<rect x="112" y="294" width="39" height="50" fill="#FFFFFF"/>
+<line x1="117" y1="305" x2="146" y2="305" stroke="#D4D4D4" stroke-width="3"/>
+<line x1="117" y1="317" x2="146" y2="317" stroke="#0E7C80" stroke-width="3"/>
+<line x1="117" y1="329" x2="136" y2="329" stroke="#D4D4D4" stroke-width="3"/>
+<text x="179" y="315" data-width="319" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Recurs</text>
+<text x="179" y="354" data-width="325" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Pauta d’un projecte XTEC</text>
+<line x1="112" y1="403" x2="471" y2="403" stroke="#D4D4D4" stroke-width="2"/>
+<rect x="109" y="460" width="49" height="61" fill="#0E7C80"/>
+<rect x="111" y="462" width="45" height="57" fill="#FFFFFF"/>
+<line x1="119" y1="460" x2="119" y2="521" stroke="#0E7C80" stroke-width="2"/>
+<line x1="128" y1="475" x2="149" y2="475" stroke="#0E7C80" stroke-width="2"/>
+<line x1="128" y1="486" x2="149" y2="486" stroke="#0E7C80" stroke-width="2"/>
+<text x="179" y="480" data-width="335" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Eina</text>
+<text x="179" y="520" data-width="337" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quadern on comparo</text>
+<text x="179" y="548" data-width="337" font-family="Inter" font-size="21" font-weight="400" fill="#111111">dues versions del text</text>
+<rect x="513" y="258" width="658" height="344" fill="#0E7C80"/>
+<rect x="515" y="260" width="654" height="340" fill="#FFFFFF"/>
+<text x="540" y="304" data-width="580" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">La meva xarxa professional</text>
+<line x1="620" y1="431" x2="821" y2="364" stroke="#0E7C80" stroke-width="3"/>
+<line x1="620" y1="431" x2="821" y2="520" stroke="#0E7C80" stroke-width="3"/>
+<circle cx="620" cy="431" r="33" fill="#0E7C80"/>
+<circle cx="620" cy="422" r="10" fill="#FFFFFF"/>
+<rect x="604" y="436" width="32" height="12" fill="#FFFFFF"/>
+<circle cx="821" cy="364" r="33" fill="#0E7C80"/>
+<circle cx="821" cy="355" r="10" fill="#FFFFFF"/>
+<rect x="805" y="369" width="32" height="12" fill="#FFFFFF"/>
+<circle cx="821" cy="520" r="33" fill="#0E7C80"/>
+<circle cx="821" cy="511" r="10" fill="#FFFFFF"/>
+<rect x="805" y="525" width="32" height="12" fill="#FFFFFF"/>
+<text x="604" y="498" data-width="85" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Jo</text>
+<text x="878" y="360" data-width="281" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Tutora de 2n</text>
+<text x="878" y="398" data-width="282" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Em deixa una mostra</text>
+<text x="878" y="424" data-width="282" font-family="Inter" font-size="19" font-weight="400" fill="#111111">d’escriptura.</text>
+<text x="878" y="511" data-width="273" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Grup de Nus</text>
+<text x="878" y="548" data-width="283" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Revisa el meu criteri.</text>
 </svg>

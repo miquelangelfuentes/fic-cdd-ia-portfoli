@@ -1,27 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M10 · D44</title>
-<desc>Compareu què pot mostrar la persona formadora i què pot preparar el participant mentre espera la validació del compte.</desc>
-<text x="80" y="242" data-width="300" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">Accés a Nus</text>
-<text x="396" y="242" data-width="416" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">Durant la sessió</text>
-<text x="839" y="242" data-width="365" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">Després de la sessió</text>
-<line x1="80" y1="267" x2="1200" y2="267" stroke="#0E7C80" stroke-width="2"/>
-<line x1="80" y1="407" x2="1200" y2="407" stroke="#D4D4D4" stroke-width="2"/>
-<line x1="810" y1="274" x2="810" y2="548" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="316" data-width="310" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Persona formadora</text>
-<text x="80" y="356" data-width="295" font-family="Inter" font-size="21" font-weight="400" fill="#0E7C80">Compte validat</text>
-<text x="396" y="316" data-width="412" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Projecteu la cerca d’un grup.</text>
-<text x="396" y="344" data-width="412" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Mostreu la conversa i demaneu</text>
-<text x="396" y="372" data-width="412" font-family="Inter" font-size="21" font-weight="400" fill="#111111">quina aportació seria útil.</text>
-<text x="839" y="316" data-width="368" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Recolliu els dubtes del grup</text>
-<text x="839" y="344" data-width="368" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i trieu una conversa per</text>
-<text x="839" y="372" data-width="368" font-family="Inter" font-size="21" font-weight="400" fill="#111111">reprendre el tema.</text>
-<text x="80" y="457" data-width="310" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Participant</text>
-<text x="80" y="497" data-width="295" font-family="Inter" font-size="21" font-weight="400" fill="#0E7C80">Validació pendent</text>
-<text x="396" y="457" data-width="412" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Seguiu la demostració i escriviu</text>
-<text x="396" y="485" data-width="412" font-family="Inter" font-size="21" font-weight="400" fill="#111111">una pregunta per al grup sense</text>
-<text x="396" y="513" data-width="412" font-family="Inter" font-size="21" font-weight="400" fill="#111111">haver d’iniciar sessió.</text>
-<text x="839" y="457" data-width="368" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quan us validin el compte,</text>
-<text x="839" y="485" data-width="368" font-family="Inter" font-size="21" font-weight="400" fill="#111111">cerqueu el grup i decidiu</text>
-<text x="839" y="513" data-width="368" font-family="Inter" font-size="21" font-weight="400" fill="#111111">si hi voleu intervenir.</text>
-<text x="80" y="620" data-width="1130" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Si ningú no hi té accés, redacteu la pregunta a partir d’un cas d’aula i deixeu la cerca per a més endavant.</text>
+<desc>Trieu una demostració o un cas escrit segons l’accés del formador. El participant pot preparar el missatge abans de publicar-lo.</desc>
+<text x="80" y="211" data-width="695" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">La persona formadora pot entrar a Nus?</text>
+<line x1="111" y1="245" x2="111" y2="450" stroke="#0E7C80" stroke-width="3"/>
+<line x1="111" y1="285" x2="181" y2="285" stroke="#0E7C80" stroke-width="3"/>
+<circle cx="181" cy="285" r="26" fill="#0E7C80"/>
+<text x="165" y="292" data-width="53" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">Sí</text>
+<text x="234" y="280" data-width="429" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Projecteu una conversa triada.</text>
+<text x="234" y="325" data-width="443" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Mostreu com heu trobat el grup</text>
+<text x="234" y="353" data-width="443" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i quina aportació us ha servit.</text>
+<line x1="111" y1="450" x2="181" y2="450" stroke="#0E7C80" stroke-width="3"/>
+<circle cx="181" cy="450" r="26" fill="#0E7C80"/>
+<text x="165" y="457" data-width="53" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">No</text>
+<text x="234" y="445" data-width="429" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Llegiu el cas de la dreta.</text>
+<text x="234" y="490" data-width="443" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Feu la pràctica en paper. Reserveu</text>
+<text x="234" y="518" data-width="443" font-family="Inter" font-size="21" font-weight="400" fill="#111111">la cerca per a una altra sessió.</text>
+<rect x="727" y="185" width="473" height="419" fill="#D4D4D4"/>
+<rect x="729" y="187" width="469" height="415" fill="#FFFFFF"/>
+<rect x="727" y="185" width="473" height="48" fill="#0E7C80"/>
+<text x="742" y="217" data-width="453" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Participant pendent de validació</text>
+<text x="750" y="281" data-width="438" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Cas per treballar sense accés</text>
+<text x="750" y="325" data-width="429" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Quan demano arguments, la IA</text>
+<text x="750" y="353" data-width="429" font-family="Inter" font-size="21" font-weight="400" fill="#111111">reescriu tot el text de l’alumne.»</text>
+<line x1="749" y1="388" x2="1175" y2="388" stroke="#D4D4D4" stroke-width="2"/>
+<text x="750" y="431" data-width="433" font-family="Inter" font-size="21" font-weight="700" fill="#0E7C80">Esborrany de resposta</text>
+<text x="750" y="473" data-width="431" font-family="Inter" font-size="21" font-weight="400" fill="#111111">«Has provat de demanar-li que</text>
+<text x="750" y="501" data-width="431" font-family="Inter" font-size="21" font-weight="400" fill="#111111">només faci una pregunta?»</text>
+<text x="750" y="567" data-width="428" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Quan hi entreu, decidiu si l’envieu.</text>
 </svg>

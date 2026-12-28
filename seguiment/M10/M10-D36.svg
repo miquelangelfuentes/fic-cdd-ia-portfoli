@@ -1,20 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M10 · D36</title>
-<desc>Compareu dos fragments inventats per separar l’acord sobre els rols de la discrepància sobre quan canvien.</desc>
-<text x="80" y="215" data-width="775" font-family="Inter" font-size="21" font-weight="700" fill="#15803D">Fragments inventats per practicar el contrast</text>
-<text x="80" y="292" data-width="145" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Font A</text>
-<text x="249" y="292" data-width="500" font-family="Inter" font-size="24" font-weight="400" fill="#111111">«El grup reparteix els rols i els</text>
-<text x="249" y="324" data-width="500" font-family="Inter" font-size="24" font-weight="400" fill="#111111">canvia a cada sessió.»</text>
-<line x1="80" y1="365" x2="716" y2="365" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="424" data-width="145" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Font B</text>
-<text x="249" y="424" data-width="500" font-family="Inter" font-size="24" font-weight="400" fill="#111111">«El grup reparteix els rols i els</text>
-<text x="249" y="456" data-width="500" font-family="Inter" font-size="24" font-weight="400" fill="#111111">manté fins al final del projecte.»</text>
-<rect x="764" y="203" width="436" height="291" fill="#F4F4F4"/>
-<text x="787" y="251" data-width="390" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Coincidència</text>
-<text x="787" y="294" data-width="390" font-family="Inter" font-size="22" font-weight="400" fill="#111111">El grup reparteix els rols.</text>
-<text x="787" y="370" data-width="390" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Discrepància</text>
-<text x="787" y="413" data-width="390" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Els rols canvien a cada sessió</text>
-<text x="787" y="443" data-width="390" font-family="Inter" font-size="22" font-weight="400" fill="#111111">o es mantenen tot el projecte.</text>
-<text x="80" y="553" data-width="1115" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Tapeu els fragments i expliqueu de memòria què diu cada font sobre la rotació.</text>
-<text x="80" y="597" data-width="1115" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Després rellegiu-los i corregiu la resposta abans de consultar el retorn de la IA.</text>
+<desc>Seguiu el rol de portaveu durant tres sessions. Separeu el repartiment de rols de la freqüència de rotació.</desc>
+<text x="80" y="208" data-width="550" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Fragments de les fonts</text>
+<text x="659" y="208" data-width="550" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Qui fa de portaveu?  ·  Exemple</text>
+<text x="674" y="262" data-width="167" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Sessió 1</text>
+<text x="859" y="262" data-width="167" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Sessió 2</text>
+<text x="1044" y="262" data-width="167" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Sessió 3</text>
+<circle cx="104" cy="326" r="20" fill="#15803D"/>
+<text x="96" y="333" data-width="35" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">A</text>
+<text x="149" y="333" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Canviem de rol a cada sessió.»</text>
+<rect x="660" y="294" width="151" height="64" fill="#15803D"/>
+<rect x="662" y="296" width="147" height="60" fill="#15803D"/>
+<text x="705" y="335" data-width="110" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">Aina</text>
+<line x1="811" y1="326" x2="845" y2="326" stroke="#15803D" stroke-width="3"/>
+<rect x="845" y="294" width="151" height="64" fill="#15803D"/>
+<rect x="847" y="296" width="147" height="60" fill="#FFFFFF"/>
+<text x="890" y="335" data-width="110" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Pau</text>
+<line x1="996" y1="326" x2="1030" y2="326" stroke="#15803D" stroke-width="3"/>
+<rect x="1030" y="294" width="151" height="64" fill="#15803D"/>
+<rect x="1032" y="296" width="147" height="60" fill="#FFFFFF"/>
+<text x="1075" y="335" data-width="110" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Ona</text>
+<circle cx="104" cy="443" r="20" fill="#15803D"/>
+<text x="96" y="450" data-width="35" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">B</text>
+<text x="149" y="450" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«Mantenim el rol fins que acaba</text>
+<text x="149" y="480" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111">el projecte.»</text>
+<rect x="660" y="411" width="151" height="64" fill="#15803D"/>
+<rect x="662" y="413" width="147" height="60" fill="#15803D"/>
+<text x="705" y="452" data-width="110" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">Aina</text>
+<line x1="811" y1="443" x2="845" y2="443" stroke="#15803D" stroke-width="3"/>
+<rect x="845" y="411" width="151" height="64" fill="#15803D"/>
+<rect x="847" y="413" width="147" height="60" fill="#15803D"/>
+<text x="890" y="452" data-width="110" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">Aina</text>
+<line x1="996" y1="443" x2="1030" y2="443" stroke="#15803D" stroke-width="3"/>
+<rect x="1030" y="411" width="151" height="64" fill="#15803D"/>
+<rect x="1032" y="413" width="147" height="60" fill="#15803D"/>
+<text x="1075" y="452" data-width="110" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">Aina</text>
+<line x1="80" y1="523" x2="1200" y2="523" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="572" data-width="471" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Resposta que cal revisar</text>
+<text x="80" y="612" data-width="523" font-family="Inter" font-size="22" font-weight="400" fill="#111111">«El portaveu sempre canvia.»</text>
+<text x="639" y="572" data-width="530" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Quina font ho contradiu?</text>
+<text x="639" y="612" data-width="580" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Tapeu el gràfic i expliqueu les dues opcions.</text>
 </svg>

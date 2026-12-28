@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2C · D17</title>
+<desc>Comproveu quina diferència correspon a cada interval. Distingiu un descens de 20 mL en un dia de 30 mL en tot el període.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Adjunteu un gràfic propi. Demaneu que la IA citi el valor inicial i el final abans d’interpretar el canvi.</text>
+<text x="80" y="219" data-width="658" font-family="Inter" font-size="23" font-weight="700" fill="#0369A1">Comprovació amb les dades anteriors</text>
+<line x1="144" y1="373" x2="596" y2="373" stroke="#111111" stroke-width="3"/>
+<circle cx="144" cy="373" r="10" fill="#0369A1"/>
+<text x="109" y="317" data-width="132" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Dia 1</text>
+<text x="98" y="427" data-width="139" font-family="Inter" font-size="22" font-weight="700" fill="#111111">100 mL</text>
+<circle cx="369" cy="373" r="10" fill="#0369A1"/>
+<text x="334" y="317" data-width="132" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Dia 2</text>
+<text x="323" y="427" data-width="139" font-family="Inter" font-size="22" font-weight="700" fill="#111111">90 mL</text>
+<circle cx="596" cy="373" r="10" fill="#0369A1"/>
+<text x="561" y="317" data-width="132" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Dia 3</text>
+<text x="550" y="427" data-width="139" font-family="Inter" font-size="22" font-weight="700" fill="#111111">70 mL</text>
+<text x="212" y="353" data-width="134" font-family="Inter" font-size="20" font-weight="700" fill="#0369A1">−10 mL</text>
+<text x="437" y="353" data-width="134" font-family="Inter" font-size="20" font-weight="700" fill="#0369A1">−20 mL</text>
+<line x1="144" y1="466" x2="144" y2="504" stroke="#0369A1" stroke-width="3"/>
+<line x1="144" y1="504" x2="596" y2="504" stroke="#0369A1" stroke-width="3"/>
+<line x1="596" y1="466" x2="596" y2="504" stroke="#0369A1" stroke-width="3"/>
+<text x="232" y="560" data-width="377" font-family="Inter" font-size="24" font-weight="700" fill="#0369A1">Canvi total de −30 mL</text>
+<rect x="715" y="191" width="485" height="433" fill="#F4F4F4"/>
+<text x="742" y="246" data-width="428" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Frase que cal revisar</text>
+<text x="742" y="307" data-width="433" font-family="Inter" font-size="23" font-weight="400" fill="#111111">«Entre els dies 2 i 3, el volum</text>
+<text x="742" y="338" data-width="433" font-family="Inter" font-size="23" font-weight="400" fill="#111111">baixa 30 mL.»</text>
+<text x="742" y="424" data-width="432" font-family="Inter" font-size="22" font-weight="700" fill="#0369A1">Corregiu la resposta</text>
+<text x="742" y="481" data-width="435" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Citeu els dos valors que heu</text>
+<text x="742" y="509" data-width="435" font-family="Inter" font-size="21" font-weight="400" fill="#111111">comparat. Expliqueu quin interval</text>
+<text x="742" y="537" data-width="435" font-family="Inter" font-size="21" font-weight="400" fill="#111111">ha confós el model.</text>
+</svg>

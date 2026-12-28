@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2C · D33</title>
+<desc>Distingiu la confirmació escrita del canvi de la prova real. Canvieu de català a anglès i torneu al català.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">La captura anuncia que el web ja permet canviar de llengua. Obriu el recurs i comproveu-ho.</text>
+<text x="80" y="220" data-width="480" font-family="Inter" font-size="22" font-weight="700" fill="#3730A3">Prova del selector de llengua</text>
+<rect x="80" y="266" width="63" height="45" fill="#3730A3"/>
+<text x="95" y="297" data-width="55" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">CA</text>
+<text x="161" y="295" data-width="388" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Obriu una pregunta en català.</text>
+<line x1="111" y1="312" x2="111" y2="384" stroke="#3730A3" stroke-width="2"/>
+<rect x="80" y="384" width="63" height="45" fill="#3730A3"/>
+<text x="95" y="415" data-width="55" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">EN</text>
+<text x="161" y="413" data-width="388" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Canvieu a l’anglès. Reviseu</text>
+<text x="161" y="440" data-width="388" font-family="Inter" font-size="20" font-weight="400" fill="#111111">la pregunta, les opcions i l’àudio.</text>
+<line x1="111" y1="430" x2="111" y2="502" stroke="#3730A3" stroke-width="2"/>
+<rect x="80" y="502" width="63" height="45" fill="#3730A3"/>
+<text x="95" y="533" data-width="55" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">CA</text>
+<text x="161" y="531" data-width="388" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Torneu al català. Es conserva</text>
+<text x="161" y="558" data-width="388" font-family="Inter" font-size="20" font-weight="400" fill="#111111">el punt on éreu?</text>
+<text x="80" y="670" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Si falla un element, demaneu a Canvas que el corregeixi i repetiu la prova.</text>
+</svg>

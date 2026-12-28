@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2C · D20</title>
+<desc>Manteniu la forma del recipient i l’escala perquè el canvi de nivell es pugui comparar sense confondre’l amb un canvi de mida.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">L’alumnat ha d’explicar què ha canviat entre dues escenes. Quins detalls cal conservar?</text>
+<text x="80" y="217" data-width="639" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Dues escenes per descriure  ·  Esbós</text>
+<text x="178" y="278" data-width="160" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Dia 1</text>
+<rect x="139" y="340" width="174" height="200" fill="#DCD9FA"/>
+<line x1="136" y1="300" x2="136" y2="540" stroke="#111111" stroke-width="4"/>
+<line x1="136" y1="540" x2="316" y2="540" stroke="#111111" stroke-width="4"/>
+<line x1="316" y1="540" x2="316" y2="300" stroke="#111111" stroke-width="4"/>
+<line x1="136" y1="520" x2="151" y2="520" stroke="#111111" stroke-width="2"/>
+<line x1="136" y1="500" x2="151" y2="500" stroke="#111111" stroke-width="2"/>
+<line x1="136" y1="480" x2="151" y2="480" stroke="#111111" stroke-width="2"/>
+<line x1="136" y1="460" x2="151" y2="460" stroke="#111111" stroke-width="2"/>
+<line x1="136" y1="440" x2="167" y2="440" stroke="#111111" stroke-width="2"/>
+<line x1="136" y1="420" x2="151" y2="420" stroke="#111111" stroke-width="2"/>
+<line x1="136" y1="400" x2="151" y2="400" stroke="#111111" stroke-width="2"/>
+<line x1="136" y1="380" x2="151" y2="380" stroke="#111111" stroke-width="2"/>
+<line x1="136" y1="360" x2="151" y2="360" stroke="#111111" stroke-width="2"/>
+<line x1="136" y1="340" x2="167" y2="340" stroke="#111111" stroke-width="2"/>
+<line x1="138" y1="340" x2="314" y2="340" stroke="#3730A3" stroke-width="4"/>
+<text x="181" y="593" data-width="161" font-family="Inter" font-size="22" font-weight="700" fill="#3730A3">100 mL</text>
+<text x="485" y="278" data-width="160" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Dia 3</text>
+<rect x="446" y="400" width="174" height="140" fill="#DCD9FA"/>
+<line x1="443" y1="300" x2="443" y2="540" stroke="#111111" stroke-width="4"/>
+<line x1="443" y1="540" x2="623" y2="540" stroke="#111111" stroke-width="4"/>
+<line x1="623" y1="540" x2="623" y2="300" stroke="#111111" stroke-width="4"/>
+<line x1="443" y1="520" x2="458" y2="520" stroke="#111111" stroke-width="2"/>
+<line x1="443" y1="500" x2="458" y2="500" stroke="#111111" stroke-width="2"/>
+<line x1="443" y1="480" x2="458" y2="480" stroke="#111111" stroke-width="2"/>
+<line x1="443" y1="460" x2="458" y2="460" stroke="#111111" stroke-width="2"/>
+<line x1="443" y1="440" x2="474" y2="440" stroke="#111111" stroke-width="2"/>
+<line x1="443" y1="420" x2="458" y2="420" stroke="#111111" stroke-width="2"/>
+<line x1="443" y1="400" x2="458" y2="400" stroke="#111111" stroke-width="2"/>
+<line x1="443" y1="380" x2="458" y2="380" stroke="#111111" stroke-width="2"/>
+<line x1="443" y1="360" x2="458" y2="360" stroke="#111111" stroke-width="2"/>
+<line x1="443" y1="340" x2="474" y2="340" stroke="#111111" stroke-width="2"/>
+<line x1="445" y1="400" x2="621" y2="400" stroke="#3730A3" stroke-width="4"/>
+<text x="488" y="593" data-width="161" font-family="Inter" font-size="22" font-weight="700" fill="#3730A3">70 mL</text>
+<line x1="316" y1="340" x2="442" y2="340" stroke="#777777" stroke-width="2"/>
+<line x1="316" y1="400" x2="442" y2="400" stroke="#777777" stroke-width="2"/>
+<line x1="380" y1="340" x2="380" y2="400" stroke="#3730A3" stroke-width="3"/>
+<rect x="723" y="190" width="477" height="435" fill="#F4F4F4"/>
+<text x="750" y="246" data-width="423" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Què ha de variar?</text>
+<text x="750" y="302" data-width="415" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Només el nivell de l’aigua.</text>
+<text x="750" y="381" data-width="420" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Què ha de quedar igual?</text>
+<text x="750" y="438" data-width="427" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La mida del recipient, les marques</text>
+<text x="750" y="466" data-width="427" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i el punt de vista.</text>
+<line x1="750" y1="504" x2="1175" y2="504" stroke="#D4D4D4" stroke-width="2"/>
+<text x="750" y="553" data-width="427" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Si canvia l’escala, encara podeu</text>
+<text x="750" y="581" data-width="427" font-family="Inter" font-size="21" font-weight="700" fill="#111111">comparar les dues escenes?</text>
+</svg>

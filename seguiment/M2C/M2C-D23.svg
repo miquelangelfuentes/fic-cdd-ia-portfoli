@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2C · D23</title>
+<desc>Alineeu l’entrada de la veu amb la baixada de la música i comproveu a l’escolta si s’entén la primera frase.</desc>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="21" font-weight="400" fill="#404040">Decidiu quan ha de baixar la música del vídeo perquè se senti la narració.</text>
+<text x="80" y="216" data-width="1036" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Guió sonor de 20 segons  ·  Intensitat orientativa</text>
+<text x="288" y="283" data-width="88" font-family="Inter" font-size="19" font-weight="400" fill="#111111">0 s</text>
+<line x1="300" y1="306" x2="300" y2="517" stroke="#D4D4D4" stroke-width="2"/>
+<text x="498" y="283" data-width="88" font-family="Inter" font-size="19" font-weight="400" fill="#111111">5 s</text>
+<line x1="510" y1="306" x2="510" y2="517" stroke="#3730A3" stroke-width="2"/>
+<text x="708" y="283" data-width="88" font-family="Inter" font-size="19" font-weight="400" fill="#111111">10 s</text>
+<line x1="720" y1="306" x2="720" y2="517" stroke="#D4D4D4" stroke-width="2"/>
+<text x="918" y="283" data-width="88" font-family="Inter" font-size="19" font-weight="400" fill="#111111">15 s</text>
+<line x1="930" y1="306" x2="930" y2="517" stroke="#D4D4D4" stroke-width="2"/>
+<text x="1128" y="283" data-width="88" font-family="Inter" font-size="19" font-weight="400" fill="#111111">20 s</text>
+<line x1="1140" y1="306" x2="1140" y2="517" stroke="#D4D4D4" stroke-width="2"/>
+<text x="80" y="364" data-width="203" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Narració</text>
+<rect x="510" y="326" width="630" height="58" fill="#3730A3"/>
+<text x="532" y="364" data-width="603" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">«Què ha passat amb l’aigua del recipient?»</text>
+<text x="80" y="481" data-width="211" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Música</text>
+<line x1="300" y1="424" x2="426" y2="424" stroke="#3730A3" stroke-width="6"/>
+<line x1="426" y1="424" x2="510" y2="495" stroke="#3730A3" stroke-width="6"/>
+<line x1="510" y1="495" x2="1056" y2="495" stroke="#3730A3" stroke-width="6"/>
+<line x1="1056" y1="495" x2="1140" y2="517" stroke="#3730A3" stroke-width="6"/>
+<circle cx="510" cy="495" r="8" fill="#3730A3"/>
+<text x="324" y="469" data-width="165" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Inici</text>
+<text x="570" y="465" data-width="479" font-family="Inter" font-size="20" font-weight="700" fill="#3730A3">Acompanyament suau</text>
+<text x="80" y="584" data-width="1120" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Prova d’escolta</text>
+<text x="80" y="629" data-width="1120" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Tapeu la pantalla. Si costa entendre la primera pregunta, avanceu la baixada de volum.</text>
+</svg>

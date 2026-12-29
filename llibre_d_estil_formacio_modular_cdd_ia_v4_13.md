@@ -461,6 +461,8 @@ Els títols i cossos de les composicions amb text esquerre tenen una amplada de 
 
 ### 10.10. Idea clau sense títol redundant (14, 27, 39)
 
+Cada bloc o subbloc de contingut acaba amb una única idea clau amb fotografia gratuïta d’Unsplash, sense cares visibles i amb el crèdit enllaçat. L’apartat 28 concreta els criteris de tancament i de citació.
+
 - Foto `(619,76,581,480)` (1,21:1); peu enllaçat `(619,563,581,20)`. Capses de l'esquerra de 517 px d'amplada. A la 14: etiqueta `(80,178,517,21)` i missatge `(80,218,517,236)`; a la 27 i la 39: etiqueta `(80,173,517,21)` i missatge `(80,213,517,245)`. El conjunt es recalcula i se centra verticalment respecte de la fotografia en lloc de conservar una capsa fixa de 347 px.
 - Missatge de 24 pt 700 a la 14; 25 pt 400 amb termes selectius en 700 a la 27; 25 pt 700 a la 39. La negreta selectiva és una variant vàlida quan el missatge és més extens; no aplicar-la indiscriminadament.
 - Aquesta composició utilitza el missatge mateix com a titular. No afegir un títol que el repeteixi. Mantenir el marge generós inferior.
@@ -1400,3 +1402,21 @@ Identifiqueu què ha d’entendre o fer el docent. Si la diapositiva explica un 
 En una activitat, la consigna pot precisar encara més la tasca. Per exemple, *Compareu les dues traduccions i justifiqueu quina manté el caràcter opcional de treballar en parelles.*
 
 Conserveu les enumeracions que identifiquen els continguts, com ara *Beneficis, limitacions i riscos de la IA*, i les quantitats que ajuden a fer la tasca. En la revisió final, llegiu el títol sense el cos de la diapositiva i comproveu si permet anticipar què s’hi explica o què s’hi farà.
+
+## 28. Tancament dels blocs amb una idea clau
+
+Cada bloc de contingut acaba amb **una única diapositiva d’idea clau**. Si es divideix en subblocs amb separador propi, cadascun té el seu tancament. Per exemple, el 3a acaba just abans del separador del 3b i el 3b acaba just abans del separador següent. El darrer bloc de contingut es tanca abans de les pràctiques del mòdul.
+
+Els exemples, les activitats, les votacions de retorn i les síntesis parcials van abans de la idea clau. Si hi ha dos missatges de tancament, cal integrar-los en una sola idea que el docent pugui aplicar en altres situacions. Les pràctiques autònomes, els annexos i les ampliacions queden fora del recompte.
+
+### 28.1. Fotografia i atribució
+
+La idea clau segueix la composició de l’apartat 10.10, amb la bombeta del color d’accent del bloc, un missatge breu a l’esquerra i **una fotografia gratuïta d’Unsplash sense cares visibles** a la dreta. La fotografia ha d’ajudar a entendre el missatge i ha de ser diferent de totes les altres fotografies de la formació. S’exclouen les imatges d’Unsplash+, els gràfics, els diagrames, les captures i les il·lustracions.
+
+Abans d’incorporar-la, cal comprovar a la fitxa original l’autoria i la disponibilitat gratuïta sota la [llicència Unsplash](https://unsplash.com/license). Cal revisar el retall a mida de presentació, inclosos els perfils, els reflexos i les cares del fons.
+
+El peu va sota la fotografia, en Inter Regular de 10,5 pt, amb el format *Nom de l’autor o autora via Unsplash. Llicència Unsplash*. El nom i *via Unsplash* enllacen a la fitxa de la fotografia. *Llicència Unsplash* enllaça a la llicència. Cal descriure el contingut visible en el text alternatiu.
+
+### 28.2. Comprovació final
+
+La revisió parteix dels separadors de la presentació. Entre dos separadors consecutius hi ha d’haver exactament una idea clau i ha d’ocupar l’última posició. Cal comprovar-ne la fotografia, el retall i els dos enllaços. Després de moure o fusionar diapositives, cal revisar la numeració, les referències internes i els enllaços de l’[inventari de fotografies](seguiment/IMATGES-UNSPLASH.md).

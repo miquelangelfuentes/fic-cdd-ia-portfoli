@@ -1,5 +1,7 @@
 # Portfoli de disseny de la formació modular CDD-IA
 
+[Pràctiques i revisió editorial](seguiment/PRACTIQUES-I-REDACCIO.md). L’apartat 27 del llibre d’estil incorpora la pauta de quatre passos, els enllaços al nom del recurs i la redacció expositiva. [Galeria de les 47 pràctiques](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/practiques.html).
+
 [Auditoria final i propostes SVG](seguiment/AUDITORIA-FINAL.md). S’han corregit 36 etiquetes, 13 descripcions alternatives i 9 icones en 24 diapositives de 10 presentacions.
 
 ## Referència vigent v4.13

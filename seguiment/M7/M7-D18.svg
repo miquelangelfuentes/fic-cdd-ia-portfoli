@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M7, D18</title>
 <desc>El tram central representa la zona de desenvolupament pròxim. La pista orienta la comparació, però no dona la justificació.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Una bastida és una ajuda temporal. Observeu què pot resoldre l’alumne sol i què aconsegueix amb una pista.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">Una bastida és una ajuda temporal. Què resol l’alumne tot sol i què aconsegueix amb una pista?</tspan></text>
 <text data-box="71 174 281 50" x="80" y="205" data-width="263" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Exemple de la bassa</text>
 <rect rx="8" x="438" y="247" width="401" height="133" fill="#FFF0E8"/>
 <text x="481" y="296" data-width="344" font-family="Inter" font-size="23" font-weight="700" fill="#111111"><tspan x="481" y="296">Zona de desenvolupament</tspan> <tspan x="481" y="327">pròxim</tspan></text>

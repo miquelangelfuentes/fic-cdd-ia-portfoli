@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2B, D36</title>
 <desc>Creueu la necessitat amb el suport i una prova concreta. Si el compte no ofereix la funció, conserveu el criteri de comprovació.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Trieu el cas que s’assembla més a la vostra tasca i decidiu com revisareu el resultat. Si</tspan> <tspan x="80" y="161">no teniu la funció al compte, expliqueu com faríeu la mateixa comprovació amb altres recursos.</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">La tasca determina quina funció és útil i com es pot revisar el resultat. Quina alternativa hi ha si el compte no</tspan> <tspan x="80" y="160.0">inclou aquesta funció?</tspan></text>
 <rect x="80" y="195" width="1120" height="63" fill="#111111"/>
 <text data-box="90 206 166 52" x="99" y="236" data-width="148" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Necessito…</text>
 <text data-box="477 206 131 52" x="486" y="236" data-width="113" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Provaré…</text>

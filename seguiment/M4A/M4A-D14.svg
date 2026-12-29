@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D14</title>
 <desc>Relacioneu cada afirmació amb l’estudi que la pot sostenir i detecteu les generalitzacions sense evidència.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Separeu la dada observada d’una interpretació que encara s’hauria de comprovar.</tspan> <tspan x="80" y="161">Trieu una afirmació sense suport. Quina dada necessitaríeu per posar-la a prova?</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">Què mostren les dades i què és encara una interpretació? Quina evidència permetria posar a prova una</tspan> <tspan x="80" y="160.0">afirmació sense suport?</tspan></text>
 <text x="80" y="216" data-width="420" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Afirmació per contrastar</text>
 <text x="668" y="216" data-width="202" font-family="Inter" font-size="21" font-weight="700" fill="#6D28D9">Escriptura</text>
 <text x="859" y="216" data-width="170" font-family="Inter" font-size="21" font-weight="700" fill="#6D28D9">Deures</text>

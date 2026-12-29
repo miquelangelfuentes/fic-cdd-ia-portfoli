@@ -1,32 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M11, D53</title>
-<desc>Una pregunta de comprensió revela la resposta. El docent la reformula i posa a prova una pauta de revisió amb altres materials.</desc>
-<text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Prepareu una pauta per revisar materials creats amb IA. Proveu-la abans de decidir on la guardareu.</text>
-<text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Afegiu la declaració MMM per tasques. Quina part podria reutilitzar un altre docent?</text>
-<rect rx="8" x="80" y="190" width="500" height="351" fill="#D4D4D4"/>
-<rect rx="8" x="82" y="192" width="496" height="347" fill="#FFFFFF"/>
-<rect rx="8" x="82" y="192" width="496" height="52" fill="#F5F5F5"/>
-<text x="103" y="226" data-width="460" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Exemple de material</text>
-<text data-box="95 266 241 48" x="104" y="295" data-width="223" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Pregunta inicial</text>
-<text x="104" y="342" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="104" y="342">"Si la causa és la sequera, quina</tspan> <tspan x="104" y="370">és la causa de la falta d’aigua?"</tspan></text>
-<line x1="145" y1="351" x2="358" y2="351" stroke="#111111" stroke-width="3"/>
-<text x="104" y="439" data-width="445" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Pregunta revisada</text>
-<text x="104" y="480" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="104" y="480">"Quina causa identifica el text?</tspan> <tspan x="104" y="508">Copia la frase que ho demostra."</tspan></text>
-<text data-box="628 190 220 50" x="637" y="221" data-width="202" font-family="Inter" font-size="23" font-weight="700" fill="#111111">La vostra pauta</text>
-<rect x="638" y="269" width="27" height="27" fill="#111111"/>
-<rect x="641" y="272" width="21" height="21" fill="#FFFFFF"/>
-<line x1="642" y1="282" x2="650" y2="290" stroke="#111111" stroke-width="4"/>
-<line x1="650" y1="290" x2="666" y2="270" stroke="#111111" stroke-width="4"/>
-<text x="687" y="291" data-width="515" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Trieu un material i preciseu què avalua.</text>
-<rect x="638" y="341" width="27" height="27" fill="#111111"/>
-<rect x="641" y="344" width="21" height="21" fill="#FFFFFF"/>
-<line x1="642" y1="354" x2="650" y2="362" stroke="#111111" stroke-width="4"/>
-<line x1="650" y1="362" x2="666" y2="342" stroke="#111111" stroke-width="4"/>
-<text x="687" y="363" data-width="515" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Comproveu la font i la privadesa.</text>
-<rect x="638" y="413" width="27" height="27" fill="#111111"/>
-<rect x="641" y="416" width="21" height="21" fill="#FFFFFF"/>
-<text x="687" y="435" data-width="515" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Reviseu si la consigna dona la resposta.</text>
-<rect x="638" y="485" width="27" height="27" fill="#111111"/>
-<rect x="641" y="488" width="21" height="21" fill="#FFFFFF"/>
-<text x="687" y="507" data-width="515" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Proveu una millora i expliqueu el canvi.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Inter, Arial, sans-serif" fill="#111111"><title>M11 D53. Pauta de revisió de materials amb IA</title><desc>Pràctiques del mòdul. Quatre passos de dalt a baix.</desc><rect width="1280" height="720" fill="#fff"/><svg xmlns="http://www.w3.org/2000/svg" x="80" y="62" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg>
+
+<text x="136" y="91.6" font-size="36" font-weight="700">Pauta de revisió de materials amb IA</text>
+<text x="80" y="160.0" font-size="20" font-weight="400">Prepareu una pauta per revisar materials creats amb IA. Proveu-la abans de decidir on la guardareu.</text>
+<text x="80" y="281.4" font-size="24" font-weight="700">1.</text>
+<text x="160" y="280.4" font-size="21" font-weight="700">Materials de referència</text>
+<text x="520" y="279.3" font-size="18" font-weight="400">Identifiqueu quins materials generats amb IA voleu ajudar a revisar.</text>
+<text x="80" y="385.4" font-size="24" font-weight="700">2.</text>
+<text x="160" y="384.4" font-size="21" font-weight="700">Criteris de revisió</text>
+<text x="520" y="383.3" font-size="18" font-weight="400">Recupereu els principis ètics i els criteris d&#x27;adequació educativa treballats.</text>
+<text x="80" y="489.4" font-size="24" font-weight="700">3.</text>
+<text x="160" y="488.4" font-size="21" font-weight="700">Pauta de revisió</text>
+<text x="520" y="476.1" font-size="18" font-weight="400">Redacteu una llista de comprovació per revisar els materials abans</text>
+<text x="520" y="498.6" font-size="18" font-weight="400">d&#x27;utilitzar-los.</text>
+<text x="80" y="593.4" font-size="24" font-weight="700">4.</text>
+<text x="160" y="592.4" font-size="21" font-weight="700">Reviseu i compartiu</text>
+<text x="520" y="580.0" font-size="18" font-weight="400">Proveu la pauta i afegiu la declaració MMM per tasques. Quina part podria</text>
+<text x="520" y="602.5" font-size="18" font-weight="400">reutilitzar un altre docent?</text>
+<text x="1245" y="698" text-anchor="end" fill="#666666" font-size="16">53</text></svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D9</title>
 <desc>Distingiu un fet contrari a la circular, una atribució sense suport i una dada que sí que consta al text.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Una referència pot existir i no justificar el que diu la resposta. Comproveu el text i la</tspan> <tspan x="80" y="161">font per separat. Les tres frases sonen segures. Quina es pot enviar a les famílies tal com està?</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">Una referència pot existir sense justificar el que diu la resposta. Les tres frases semblen convincents. Quina es</tspan> <tspan x="80" y="160.0">podria enviar a les famílies tal com està?</tspan></text>
 <rect rx="8" x="80" y="198" width="446" height="348" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="200" width="442" height="344" fill="#FFFFFF"/>
 <text x="106" y="247" data-width="391" font-family="Inter" font-size="22" font-weight="700" fill="#A21CAF">Circular de sortida fictícia</text>

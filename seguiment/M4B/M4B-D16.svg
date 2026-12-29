@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D16</title>
 <desc>Compareu una pregunta que pressuposa una hora amb una petició limitada a la font i comproveu el passatge citat.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Reviseu la indicació i la resposta per separat. Assenyaleu la dada que us impedeix enviar</tspan> <tspan x="80" y="161">l’avís. Indiqueu quin fragment de l’avís deixareu pendent fins que arribi la confirmació.</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">Quina dada de la indicació o de la resposta impedeix enviar l’avís? Quin fragment queda pendent de</tspan> <tspan x="80" y="160.0">confirmació?</tspan></text>
 <rect rx="8" x="80" y="177" width="605" height="393" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="179" width="601" height="389" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="179" width="601" height="46" fill="#F4F4F4"/>

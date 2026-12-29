@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D25</title>
 <desc>Diferencieu la varietat que admet una escena inventada dels trets que s’han de documentar en una reconstrucció històrica.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">El 2024, Gemini va generar imatges amb errors històrics. Compareu què cal verificar en</tspan> <tspan x="80" y="161">dos encàrrecs. Quina informació de la segona imatge hauria de provenir d’una font històrica?</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">El 2024, Gemini va generar imatges amb errors històrics. Què cal verificar en cada encàrrec? Quins detalls de</tspan> <tspan x="80" y="160.0">la segona imatge requereixen una font històrica?</tspan></text>
 <text x="80" y="216" data-width="525" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Escena oberta</text>
 <text x="671" y="216" data-width="536" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Reconstrucció històrica</text>
 <text x="80" y="270" data-width="550" font-family="Inter" font-size="22" font-weight="700" fill="#111111">"Dibuixa persones passejant un gos."</text>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M7, D11</title>
 <desc>Distingiu l’ajuda per entendre una paraula, relacionar conceptes o expressar la resposta de l’ampliació que demana aplicar el criteri a un cas nou.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Dissenyeu diferents vies per explicar com s’alimenta cada organisme. Es poden combinar en una mateixa tasca.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">Hi ha diferents maneres d’explicar com s’alimenta cada organisme. Es poden combinar en una mateixa tasca.</tspan></text>
 <text data-box="71 175 121 49" x="80" y="205" data-width="103" font-family="Inter" font-size="22" font-weight="700" fill="#B35B05">Opció</text>
 <text x="380" y="205" data-width="431" font-family="Inter" font-size="22" font-weight="700" fill="#B35B05">Què ofereix el material?</text>
 <text x="811" y="205" data-width="389" font-family="Inter" font-size="22" font-weight="700" fill="#B35B05">Què fa l’alumnat?</text>

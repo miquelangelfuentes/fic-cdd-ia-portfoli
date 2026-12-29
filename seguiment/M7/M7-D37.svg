@@ -37,7 +37,7 @@
 <line x1="900" y1="353" x2="950" y2="353" stroke="#111111" stroke-width="3"/>
 <line x1="700" y1="357" x2="976" y2="357" stroke="#D4D4D4" stroke-width="2"/>
 <text data-box="662 377 540 77" x="671" y="406" data-width="522" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="671" y="406">La descripció no identifica la relació.</tspan> <tspan x="671" y="434">"Un cargol menja les fulles</tspan> <tspan x="671" y="462">d’una planta aquàtica."</tspan></text>
-<a href="https://wave.webaim.org/"><text x="80" y="522" data-width="515" font-family="Inter" font-size="20" font-weight="700" fill="#111111" text-decoration="underline">Obriu WAVE per revisar un web públic</text></a>
+<text x="80" y="522" data-width="515" font-family="Inter" font-size="20" font-weight="700" fill="#111111"><tspan x="80" y="522.0">Obriu <a href="https://wave.webaim.org/" text-decoration="underline">WAVE</a> per revisar un web públic</tspan></text>
 <text x="80" y="565" data-width="523" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="80" y="565">Per a pàgines privades, feu servir l’extensió</tspan> <tspan x="80" y="592">autoritzada al navegador.</tspan></text>
 <text x="670" y="534" data-width="528" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Repetiu la prova després de corregir.</text>
 <text x="670" y="580" data-width="530" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Es pot respondre sense veure el dibuix?</text>

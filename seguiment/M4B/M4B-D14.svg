@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D14</title>
 <desc>Seguiu els canvis en falsedats i abstencions amb la mateixa escala i eviteu confondre una associació amb una causa.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">NewsGuard va avaluar deu assistents amb preguntes sobre notícies. Compareu els dos</tspan> <tspan x="80" y="161">anys. Aquestes dades mostren dos canvis simultanis. Podem saber si un va causar l’altre?</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">NewsGuard va avaluar deu assistents amb preguntes sobre notícies. Entre els dos anys s’observen dos canvis</tspan> <tspan x="80" y="160.0">simultanis. Podem saber si un va causar l’altre?</tspan></text>
 <text x="80" y="214" data-width="670" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Percentatge de respostes de l’auditoria</text>
 <text x="86" y="520" data-width="83" font-family="Inter" font-size="18" font-weight="400" fill="#111111">0 %</text>
 <line x1="166" y1="513" x2="658" y2="513" stroke="#D4D4D4" stroke-width="1"/>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D9</title>
 <desc>Dues veus de l’aula proposen causes diferents. Identifiqueu què es podria observar per contrastar-les.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Recolliu les preguntes del grup i trieu un fil conductor que pugueu investigar al pati.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">Les preguntes del grup orienten la tria d’un fil conductor que es pugui investigar al pati.</tspan></text>
 <text x="80" y="212" data-width="505" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">A la conversa inicial</text>
 <text x="730" y="212" data-width="478" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">Al quadern de camp</text>
 <line x1="98" y1="277" x2="96" y2="291" stroke="#B45309" stroke-width="9"/>

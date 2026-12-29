@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D9</title>
 <desc>Identifiqueu l’entrada d’electricitat, els servidors que treballen en paral·lel i la sortida de calor cap al sistema de refrigeració.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Seguiu el recorregut d’una consulta dins del centre de dades. Què passa amb la calor dels</tspan> <tspan x="80" y="161">equips? Escolteu el reportatge i identifiqueu quin sistema utilitza el centre de Sant Cugat.</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">Què passa amb la calor dels equips quan una consulta arriba al centre de dades? El reportatge mostra el</tspan> <tspan x="80" y="160.0">sistema que utilitza el centre de Sant Cugat.</tspan></text>
 <text x="80" y="213" data-width="321" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Xarxa elèctrica</text>
 <text x="424" y="213" data-width="491" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Sala de servidors</text>
 <text x="957" y="213" data-width="266" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Refrigeració</text>

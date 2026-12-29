@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M2A, D30</title>
 <desc>Separeu una resposta literal de la inferència que relaciona un paraigua moll i els bassals amb la pluja.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Voleu cinc preguntes de comprensió. Llegiu el text i compareu una pregunta de cada prova.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">Com canvien les preguntes de comprensió sobre el mateix text d’una prova a l’altra?</tspan></text>
 <rect x="80" y="189" width="1120" height="92" rx="8" fill="#F4F4F4"/>
 <text x="100" y="246" data-width="1090" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"La Jana va deixar el paraigua moll a l’entrada. Els bassals reflectien els fanals."</text>
 <text x="80" y="346" data-width="538" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Primera indicació</text>

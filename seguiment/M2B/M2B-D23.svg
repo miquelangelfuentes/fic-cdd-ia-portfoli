@@ -11,5 +11,5 @@
 <text x="80" y="501" data-width="555" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="80" y="501">"La sessió dura 15 minuts i millora</tspan> <tspan x="80" y="532">la comprensió de tot l’alumnat."</tspan></text>
 <text x="80" y="598" data-width="542" font-family="Inter" font-size="22" font-weight="700" fill="#0F766E">Què podeu confirmar amb la guia?</text>
 <text x="80" y="638" data-width="547" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Obriu la citació i busqueu la frase exacta.</text>
-<a href="https://support.google.com/gemininotebook/answer/17003757?hl=en-45"><text x="80" y="684" data-width="560" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">Font: Ajuda de Google, Quaderns a Gemini</text></a>
+<text x="80" y="684" data-width="560" font-family="Inter" font-size="14" font-weight="400" fill="#111111"><tspan x="80" y="684.0">Font: Ajuda de Google, <a href="https://support.google.com/gemininotebook/answer/17003757?hl=en-45" text-decoration="underline">Quaderns a Gemini</a></tspan></text>
 </svg>

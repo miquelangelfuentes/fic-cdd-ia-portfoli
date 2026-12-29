@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M11, D25</title>
 <desc>La recerca és pròpia, la redacció rep suport lingüístic i gairebé totes les icones provenen d’una selecció feta per la IA.</desc>
-<text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Un docent prepara una presentació. Compareu el que ha fet en cada tasca abans de triar l’etiqueta.</text>
+<text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="134.0">En una presentació, l’etiqueta depèn del paper de la IA en cada tasca.</tspan></text>
 <text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Quina decisió de l’autor quedaria amagada si poséssim una sola etiqueta a tot el material?</text>
 <text data-box="71 181 137 50" x="80" y="212" data-width="119" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Recerca</text>
 <rect x="139" y="274" width="54" height="67" fill="#111111"/>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M3, D14</title>
 <desc>Les tres pistes se superposen. El grup, la incorporació recent i el lloc de l’incident poden identificar una alumna encara que se n’hagi amagat el nom.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Tapeu el nom i l’adreça. Llegiu les pistes que queden com si coneguéssiu</tspan> <tspan x="80" y="161">el grup. Torneu a escriure la petició de reunió sense cap d’aquestes tres pistes.</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">Encara que s’amaguin el nom i l’adreça, quines pistes permeten identificar la família? Com quedaria la petició</tspan> <tspan x="80" y="160.0">de reunió sense aquestes tres pistes?</tspan></text>
 <text x="80" y="218" data-width="516" font-family="Inter" font-size="23" font-weight="700" fill="#075985">Missatge amb els noms tapats</text>
 <text x="103" y="308" data-width="90" font-family="Inter" font-size="21" font-weight="700" fill="#111111">De</text>
 <rect x="153" y="287" width="323" height="25" fill="#111111"/>

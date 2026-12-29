@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D13</title>
 <desc>Resseguiu tres decisions fins a trobar una font, adaptar una activitat o generar només una part nova.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Prepareu una activitat sobre el cicle de l’aigua. Decidiu què necessiteu abans de generar material.</tspan> <tspan x="80" y="161">Si cal generar, trieu el model més senzill que resolgui bé la tasca i comproveu el resultat.</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">Què cal per preparar una activitat sobre el cicle de l’aigua? Si cal generar material, convé triar el model més</tspan> <tspan x="80" y="160.0">senzill que resolgui bé la tasca i comprovar el resultat.</tspan></text>
 <circle cx="105" cy="217" r="21" fill="#C026D3"/>
 <text x="98" y="224" data-width="36" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">1</text>
 <text x="148" y="223" data-width="376" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Només us falta una dada?</text>

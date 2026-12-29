@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D14</title>
 <desc>Localitzeu a la petició revisada les condicions que en el primer xat només apareixen després de tres correccions.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Compareu les peticions i deseu la indicació útil. Reviseu les funcions</tspan> <tspan x="80" y="161">automàtiques. Per estimar el consum cal mesurar els recursos de cada resposta.</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">La indicació triada i les funcions automàtiques influeixen en les peticions. Per estimar el consum cal mesurar els</tspan> <tspan x="80" y="160.0">recursos de cada resposta.</tspan></text>
 <rect rx="8" x="80" y="182" width="505" height="363" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="184" width="501" height="359" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="184" width="501" height="46" fill="#F4F4F4"/>

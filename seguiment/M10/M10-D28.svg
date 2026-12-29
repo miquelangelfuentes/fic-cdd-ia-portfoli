@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M10, D28</title>
 <desc>Una pregunta sobre els rols duu a una resposta massa general. La citació remet a la guia, que limita la recomanació a una activitat.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu fonts que pugueu llegir. Comproveu si la resposta del quadern respecta el que diu cada document.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">L’accés a les fonts permet comprovar si la resposta del quadern respecta el que diu cada document.</tspan></text>
 <rect rx="8" x="80" y="193" width="670" height="400" fill="#D4D4D4"/>
 <rect rx="8" x="82" y="195" width="666" height="396" fill="#FFFFFF"/>
 <rect rx="8" x="82" y="195" width="666" height="46" fill="#F5F5F5"/>

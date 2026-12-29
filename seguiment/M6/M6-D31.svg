@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D31</title>
 <desc>Relacioneu el propòsit, la confiança per actuar i el lloc de cada veu en una decisió compartida.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Apliqueu el model de Vaughn a una conversa d’aula. Quines condicions fan possible</tspan> <tspan x="80" y="161">la iniciativa? Recupereu una frase real de la vostra aula. Quina dimensió hi reconeixeu?</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">El model de Vaughn ajuda a identificar les condicions que afavoreixen la iniciativa. Quina dimensió del model</tspan> <tspan x="80" y="160.0">reconeixeu en una conversa de la vostra aula?</tspan></text>
 <circle cx="103" cy="233" r="18" fill="#BE123C"/>
 <circle cx="103" cy="233" r="15" fill="#FFFFFF"/>
 <circle cx="103" cy="233" r="10" fill="#BE123C"/>

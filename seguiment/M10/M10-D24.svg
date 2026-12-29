@@ -7,14 +7,14 @@
 <line x1="85" y1="267" x2="90" y2="273" stroke="#15803D" stroke-width="3"/>
 <line x1="90" y1="273" x2="100" y2="262" stroke="#15803D" stroke-width="3"/>
 <text x="124" y="276" data-width="409" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Pauta del projecte XTEC</text>
-<text x="124" y="316" data-width="425" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="124" y="316">Busqueu un criteri observable.</tspan> <tspan x="124" y="344">Per exemple, donar una raó.</tspan></text>
+<text x="124" y="316" data-width="425" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="124" y="316.0">Un criteri observable pot ser donar una</tspan> <tspan x="124" y="342.2">raó.</tspan></text>
 <rect x="80" y="420" width="43" height="54" fill="#15803D"/>
 <rect x="82" y="422" width="39" height="50" fill="#FFFFFF"/>
 <line x1="87" y1="433" x2="116" y2="433" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="87" y1="445" x2="116" y2="445" stroke="#15803D" stroke-width="3"/>
 <line x1="87" y1="457" x2="106" y2="457" stroke="#D4D4D4" stroke-width="3"/>
 <text x="145" y="441" data-width="383" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Article de recerca</text>
-<text x="145" y="483" data-width="385" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="145" y="483">Compareu l’edat dels participants,</tspan> <tspan x="145" y="510">la tasca i la manera de valorar</tspan> <tspan x="145" y="537">els arguments.</tspan></text>
+<text x="145" y="483" data-width="385" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="145" y="483.0">Edat dels participants, tasca i criteris</tspan> <tspan x="145" y="508.0">per valorar els arguments.</tspan></text>
 <rect rx="8" x="576" y="186" width="624" height="423" fill="#D4D4D4"/>
 <rect rx="8" x="578" y="188" width="620" height="419" fill="#FFFFFF"/>
 <rect rx="8" x="576" y="186" width="624" height="48" fill="#15803D"/>

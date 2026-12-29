@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M11, D44</title>
 <desc>Cada fase aporta un document al banc del centre. Els resultats de la prova permeten revisar l’acord i iniciar el cicle següent.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Seguiu un acord des de la primera proposta fins a la revisió. Què hi afegiríeu després de provar-lo?</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">Com canvia un acord des de la primera proposta fins a la revisió? Què hi afegiríeu després de provar-lo?</tspan></text>
 <circle cx="110" cy="207" r="19" fill="#881337"/>
 <text x="104" y="214" data-width="27" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">1</text>
 <text x="146" y="214" data-width="470" font-family="Inter" font-size="22" font-weight="700" fill="#881337">Orientacions i criteris d’ús</text>

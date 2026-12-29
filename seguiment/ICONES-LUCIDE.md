@@ -1,12 +1,11 @@
 # Icones Lucide i numeració
 
-Les 14 presentacions tenen almenys una sèrie al cos. Les 24 sèries inclouen 90 pictogrames de contingut diferents. Cada fitxer individual conserva el traçat de Lucide. Els grups editables de Google Slides aproximen les corbes amb segments. Les làmines següents mostren les peces revisades de cada diapositiva.
+Hi ha 23 sèries repartides entre 13 presentacions. Inclouen 86 pictogrames de contingut diferents. Cada fitxer individual conserva el traçat de Lucide. Els grups editables de Google Slides aproximen les corbes amb segments. Les làmines següents mostren les peces revisades de cada diapositiva.
 
 [Guia vigent](../llibre_d_estil_formacio_modular_cdd_ia_v4_13.md#25-icones-de-contingut-i-numeració) | [Llicència de Lucide](lucide/LICENSE.txt) | [Registre](PROGRES-MODULS.md)
 
 | Sèrie | Originals SVG | Accent |
 |---|---|---|
-| [M1 D45](lucide/M1-D45.svg) | [circle-help](lucide/M1/M1-D45-circle-help.svg), [scroll-text](lucide/M1/M1-D45-scroll-text.svg), [code-xml](lucide/M1/M1-D45-code-xml.svg), [message-square-dashed](lucide/M1/M1-D45-message-square-dashed.svg) | #111111 |
 | [M2A D17](lucide/M2A-D17.svg) | [pen-line](lucide/M2A/M2A-D17-pen-line.svg), [git-compare](lucide/M2A/M2A-D17-git-compare.svg), [newspaper](lucide/M2A/M2A-D17-newspaper.svg), [chart-pie](lucide/M2A/M2A-D17-chart-pie.svg) | #3730a3 |
 | [M2B D36](lucide/M2B-D36.svg) | [file-pen-line](lucide/M2B/M2B-D36-file-pen-line.svg), [calendar-search](lucide/M2B/M2B-D36-calendar-search.svg), [search-check](lucide/M2B/M2B-D36-search-check.svg), [folders](lucide/M2B/M2B-D36-folders.svg), [beaker](lucide/M2B/M2B-D36-beaker.svg) | #111111 |
 | [M2C D24](lucide/M2C-D24.svg) | [alarm-clock](lucide/M2C/M2C-D24-alarm-clock.svg), [cloud-sun](lucide/M2C/M2C-D24-cloud-sun.svg), [guitar](lucide/M2C/M2C-D24-guitar.svg), [chart-spline](lucide/M2C/M2C-D24-chart-spline.svg) | #3730a3 |
@@ -36,3 +35,11 @@ Les 14 presentacions tenen almenys una sèrie al cos. Les 24 sèries inclouen 90
 La llegenda de D5 identifica funcions. Les icones del cos identifiquen conceptes. A M8 D11, D20 i D21 s’han substituït símbols repetits o reservats. D26 i D30 tenen deu pictogrames editables, inclòs "whole-word". A M5 D22 els tres valors es poden considerar en qualsevol ordre.
 
 Altres ajustos de numeració sense afegir pictogrames afecten M2A D15 i D16, M2C D11, M5 D16, D17 i D21, M6 D15, M10 D50 i M11 D46. A M5 D17 l’SVG existent representa la cronologia i conserva les dates. Les capçaleres de notícia es troben fora del gràfic.
+
+## Sèrie històrica fora del recompte
+
+La [D45 del M1](M1/M1-D45.svg) és ara una pràctica de quatre passos. Resta pendent una altra sèrie en una diapositiva de contingut del M1, d’acord amb l’apartat 25.
+
+| Sèrie anterior | Originals SVG | Accent |
+|---|---|---|
+| [M1 D45](lucide/M1-D45.svg) | [circle-help](lucide/M1/M1-D45-circle-help.svg), [scroll-text](lucide/M1/M1-D45-scroll-text.svg), [code-xml](lucide/M1/M1-D45-code-xml.svg), [message-square-dashed](lucide/M1/M1-D45-message-square-dashed.svg) | #111111 |

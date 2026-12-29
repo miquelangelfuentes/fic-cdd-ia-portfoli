@@ -1,28 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M2B, D34</title>
-<desc>Compareu les dues cerques amb la mateixa pregunta, la mateixa exigència de prova i una recomanació justificada.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Opció 1. Compareu les dues cerques i prepareu una recomanació per a l’equip docent.</text>
-<text x="80" y="214" data-width="348" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Registre de la prova</text>
-<text x="470" y="214" data-width="713" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Què aporta la lectura en parella a la comprensió?</text>
-<line x1="80" y1="254" x2="1200" y2="254" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="296" data-width="321" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Pregunta comuna</text>
-<text x="430" y="296" data-width="779" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Copieu la mateixa consulta a les dues converses.</text>
-<line x1="80" y1="357" x2="1200" y2="357" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="399" data-width="321" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Dues cerques</text>
-<line x1="80" y1="508" x2="1200" y2="508" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="550" data-width="321" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Contrast</text>
-<text x="430" y="550" data-width="779" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Obriu les dues fonts. Quina mesura la comprensió? Com ho fa?</text>
-<line x1="80" y1="594" x2="1200" y2="594" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="636" data-width="321" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Consell per a l’equip</text>
-<text x="430" y="636" data-width="779" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"Per a aquesta tasca triaria… perquè… Abans de fer-ho, revisaria…"</text>
-<text x="430" y="398" data-width="370" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Cerca amb fonts</text>
-<text data-box="421 417 123 47" x="430" y="444" data-width="105" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Font</text>
-<line x1="488" y1="448" x2="785" y2="448" stroke="#D4D4D4" stroke-width="2"/>
-<text data-box="421 458 123 47" x="430" y="485" data-width="105" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Troballa</text>
-<line x1="515" y1="489" x2="785" y2="489" stroke="#D4D4D4" stroke-width="2"/>
-<text x="824" y="398" data-width="370" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Recerca aprofundida</text>
-<text data-box="815 417 129 47" x="824" y="444" data-width="111" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Font</text>
-<line x1="882" y1="448" x2="1179" y2="448" stroke="#D4D4D4" stroke-width="2"/>
-<text data-box="815 458 129 47" x="824" y="485" data-width="111" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Troballa</text>
-<line x1="909" y1="489" x2="1179" y2="489" stroke="#D4D4D4" stroke-width="2"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Inter, Arial, sans-serif" fill="#111111"><title>M2B D34. Compareu dos tipus de cerca</title><desc>Pràctiques del mòdul. Quatre passos de dalt a baix.</desc><rect width="1280" height="720" fill="#fff"/><svg xmlns="http://www.w3.org/2000/svg" x="80" y="62" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg>
+
+<text x="136" y="91.6" font-size="36" font-weight="700">Compareu dos tipus de cerca</text>
+<text x="80" y="160.0" font-size="20" font-weight="400">Opció 1. Compareu les dues cerques i prepareu una recomanació per a l’equip docent.</text>
+<text x="80" y="281.4" font-size="24" font-weight="700">1.</text>
+<text x="160" y="280.4" font-size="21" font-weight="700">Mateixa pregunta</text>
+<text x="520" y="279.3" font-size="18" font-weight="400">Trieu una necessitat docent que requereixi informació externa.</text>
+<text x="80" y="385.4" font-size="24" font-weight="700">2.</text>
+<text x="160" y="384.4" font-size="21" font-weight="700">Dues cerques</text>
+<text x="520" y="383.3" font-size="18" font-weight="400">Feu la mateixa consulta amb Cerca amb fonts i Recerca aprofundida.</text>
+<text x="80" y="489.4" font-size="24" font-weight="700">3.</text>
+<text x="160" y="488.4" font-size="21" font-weight="700">Compareu l’experiència</text>
+<text x="520" y="487.3" font-size="18" font-weight="400">Compareu l’abast de la informació i com es desenvolupa la resposta.</text>
+<text x="80" y="593.4" font-size="24" font-weight="700">4.</text>
+<text x="160" y="592.4" font-size="21" font-weight="700">Consells per a l’equip docent</text>
+<text x="520" y="580.0" font-size="18" font-weight="400">Expliqueu quan recomanaríeu cada opció i què convé revisar abans</text>
+<text x="520" y="602.5" font-size="18" font-weight="400">d’utilitzar-ne el resultat.</text>
+<text x="1245" y="698" text-anchor="end" fill="#666666" font-size="16">34</text></svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M5, D10</title>
 <desc>Compareu dos perfils d’instal·lació amb la mateixa escala. La proporció elèctrica no mesura els litres d’aigua utilitzats.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Compareu el consum elèctric de la refrigeració. Per estimar l’ús d’aigua</tspan> <tspan x="80" y="161">de dos centres, quines dades del sistema i del clima local demanaríeu?</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">El consum elèctric de la refrigeració varia segons el sistema. Quines dades tècniques i del clima local calen per</tspan> <tspan x="80" y="160.0">estimar l’ús d’aigua de dos centres?</tspan></text>
 <text x="80" y="209" data-width="1110" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Pes de la refrigeració i del control ambiental en el consum elèctric total</text>
 <text x="80" y="292" data-width="312" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="292">Centre de gran escala</tspan> <tspan x="80" y="320">molt eficient</tspan></text>
 <rect x="412" y="276" width="26" height="52" fill="#C026D3"/>

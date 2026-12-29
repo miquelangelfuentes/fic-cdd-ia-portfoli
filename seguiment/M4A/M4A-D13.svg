@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D13</title>
 <desc>Compareu els canvis en les qualificacions dels deures i dels exàmens. Distingiu un descens màxim d’una mitjana.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">3CatInfo descriu un estudi amb 26.811 estudiants de secundària a la Xina. Compareu les notes.</tspan> <tspan x="80" y="161">Per avaluar què han après, proposeu un problema nou sense ajuda i demaneu que l’expliquin.</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">3CatInfo descriu un estudi amb 26.811 estudiants de secundària a la Xina. Les notes mostren el rendiment.</tspan> <tspan x="80" y="160.0">Com resoldrien i explicarien un problema nou sense ajuda?</tspan></text>
 <text x="80" y="219" data-width="718" font-family="Inter" font-size="22" font-weight="700" fill="#6D28D9">Canvi de nota respecte d’abans de fer servir IA</text>
 <line x1="223" y1="260" x2="223" y2="487" stroke="#D4D4D4" stroke-width="1"/>
 <text x="195" y="523" data-width="109" font-family="Inter" font-size="18" font-weight="400" fill="#111111">-20 %</text>

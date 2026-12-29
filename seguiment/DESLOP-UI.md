@@ -16,7 +16,7 @@
 - [M3 D30](deslop/M3-D30.svg) Els quatre nivells de risc s’alineen amb les seccions de la piràmide.
 - [M3 D45](deslop/M3-D45.svg) Les quatre categories es llegeixen sense suggerir cap ordre obligatori.
 - [M3 D50](deslop/M3-D50.svg) Les quatre categories es llegeixen sense suggerir cap ordre obligatori.
-- [M2A D39](M2A/M2A-D39.svg) Indicació copiable amb dos camps que cal adaptar al grup i al contingut.
+- [M2A D39, versió anterior](historic/M2A-D39-indicacio.svg) Indicació copiable amb dos camps que cal adaptar al grup i al contingut.
 - [M8 D34](deslop/M8-D34.svg) Compareu conservació, ús dels textos i edat. Treballeu amb exemples ficticis i eviteu introduir dades personals.
 - [M9 D25](deslop/M9-D25.svg) Obriu el visualitzador i compareu els encerts de P4 amb el recompte de respostes.
 - [M11 D49](deslop/M11-D49.svg) Abans, durant i després de la sessió, relacioneu cada acció amb el resultat que cal recollir.

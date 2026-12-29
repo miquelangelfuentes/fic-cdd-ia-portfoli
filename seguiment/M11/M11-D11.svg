@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M11, D11</title>
 <desc>En una simulació, la preparació baixa de 30 a 10 minuts i la revisió puja de 10 a 25. Queden cinc minuts per al seguiment individual.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Compareu el temps que estalvieu amb el que dediqueu a revisar i acompanyar cada alumne.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">Quant del temps estalviat es pot dedicar a revisar la feina i acompanyar cada alumne?</tspan></text>
 <text x="80" y="213" data-width="660" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Temps docent en una sessió simulada</text>
 <rect x="80" y="254" width="26" height="18" fill="#6D28D9"/>
 <text x="120" y="270" data-width="218" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Preparació</text>
@@ -21,8 +21,8 @@
 <text x="646" y="460" data-width="120" font-family="Inter" font-size="21" font-weight="700" fill="#111111">35 min</text>
 <line x1="782" y1="188" x2="782" y2="586" stroke="#D4D4D4" stroke-width="2"/>
 <text x="824" y="216" data-width="373" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Què hi guanyeu?</text>
-<text x="824" y="269" data-width="376" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="824" y="269">Guanyeu cinc minuts. Decidiu</tspan> <tspan x="824" y="297">si els podeu dedicar a parlar</tspan> <tspan x="824" y="325">amb un alumne.</tspan></text>
+<text x="824" y="269" data-width="376" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="824" y="269.0">Els cinc minuts estalviats es</tspan> <tspan x="824" y="295.2">podrien dedicar a parlar amb un</tspan> <tspan x="824" y="321.5">alumne.</tspan></text>
 <text x="824" y="410" data-width="375" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Quin risc eviteu?</text>
-<text x="824" y="464" data-width="376" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="824" y="464">Per crear exercicis genèrics,</tspan> <tspan x="824" y="492">feu servir dades inventades.</tspan> <tspan x="824" y="520">No cal compartir expedients.</tspan></text>
-<text x="80" y="566" data-width="681" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Incloeu sempre la revisió en el càlcul del temps.</text>
+<text x="824" y="464" data-width="376" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="824" y="464.0">Per crear exercicis genèrics n’hi ha</tspan> <tspan x="824" y="490.2">prou amb dades inventades. No cal</tspan> <tspan x="824" y="516.5">compartir expedients.</tspan></text>
+<text x="80" y="566" data-width="681" font-family="Inter" font-size="22" font-weight="700" fill="#111111"><tspan x="80" y="566.0">El temps de revisió també compta.</tspan></text>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M10, D27</title>
 <desc>En resumir el text, la IA omet el verb pot i amplia la conclusió a tot l’alumnat. La revisió recupera tant el grau de certesa com el grup estudiat.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Llegiu l’original i el resum de la IA. Quina paraula ha desaparegut i com canvia la conclusió?</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">Quina paraula de l’original ha desaparegut del resum de la IA? Com canvia la conclusió?</tspan></text>
 <text x="80" y="211" data-width="520" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Fragment original fictici</text>
 <text data-box="665 180 215 50" x="674" y="211" data-width="197" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Resum de la IA</text>
 <line x1="630" y1="188" x2="630" y2="404" stroke="#D4D4D4" stroke-width="2"/>

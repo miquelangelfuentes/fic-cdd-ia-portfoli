@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D12</title>
 <desc>Contrasteu quatre condicions del repte amb les proves que en permeten valorar la qualitat.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Reviseu l’encàrrec del consell escolar. Utilitzeu la darrera columna per millorar el vostre repte.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">Què demana el consell escolar? La darrera columna mostra com concretar el repte.</tspan></text>
 <text x="80" y="207" data-width="298" font-family="Inter" font-size="22" font-weight="700" fill="#B45309">Què revisem?</text>
 <text x="378" y="207" data-width="410" font-family="Inter" font-size="22" font-weight="700" fill="#B45309">En el cas del pati</text>
 <text x="788" y="207" data-width="412" font-family="Inter" font-size="22" font-weight="700" fill="#B45309">Què us falta concretar?</text>

@@ -2,7 +2,7 @@
 <title>M11, D33</title>
 <desc>El grau de participació de la IA és idèntic. Només la segona pregunta demana una raó. El grau no informa de la qualitat ni de la pertinència.</desc>
 <text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Les dues preguntes s’han escrit en cocreació amb IA. Quina permet saber si l’alumne sap justificar una opinió?</text>
-<text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Decidiu què delegaríeu en triar icones i què reservaríeu a l’autor en una reflexió personal.</text>
+<text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111"><tspan x="80" y="162.0">Què es pot delegar en la tria d’icones? Què correspon a l’autor d’una reflexió personal?</tspan></text>
 <rect rx="8" x="80" y="190" width="535" height="252" fill="#D4D4D4"/>
 <rect rx="8" x="82" y="192" width="531" height="248" fill="#FFFFFF"/>
 <rect rx="8" x="82" y="192" width="531" height="52" fill="#F5F5F5"/>

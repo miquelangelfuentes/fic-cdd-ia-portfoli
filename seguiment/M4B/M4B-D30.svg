@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D30</title>
 <desc>Distingiu entre popularitat i procedència. Relacioneu cada senyal de confiança amb una comprovació concreta.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Una publicació viral inclou un vídeo. Assenyaleu què podeu comprovar abans de compartir-lo.</tspan> <tspan x="80" y="161">Si només trobeu còpies del mateix vídeo, deixeu constància del que encara desconeixeu.</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">Una publicació viral inclou un vídeo. Què es pot comprovar abans de compartir-lo? Si només en circulen còpies,</tspan> <tspan x="80" y="160.0">quines dades continuen sense confirmar?</tspan></text>
 <rect rx="8" x="80" y="188" width="514" height="359" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="190" width="510" height="355" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="190" width="510" height="46" fill="#F4F4F4"/>

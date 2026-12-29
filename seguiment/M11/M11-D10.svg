@@ -9,7 +9,7 @@
 <text x="80" y="399" data-width="350" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Subscripció de pagament</text>
 <text x="80" y="447" data-width="355" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Pot generar més versions.</text>
 <line x1="80" y1="480" x2="417" y2="480" stroke="#D4D4D4" stroke-width="2"/>
-<text data-box="71 504 368 77" x="80" y="533" data-width="350" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="533">Valoreu els arguments i les</tspan> <tspan x="80" y="561">proves, no el nombre de</tspan> <tspan x="80" y="589">versions.</tspan></text>
+<text data-box="71 504 368 77" x="80" y="533" data-width="350" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="533.0">La nota depèn dels arguments</tspan> <tspan x="80" y="559.2">i les proves aportades.</tspan></text>
 <rect rx="8" x="516" y="197" width="245" height="130" fill="#111111"/>
 <rect rx="8" x="525" y="206" width="227" height="111" fill="#F5F5F5"/>
 <line x1="495" y1="337" x2="783" y2="337" stroke="#111111" stroke-width="8"/>
@@ -20,7 +20,7 @@
 <text x="465" y="399" data-width="350" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Dispositiu compartit</text>
 <text x="465" y="447" data-width="355" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Només hi té accés al vespre.</text>
 <line x1="465" y1="480" x2="802" y2="480" stroke="#D4D4D4" stroke-width="2"/>
-<text x="465" y="533" data-width="350" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="465" y="533">Reserveu dispositius i temps</tspan> <tspan x="465" y="561">de treball al centre.</tspan></text>
+<text x="465" y="533" data-width="350" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="465" y="533.0">El centre pot oferir dispositius</tspan> <tspan x="465" y="559.2">i temps de treball.</tspan></text>
 <line x1="1016" y1="215" x2="913" y2="202" stroke="#111111" stroke-width="3"/>
 <line x1="913" y1="202" x2="913" y2="320" stroke="#111111" stroke-width="3"/>
 <line x1="913" y1="320" x2="1016" y2="333" stroke="#111111" stroke-width="3"/>
@@ -43,5 +43,5 @@
 <text x="850" y="399" data-width="350" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Dificultat d’ús</text>
 <text x="850" y="447" data-width="355" font-family="Inter" font-size="20" font-weight="400" fill="#111111">No sap revisar la resposta.</text>
 <line x1="850" y1="480" x2="1187" y2="480" stroke="#D4D4D4" stroke-width="2"/>
-<text x="850" y="533" data-width="350" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="850" y="533">Modeleu la revisió amb un</tspan> <tspan x="850" y="561">exemple i oferiu una pauta</tspan> <tspan x="850" y="589">en paper.</tspan></text>
+<text x="850" y="533" data-width="350" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="850" y="533.0">Un exemple i una pauta en</tspan> <tspan x="850" y="559.2">paper faciliten la revisió.</tspan></text>
 </svg>

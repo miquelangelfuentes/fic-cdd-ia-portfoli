@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M7, D34</title>
 <desc>Un document de mostra permet localitzar el títol, el subtítol, una imatge, la capçalera d’una taula i un enllaç descriptiu.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Utilitzeu els estils i els controls de l’editor. L’aspecte visual per si sol no comunica l’estructura del document.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">Els estils i els controls de l’editor comuniquen l’estructura del document. L’aspecte visual per si sol no ho fa.</tspan></text>
 <rect rx="8" x="80" y="192" width="486" height="420" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="194" width="482" height="416" fill="#FFFFFF"/>
 <text x="105" y="245" data-width="446" font-family="Inter" font-size="27" font-weight="700" fill="#111111">La bassa de l’escola</text>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M7, D19</title>
 <desc>La intervenció docent disminueix al llarg de quatre moments i augmenta la responsabilitat de l’alumne. L’àudio es manté disponible.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Retireu la pista quan observeu autonomia. Manteniu els suports d’accés que encara necessita l’alumnat.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">La pista es pot retirar quan l’alumne ja actua amb autonomia. Els suports d’accés es mantenen mentre calguin.</tspan></text>
 <text x="80" y="209" data-width="1110" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Qui explica com s’alimenta cada organisme?</text>
 <text x="80" y="276" data-width="306" font-family="Inter" font-size="21" font-weight="700" fill="#111111">1. Modelatge</text>
 <line x1="400" y1="268" x2="594" y2="268" stroke="#111111" stroke-width="26"/>

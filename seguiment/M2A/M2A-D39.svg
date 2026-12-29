@@ -1,19 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M2A, D39</title>
-<desc>Distingiu les variables del text que es manté i comproveu si el patró serveix per a un altre grup.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Compartiu al banc del centre una indicació i marqueu quines parts ha d’adaptar un altre docent.</text>
-<text x="80" y="213" data-width="330" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Fitxa del banc</text>
-<text x="393" y="213" data-width="806" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Adaptar una explicació de ciències</text>
-<line x1="80" y1="248" x2="1200" y2="248" stroke="#D4D4D4" stroke-width="2"/>
-<text data-box="71 260 217 52" x="80" y="290" data-width="199" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Ús</text>
-<text x="393" y="290" data-width="818" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Simplificar un text sense perdre els conceptes que l’alumnat ha d’aprendre.</text>
-<line x1="80" y1="336" x2="1200" y2="336" stroke="#D4D4D4" stroke-width="2"/>
-<text data-box="71 348 217 52" x="80" y="378" data-width="199" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Indicació</text>
-<line x1="80" y1="464" x2="1200" y2="464" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="506" data-width="300" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què cal adaptar</text>
-<text x="393" y="506" data-width="818" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="393" y="506">Per a 2n d’ESO, indiqueu els termes "mitosi" i "cromosomes".</tspan> <tspan x="393" y="533">Enganxeu el text de partida a continuació.</tspan></text>
-<line x1="80" y1="564" x2="1200" y2="564" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="606" data-width="300" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què hem après</text>
-<text x="393" y="606" data-width="818" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="393" y="606">El model pot conservar els termes i ometre una idea. Demaneu a un company</tspan> <tspan x="393" y="633">que comprovi si encara s’explica què es divideix.</tspan></text>
-<text x="393" y="376" data-width="806" data-box="384 346 824 77" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="393" y="376">"Adapta aquest text a <tspan font-weight="700">[nivell]</tspan> i conserva els termes <tspan font-weight="700">[llista de mots]</tspan>. Explica</tspan> <tspan x="393" y="403">cada concepte amb una frase breu."</tspan></text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Inter, Arial, sans-serif" fill="#111111"><title>M2A D39. Compartiu una indicació</title><desc>Pràctiques del mòdul. Quatre passos de dalt a baix.</desc><rect width="1280" height="720" fill="#fff"/><svg xmlns="http://www.w3.org/2000/svg" x="80" y="62" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg>
+
+<text x="136" y="91.6" font-size="36" font-weight="700">Compartiu una indicació</text>
+<text x="80" y="160.0" font-size="20" font-weight="400">Compartiu al banc del centre una indicació i marqueu quines parts ha d’adaptar un altre docent.</text>
+<text x="80" y="281.4" font-size="24" font-weight="700">1.</text>
+<text x="160" y="280.4" font-size="21" font-weight="700">Per a què serveix</text>
+<text x="520" y="279.3" font-size="18" font-weight="400">Descriviu la necessitat docent i el context en què pot ser útil.</text>
+<text x="80" y="385.4" font-size="24" font-weight="700">2.</text>
+<text x="160" y="384.4" font-size="21" font-weight="700">Indicació reutilitzable</text>
+<text x="520" y="383.3" font-size="18" font-weight="400">Incloeu la versió refinada que voleu compartir.</text>
+<text x="80" y="489.4" font-size="24" font-weight="700">3.</text>
+<text x="160" y="488.4" font-size="21" font-weight="700">Abans d’utilitzar-la</text>
+<text x="520" y="487.3" font-size="18" font-weight="400">Indiqueu què cal adaptar perquè funcioni en un altre context.</text>
+<text x="80" y="593.4" font-size="24" font-weight="700">4.</text>
+<text x="160" y="592.4" font-size="21" font-weight="700">Aprenentatge compartit</text>
+<text x="520" y="580.0" font-size="18" font-weight="400">Expliqueu què heu descobert durant el refinament que pot ajudar altres</text>
+<text x="520" y="602.5" font-size="18" font-weight="400">docents.</text>
+<text x="1245" y="698" text-anchor="end" fill="#666666" font-size="16">39</text></svg>

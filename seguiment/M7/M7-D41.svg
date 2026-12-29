@@ -1,36 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<title>M7, D41</title>
-<desc>La segona resposta ja justifica la tria amb una prova. Es retira l’inici de frase i es conserva l’àudio com a via d’accés.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Recupereu l’objectiu inicial i contrasteu dues respostes. Quina ajuda retiraríeu i quina mantindríeu?</text>
-<text x="80" y="213" data-width="520" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Primera prova</text>
-<text x="666" y="213" data-width="528" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Prova amb un cas nou</text>
-<circle cx="99" cy="328" r="16" fill="#111111"/>
-<circle cx="99" cy="328" r="11" fill="#FFFFFF"/>
-<circle cx="99" cy="328" r="5" fill="#111111"/>
-<line x1="81" y1="345" x2="126" y2="345" stroke="#111111" stroke-width="5"/>
-<line x1="118" y1="345" x2="125" y2="317" stroke="#111111" stroke-width="5"/>
-<line x1="123" y1="322" x2="117" y2="315" stroke="#111111" stroke-width="3"/>
-<rect rx="8" x="140" y="252" width="455" height="139" fill="#F4F4F4"/>
-<text x="160" y="304" data-width="422" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="160" y="304">"El cargol és consumidor.</tspan> <tspan x="160" y="334">No sé com explicar per què."</tspan></text>
-<text data-box="71 422 233 49" x="80" y="452" data-width="215" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Bastida temporal</text>
-<text x="80" y="506" data-width="523" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="506">Oferiu l’inici "Ho sé perquè…" i</tspan> <tspan x="80" y="536">demaneu una prova de la lectura.</tspan></text>
-<circle cx="688" cy="325" r="16" fill="#111111"/>
-<circle cx="693" cy="321" r="3" fill="#FFFFFF"/>
-<line x1="677" y1="325" x2="662" y2="313" stroke="#111111" stroke-width="4"/>
-<line x1="677" y1="325" x2="662" y2="337" stroke="#111111" stroke-width="4"/>
-<line x1="662" y1="313" x2="662" y2="337" stroke="#111111" stroke-width="4"/>
-<rect rx="8" x="726" y="252" width="455" height="139" fill="#F4F4F4"/>
-<text x="746" y="304" data-width="422" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="746" y="304">"El peix és consumidor perquè</tspan> <tspan x="746" y="334">menja cargols. Ho diu la lectura."</tspan></text>
-<text x="666" y="452" data-width="530" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Decisió sobre l’ajuda</text>
-<text x="666" y="506" data-width="523" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="666" y="506">Retireu l’inici de frase i comproveu si</tspan> <tspan x="666" y="536">torna a citar una pista en un altre cas.</tspan></text>
-<line x1="80" y1="584" x2="1200" y2="584" stroke="#D4D4D4" stroke-width="2"/>
-<line x1="86" y1="623" x2="86" y2="639" stroke="#111111" stroke-width="4"/>
-<line x1="95" y1="612" x2="95" y2="650" stroke="#111111" stroke-width="4"/>
-<line x1="104" y1="619" x2="104" y2="643" stroke="#111111" stroke-width="4"/>
-<line x1="113" y1="601" x2="113" y2="661" stroke="#111111" stroke-width="4"/>
-<line x1="122" y1="609" x2="122" y2="653" stroke="#111111" stroke-width="4"/>
-<line x1="131" y1="620" x2="131" y2="642" stroke="#111111" stroke-width="4"/>
-<line x1="140" y1="607" x2="140" y2="655" stroke="#111111" stroke-width="4"/>
-<line x1="149" y1="623" x2="149" y2="639" stroke="#111111" stroke-width="4"/>
-<text x="190" y="638" data-width="996" font-family="Inter" font-size="21" font-weight="700" fill="#111111">L’àudio del text continua disponible si l’alumne el necessita per accedir al contingut.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Inter, Arial, sans-serif" fill="#111111"><title>M7 D41. L’ajust dels suports a l’alumnat</title><desc>Pràctiques del mòdul. Quatre passos de dalt a baix.</desc><rect width="1280" height="720" fill="#fff"/><svg xmlns="http://www.w3.org/2000/svg" x="80" y="62" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg>
+
+<text x="136" y="91.6" font-size="36" font-weight="700">L’ajust dels suports a l’alumnat</text>
+<text x="80" y="160.0" font-size="20" font-weight="400">Recupereu l’objectiu inicial i contrasteu dues respostes. Quina ajuda retiraríeu i quina mantindríeu?</text>
+<text x="80" y="281.4" font-size="24" font-weight="700">1.</text>
+<text x="160" y="280.4" font-size="21" font-weight="700">Observeu una resposta</text>
+<text x="520" y="268.1" font-size="18" font-weight="400">Recupereu l’objectiu i identifiqueu la dificultat. Per exemple, l’alumne</text>
+<text x="520" y="290.6" font-size="18" font-weight="400">classifica un animal però no ho justifica.</text>
+<text x="80" y="385.4" font-size="24" font-weight="700">2.</text>
+<text x="160" y="384.4" font-size="21" font-weight="700">Oferiu un suport</text>
+<text x="520" y="372.1" font-size="18" font-weight="400">Proposeu l’inici de frase &quot;Ho sé perquè...&quot; i demaneu una prova de la</text>
+<text x="520" y="394.6" font-size="18" font-weight="400">lectura.</text>
+<text x="80" y="489.4" font-size="24" font-weight="700">3.</text>
+<text x="160" y="488.4" font-size="21" font-weight="700">Proveu un cas nou</text>
+<text x="520" y="476.1" font-size="18" font-weight="400">Demaneu que justifiqui un altre exemple sense l’inici de frase. Quina prova</text>
+<text x="520" y="498.6" font-size="18" font-weight="400">aporta?</text>
+<text x="80" y="593.4" font-size="24" font-weight="700">4.</text>
+<text x="160" y="592.4" font-size="21" font-weight="700">Ajusteu l’ajuda</text>
+<text x="520" y="580.0" font-size="18" font-weight="400">Compareu les dues respostes i justifiqueu quin suport mantindríeu i quin</text>
+<text x="520" y="602.5" font-size="18" font-weight="400">retiraríeu.</text>
+<text x="1245" y="698" text-anchor="end" fill="#666666" font-size="16">41</text></svg>

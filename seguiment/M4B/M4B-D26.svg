@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D26</title>
 <desc>Distingiu una observació qualitativa sobre habitatges d’una comparació numèrica entre imatges i dades professionals dels Estats Units.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Compareu els mètodes dels dos reportatges de 2023. Per repetir l’anàlisi,</tspan> <tspan x="80" y="161">deseu el model, la data, la indicació i totes les imatges generades.</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">Comparació dels mètodes de dos reportatges de 2023. Per reproduir l’anàlisi cal conservar el model, la data, la</tspan> <tspan x="80" y="160.0">indicació i totes les imatges generades.</tspan></text>
 <text x="80" y="218" data-width="516" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Què queda fora de la imatge?</text>
 <text x="655" y="218" data-width="550" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Quina diferència es pot mesurar?</text>
 <line x1="88" y1="327" x2="130" y2="292" stroke="#581C87" stroke-width="4"/>

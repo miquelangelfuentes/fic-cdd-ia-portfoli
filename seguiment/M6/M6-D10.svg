@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M6, D10</title>
 <desc>Una pissarra separa fets, hipòtesis i proves. Decidiu què cal mantenir constant en comparar les zones.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Feu aflorar les idees prèvies abans de començar. Reserveu un espai per</tspan> <tspan x="80" y="161">a les preguntes noves. Afegiu una pregunta que la classe encara no hagi resolt.</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">Les idees prèvies orienten les primeres preguntes. Quina qüestió continua oberta després de la conversa amb</tspan> <tspan x="80" y="160.0">el grup?</tspan></text>
 <rect rx="8" x="80" y="189" width="1120" height="289" fill="#111111"/>
 <rect rx="6" x="82" y="191" width="1116" height="285" fill="#FFFFFF"/>
 <text x="115" y="236" data-width="1010" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Per què hi ha menys plantes a la zona B?</text>

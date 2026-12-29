@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4B, D11</title>
 <desc>Relacioneu el dia de la visita amb el calendari i el mitjà de transport amb la font complementària que falta.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Compareu cada resposta amb la font. Distingiu una contradicció d’una dada pendent de confirmar.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">Comparació amb la font. Quina resposta la contradiu i quina conté una dada per confirmar?</tspan></text>
 <rect rx="8" x="80" y="182" width="1120" height="70" fill="#FAEDFB"/>
 <text x="105" y="227" data-width="1070" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Circular de la sortida     "La visita al museu serà dimecres a les 10 h."</text>
 <text x="80" y="318" data-width="549" font-family="Inter" font-size="25" font-weight="700" fill="#A21CAF">"La visita és dijous."</text>

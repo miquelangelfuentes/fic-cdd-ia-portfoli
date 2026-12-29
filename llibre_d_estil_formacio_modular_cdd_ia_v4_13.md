@@ -2,7 +2,7 @@
 
 **Versió 4.13 - diapositives comunes amb fons gris clar i llegenda revisada, 21 de desembre de 2026**
 
-**Criteris vigents.** L'[apartat 25](#25-icones-de-contingut-i-numeració) actualitza l'ús de Lucide i la numeració en totes les presentacions. L’[apartat 26](#26-claredat-de-les-consignes-i-dels-gràfics) incorpora els criteris de l’auditoria Deslop UI.
+**Criteris vigents.** L’[apartat 27](#27-pràctiques-enllaços-i-redacció-expositiva) concreta el format de les pràctiques, el text dels enllaços i la redacció expositiva. L'[apartat 25](#25-icones-de-contingut-i-numeració) actualitza l'ús de Lucide i la numeració en totes les presentacions. L’[apartat 26](#26-claredat-de-les-consignes-i-dels-gràfics) incorpora els criteris de l’auditoria Deslop UI.
 
 Aquest document recull de manera exhaustiva totes les decisions estètiques, tipogràfiques, cromàtiques, estructurals, editorials i tècniques preses durant l'adaptació del **Mòdul 1** (*Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals que utilitzem habitualment al centre?*) al sistema modular minimalista, pensat per estandarditzar la producció i revisió de la resta de mòduls de formació docent en competència digital en intel·ligència artificial.
 
@@ -1210,6 +1210,8 @@ Geometria nativa mesurada en el llenç de referència de 1280 × 720 px: x de la
 
 ### 25.1. Una sèrie per mòdul
 
+Trieu una diapositiva de contingut fora de les pràctiques finals. Si una sèrie desapareix en una revisió, registreu la incidència i cerqueu una altra diapositiva adequada al mateix mòdul.
+
 Cada presentació ha de tenir almenys una diapositiva amb una sèrie d'icones Lucide al cos. La portada, les capçaleres i la llegenda no compten per assolir aquest mínim. Trieu una comparació en què el símbol ajudi a localitzar cada concepte. Si el diagrama ja explica la relació entre els elements, preserveu-lo i trieu una altra diapositiva.
 
 - Reserveu les vuit icones de la llegenda per a les funcions dels apartats 22 i 23. Aquesta reserva també s'aplica a les variants que es puguin confondre visualment amb el símbol funcional.
@@ -1275,7 +1277,7 @@ Alineeu cada etiqueta amb el nivell que descriu. Eviteu duplicar codis i conserv
 
 Mantingueu la indicació en una sola capsa editable. Escriviu les variables entre claudàtors i en negreta, amb l’accent vigent del bloc quan correspongui. Eviteu donar-los aparença de botó.
 
-[M2A D39 en SVG](seguiment/M2A/M2A-D39.svg) — "Adapta aquest text a [nivell] i conserva els termes [llista de mots]."
+[M2A D39, exemple anterior a l’harmonització](seguiment/historic/M2A-D39-indicacio.svg) — "Adapta aquest text a [nivell] i conserva els termes [llista de mots]."
 
 ### Fitxers i dades
 
@@ -1300,3 +1302,61 @@ Feu que cada enllaç identifiqui la destinació quan es llegeixi aïlladament. S
 Abans de publicar, reviseu la diapositiva a mida de projecció i en PDF. Comproveu que el text no tapi cap etiqueta ni casella, que es pugui copiar la indicació sencera i que les destinacions es mantinguin. Conserveu les composicions que ja permeten comparar, decidir o comprovar un resultat, incloses les alternatives accessibles i les respostes simulades.
 
 [Informe Deslop UI i inventari dels canvis](seguiment/DESLOP-UI.md)
+
+
+## 27. Pràctiques, enllaços i redacció expositiva
+
+Aquest apartat concreta els apartats 2, 6, 14, 15, 21, 25 i 26. Quan un exemple anterior utilitzi una altra composició per al bloc final, preval la pauta següent.
+
+### 27.1. Quatre passos per a cada pràctica
+
+El bloc es diu **Pràctiques del mòdul**. A l’índex, la descripció és "Transferència dels aprenentatges a la pràctica docent". El separador conserva la navegació del mòdul. La pauta de quatre passos s’aplica a les activitats d’aquest bloc. Les pràctiques guiades dins dels blocs de contingut mantenen la composició que requereix cada tasca.
+
+- A la capçalera, manteniu la icona funcional negra `notebook-pen` i el títol específic de la pràctica. Conserveu la paginació. Feu servir fons blanc i text neutre.
+- Obriu amb una consigna breu que expliciti la finalitat i les condicions necessàries. Mantingueu els requisits vigents. Una versió antiga pot aportar els passos sense reintroduir lliuraments, formats ni obligacions de compartició que ja s’havien retirat.
+- Organitzeu el cos en **quatre files de text**, de dalt a baix. Cada fila conté el número amb punt, el nom breu del pas en negreta i una acció concreta. Agrupeu les tres capses editables de cada fila. Centreu-les verticalment i alineeu el text a l’esquerra.
+- Prescindiu de gràfics, icones de contingut, imatges, escales, targetes, fletxes i filets al cos. L’espai en blanc separa els passos. Les sèries Lucide de l’apartat 25 van fora d’aquest bloc.
+- Els quatre passos han de fer avançar la tasca. Si el material de partida és una comparació, plantegeu com seleccionar els casos, recollir evidències, contrastar-les i justificar una decisió. Mantingueu les opcions independents dins del pas que correspongui.
+- Al M11, distingiu la tria personal de la proposta de centre. Una pràctica pot servir per a totes dues finalitats. Abans de compartir-la, separeu les reflexions privades i les dades personals de la part reutilitzable. Els òrgans competents decideixen la incorporació a l’estratègia digital.
+
+**Plantilla mesurada sobre un llenç de 1280 × 720 px.** Les coordenades horitzontals corresponen a l’inici visible del text. Les mides tipogràfiques són punts de Google Slides.
+
+| Element | Posició i amplada útil en píxels | Inter |
+|---|---|---|
+| Consigna | x 80, amplada 1120, centre vertical 153,5 | 15 pt regular |
+| Número | x 80, amplada 57 | 18 pt negreta |
+| Nom del pas | x 160, amplada 335 | 15,75 pt negreta |
+| Acció | x 520, amplada 680 | 13,5 pt regular |
+
+Els centres verticals de les files són 273, 377, 481 i 585 px. Feu servir "1.", "2.", "3." i "4.". Si una acció ocupa més de tres línies, simplifiqueu-la i comproveu l’exportació abans de reduir el cos de lletra.
+
+[Exemple de pràctica recuperada, M8 D57](seguiment/M8/M8-D57.svg) i [exemple de selecció, M11 D55](seguiment/M11/M11-D55.svg).
+
+### 27.2. L’enllaç identifica el recurs
+
+Enllaceu exclusivament el nom de l’eina, el títol del recurs o una denominació breu que identifiqui la destinació per si sola. Deixeu fora de l’enllaç el verb, les instruccions, els connectors, els prefixos "Font" o "Recurs" i la puntuació externa. Mantingueu la puntuació que pertany al nom. Si falta el nom, incorporeu-lo a la frase. Subratlleu només el fragment actiu i preserveu el contrast sobre el fons real.
+
+| Frase visible | Fragment actiu |
+|---|---|
+| Revision History mostra els canvis del document. | Revision History |
+| Obriu WAVE per revisar un web públic. | WAVE |
+| El segmentador d’OpenAI mostra com es divideix un text en unitats. | segmentador d’OpenAI |
+
+Eviteu etiquetes repetides com "Obriu el recurs" per a destinacions diferents. En canviar el text, contrasteu les adreces amb l’original i reviseu el rang actiu a Google Slides, a l’SVG i al portfoli. Conserveu els crèdits i les referències bibliogràfiques. Comproveu la disponibilitat externa quan l’adreça sigui nova o hagi canviat.
+
+### 27.3. La forma verbal depèn de la funció
+
+**Exposició.** Un títol pot anomenar la relació que es mostra, com ara "Comparació de dues versions". Al cos, expliqueu què mostra l’exemple o plantegeu la pregunta que ajuda a interpretar-lo. Eviteu encadenar "compareu", "observeu", "llegiu" o "fixeu-vos" si la diapositiva ja presenta el resultat. Eviteu també convertir cada frase en una successió de substantius.
+
+**Acció.** Mantingueu l’imperatiu quan el grup hagi de fer una prova, prendre una decisió o seguir una precaució. Respecteu les citacions i els exemples d’indicacions. Una mateixa diapositiva pot combinar explicació i consigna si cada frase té una funció clara.
+
+| Funció | Exemple |
+|---|---|
+| Títol expositiu | Comparació entre instruccions i patrons apresos |
+| Explicació | Una font independent permet contrastar la data i el lloc. |
+| Pregunta interpretativa | Quina paraula de l’original ha desaparegut del resum? |
+| Pràctica | Compareu les dues versions i justifiqueu quin canvi conservaríeu. |
+
+**Revisió final.** Llegiu el text en veu alta, verifiqueu que cada imperatiu demani una acció real i comproveu els quatre passos, l’ordre de lectura, els salts de línia i els enllaços a mida de projecció i en miniatura.
+
+[Registre de pràctiques i revisió editorial](seguiment/PRACTIQUES-I-REDACCIO.md) i [galeria de les 47 pràctiques](practiques.html).

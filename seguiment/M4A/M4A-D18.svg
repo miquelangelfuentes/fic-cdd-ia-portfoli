@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M4A, D18</title>
 <desc>Compareu una solució amb passos de pagament i una pista interactiva oberta. Identifiqueu qui transforma el mig en quarts.</desc>
-<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Compareu els plans gratuïts de dos serveis ficticis. Trieu el que permet</tspan> <tspan x="80" y="161">observar el raonament de l’alumne i expliqueu què li demanaríeu després.</tspan></text>
+<text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135.0">Quin dels dos plans gratuïts ficticis permet observar el raonament de l’alumne? Què li demanaríeu després?</tspan></text>
 <rect rx="8" x="80" y="183" width="541" height="357" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="185" width="537" height="353" fill="#FFFFFF"/>
 <rect rx="6" x="82" y="185" width="537" height="46" fill="#F4F4F4"/>

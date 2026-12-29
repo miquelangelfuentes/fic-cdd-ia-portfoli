@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
 <title>M7, D20</title>
 <desc>Identifiqueu si la dificultat consisteix a entendre el vocabulari, comparar informació o construir una resposta.</desc>
-<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu la bastida segons el punt on s’atura l’alumne. Una mateixa lectura pot requerir ajudes diferents.</text>
+<text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="141.0">El punt on s’atura l’alumne orienta la tria de la bastida. Una mateixa lectura pot requerir ajudes diferents.</tspan></text>
 <text x="80" y="216" data-width="373" font-family="Inter" font-size="22" font-weight="700" fill="#C2410C">Quan l’alumne diu…</text>
 <text x="453" y="216" data-width="369" font-family="Inter" font-size="22" font-weight="700" fill="#C2410C">Funció de la bastida</text>
 <text x="822" y="216" data-width="378" font-family="Inter" font-size="22" font-weight="700" fill="#C2410C">Ajuda possible</text>

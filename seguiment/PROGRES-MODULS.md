@@ -1,5 +1,7 @@
 # Seguiment de la revisió gràfica per mòduls
 
+[Claredat de les consignes i dels gràfics](../llibre_d_estil_formacio_modular_cdd_ia_v4_13.md#26-claredat-de-les-consignes-i-dels-gràfics). L’apartat 26 incorpora deu criteris de l’auditoria Deslop UI amb exemples al [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#criteris).
+
 [Revisió Deslop UI](DESLOP-UI.md). 17 diapositives de contingut i 14 de recursos revisades. El portfoli incorpora les 14 mostres de recursos i els SVG dels canvis.
 
 **Actualització transversal.** [Icones Lucide i numeració](ICONES-LUCIDE.md). Els 14 mòduls tenen almenys una sèrie al cos. S'han registrat 81 pictogrames en 23 diapositives. El [portfoli](../index.html) incorpora una mostra de cada mòdul i miniatures proporcionals. 

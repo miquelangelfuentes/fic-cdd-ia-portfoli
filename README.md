@@ -2,6 +2,8 @@
 
 ## Referència vigent v4.13
 
+[Claredat de les consignes i dels gràfics](llibre_d_estil_formacio_modular_cdd_ia_v4_13.md#26-claredat-de-les-consignes-i-dels-gràfics). L’apartat 26 incorpora deu criteris de l’auditoria Deslop UI amb exemples al [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#criteris).
+
 [Icones Lucide i numeració](seguiment/ICONES-LUCIDE.md) | [Auditoria de capses de text](seguiment/AUDITORIA-CAPSES.md)
 
 [Seguiment de la revisió per mòduls](seguiment/PROGRES-MODULS.md) | [Inventari de fotografies d’Unsplash](seguiment/UNSPLASH.csv)

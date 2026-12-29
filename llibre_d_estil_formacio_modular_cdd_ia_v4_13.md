@@ -2,7 +2,7 @@
 
 **Versió 4.13 - diapositives comunes amb fons gris clar i llegenda revisada, 21 de desembre de 2026**
 
-**Criteris vigents.** L'[apartat 25](#25-icones-de-contingut-i-numeració) actualitza l'ús de Lucide i la numeració en totes les presentacions.
+**Criteris vigents.** L'[apartat 25](#25-icones-de-contingut-i-numeració) actualitza l'ús de Lucide i la numeració en totes les presentacions. L’[apartat 26](#26-claredat-de-les-consignes-i-dels-gràfics) incorpora els criteris de l’auditoria Deslop UI.
 
 Aquest document recull de manera exhaustiva totes les decisions estètiques, tipogràfiques, cromàtiques, estructurals, editorials i tècniques preses durant l'adaptació del **Mòdul 1** (*Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals que utilitzem habitualment al centre?*) al sistema modular minimalista, pensat per estandarditzar la producció i revisió de la resta de mòduls de formació docent en competència digital en intel·ligència artificial.
 
@@ -1229,3 +1229,74 @@ Abans de numerar, pregunteu-vos si canviar l'ordre alteraria el procediment o el
 | Obrir una eina, introduir les dades i comprovar el resultat | Numereu els passos perquè cada acció depèn de l'anterior. |
 
 Conserveu dates, magnituds, resultats, numeració de pàgina i identificadors necessaris per orientar-se o relacionar un gràfic amb el text. No feu servir aquests identificadors com a decoració. Si una mostra històrica contradiu aquests criteris, preval aquest apartat.
+
+
+## 26. Claredat de les consignes i dels gràfics
+
+Apliqueu aquests criteris a tots els mòduls. Les mides dels exemples corresponen a cada composició. Mantingueu els marges, els accents, les vores lleugerament arrodonides i les icones funcionals del llibre d’estil.
+
+### Una pregunta comuna
+
+Obriu la comparació amb una pregunta que es pugui aplicar als dos casos. Reserveu la reformulació o el debat per a la posada en comú.
+
+[M4A D29 en SVG](seguiment/M4A/M4A-D29.svg) — Quin senyal fa pensar que hi ha una amistat?
+
+### Exemples en paral·lel
+
+Poseu els exemples en columnes i escriviu cada criteri una sola vegada, al principi de la fila. Si es poden llegir en qualsevol ordre, identifiqueu-los pel nom.
+
+[M2B D10 en SVG](seguiment/deslop/M2B-D10.svg) — Dos exemples comparteixen les quatre files del model R-I-T-A.
+
+### Precaucions visibles
+
+Situeu la precaució abans de la tasca. Compareu les eines amb les mateixes preguntes, conserveu els matisos de les condicions i deixeu les fonts a prop de la informació que documenten.
+
+[M8 D34 en SVG](seguiment/deslop/M8-D34.svg) — La instrucció de fer servir textos ficticis precedeix la comparació.
+
+### Una sola seqüència
+
+Apliqueu l’apartat 25. Numereu les accions que depenen de les anteriors amb "1.", "2." i "3.". Alineeu les línies següents sota el verb. Identifiqueu les mostres i les condicions pel nom.
+
+[M3 D18 en SVG](seguiment/deslop/M3-D18.svg) — Dos passos guien el treball amb quatre mostres sense numerar.
+
+### Fases i resultats
+
+Quan cada fase tingui un resultat propi, poseu en una mateixa fila la fase, l’acció i el resultat esperat. Mantingueu prou amplada per llegir les instruccions.
+
+[M11 D49 en SVG](seguiment/deslop/M11-D49.svg) — Cada grup pot comprovar què ha de tenir fet abans de continuar.
+
+### Etiquetes al costat del gràfic
+
+Alineeu cada etiqueta amb el nivell que descriu. Eviteu duplicar codis i conserveu les notes que expliquen excepcions o combinacions possibles.
+
+[M3 D30 en SVG](seguiment/deslop/M3-D30.svg) — Els noms dels nivells s’alineen amb la piràmide.
+
+### Indicacions que es poden copiar
+
+Mantingueu la indicació en una sola capsa editable. Escriviu les variables entre claudàtors i en negreta, amb l’accent vigent del bloc quan correspongui. Eviteu donar-los aparença de botó.
+
+[M2A D39 en SVG](seguiment/M2A/M2A-D39.svg) — "Adapta aquest text a [nivell] i conserva els termes [llista de mots]."
+
+### Fitxers i dades
+
+Separeu la instrucció d’obrir el fitxer de la introducció. Indiqueu el nom i la ruta. Si cal interpretar un percentatge a partir de recomptes, mostreu també el numerador i el total.
+
+[M9 D25 en SVG](seguiment/deslop/M9-D25.svg) — El valor "30 % (6 de 20)" permet contrastar el gràfic amb les respostes.
+
+### Espai per a les caselles
+
+Reserveu una columna per a les caselles. Ajusteu totes les files a la mateixa amplada i comproveu l’enunciat més llarg amb els salts de línia definitius.
+
+[M2C D30 en SVG](seguiment/M2C/M2C-D30.svg) — Les quatre proves deixen lliure l’espai de les caselles.
+
+### Enllaços descriptius
+
+Feu que cada enllaç identifiqui la destinació quan es llegeixi aïlladament. Substituïu "Obriu el recurs" pel nom de l’indicador o per una etiqueta breu i específica. Conserveu la destinació en canviar el text.
+
+[M1 D46 en SVG](seguiment/deslop/M1-D46.svg) — "Conceptes fonamentals" i "Paradigmes de la IA" permeten triar el recurs.
+
+### Comprovació final
+
+Abans de publicar, reviseu la diapositiva a mida de projecció i en PDF. Comproveu que el text no tapi cap etiqueta ni casella, que es pugui copiar la indicació sencera i que les destinacions es mantinguin. Conserveu les composicions que ja permeten comparar, decidir o comprovar un resultat, incloses les alternatives accessibles i les respostes simulades.
+
+[Informe Deslop UI i inventari dels canvis](seguiment/DESLOP-UI.md)

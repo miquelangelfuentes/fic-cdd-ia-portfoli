@@ -1,5 +1,7 @@
 # Seguiment de la revisió gràfica per mòduls
 
+[Revisió Deslop UI](DESLOP-UI.md). 17 diapositives de contingut i 14 de recursos revisades. El portfoli incorpora les 14 mostres de recursos i els SVG dels canvis.
+
 **Actualització transversal.** [Icones Lucide i numeració](ICONES-LUCIDE.md). Els 14 mòduls tenen almenys una sèrie al cos. S'han registrat 81 pictogrames en 23 diapositives. El [portfoli](../index.html) incorpora una mostra de cada mòdul i miniatures proporcionals. 
 
 **Capses de text revisades.** [Resultats i mapes SVG](AUDITORIA-CAPSES.md). S'han corregit els 123 avisos prioritaris i ajustat 1.590 capses en 534 diapositives. Els 14 PDF exportats i les 654 diapositives s'han tornat a comprovar. S'han sincronitzat 152 SVG de contingut. [Registre de dimensions](CAPSES-REVISADES.csv).

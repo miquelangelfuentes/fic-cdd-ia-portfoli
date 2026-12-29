@@ -8,7 +8,7 @@
 
 [Portfoli web](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/) | [Llibre d'estil v4.13](llibre_d_estil_formacio_modular_cdd_ia_v4_13.md) | [Matriu cromàtica v4.8](objectius-v4.8.json) | [M8 v2](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8) | [Flux de treball](FLUX_TREBALL.md)
 
-10 mostres editorials del M8 v2; 154 mostres de mòdul i 37 de catàleg. Mostres simplificades, amb enllaç a Google Slides. El favicon és la icona original Presentation de Lucide (llicència a LUCIDE-LICENSE.txt).
+10 mostres editorials del M8 v2; 168 mostres de mòdul i 37 de catàleg. Mostres simplificades, amb enllaç a Google Slides. El favicon és la icona original Presentation de Lucide (llicència a LUCIDE-LICENSE.txt).
 
 ## Actualització v4.5 (8 de desembre de 2026)
 
@@ -190,3 +190,5 @@ La revisió manual del M10 és l'exemplar definitiu de la variant B. S'elimina e
 | Idea clau | Missatge essencial per comprendre els continguts. |
 
 Geometria nativa mesurada en el llenç de referència de 1280 × 720 px: x de la icona 84,776; x de la capsa del nom 152,776; x de la capsa de descripció 509,776. Eix vertical de la primera fila 181,254 px, amb pas de 62 px; capses de text de 40 px d'alçada, amplades de 345,008 i 694,992 px i alineació vertical centrada. Els set filets comencen a x=84,776, tenen amplada de 1120 px i gruix nominal d'1 px. El títol i la numeració es mantenen. Fons #F3F3F3, icones de 34,56 px (25,92 pt) i tipografia Inter sense canvis. Revisió nativa `krBc-AAvfNOgOA`, amb els tres textos alternatius harmonitzats. No es modifica el contingut visible de l'exemplar manual. La mostra SVG, el pack i la representació HTML reprodueixen la revisió vigent; la variant A continua sent històrica.
+
+[Revisió Deslop UI i fonts SVG](seguiment/DESLOP-UI.md)

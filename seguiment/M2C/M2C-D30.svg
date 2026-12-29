@@ -7,25 +7,25 @@
 <text x="850" y="218" data-width="344" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Prova a l’aula</text>
 <line x1="80" y1="249" x2="1200" y2="249" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="291" data-width="266" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Funció</text>
-<text x="355" y="291" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="355" y="291">"Mostra els tres volums. Pregunta quant</tspan> <tspan x="355" y="319">baixa el volum del dia 2 al dia 3."</tspan></text>
+<text x="355" y="292" data-width="421" data-box="346 263 439 74" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="355" y="292">"Mostra els tres volums. Pregunta quant</tspan> <tspan x="355" y="317">baixa el volum del dia 2 al dia 3."</tspan></text>
 <rect x="806" y="272" width="23" height="23" fill="#3730A3"/>
 <rect x="808" y="274" width="19" height="19" fill="#FFFFFF"/>
 <text data-box="841 263 379 50" x="850" y="291" data-width="361" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="850" y="291">Es veuen els tres dies</tspan> <tspan x="850" y="318">i les unitats?</tspan></text>
 <line x1="80" y1="349" x2="1200" y2="349" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="391" data-width="266" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Recorregut</text>
-<text x="355" y="391" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="355" y="391">"Si trien 30 mL, dona una pista sobre</tspan> <tspan x="355" y="419">l’interval i permet un altre intent."</tspan></text>
+<text x="355" y="392" data-width="421" data-box="346 363 439 74" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="355" y="392">"Si trien 30 mL, dona una pista sobre</tspan> <tspan x="355" y="417">l’interval i permet un altre intent."</tspan></text>
 <rect x="806" y="372" width="23" height="23" fill="#3730A3"/>
 <rect x="808" y="374" width="19" height="19" fill="#FFFFFF"/>
 <text x="850" y="391" data-width="361" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="850" y="391">Trieu 30 mL. Podeu</tspan> <tspan x="850" y="418">tornar a respondre?</tspan></text>
 <line x1="80" y1="449" x2="1200" y2="449" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="491" data-width="266" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Pantalla i teclat</text>
-<text x="355" y="491" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="355" y="491">"Destaca l’opció seleccionada. Permet</tspan> <tspan x="355" y="519">triar i confirmar amb el teclat."</tspan></text>
+<text x="355" y="492" data-width="421" data-box="346 463 439 74" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="355" y="492">"Destaca l’opció seleccionada. Permet</tspan> <tspan x="355" y="517">triar i confirmar amb el teclat."</tspan></text>
 <rect x="806" y="472" width="23" height="23" fill="#3730A3"/>
 <rect x="808" y="474" width="19" height="19" fill="#FFFFFF"/>
 <text data-box="841 463 379 50" x="850" y="491" data-width="361" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="850" y="491">Completeu la pregunta</tspan> <tspan x="850" y="518">sense ratolí.</tspan></text>
 <line x1="80" y1="549" x2="1200" y2="549" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="591" data-width="266" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Comprovació</text>
-<text x="355" y="591" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="355" y="591">"Si trien 20 mL, explica el càlcul i</tspan> <tspan x="355" y="619">ofereix la pregunta següent."</tspan></text>
+<text x="355" y="592" data-width="421" data-box="346 563 439 74" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="355" y="592">"Si trien 20 mL, explica el càlcul i ofereix</tspan> <tspan x="355" y="617">la pregunta següent."</tspan></text>
 <rect x="806" y="572" width="23" height="23" fill="#3730A3"/>
 <rect x="808" y="574" width="19" height="19" fill="#FFFFFF"/>
 <text x="850" y="591" data-width="361" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="850" y="591">Després de l’error, trieu</tspan> <tspan x="850" y="618">20 mL. Podeu avançar?</tspan></text>

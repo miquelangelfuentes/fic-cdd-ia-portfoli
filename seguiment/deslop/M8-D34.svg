@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M8 D34</title>
+<desc>Compareu conservació, ús dels textos i edat. Treballeu amb exemples ficticis i eviteu introduir dades personals.</desc>
+<text x="80" y="129" data-width="1120" data-box="71 99 1138 76" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="129">Utilitzeu textos ficticis o d’origen documentat. No hi introduïu textos de l’alumnat ni dades</tspan> <tspan x="80" y="156">personals.</tspan></text>
+<text x="80" y="192" data-width="1120" data-box="71 163 1138 49" font-family="Inter" font-size="20" font-weight="400" fill="#262626"><tspan x="80" y="192">Enviar un text a un detector implica compartir-lo amb un servei extern. Què en fa cada eina?</tspan></text>
+<text x="315" y="274" data-width="210" data-box="306 242 228 52" font-family="Inter" font-size="23" font-weight="700" fill="#111111" text-decoration="underline"><tspan x="315" y="274">GPTZero</tspan></text>
+<text x="770" y="274" data-width="210" data-box="761 242 228 52" font-family="Inter" font-size="23" font-weight="700" fill="#111111" text-decoration="underline"><tspan x="770" y="274">Isgen</tspan></text>
+<line x1="80" y1="319" x2="1200" y2="319" stroke="#D4D4D4" stroke-width="1"/>
+<text x="80" y="350" data-width="216" data-box="71 320 234 49" font-family="Inter" font-size="21" font-weight="700" fill="#991B1B"><tspan x="80" y="350">Conservació</tspan></text>
+<text x="315" y="348" data-width="419" data-box="306 320 437 72" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="315" y="348">El web desa els textos a l’historial. Podeu</tspan> <tspan x="315" y="372">eliminar-lo.</tspan></text>
+<text x="770" y="348" data-width="428" data-box="761 320 446 96" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="770" y="348">Segons el servei, només es desa l’historial</tspan> <tspan x="770" y="372">dels plans de pagament durant 15 o 30</tspan> <tspan x="770" y="396">dies.</tspan></text>
+<line x1="80" y1="432" x2="1200" y2="432" stroke="#D4D4D4" stroke-width="1"/>
+<text x="80" y="463" data-width="216" data-box="71 433 234 49" font-family="Inter" font-size="21" font-weight="700" fill="#991B1B"><tspan x="80" y="463">Ús dels textos</tspan></text>
+<text x="315" y="461" data-width="419" data-box="306 433 437 120" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="315" y="461">Segons el suport, les dades anonimitzades</tspan> <tspan x="315" y="485">dels comptes gratuïts poden millorar el</tspan> <tspan x="315" y="509">detector. En queden exclosos els docents i</tspan> <tspan x="315" y="533">els comptes de pagament.</tspan></text>
+<text x="770" y="461" data-width="428" data-box="761 433 446 96" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="770" y="461">La política no concreta si els textos</tspan> <tspan x="770" y="485">s’utilitzen per entrenar models. El servei</tspan> <tspan x="770" y="509">s’allotja al Regne Unit i a Alemanya.</tspan></text>
+<line x1="80" y1="597" x2="1200" y2="597" stroke="#D4D4D4" stroke-width="1"/>
+<text x="80" y="628" data-width="216" data-box="71 598 234 49" font-family="Inter" font-size="21" font-weight="700" fill="#991B1B"><tspan x="80" y="628">Edat</tspan></text>
+<text x="315" y="626" data-width="419" data-box="306 598 437 48" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="315" y="626">A partir de 18 anys.</tspan></text>
+<text x="770" y="626" data-width="428" data-box="761 598 446 72" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="770" y="626">A partir de 13 anys. Els menors necessiten</tspan> <tspan x="770" y="650">permís i supervisió.</tspan></text>
+</svg>

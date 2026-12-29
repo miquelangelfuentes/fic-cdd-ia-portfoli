@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2C D28</title>
+<desc>Passos per a la pràctica. A Gemini, activeu Canvas per generar el codi del recurs. Demaneu que cada número obri l’explicació del procés corresponent.</desc>
+<text x="80" y="234" data-width="400" data-box="71 202 418 52" font-family="Inter" font-size="23" font-weight="700" fill="#111111"><tspan x="80" y="234">Resultats interactius</tspan></text>
+<text x="80" y="300" data-width="33" data-box="71 270 51 49" font-family="Inter" font-size="21" font-weight="700" fill="#3730A3"><tspan x="80" y="300">1.</tspan></text>
+<text x="122" y="299" data-width="380" data-box="113 270 398 74" font-family="Inter" font-size="20" font-weight="400" fill="#262626"><tspan x="122" y="299">A Gemini, activeu Canvas per</tspan> <tspan x="122" y="324">generar el codi del recurs.</tspan></text>
+<text x="80" y="454" data-width="33" data-box="71 424 51 49" font-family="Inter" font-size="21" font-weight="700" fill="#3730A3"><tspan x="80" y="454">2.</tspan></text>
+<text x="122" y="453" data-width="380" data-box="113 424 398 74" font-family="Inter" font-size="20" font-weight="400" fill="#262626"><tspan x="122" y="453">Demaneu que cada número obri</tspan> <tspan x="122" y="478">l’explicació del procés corresponent.</tspan></text>
+</svg>

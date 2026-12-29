@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M3 D26</title>
+<desc>La font i el grup destinatari són dues condicions per preparar la infografia.</desc>
+<text x="80" y="275" data-width="456" data-box="71 245 474 49" font-family="Inter" font-size="21" font-weight="700" fill="#4338CA"><tspan x="80" y="275">Font fiable</tspan></text>
+<text x="80" y="322" data-width="463" data-box="71 293 481 74" font-family="Inter" font-size="20" font-weight="400" fill="#262626"><tspan x="80" y="322">Llegiu el material compartit, sense dades</tspan> <tspan x="80" y="347">personals.</tspan></text>
+<line x1="80" y1="391" x2="533" y2="391" stroke="#D4D4D4" stroke-width="1"/>
+<text x="80" y="448" data-width="460" data-box="71 418 478 49" font-family="Inter" font-size="21" font-weight="700" fill="#4338CA"><tspan x="80" y="448">Destinatari i objectiu</tspan></text>
+<text x="80" y="494" data-width="460" data-box="71 465 478 49" font-family="Inter" font-size="20" font-weight="400" fill="#262626"><tspan x="80" y="494">Concreteu què ha d’aprendre el grup.</tspan></text>
+<text x="647" y="599" data-width="553" data-box="638 569 571 50" font-family="Inter" font-size="21" font-weight="700" fill="#4338CA"><tspan x="647" y="599">Quina configuració heu triat i per què?</tspan></text>
+</svg>

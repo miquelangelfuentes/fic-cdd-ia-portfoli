@@ -15,11 +15,5 @@
 <line x1="80" y1="564" x2="1200" y2="564" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="606" data-width="300" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què hem après</text>
 <text x="393" y="606" data-width="818" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="393" y="606">El model pot conservar els termes i ometre una idea. Demaneu a un company</tspan> <tspan x="393" y="633">que comprovi si encara s’explica què es divideix.</tspan></text>
-<text data-box="384 349 241 50" x="393" y="378" data-width="223" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"Adapta aquest text a</text>
-<rect x="622" y="348" width="116" height="43" rx="8" fill="#111111"/>
-<text x="638" y="378" data-width="102" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">[nivell]</text>
-<text data-box="744 349 243 50" x="753" y="378" data-width="225" font-family="Inter" font-size="21" font-weight="400" fill="#111111">i conserva els termes</text>
-<rect x="984" y="348" width="193" height="43" rx="8" fill="#111111"/>
-<text x="1000" y="378" data-width="182" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">[llista de mots].</text>
-<text x="393" y="429" data-width="810" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Explica cada concepte amb una frase breu."</text>
+<text x="393" y="376" data-width="806" data-box="384 346 824 77" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="393" y="376">"Adapta aquest text a <tspan font-weight="700">[nivell]</tspan> i conserva els termes <tspan font-weight="700">[llista de mots]</tspan>. Explica</tspan> <tspan x="393" y="403">cada concepte amb una frase breu."</tspan></text>
 </svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M9 D25</title>
+<desc>Obriu el visualitzador i compareu els encerts de P4 amb el recompte de respostes.</desc>
+<text x="80" y="128" data-width="1120" data-box="71 99 1138 74" font-family="Inter" font-size="20" font-weight="400" fill="#262626"><tspan x="80" y="128">Quines preguntes convé revisar? Identifiqueu els errors que es repeteixen en les respostes fictícies de 20</tspan> <tspan x="80" y="153">alumnes.</tspan></text>
+<text x="80" y="194" data-width="1120" data-box="71 165 1138 49" font-family="Inter" font-size="20" font-weight="700" fill="#111111"><tspan x="80" y="194">Obriu M9-exemple-visualitzador.html al navegador. El trobareu a la carpeta 01-visualització/sortida.</tspan></text>
+<text x="395" y="476" data-width="222" data-box="386 448 240 48" font-family="Inter" font-size="19" font-weight="700" fill="#111111"><tspan x="395" y="476">30 % (6 de 20)</tspan></text>
+</svg>

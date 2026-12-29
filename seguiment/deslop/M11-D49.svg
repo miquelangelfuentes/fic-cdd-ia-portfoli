@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M11 D49</title>
+<desc>Abans, durant i després de la sessió, relacioneu cada acció amb el resultat que cal recollir.</desc>
+<text x="80" y="197" data-width="235" data-box="71 167 253 49" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="197">Fase</tspan></text>
+<text x="350" y="197" data-width="436" data-box="341 167 454 49" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="350" y="197">Què heu de fer?</tspan></text>
+<text x="838" y="197" data-width="355" data-box="829 167 373 49" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="838" y="197">Què ha de quedar fet?</tspan></text>
+<line x1="80" y1="222" x2="1200" y2="222" stroke="#D4D4D4" stroke-width="1"/>
+<text x="80" y="258" data-width="237" data-box="71 228 255 49" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="258">1. Abans</tspan></text>
+<text x="350" y="256" data-width="448" data-box="341 228 466 120" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="350" y="256">Consulteu els acords sobre IA i el banc de</tspan> <tspan x="350" y="280">recursos del centre. Prepareu una còpia</tspan> <tspan x="350" y="304">editable de les dues fitxes i organitzeu els</tspan> <tspan x="350" y="328">grups.</tspan></text>
+<text x="838" y="256" data-width="360" data-box="829 228 378 72" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="838" y="256">Cada grup té les dues fitxes i els</tspan> <tspan x="838" y="280">materials de referència.</tspan></text>
+<line x1="80" y1="366" x2="1200" y2="366" stroke="#D4D4D4" stroke-width="1"/>
+<text x="80" y="402" data-width="237" data-box="71 372 255 49" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="402">2. Durant</tspan></text>
+<text x="350" y="400" data-width="448" data-box="341 372 466 120" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="350" y="400">Valoreu els vuit àmbits i prioritzeu les</tspan> <tspan x="350" y="424">necessitats dels que heu marcat amb A o B.</tspan> <tspan x="350" y="448">Ajudeu els grups a concretar què cal fer, qui</tspan> <tspan x="350" y="472">ho farà i quan.</tspan></text>
+<text x="838" y="400" data-width="360" data-box="829 372 378 96" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="838" y="400">Cada grup comparteix un o dos</tspan> <tspan x="838" y="424">criteris amb una actuació, un</tspan> <tspan x="838" y="448">responsable i un termini.</tspan></text>
+<line x1="80" y1="510" x2="1200" y2="510" stroke="#D4D4D4" stroke-width="1"/>
+<text x="80" y="546" data-width="237" data-box="71 516 255 49" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="546">3. Després</tspan></text>
+<text x="350" y="544" data-width="448" data-box="341 516 466 96" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="350" y="544">Recolliu les fitxes i els dubtes pendents en un</tspan> <tspan x="350" y="568">document compartit. Acordeu qui el farà</tspan> <tspan x="350" y="592">arribar als òrgans competents del centre.</tspan></text>
+<text x="838" y="544" data-width="360" data-box="829 516 378 96" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="838" y="544">Una persona s’encarrega de</tspan> <tspan x="838" y="568">presentar les propostes perquè el</tspan> <tspan x="838" y="592">centre les valori i les validi.</tspan></text>
+</svg>

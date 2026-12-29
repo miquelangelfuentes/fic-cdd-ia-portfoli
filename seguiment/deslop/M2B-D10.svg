@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>M2B D10</title>
+<desc>Compareu les dues indicacions per components. Cada fila mostra què canvia quan es passa d’adaptar un fragment a contrastar-ne dos.</desc>
+<text x="80" y="190" data-width="215" data-box="71 160 233 49" font-family="Inter" font-size="21" font-weight="700" fill="#1D4ED8"><tspan x="80" y="190">Component</tspan></text>
+<text x="330" y="190" data-width="396" data-box="321 160 414 49" font-family="Inter" font-size="21" font-weight="700" fill="#1D4ED8"><tspan x="330" y="190">Adaptar un fragment</tspan></text>
+<text x="773" y="190" data-width="425" data-box="764 160 443 49" font-family="Inter" font-size="21" font-weight="700" fill="#1D4ED8"><tspan x="773" y="190">Contrastar dos fragments</tspan></text>
+<line x1="80" y1="207" x2="1200" y2="207" stroke="#D4D4D4" stroke-width="1"/>
+<text x="80" y="244" data-width="35" data-box="71 212 53 52" font-family="Inter" font-size="23" font-weight="700" fill="#1D4ED8"><tspan x="80" y="244">R</tspan></text>
+<text x="118" y="242" data-width="200" data-box="109 213 218 49" font-family="Inter" font-size="20" font-weight="700" fill="#111111"><tspan x="118" y="242">Rol i context</tspan></text>
+<text x="330" y="240" data-width="403" data-box="321 212 421 72" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="330" y="240">Actua com a docent de ciències socials</tspan> <tspan x="330" y="264">de 2n d’ESO.</tspan></text>
+<text x="773" y="240" data-width="423" data-box="764 212 441 72" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="773" y="240">Actua com a docent especialitzat en lectura</tspan> <tspan x="773" y="264">crítica de fonts.</tspan></text>
+<line x1="80" y1="302" x2="1200" y2="302" stroke="#D4D4D4" stroke-width="1"/>
+<text x="80" y="339" data-width="35" data-box="71 307 53 52" font-family="Inter" font-size="23" font-weight="700" fill="#1D4ED8"><tspan x="80" y="339">I</tspan></text>
+<text x="118" y="337" data-width="200" data-box="109 308 218 49" font-family="Inter" font-size="20" font-weight="700" fill="#111111"><tspan x="118" y="337">Informació</tspan></text>
+<text x="330" y="335" data-width="403" data-box="321 307 421 72" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="330" y="335">Pregunta’m quin nivell lector té el grup i</tspan> <tspan x="330" y="359">espera la resposta.</tspan></text>
+<text x="773" y="335" data-width="423" data-box="764 307 441 72" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="773" y="335">Pregunta’m què ha d’aprendre el grup amb</tspan> <tspan x="773" y="359">la comparació i espera la resposta.</tspan></text>
+<line x1="80" y1="404" x2="1200" y2="404" stroke="#D4D4D4" stroke-width="1"/>
+<text x="80" y="441" data-width="35" data-box="71 409 53 52" font-family="Inter" font-size="23" font-weight="700" fill="#1D4ED8"><tspan x="80" y="441">T</tspan></text>
+<text x="118" y="439" data-width="200" data-box="109 410 218 49" font-family="Inter" font-size="20" font-weight="700" fill="#111111"><tspan x="118" y="439">Tasca</tspan></text>
+<text x="330" y="437" data-width="403" data-box="321 409 421 96" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="330" y="437">Reformula el fragment adjunt de la pàgina</tspan> <tspan x="330" y="461">de la Viquipèdia "Art de Catalunya" en</tspan> <tspan x="330" y="485">unes 120 paraules.</tspan></text>
+<text x="773" y="437" data-width="423" data-box="764 409 441 72" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="773" y="437">Contrasta els dos fragments adjunts i</tspan> <tspan x="773" y="461">mostra les diferències en una taula.</tspan></text>
+<line x1="80" y1="524" x2="1200" y2="524" stroke="#D4D4D4" stroke-width="1"/>
+<text x="80" y="561" data-width="35" data-box="71 529 53 52" font-family="Inter" font-size="23" font-weight="700" fill="#1D4ED8"><tspan x="80" y="561">A</tspan></text>
+<text x="118" y="559" data-width="200" data-box="109 530 218 49" font-family="Inter" font-size="20" font-weight="700" fill="#111111"><tspan x="118" y="559">Adaptabilitat</tspan></text>
+<text x="330" y="557" data-width="403" data-box="321 529 421 72" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="330" y="557">Si necessites més context per ajustar el</tspan> <tspan x="330" y="581">vocabulari, pregunta-m’ho.</tspan></text>
+<text x="773" y="557" data-width="423" data-box="764 529 441 72" font-family="Inter" font-size="19" font-weight="400" fill="#262626"><tspan x="773" y="557">Si falta context per comparar-los, indica què</tspan> <tspan x="773" y="581">cal aclarir abans de seguir.</tspan></text>
+</svg>

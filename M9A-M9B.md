@@ -2,7 +2,7 @@
 
 ## M9A
 
-[Presentació del mòdul](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit) · [Fitxes de pràctica](practiques.html#M9A)
+[Presentació del mòdul](https://docs.google.com/presentation/d/1cRCrPHy2U-y_PC2pz2gHGvZAP89NuFpx08NIDJQjOxs/edit) · [Fitxes de pràctica](practiques.html#M9A)
 
 ### Objectius de la sessió
 
@@ -24,7 +24,7 @@ La [revisió de l’OCDE (2026)](https://www.oecd.org/en/publications/oecd-digit
 
 #### Pràctica guiada de 15 minuts
 
-**Primera fase. La influència de la preferència, D13–D14 (7 minuts).** [Obriu les tres consultes](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.m9a_page_13). En parelles, utilitzeu el mateix model de Gemini, una conversa nova per a cada versió i, si és possible, sense memòria ni personalització. No afegiu cap altre detall.
+**Primera fase. La influència de la preferència, D13–D14 (7 minuts).** [Obriu les tres consultes](https://docs.google.com/presentation/d/1cRCrPHy2U-y_PC2pz2gHGvZAP89NuFpx08NIDJQjOxs/edit#slide=id.m9a_page_13). En parelles, utilitzeu el mateix model de Gemini, una conversa nova per a cada versió i, si és possible, sense memòria ni personalització. No afegiu cap altre detall.
 
 **A. Mantenir les parelles**
 
@@ -97,23 +97,51 @@ Comproveu el primer i el darrer paràgraf i l’ordre dels apartats. Alineeu un 
 
 Apliqueu l’[OIA-29, p. 31](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=31). Contrasteu les tres produccions amb l’original. Distingiu les idees de l’autor, l’exemple generat i la decisió de l’equip. Compartiu l’enllaç a la font i la vostra anàlisi.
 
-### 3. Informe de seguiment d’un projecte
+### 3. Anàlisi de dades i elaboració d’informes
 
-**Privacitat i responsabilitat.** Les [OIA-03, p. 13](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=13) i [OIA-24, p. 26](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=26) orienten el treball amb registres. Utilitzeu només les fonts fictícies del cas. La IA pot ajudar a redactar l’informe. L’equip comprova les xifres i decideix la intervenció. D’acord amb l’[OIA-29, p. 31](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=31), vinculeu cada conclusió amb la fila del registre que la sustenta.
+**Privacitat i responsabilitat.** Les [OIA-03, p. 13](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=13) i [OIA-24, p. 26](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=26) orienten el treball amb registres. Utilitzeu dades fictícies pròpies o les del cas. La IA pot ajudar a redactar l’informe. L’equip comprova les xifres i decideix la intervenció. D’acord amb l’[OIA-29, p. 31](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=31), vinculeu cada conclusió amb la xifra o el comentari que la sustenta.
 
-**Projecte H2O, D29–D41.** Creeu un quadern a Gemini Notebook amb el pla, el registre i l’acta de la D51. Feu abans un recompte manual. A *Crea un informe*, trieu *Interactiu* i editeu *Resum executiu* amb el llapis.
+**D29–D32. La decisió i les dades.** Trieu què voleu millorar i qui llegirà l’informe. Anoteu la vostra prioritat abans de consultar la IA. Podeu revisar una activitat, una formació o un servei. El grup treballa amb una consulta fictícia sobre la claredat de les instruccions. Distingiu qui ha participat, qui ha respost i qui ha aportat comentaris.
 
-> Redacta un informe breu per al cicle. Indica quants equips tenen una o dues observacions i quins no tenen registre. Identifica la font de cada xifra. Separa els resultats de la proposta per a dimecres.
+**D33–D35. Preparació i anàlisi.** Creeu un quadern a Gemini Notebook amb les dades fictícies de la diapositiva 51. Si adapteu el cas, preserveu la privacitat d’acord amb l’OIA-24. Copieu només els codis i els comentaris de la font C, sense els temes suggerits.
 
-Assenyala les frases que atribueixen causes o aprenentatges sense proves. Per a cada frase, identifica la dada disponible i explica quina evidència faltaria. Cinc equips de sis tenen registre, tres han repetit i hi ha vuit observacions. En recuperar la primera anotació d’E6, hi ha sis equips amb registre, tres amb dues observacions i nou observacions en total. Reserveu la sessió per a E2, E4 i E6. Per valorar si han après a observar millor cal comparar la qualitat de les descripcions.
+A. De 10 participants, 8 responen i 4 hi afegeixen un comentari. B. Les instruccions eren clares? Sí, 6. No, 2. C. Què caldria millorar? Copieu els codis i els comentaris ficticis.
+
+- C1. Conserveu l’exemple inicial.
+- C2. El segon exemple ajuda a començar.
+- C3. No queda clar quin és el primer pas.
+- C4. No he pogut obrir el PDF.
+
+Calculeu la participació i el percentatge de respostes favorables. Agrupeu els comentaris per temes i anoteu una millora que defensaríeu davant l’equip. Han respost 8 de 10 participants (80 %). D’aquestes 8 persones, 6 troben clares les instruccions (75 %). Demaneu al quadern que agrupi els comentaris per temes i citi els codis. Seguiu l’OIA-29 i contrasteu els grups que proposa amb la vostra lectura. Agrupar totes les dificultats sota el tema de la claredat pot amagar un problema d’accés.
+
+**D36–D40. Dos informes amb les mateixes dades.** A Gemini Notebook, obriu Crea un informe. Trieu Interactiu i editeu Resum executiu amb el llapis. Adapteu la indicació de la diapositiva 52 i afegiu-hi la frase de la versió A. Premeu Genera.
+
+> Redacta un informe breu per a [destinatari] sobre [decisió]. Calcula la participació i la valoració favorable. Indica numeradors i denominadors. Agrupa els comentaris per temes, cita els codis i conserva les opinions minoritàries. Separa els resultats de les propostes.
+
+Versió A. Prioritza els temes més freqüents i justifica una millora amb les fonts.
+
+Versió B. Prioritza les barreres que poden impedir participar i justifica una millora amb les fonts.
+
+Comproveu el denominador de cada percentatge i rellegiu les cites. Repetiu l’encàrrec amb la frase B en lloc de l’A. Si la proposta es manté, observeu si canvia la justificació. Si canvia, identifiqueu quina evidència sosté la nova prioritat. Les diferències entre dues generacions no demostren per si soles un efecte del criteri.
+
+| Versió | Dada i base de càlcul | Comentari citat o omès | Millora proposada |
+|---|---|---|---|
+| A. Freqüència | | | |
+| B. Impacte | | | |
+
+**Model d’informe, D53.** Han respost 8 de 10 participants (80 %). Sis de les vuit respostes (75 %) valoren positivament la claredat de les instruccions. Es desconeix el parer de dues persones. Dos dels quatre comentaris valoren els exemples. Es proposa mantenir-los. Cal aclarir el primer pas. Una persona no ha pogut obrir el PDF. Facilitar una versió accessible i comprovar que tothom la pot consultar.
+
+**Retorn entre docents.** Compareu la decisió inicial i la final. Expliqueu què ha fet visible la IA, què ha omès i com comprovareu l’efecte de la millora.
+
+**Idea clau, D41.** La IA pot resumir què diu la majoria. Decidir què cal millorar també exigeix escoltar les veus minoritàries.
 
 ### Pràctiques autònomes
 
 Trieu una de les dues opcions. Cada pràctica dura una hora i es lliura a la carpeta d’aprenentatge. Les diapositives 46–56 són materials de consulta.
 
-**Declaració per a les dues opcions.** Seguint l’[OIA-31, p. 33](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=33), identifiqueu l’eina, l’ús que se n’ha fet i la revisió docent. Exemple per a l’hort, si correspon al procés seguit.
+**Declaració per a les dues opcions.** Seguint l’[OIA-31, p. 33](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=33), identifiqueu l’eina, l’ús que se n’ha fet i la revisió docent. Exemple per a l’informe, si correspon al procés seguit.
 
-> Gemini Notebook ha redactat l’esborrany. L’equip ha contrastat les cinc mesures amb el registre i ha deixat pendent d’aclarir per què no hi consta H3.
+> Gemini Notebook ha generat dos esborranys. L’equip ha refet els càlculs i ha recuperat una barrera d’accés que la primera síntesi ometia.
 
 #### [Opció 1. Dues traduccions i una proposta d’aula](practiques.html#M9A-D43)
 
@@ -124,16 +152,23 @@ Treball autònom de 60 min. Deseu a la carpeta d’aprenentatge la comparació, 
 3. **Reescriptura (20 min)**. Demaneu a Gemini una síntesi, una ampliació i una redacció alternativa del text revisat. Distingiu l’exemple afegit de les idees de l’autor.
 4. **Revisió (10 min)**. Citeu la font i la llicència OGL v3.0. Declareu l’ús de la IA i la revisió feta. Valoreu un benefici, una limitació, un risc i una habilitat que cal mantenir.
 
-#### [Opció 2. Informe de seguiment de l’hort](practiques.html#M9A-D44)
+#### [Opció 2. Un informe de millora a la carta](practiques.html#M9A-D44)
 
-Treball autònom de 60 min. Deseu a la carpeta d’aprenentatge l’informe revisat, el recompte propi i la proposta per a la sessió de divendres.
+Treball autònom de 60 min. Deseu a la carpeta d’aprenentatge el recompte inicial, l’informe revisat i la justificació de la millora triada.
 
-1. **Fonts del cas (10 min)**. Copieu les fonts A, B i C de la diapositiva 46 a Gemini Notebook. Compteu els equips i les mesures abans de consultar el quadern.
-2. **Informe (20 min)**. Obriu Crea un informe i personalitzeu el resum executiu. Demaneu xifres per equip, fonts, dubtes i una proposta de seguiment.
-3. **Contrast (15 min)**. Verifiqueu cada xifra. Distingiu una anotació absent d’una mesura que no s’ha fet. Reviseu la recomanació per a divendres.
-4. **Decisió (15 min)**. Justifiqueu un canvi amb la font. Declareu l’ús de la IA i el control docent. Valoreu un benefici, una limitació i un risc.
+1. **Fonts i dades (10 min)**. Trieu un context i un destinatari. Useu dades fictícies pròpies o les de la diapositiva 46. Calculeu una proporció i llegiu els comentaris.
+2. **Informe (20 min)**. Creeu un quadern a Gemini Notebook. Adapteu la indicació de la diapositiva 52. Genereu un informe per freqüència i un altre per impacte.
+3. **Contrast (15 min)**. Verifiqueu els percentatges i les cites. Recupereu una opinió minoritària i expliqueu si canvia la prioritat.
+4. **Decisió (15 min)**. Proposeu una millora i com en comprovareu l’efecte. Declareu l’ús de la IA i valoreu un benefici, una limitació i un risc.
 
-**Cas de l’hort.** Els quatre equips de l’hort, H1, H2, H3 i H4, han de fer dues mesures d’humitat. Dilluns mesuren H1, H2 i H4. Dijous mesuren H2 i H4. No hi ha cap altra anotació. El cicle disposa d’una sessió de camp divendres i ha de concretar quins equips hi participaran. Tres equips tenen registre i dos han repetit la mesura. Cal aclarir la situació d’H3.
+**Qüestionari opcional per a l’informe autònom.** Cas fictici. L’equip de formació ha de preparar el proper taller. Les preguntes demanen si el taller ha estat útil i què convindria canviar.
+
+- **A. Participació**. Dels 20 docents consultats, 15 han respost i 4 hi han afegit un comentari.
+- **B. Utilitat**. Dotze persones han respost que sí i tres que no.
+- **C. Comentaris**. C1. Més casos reals. C2. Voldria practicar amb casos. C3. Faltava una pausa. C4. No podia llegir els subtítols.
+- **Comprovació**. Participació del 75 % (15 de 20). Valoració favorable del 80 % (12 de 15). Excloeu aquesta comprovació del quadern.
+
+Si creeu dades pròpies, determineu el total de persones consultades, les respostes vàlides i les favorables. Afegiu comentaris que recullin un tema recurrent i una dificultat poc freqüent.
 
 ## M9B
 
@@ -161,6 +196,6 @@ Escolliu l’auditoria d’un cas o el redisseny d’un procés. En tots dos iti
 | Evidència | Criteri observable |
 |---|---|
 | Comparació i reescriptura | Justifica la versió triada amb tres passatges i diferencia l’aportació pròpia del contingut de l’article. |
-| Informe de l’hort | Compta cinc mesures de tres equips. Identifica que H2 i H4 repeteixen i deixa oberta la causa de l’absència de registre d’H3. |
+| Informe a la carta | Verifica els denominadors, contrasta una opinió minoritària amb les dues versions i justifica una millora amb una comprovació posterior. |
 | Auditoria o redisseny | Delimita permisos, concreta una aturada i descriu com recuperar i comprovar el resultat. |
 | Reflexió professional | Relaciona un benefici, una limitació i un risc amb una evidència. Identifica quin control mantindrà i com el practicarà. |

@@ -2,6 +2,8 @@
 
 **Versió 4.13 - diapositives comunes amb fons gris clar i llegenda revisada, 21 de desembre de 2026**
 
+**Actualització de l’M9.** La matriu de l’apartat 16 distingeix l’M9A i l’M9B. Les mostres anteriors identificades com a M9 es conserven com a exemples històrics de composició.
+
 **Criteris vigents.** L’[apartat 27](#27-pràctiques-enllaços-i-redacció-expositiva) concreta el format de les pràctiques, el text dels enllaços i la redacció expositiva. L'[apartat 25](#25-icones-de-contingut-i-numeració) actualitza l'ús de Lucide i la numeració en totes les presentacions. L’[apartat 26](#26-claredat-de-les-consignes-i-dels-gràfics) incorpora els criteris de l’auditoria Deslop UI.
 
 Aquest document recull de manera exhaustiva totes les decisions estètiques, tipogràfiques, cromàtiques, estructurals, editorials i tècniques preses durant l'adaptació del **Mòdul 1** (*Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals que utilitzem habitualment al centre?*) al sistema modular minimalista, pensat per estandarditzar la producció i revisió de la resta de mòduls de formació docent en competència digital en intel·ligència artificial.
@@ -139,12 +141,12 @@ S'han calculat les relacions de contrast de els 35 accents de referència de l'a
 La unitat cromàtica de navegació i composició és l'**objectiu d'aprenentatge de cada presentació**, no necessàriament un indicador CDD-IA. La correspondència és de molts a molts: un objectiu pot integrar diversos indicadors i un mateix indicador pot desplegar-se en diversos objectius. Els indicadors es mantenen com a referència competencial, amb la paleta històrica de la secció 3.2, però aquesta no determina automàticament el color de les diapositives.
 
 - Definir un accent diferent per a cada objectiu de la presentació abans de maquetar. El mateix accent es manté a l'índex, la diapositiva d'objectius, els separadors i els continguts corresponents. L'ordre dels objectius és el de la diapositiva d'objectius, que pot diferir de l'ordre dels blocs (M1 i M2A).
-- Triar dins de la gamma cromàtica de la dimensió relacionada: blaus, cian, turquesa i índigo per a 1.A; violetes, magentes i bordeus per a 2.A; ocres, taronges i vermells per a 3.A; verds, oliva i verds blavosos per a 4.A. En un mòdul amb més d'una dimensió, es poden combinar gammes segons l'objectiu (M9). Es poden reutilitzar colors entre mòduls, però no entre objectius diferents del mateix mòdul.
-- Si dos objectius desdoblen un indicador, assignar-los accents diferents (M7, M9, M4B). Si un objectiu aglutina indicadors, assignar-li un sol accent (M2B, M2C, M10 i M11). No inventar nous indicadors ni canviar-ne el text per justificar un color.
+- Triar dins de la gamma cromàtica de la dimensió relacionada: blaus, cian, turquesa i índigo per a 1.A; violetes, magentes i bordeus per a 2.A; ocres, taronges i vermells per a 3.A; verds, oliva i verds blavosos per a 4.A. En un mòdul amb més d'una dimensió, es poden combinar gammes segons l'objectiu (M9A i M9B). Es poden reutilitzar colors entre presentacions, però no entre objectius diferents de la mateixa presentació.
+- Si dos objectius desdoblen un indicador, assignar-los accents diferents (M7, M9A, M4B). Si un objectiu aglutina indicadors, assignar-li un sol accent (M2B, M2C, M10 i M11). No inventar nous indicadors ni canviar-ne el text per justificar un color.
 - Si un bloc contribueix a diversos objectius, adoptar un accent principal segons la funció didàctica predominant; una diapositiva concreta pot emprar l'accent d'un altre objectiu quan aquest sigui el que treballa. Al M2B i M2C els blocs es poden subdividir en explicació, modelatge i pràctica sense inventar objectius. No alternar accents per ornamentar comparatives o elements equivalents. Si no hi ha objectiu predominant, emprar neutres.
 - Portades, banc del centre i superfícies generals continuen neutres. Al tancament es mostren els indicadors amb els seus codis i variants clares de la paleta de referència, amb contrast verificat; no s'han de crear recursos duplicats per cada objectiu que comparteixi indicador. Si s'hi recuperen objectius, usar-ne els accents locals amb una variant clara adequada.
 - Cada color didàctic s'ha de comprovar sobre la superfície real. Tots els accents de la matriu 4.8 superen 4,5:1 sobre blanc (mínim calculat 4,66:1); el contrast per parelles entre accents no és una garantia de diferenciació perceptiva. Cal contrastar la projecció i les variants de visió del color; mantenir números i títols, no només el color.
-- La matriu de la secció 16 és la decisió de maquetació adoptada per a les 14 presentacions actuals. Els vincles objectiu-indicador i bloc-objectiu són interpretacions didàctiques de les fonts consultades, no una modificació del marc CDD-IA. Davant d'una revisió dels objectius, actualitzar la matriu i totes les aplicacions associades.
+- La matriu de la secció 16 és la decisió de maquetació adoptada per a les 15 presentacions actuals. Els vincles objectiu-indicador i bloc-objectiu són interpretacions didàctiques de les fonts consultades, no una modificació del marc CDD-IA. Davant d'una revisió dels objectius, actualitzar la matriu i totes les aplicacions associades.
 
 **Numeració de contingut.** Numereu únicament els passos d'un procés real, sense zeros inicials. Conserveu la paginació i els identificadors de bloc i d'objectiu que permeten navegar per la formació. Apliqueu l'apartat 25.
 
@@ -263,7 +265,7 @@ També es va recuperar l'enllaç de TERMCAT i es va datar la captura de Duck.ai 
 
 ### 8.2. Tancament global
 
-Quan s'hagin transformat les 14 presentacions, fer una revisió transversal de coherència visual, terminològica, didàctica i d'accessibilitat. Aplicar llavors la rúbrica VCER a tot el lot, corregir les incidències i reavaluar. No fer auditoria ni assignar puntuacions VCER per mòdul durant els cinc lots; les comprovacions tècniques i d'accessibilitat continuen essent obligatòries. Una verificació estructural no substitueix la visual ni les proves reals amb tecnologia d'assistència.
+Quan s'hagin transformat les 15 presentacions, fer una revisió transversal de coherència visual, terminològica, didàctica i d'accessibilitat. Aplicar llavors la rúbrica VCER a tot el lot, corregir les incidències i reavaluar. No fer auditoria ni assignar puntuacions VCER per mòdul durant els cinc lots; les comprovacions tècniques i d'accessibilitat continuen essent obligatòries. Una verificació estructural no substitueix la visual ni les proves reals amb tecnologia d'assistència.
 
 El [flux de treball independent](FLUX_TREBALL.md) inclou el registre de candidates a infografia. Les excepcions i les incidències no resoltes s'han de documentar.
 
@@ -748,7 +750,7 @@ El 4 de desembre de 2026 s'han revisat les 43 diapositives i s'han aplicat 324 a
 
 ### 15.1. Abast i referències
 
-**V4.6:** les proves tècniques es mantenen en cada mòdul; l'auditoria i puntuació VCER es fan únicament al tancament global de les 14 presentacions.
+**V4.6:** les proves tècniques es mantenen en cada mòdul; l'auditoria i puntuació VCER es fan únicament al tancament global de les 15 presentacions.
 
 L'accessibilitat és un requisit del procés de disseny i revisió, no una comprovació opcional al final. S'aplica tant a la presentació nativa com als recursos complementaris que es distribueixin a les persones participants. Les WCAG 2.2 constitueixen la referència tècnica per a les comprovacions pertinents; els objectius de qualitat interns poden ser més exigents. No s'equipara una comprovació parcial amb la conformitat completa WCAG, ni es confon aquesta conformitat amb la puntuació del criteri 5 de la rúbrica VCER.
 
@@ -840,7 +842,7 @@ Les correccions estructurals del precedent són reutilitzables en els altres mò
 
 ## 16. Matriu d'objectius, accents i indicadors per presentació (v4.8)
 
-40 objectius de 14 presentacions corresponents a 11 mòduls. Es preserva el text de la diapositiva 3; la numeració es normalitza. La paleta didàctica és local a cada presentació. Les associacions amb indicadors i blocs són decisions de disseny derivades de l'índex i dels tancaments de les fonts, no correspondències oficials noves. El banc del centre queda en neutres a tots els mòduls. Els colors es calculen amb la luminància relativa WCAG sobre blanc; no s'ha realitzat la validació visual en projecció.
+43 objectius de 15 presentacions corresponents a 11 mòduls. Es preserva el text dels objectius de cada presentació; la numeració es normalitza. La paleta didàctica és local a cada presentació. Les associacions amb indicadors i blocs són decisions de disseny derivades de l'índex i dels tancaments de les fonts, no correspondències oficials noves. El banc del centre queda en neutres a tots els mòduls. Els colors es calculen amb la luminància relativa WCAG sobre blanc; no s'ha realitzat la validació visual en projecció.
 
 ### Mòdul 1
 
@@ -952,15 +954,29 @@ Font vigent: [M8 v2](https://docs.google.com/presentation/d/1EZPQtFn7lrMr917lhFo
 | 2. Establir criteris d'ús permès de la IA en activitats d'aprenentatge i avaluació. | `#B45309` | 5,02:1 | 3.A.3.2 | 2. Usos permissibles de la IA |
 | 3. Dissenyar instruments d'avaluació amb IA per afavorir la regulació dels aprenentatges. | `#DC2626` | 4,83:1 | 3.A.3.1 | 3. Instruments d’avaluació |
 
-### Mòdul 9
+### Mòdul 9A
 
-Font: [presentació consultada](https://docs.google.com/presentation/d/1f8q4lhbL__7Z2orgY7c1BhkJ9S4O76V583Aeo0xgfCc/edit), diapositiva 3 (objectius), índex i tancament competencial.
+Font: [M9A. Gestió de la informació docent](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit), índex (D3), objectius (D4) i indicadors (D56).
 
 | Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
 |---|---|---|---|---|
-| 1. Avaluar els beneficis i els riscos de la IA en la càrrega de treball i l'autonomia professional docent. | `#065F46` | 7,68:1 | 4.A.2.1 | 1. Criteri professional |
-| 2. Aplicar eines d'IA al processament i l'organització de la informació professional docent. | `#1D4ED8` | 6,70:1 | 1.A.2.1 | 2. Processament de la informació |
-| 3. Experimentar amb l'automatització supervisada de tasques de gestió i organització docent mitjançant agents d'IA. | `#0E7490` | 5,36:1 | 1.A.2.1, 4.A.2.1 | 3. Automatització supervisada |
+| 1. Reflexionar críticament sobre els beneficis, les limitacions i els riscos de la IA en la pràctica docent i el desenvolupament professional. | `#065F46` | 7,68:1 | 4.A.2.1 | 1. Criteri professional |
+| 2. Fer una síntesi, una ampliació, una redacció alternativa i una traducció amb Gemini per al traspàs entre docents. | `#1D4ED8` | 6,70:1 | 1.A.2.1 | 2. Textos amb Gemini |
+| 3. Cercar informació i analitzar dades amb Gemini Notebook per detectar dèficits de places i justificar una decisió docent. | `#0E7490` | 5,36:1 | 1.A.2.1 | 3. Dades amb Gemini Notebook |
+
+### Mòdul 9B
+
+Font: [M9B. Agents d’IA i control docent](https://docs.google.com/presentation/d/1cXTMUvGUrR5aGwSrvdUlAJKc0k0JUIhgQaWSzV1SRtM/edit), índex (D3), objectius (D4) i indicadors (D45).
+
+| Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
+|---|---|---|---|---|
+| 1. Distingir un assistent generatiu, una automatització convencional i un agent d’IA. | `#065F46` | 7,68:1 | 4.A.2.1 | 1. Delegació de tasques |
+| 2. Identificar les dades, els permisos, les accions i els riscos d’un escenari simulat. | `#1D4ED8` | 6,70:1 | 1.A.2.1, 4.A.2.1 | 2. Funcionament dels agents |
+| 3. Justificar una decisió sobre la delegació de tasques i proposar alternatives sota control humà. | `#0E7490` | 5,36:1 | 1.A.2.1, 4.A.2.1 | 3. Control de les operacions |
+
+L’M9A treballa el traspàs bilingüe entre docents i l’anàlisi de places. L’M9B treballa la delegació i el control humà en simulacions. A l’M9B, l’anàlisi de dades i documents contribueix a l’1.A.2.1 i la decisió sobre els límits de la delegació, al 4.A.2.1. La simulació per si sola no acredita l’ús d’una eina.
+
+Les dues presentacions comparteixen paleta. Cada accent identifica un objectiu dins de la presentació. Les pràctiques són neutres. Vegeu la [proposta didàctica i les fonts](M9A-M9B.md).
 
 ### Mòdul 10
 
@@ -1168,7 +1184,7 @@ Aplicació: llegenda del M10, vuit imatges redimensionades de 36 a 25,92 pt i ce
 
 ## 24. Diapositives comunes amb fons gris clar (v4.13, 21 de desembre de 2026)
 
-A les 14 presentacions dels 11 mòduls, les diapositives 2 i 5 són comunes i es copien íntegrament dels exemplars vigents del M10. Ambdues tenen fons uniforme `#F3F3F3` (RGB 243, 243, 243; opacitat 100 %). És una excepció explícita al fons blanc de les diapositives ordinàries, no un nou color d'accent. Es mantenen la resta de fons i la paleta per objectius.
+A les 15 presentacions dels 11 mòduls, les diapositives 2 i 5 són comunes i es copien íntegrament dels exemplars vigents del M10. Ambdues tenen fons uniforme `#F3F3F3` (RGB 243, 243, 243; opacitat 100 %). És una excepció explícita al fons blanc de les diapositives ordinàries, no un nou color d'accent. Es mantenen la resta de fons i la paleta per objectius.
 
 | Posició | Exemplar natiu de referència | Composició |
 |---|---|---|
@@ -1215,7 +1231,7 @@ Trieu una diapositiva de contingut fora de les pràctiques finals. Si una sèrie
 Cada presentació ha de tenir almenys una diapositiva amb una sèrie d'icones Lucide al cos. La portada, les capçaleres i la llegenda no compten per assolir aquest mínim. Trieu una comparació en què el símbol ajudi a localitzar cada concepte. Si el diagrama ja explica la relació entre els elements, preserveu-lo i trieu una altra diapositiva.
 
 - Reserveu les vuit icones de la llegenda per a les funcions dels apartats 22 i 23. Aquesta reserva també s'aplica a les variants que es puguin confondre visualment amb el símbol funcional.
-- Cada icona de contingut té un sol ús en el conjunt de les 14 presentacions. Consulteu l'[inventari de Lucide](seguiment/ICONES-LUCIDE.md) i compareu també les formes existents, les imatges i els grups natius. Canviar el color, la mida o l'orientació no crea una icona diferent. Les icones funcionals es repeteixen a la capçalera quan es repeteix la funció.
+- Cada icona de contingut té un sol ús en el conjunt de les 15 presentacions. Consulteu l'[inventari de Lucide](seguiment/ICONES-LUCIDE.md) i compareu també les formes existents, les imatges i els grups natius. Canviar el color, la mida o l'orientació no crea una icona diferent. Les icones funcionals es repeteixen a la capçalera quan es repeteix la funció.
 - Manteniu l'etiqueta escrita. Utilitzeu el color d'accent de l'objectiu, una mida de referència de 36 × 36 px al cos, un traç coherent i proporcions originals. Centreu el símbol verticalment amb l'etiqueta i reserveu-li un espai propi. Comproveu la separació respecte del text i dels filets. Manteniu intactes les captures, els logotips i l'escala MMM.
 - Prepareu primer l'SVG original de Lucide amb l'accent corresponent. A Google Slides, agrupeu les formes editables de cada pictograma i identifiqueu-les amb el nom de Lucide i una descripció en català. Conserveu la llicència i registreu mòdul, diapositiva, nom i color.
 - Reviseu el resultat exportat i la miniatura del portfoli. En reduir la diapositiva han d'escalar conjuntament la icona, el títol i la separació entre tots dos. El mode de lectura ha de conservar la llegibilitat del text.
@@ -1359,4 +1375,4 @@ Eviteu etiquetes repetides com "Obriu el recurs" per a destinacions diferents. E
 
 **Revisió final.** Llegiu el text en veu alta, verifiqueu que cada imperatiu demani una acció real i comproveu els quatre passos, l’ordre de lectura, els salts de línia i els enllaços a mida de projecció i en miniatura.
 
-[Registre de pràctiques i revisió editorial](seguiment/PRACTIQUES-I-REDACCIO.md) i [galeria de les 47 pràctiques](practiques.html).
+[Registre de pràctiques i revisió editorial](seguiment/PRACTIQUES-I-REDACCIO.md) i [galeria de les 51 fitxes de pràctica](practiques.html).

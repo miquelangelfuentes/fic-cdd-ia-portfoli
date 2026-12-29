@@ -1,6 +1,6 @@
 # Icones Lucide i numeració
 
-Les 14 presentacions tenen almenys una sèrie al cos. Les 23 sèries inclouen 81 pictogrames incorporats o substituïts. Cada fitxer individual conserva el traçat de Lucide. Els grups editables de Google Slides aproximen les corbes amb segments. Les làmines següents mostren les peces revisades de cada diapositiva.
+Les 14 presentacions tenen almenys una sèrie al cos. Les 24 sèries inclouen 90 pictogrames de contingut diferents. Cada fitxer individual conserva el traçat de Lucide. Els grups editables de Google Slides aproximen les corbes amb segments. Les làmines següents mostren les peces revisades de cada diapositiva.
 
 [Guia vigent](../llibre_d_estil_formacio_modular_cdd_ia_v4_13.md#25-icones-de-contingut-i-numeració) | [Llicència de Lucide](lucide/LICENSE.txt) | [Registre](PROGRES-MODULS.md)
 
@@ -24,7 +24,8 @@ Les 14 presentacions tenen almenys una sèrie al cos. Les 23 sèries inclouen 81
 | [M8 D11](lucide/M8-D11.svg) | [milestone](lucide/M8/M8-D11-milestone.svg), [refresh-cw](lucide/M8/M8-D11-refresh-cw.svg) | #dc2626 |
 | [M8 D20](lucide/M8-D20.svg) | [flag](lucide/M8/M8-D20-flag.svg), [sliders-vertical](lucide/M8/M8-D20-sliders-vertical.svg) | #dc2626 |
 | [M8 D21](lucide/M8-D21.svg) | [trending-up](lucide/M8/M8-D21-trending-up.svg), [accessibility](lucide/M8/M8-D21-accessibility.svg) | #dc2626 |
-| [M8 D26](lucide/M8-D26.svg) | [whole-word](lucide/M8/M8-D26-whole-word.svg) | #991b1b |
+| [M8 D26](lucide/M8-D26.svg) | [whole-word](lucide/M8/M8-D26-whole-word.svg), [list-tree](lucide/M8/M8-D26-list-tree.svg), [file-text](lucide/M8/M8-D26-file-text.svg), [link](lucide/M8/M8-D26-link.svg) | #991b1b |
+| [M8 D30](lucide/M8-D30.svg) | [spell-check](lucide/M8/M8-D30-spell-check.svg), [text-align-start](lucide/M8/M8-D30-text-align-start.svg), [list-plus](lucide/M8/M8-D30-list-plus.svg), [list-minus](lucide/M8/M8-D30-list-minus.svg), [languages](lucide/M8/M8-D30-languages.svg), [replace](lucide/M8/M8-D30-replace.svg) | #991b1b |
 | [M9 D34](lucide/M9-D34.svg) | [folder-tree](lucide/M9/M9-D34-folder-tree.svg), [letter-text](lucide/M9/M9-D34-letter-text.svg), [expand](lucide/M9/M9-D34-expand.svg), [scan-text](lucide/M9/M9-D34-scan-text.svg) | #0e7490 |
 | [M10 D26](lucide/M10-D26.svg) | [contact](lucide/M10/M10-D26-contact.svg), [calendar-days](lucide/M10/M10-D26-calendar-days.svg), [folder-search](lucide/M10/M10-D26-folder-search.svg), [funnel](lucide/M10/M10-D26-funnel.svg) | #15803d |
 | [M11 D12](lucide/M11-D12.svg) | [mouse-pointer-click](lucide/M11/M11-D12-mouse-pointer-click.svg), [scan-eye](lucide/M11/M11-D12-scan-eye.svg), [user-round-check](lucide/M11/M11-D12-user-round-check.svg), [megaphone](lucide/M11/M11-D12-megaphone.svg) | #6d28d9 |
@@ -32,6 +33,6 @@ Les 14 presentacions tenen almenys una sèrie al cos. Les 23 sèries inclouen 81
 
 ## Excepcions i comprovació
 
-La llegenda de D5 identifica funcions. Les icones del cos identifiquen conceptes. A M8 D11, D20 i D21 s’han substituït símbols repetits o reservats. D26 torna a tenir una icona de vocabulari. D30 conserva els sis símbols de llengua. A M5 D22 els tres valors es poden considerar en qualsevol ordre.
+La llegenda de D5 identifica funcions. Les icones del cos identifiquen conceptes. A M8 D11, D20 i D21 s’han substituït símbols repetits o reservats. D26 i D30 tenen deu pictogrames editables, inclòs "whole-word". A M5 D22 els tres valors es poden considerar en qualsevol ordre.
 
 Altres ajustos de numeració sense afegir pictogrames afecten M2A D15 i D16, M2C D11, M5 D16, D17 i D21, M6 D15, M10 D50 i M11 D46. A M5 D17 l’SVG existent representa la cronologia i conserva les dates. Les capçaleres de notícia es troben fora del gràfic.

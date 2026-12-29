@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="588" viewBox="0 0 1120 588" font-family="Inter, sans-serif" font-size="22" fill="#111111"><title>M8 D30. Icones de contingut</title><rect width="100%" height="100%" fill="white"/><text x="64" y="70" font-size="26" font-weight="700">M8 D30 / Icones de contingut</text><svg x="64" y="110"
+  xmlns="http://www.w3.org/2000/svg"
+  width="36"
+  height="36"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#991b1b"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><title>Lucide spell-check</title>
+  <path d="m20 15-5.5 5.5L12 18" />
+  <path d="m4 16 6-12 5.115 10.23" />
+  <path d="M6 12h8" />
+</svg>
+<path d="M64 91H1056" stroke="#D4D4D4"/><text x="124" y="136" font-weight="700">Errors ortogràfics</text><svg x="64" y="186"
+  xmlns="http://www.w3.org/2000/svg"
+  width="36"
+  height="36"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#991b1b"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><title>Lucide text-align-start</title>
+  <path d="M21 5H3" />
+  <path d="M15 12H3" />
+  <path d="M17 19H3" />
+</svg>
+<path d="M64 167H1056" stroke="#D4D4D4"/><text x="124" y="212" font-weight="700">Variabilitat de les frases</text><svg x="64" y="262"
+  xmlns="http://www.w3.org/2000/svg"
+  width="36"
+  height="36"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#991b1b"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><title>Lucide list-plus</title>
+  <path d="M16 5H3" />
+  <path d="M11 12H3" />
+  <path d="M16 19H3" />
+  <path d="M18 9v6" />
+  <path d="M21 12h-6" />
+</svg>
+<path d="M64 243H1056" stroke="#D4D4D4"/><text x="124" y="288" font-weight="700">Augment de la complexitat</text><svg x="64" y="338"
+  xmlns="http://www.w3.org/2000/svg"
+  width="36"
+  height="36"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#991b1b"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><title>Lucide list-minus</title>
+  <path d="M16 5H3" />
+  <path d="M11 12H3" />
+  <path d="M16 19H3" />
+  <path d="M21 12h-6" />
+</svg>
+<path d="M64 319H1056" stroke="#D4D4D4"/><text x="124" y="364" font-weight="700">Reducció de la complexitat</text><svg x="64" y="414"
+  xmlns="http://www.w3.org/2000/svg"
+  width="36"
+  height="36"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#991b1b"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><title>Lucide languages</title>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg>
+<path d="M64 395H1056" stroke="#D4D4D4"/><text x="124" y="440" font-weight="700">Imitació d'un parlant no nadiu</text><svg x="64" y="490"
+  xmlns="http://www.w3.org/2000/svg"
+  width="36"
+  height="36"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#991b1b"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><title>Lucide replace</title>
+  <path d="M14 4a1 1 0 0 1 1-1" />
+  <path d="M15 10a1 1 0 0 1-1-1" />
+  <path d="M21 4a1 1 0 0 0-1-1" />
+  <path d="M21 9a1 1 0 0 1-1 1" />
+  <path d="m3 7 3 3 3-3" />
+  <path d="M6 10V5a2 2 0 0 1 2-2h2" />
+  <rect x="3" y="14" width="7" height="7" rx="1" />
+</svg>
+<path d="M64 471H1056" stroke="#D4D4D4"/><text x="124" y="516" font-weight="700">Paràfrasi automatitzada</text></svg>

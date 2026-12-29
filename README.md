@@ -1,5 +1,7 @@
 # Portfoli de disseny de la formació modular CDD-IA
 
+[Auditoria final i propostes SVG](seguiment/AUDITORIA-FINAL.md). S’han corregit 36 etiquetes, 13 descripcions alternatives i 9 icones en 24 diapositives de 10 presentacions.
+
 ## Referència vigent v4.13
 
 [Claredat de les consignes i dels gràfics](llibre_d_estil_formacio_modular_cdd_ia_v4_13.md#26-claredat-de-les-consignes-i-dels-gràfics). L’apartat 26 incorpora deu criteris de l’auditoria Deslop UI amb exemples al [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#criteris).

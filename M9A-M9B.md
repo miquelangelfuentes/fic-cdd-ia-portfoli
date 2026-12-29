@@ -33,7 +33,7 @@
 
 **Comparació, D20–D23.** Obriu l’article en dues pestanyes de Chrome. A la primera, activeu la traducció al català. De la segona, copieu tot el text en anglès i enganxeu-lo a Gemini amb aquesta indicació.
 
-> Tradueix íntegrament al català el text anglès que enganxo. Mantén els títols, els apartats, les llistes, els exemples i els matisos. No resumeixis ni afegeixis idees.
+> Tradueix íntegrament al català el text en anglès que hi ha a continuació. Mantén els títols, els apartats, les llistes, els exemples i els matisos. No resumeixis ni afegeixis idees.
 
 Comproveu el primer i el darrer paràgraf i l’ordre dels apartats. Alineeu un terme, una instrucció i una condició amb les dues versions. Justifiqueu la tria amb l’original, també si totes dues versions són vàlides. Conserveu una versió revisada.
 
@@ -41,7 +41,7 @@ Comproveu el primer i el darrer paràgraf i l’ordre dels apartats. Alineeu un 
 
 > Primera petició. Sintetitza el text revisat en tres frases. Conserva la proposta central i una condició per aplicar-la.
 
-> Segona petició. Amplia una idea amb un exemple per a la meva etapa. Marca’l com a exemple nou.
+> Segona petició. Amplia una idea amb un exemple per a l’etapa indicada. Marca’l com a exemple nou.
 
 > Tercera petició. Reescriu el text revisat com una nota de 100 paraules per a una reunió de cicle. Atribueix la idea a l’autor, conserva els matisos i separa la proposta de l’equip.
 

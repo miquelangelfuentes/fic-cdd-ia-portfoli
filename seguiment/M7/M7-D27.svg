@@ -12,11 +12,11 @@
 <text x="80" y="448" data-width="499" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què ha pogut fer sol?</text>
 <text x="80" y="497" data-width="507" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="497">Ha triat la categoria, però encara</tspan> <tspan x="80" y="527">no ha explicat d’on obté aliment.</tspan></text>
 <line x1="615" y1="194" x2="615" y2="617" stroke="#D4D4D4" stroke-width="2"/>
-<text x="667" y="211" data-width="522" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Acord de revisió</text>
+<text data-box="658 180 238 50" x="667" y="211" data-width="220" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Acord de revisió</text>
 <circle cx="691" cy="283" r="17" fill="#C2410C"/>
 <text x="685" y="290" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">1</text>
 <text x="726" y="291" data-width="476" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Manteniu una pista</text>
-<text x="726" y="332" data-width="469" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="726" y="332">"Què menja aquest peix segons</tspan> <tspan x="726" y="360">la lectura?"</tspan></text>
+<text data-box="717 303 487 52" x="726" y="332" data-width="469" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="726" y="332">"Què menja aquest peix segons</tspan> <tspan x="726" y="360">la lectura?"</tspan></text>
 <circle cx="691" cy="406" r="17" fill="#C2410C"/>
 <text x="685" y="413" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">2</text>
 <text x="726" y="414" data-width="476" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Retireu l’inici de frase</text>

@@ -6,11 +6,11 @@
 <text x="80" y="259" data-width="525" font-family="Inter" font-size="23" font-weight="400" fill="#111111">Comproveu el termini vigent.</text>
 <line x1="111" y1="321" x2="111" y2="535" stroke="#1D4ED8" stroke-width="3"/>
 <circle cx="111" cy="326" r="10" fill="#1D4ED8"/>
-<text x="145" y="333" data-width="410" font-family="Inter" font-size="21" font-weight="700" fill="#1D4ED8">2 de maig</text>
+<text data-box="136 304 152 50" x="145" y="333" data-width="134" font-family="Inter" font-size="21" font-weight="700" fill="#1D4ED8">2 de maig</text>
 <text x="145" y="376" data-width="460" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Convocatòria original</text>
 <text x="145" y="415" data-width="465" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Inscripció fins al 15 de maig.</text>
 <circle cx="111" cy="508" r="10" fill="#1D4ED8"/>
-<text x="145" y="515" data-width="410" font-family="Inter" font-size="21" font-weight="700" fill="#1D4ED8">9 de maig</text>
+<text data-box="136 486 152 50" x="145" y="515" data-width="134" font-family="Inter" font-size="21" font-weight="700" fill="#1D4ED8">9 de maig</text>
 <text x="145" y="558" data-width="460" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Rectificació oficial</text>
 <text x="145" y="597" data-width="465" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El termini s’amplia fins al 20 de maig.</text>
 <rect x="662" y="191" width="538" height="429" rx="8" fill="#F4F4F4"/>

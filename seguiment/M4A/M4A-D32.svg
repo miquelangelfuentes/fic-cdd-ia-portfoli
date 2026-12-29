@@ -37,7 +37,7 @@
 <text x="769" y="227" data-width="439" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Què podeu verificar?</text>
 <text x="769" y="277" data-width="437" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="769" y="277">La lectura es va lliurar dos dies</tspan> <tspan x="769" y="305">tard i l’informe, tres. Comproveu</tspan> <tspan x="769" y="333">si hi havia pròrrogues.</tspan></text>
 <text x="769" y="405" data-width="451" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Què desconeixeu?</text>
-<text x="769" y="453" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="769" y="453">El registre no explica els motius.</tspan> <tspan x="769" y="481">Abans de valorar l’interès, parleu</tspan> <tspan x="769" y="509">amb l’alumne.</tspan></text>
+<text data-box="760 424 468 77" x="769" y="453" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="769" y="453">El registre no explica els motius.</tspan> <tspan x="769" y="481">Abans de valorar l’interès, parleu</tspan> <tspan x="769" y="509">amb l’alumne.</tspan></text>
 <rect rx="8" x="80" y="584" width="1120" height="66" fill="#FCEDF2"/>
 <text x="101" y="627" data-width="1085" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Retorn revisat   "He vist dos lliuraments fora de termini. Què t’ha dificultat arribar-hi?"</text>
 </svg>

@@ -9,12 +9,12 @@
 <text x="104" y="320" data-width="446" font-family="Inter" font-size="22" font-weight="400" fill="#111111">"Respon a la mare de la Laia."</text>
 <line x1="523" y1="314" x2="692" y2="314" stroke="#075985" stroke-width="2"/>
 <circle cx="692" cy="314" r="6" fill="#075985"/>
-<text x="718" y="320" data-width="480" font-family="Inter" font-size="22" font-weight="700" fill="#075985">Nom propi</text>
+<text data-box="709 290 219 52" x="718" y="320" data-width="201" font-family="Inter" font-size="22" font-weight="700" fill="#075985">Nom propi</text>
 <text x="718" y="355" data-width="495" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Reformuleu la tasca en termes generals.</text>
 <text x="104" y="427" data-width="446" font-family="Inter" font-size="22" font-weight="400" fill="#111111">"Explica les absències mèdiques."</text>
 <line x1="523" y1="421" x2="692" y2="421" stroke="#075985" stroke-width="2"/>
 <circle cx="692" cy="421" r="6" fill="#075985"/>
-<text x="718" y="427" data-width="480" font-family="Inter" font-size="22" font-weight="700" fill="#075985">Dades de salut</text>
+<text data-box="709 397 219 52" x="718" y="427" data-width="201" font-family="Inter" font-size="22" font-weight="700" fill="#075985">Dades de salut</text>
 <text x="718" y="462" data-width="495" font-family="Inter" font-size="19" font-weight="400" fill="#111111">No calen per proposar una reunió.</text>
 <rect x="108" y="503" width="43" height="54" fill="#075985"/>
 <rect x="110" y="505" width="39" height="50" fill="#FFFFFF"/>
@@ -24,6 +24,6 @@
 <text x="174" y="534" data-width="344" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Correu_2nB.png</text>
 <line x1="523" y1="528" x2="692" y2="528" stroke="#075985" stroke-width="2"/>
 <circle cx="692" cy="528" r="6" fill="#075985"/>
-<text x="718" y="534" data-width="480" font-family="Inter" font-size="22" font-weight="700" fill="#075985">Captura adjunta</text>
+<text data-box="709 504 219 52" x="718" y="534" data-width="201" font-family="Inter" font-size="22" font-weight="700" fill="#075985">Captura adjunta</text>
 <text x="718" y="569" data-width="495" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Traieu-la. Pot mostrar el remitent i el grup.</text>
 </svg>

@@ -2,9 +2,9 @@
 <title>M5, D31</title>
 <desc>Identifiqueu què s’ha de poder mostrar després de definir l’objectiu, provar la interacció, exportar l’esborrany i revisar els drets.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Prepareu una pregunta interactiva sobre evaporació. Recolliu una prova de cada pas.</text>
-<text x="80" y="213" data-width="322" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Pas</text>
-<text x="401" y="213" data-width="414" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Acció</text>
-<text x="862" y="213" data-width="320" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Evidència</text>
+<text data-box="71 182 89 54" x="80" y="213" data-width="71" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Pas</text>
+<text data-box="392 182 120 54" x="401" y="213" data-width="102" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Acció</text>
+<text data-box="853 182 155 54" x="862" y="213" data-width="137" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Evidència</text>
 <line x1="80" y1="244" x2="1200" y2="244" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="104" cy="287" r="21" fill="#881337"/>
 <text x="97" y="295" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">1</text>

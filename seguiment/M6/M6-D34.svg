@@ -6,7 +6,7 @@
 <rect rx="8" x="80" y="244" width="535" height="140" fill="#F4F4F4"/>
 <text x="100" y="287" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="100" y="287">"Fes que la fitxa de la font sigui</tspan> <tspan x="100" y="317">més atractiva i fàcil de seguir."</tspan></text>
 <text x="80" y="433" data-width="535" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Resposta simulada</text>
-<text x="80" y="478" data-width="536" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="478">"Trieu un color per a cada got.</tspan> <tspan x="80" y="508">Copieu les dues dades i completeu</tspan> <tspan x="80" y="538">la mateixa frase."</tspan></text>
+<text data-box="71 448 554 79" x="80" y="478" data-width="536" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="478">"Trieu un color per a cada got.</tspan> <tspan x="80" y="508">Copieu les dues dades i completeu</tspan> <tspan x="80" y="538">la mateixa frase."</tspan></text>
 <text x="660" y="212" data-width="539" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">B. Decisió sobre la recerca</text>
 <rect rx="8" x="660" y="244" width="535" height="140" fill="#FFF0F4"/>
 <text x="680" y="287" data-width="505" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="680" y="287">"Mantén la comparació de dades.</tspan> <tspan x="680" y="317">Deixa que el grup triï quins dies vol</tspan> <tspan x="680" y="347">comparar i en justifiqui la tria."</tspan></text>

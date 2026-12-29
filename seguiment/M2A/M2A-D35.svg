@@ -2,7 +2,7 @@
 <title>M2A, D35</title>
 <desc>Compareu errors de context, de precisió, de format i d’abast per decidir quan convé obrir una conversa nova.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Identifiqueu el problema que es repeteix i proveu la intervenció corresponent.</text>
-<text x="80" y="222" data-width="381" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Símptoma</text>
+<text data-box="71 191 169 54" x="80" y="222" data-width="151" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Símptoma</text>
 <text x="495" y="222" data-width="287" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Intervenció</text>
 <text x="808" y="222" data-width="390" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Què escriuríeu?</text>
 <line x1="80" y1="255" x2="1200" y2="255" stroke="#D4D4D4" stroke-width="2"/>
@@ -11,7 +11,7 @@
 <text x="493" y="314" data-width="280" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Conversa nova</text>
 <text x="808" y="300" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="808" y="300">Enganxeu només l’avís vigent</tspan> <tspan x="808" y="328">i la tasca que ha de fer.</tspan></text>
 <line x1="80" y1="355" x2="1200" y2="355" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="400" data-width="374" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="400">Canvia "abans del 5"</tspan> <tspan x="80" y="428">per "fins al 5".</tspan></text>
+<text data-box="71 371 392 52" x="80" y="400" data-width="374" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="400">Canvia "abans del 5"</tspan> <tspan x="80" y="428">per "fins al 5".</tspan></text>
 <rect x="472" y="374" width="284" height="64" fill="#F2F4F4"/>
 <text x="493" y="414" data-width="280" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Precisió</text>
 <text x="808" y="400" data-width="397" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="808" y="400">"Copia literalment el termini</tspan> <tspan x="808" y="428">de lliurament."</tspan></text>

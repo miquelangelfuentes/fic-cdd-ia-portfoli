@@ -6,7 +6,7 @@
 <rect rx="6" x="82" y="192" width="420" height="361" fill="#FAEDFB"/>
 <text x="106" y="234" data-width="374" font-family="Inter" font-size="19" font-weight="700" fill="#A21CAF">Pla professional</text>
 <text x="106" y="294" data-width="370" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Estalvieu fins a</text>
-<text x="106" y="380" data-width="374" font-family="Inter" font-size="67" font-weight="700" fill="#A21CAF">5 hores</text>
+<text data-box="97 305 392 97" x="106" y="380" data-width="374" font-family="Inter" font-size="67" font-weight="700" fill="#A21CAF">5 hores</text>
 <text x="106" y="424" data-width="369" font-family="Inter" font-size="26" font-weight="700" fill="#111111">cada setmana</text>
 <line x1="107" y1="454" x2="475" y2="454" stroke="#A21CAF" stroke-width="2"/>
 <text x="108" y="501" data-width="366" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Prepareu les classes amb IA.</text>

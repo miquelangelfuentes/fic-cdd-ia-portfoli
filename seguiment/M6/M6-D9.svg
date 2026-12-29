@@ -13,7 +13,7 @@
 <line x1="588" y1="296" x2="685" y2="296" stroke="#B45309" stroke-width="3"/>
 <line x1="685" y1="296" x2="674" y2="303" stroke="#B45309" stroke-width="3"/>
 <line x1="685" y1="296" x2="674" y2="289" stroke="#B45309" stroke-width="3"/>
-<text x="730" y="283" data-width="465" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Trepig</text>
+<text data-box="721 253 143 49" x="730" y="283" data-width="125" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Trepig</text>
 <text x="730" y="319" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="730" y="319">Compteu quantes persones hi</tspan> <tspan x="730" y="347">passen durant el mateix esbarjo.</tspan></text>
 <circle cx="100" cy="431" r="10" fill="#111111"/>
 <line x1="113" y1="431" x2="118" y2="431" stroke="#111111" stroke-width="2"/>
@@ -31,7 +31,7 @@
 <line x1="588" y1="439" x2="685" y2="439" stroke="#B45309" stroke-width="3"/>
 <line x1="685" y1="439" x2="674" y2="446" stroke="#B45309" stroke-width="3"/>
 <line x1="685" y1="439" x2="674" y2="432" stroke="#B45309" stroke-width="3"/>
-<text x="730" y="426" data-width="465" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Humitat</text>
+<text data-box="721 396 143 49" x="730" y="426" data-width="125" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Humitat</text>
 <text x="730" y="462" data-width="475" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="730" y="462">Compareu la humitat de les dues</tspan> <tspan x="730" y="490">zones a la mateixa hora.</tspan></text>
 <line x1="80" y1="539" x2="1200" y2="539" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="590" data-width="260" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">Fil conductor</text>

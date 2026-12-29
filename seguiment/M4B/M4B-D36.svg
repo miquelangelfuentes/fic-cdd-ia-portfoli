@@ -63,7 +63,7 @@
 <text x="748" y="277" data-width="436" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Resultats de la cerca</text>
 <line x1="662" y1="293" x2="1193" y2="293" stroke="#D4D4D4" stroke-width="1"/>
 <circle cx="689" cy="314" r="6" fill="#111111"/>
-<text x="712" y="319" data-width="469" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Document original</text>
+<text data-box="703 292 289 47" x="712" y="319" data-width="271" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Document original</text>
 <circle cx="689" cy="351" r="6" fill="#9D174D"/>
 <text x="712" y="356" data-width="469" font-family="Inter" font-size="19" font-weight="700" fill="#9D174D">Còpia que altera una dada</text>
 <circle cx="689" cy="388" r="6" fill="#111111"/>

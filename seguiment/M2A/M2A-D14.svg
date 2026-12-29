@@ -22,7 +22,7 @@
 <line x1="95" y1="411" x2="114" y2="411" stroke="#D4D4D4" stroke-width="3"/>
 <text x="168" y="402" data-width="304" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Text de ciències</text>
 <text x="473" y="392" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="473" y="392">Prepara una pregunta</tspan> <tspan x="473" y="420">sobre la mitosi.</tspan></text>
-<text x="863" y="392" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="863" y="392">Es pot respondre amb</tspan> <tspan x="863" y="420">el text?</tspan></text>
+<text data-box="854 363 361 52" x="863" y="392" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="863" y="392">Es pot respondre amb</tspan> <tspan x="863" y="420">el text?</tspan></text>
 <line x1="80" y1="448" x2="1200" y2="448" stroke="#D4D4D4" stroke-width="2"/>
 <rect x="102" y="467" width="43" height="54" fill="#3730A3"/>
 <rect x="104" y="469" width="39" height="50" fill="#FFFFFF"/>
@@ -42,6 +42,6 @@
 <rect x="90" y="593" width="28" height="10" fill="#3730A3"/>
 <rect x="90" y="611" width="40" height="10" fill="#3730A3"/>
 <text x="168" y="604" data-width="304" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Respostes anònimes</text>
-<text x="473" y="594" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="473" y="594">Agrupa les respostes</tspan> <tspan x="473" y="622">per temes.</tspan></text>
+<text data-box="464 565 381 52" x="473" y="594" data-width="363" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="473" y="594">Agrupa les respostes</tspan> <tspan x="473" y="622">per temes.</tspan></text>
 <text x="863" y="594" data-width="343" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="863" y="594">Comproveu el recompte</tspan> <tspan x="863" y="622">amb les respostes inicials.</tspan></text>
 </svg>

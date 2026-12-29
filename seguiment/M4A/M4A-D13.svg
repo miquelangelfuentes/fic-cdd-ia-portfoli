@@ -17,11 +17,11 @@
 <rect x="223" y="407" width="250" height="47" fill="#111111"/>
 <text x="492" y="326" data-width="168" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">+18 %</text>
 <text x="248" y="439" data-width="201" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">Fins a −20 %</text>
-<text x="80" y="309" data-width="310" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Deures</text>
-<text x="80" y="340" data-width="270" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Amb IA</text>
+<text data-box="71 279 121 52" x="80" y="309" data-width="103" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Deures</text>
+<text data-box="71 312 121 49" x="80" y="340" data-width="103" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Amb IA</text>
 <text x="80" y="425" data-width="135" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Examen</text>
 <text x="80" y="456" data-width="140" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Sense IA</text>
 <text x="816" y="221" data-width="395" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Com llegim les dades?</text>
-<text x="816" y="280" data-width="387" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="816" y="280">Als deures, l’alumnat obtenia</tspan> <tspan x="816" y="308">notes més altes i acabava</tspan> <tspan x="816" y="336">abans.</tspan></text>
+<text data-box="807 251 405 77" x="816" y="280" data-width="387" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="816" y="280">Als deures, l’alumnat obtenia</tspan> <tspan x="816" y="308">notes més altes i acabava</tspan> <tspan x="816" y="336">abans.</tspan></text>
 <text x="816" y="403" data-width="390" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="816" y="403">Als exàmens, les notes van</tspan> <tspan x="816" y="431">arribar a baixar un 20 %.</tspan> <tspan x="816" y="459">És el descens màxim citat.</tspan></text>
 </svg>

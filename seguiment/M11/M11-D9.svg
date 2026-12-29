@@ -22,7 +22,7 @@
 <text x="638" y="214" data-width="558" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Drets fonamentals</text>
 <text x="638" y="258" data-width="560" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="638" y="258">Protegiu la privadesa. Utilitzeu un exemple fictici</tspan> <tspan x="638" y="285">si l’eina no està autoritzada per tractar dades reals.</tspan></text>
 <line x1="80" y1="314" x2="1200" y2="314" stroke="#D4D4D4" stroke-width="2"/>
-<text x="209" y="390" data-width="393" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="209" y="390">"Puc demanar que reviseu</tspan> <tspan x="209" y="418">la nota?"</tspan></text>
+<text data-box="200 361 411 52" x="209" y="390" data-width="393" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="209" y="390">"Puc demanar que reviseu</tspan> <tspan x="209" y="418">la nota?"</tspan></text>
 <text x="638" y="361" data-width="558" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Principis democràtics</text>
 <text x="638" y="405" data-width="560" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="638" y="405">Mostreu com s’ha aplicat la rúbrica i oferiu una via</tspan> <tspan x="638" y="432">per demanar una segona lectura.</tspan></text>
 <line x1="80" y1="461" x2="1200" y2="461" stroke="#D4D4D4" stroke-width="2"/>

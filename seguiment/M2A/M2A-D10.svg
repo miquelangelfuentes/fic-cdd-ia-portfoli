@@ -5,12 +5,12 @@
 <rect x="80" y="205" width="671" height="413" rx="8" fill="#D4D4D4"/>
 <rect x="82" y="207" width="667" height="409" rx="6" fill="#FFFFFF"/>
 <rect x="80" y="205" width="671" height="48" rx="8" fill="#2563EB"/>
-<text x="95" y="237" data-width="651" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Conversa simulada</text>
+<text data-box="86 208 250 50" x="95" y="237" data-width="232" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Conversa simulada</text>
 <rect x="247" y="286" width="475" height="91" rx="8" fill="#EEF4FF"/>
 <text x="268" y="320" data-width="434" font-family="Inter" font-size="19" font-weight="700" fill="#2563EB">Entrada del docent</text>
 <text x="268" y="355" data-width="440" font-family="Inter" font-size="23" font-weight="400" fill="#111111">"Explica la fotosíntesi."</text>
 <rect x="106" y="412" width="607" height="175" rx="8" fill="#F4F4F4"/>
-<text x="125" y="451" data-width="566" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Resposta del model</text>
+<text data-box="116 424 236 47" x="125" y="451" data-width="218" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Resposta del model</text>
 <text x="125" y="493" data-width="576" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="125" y="493">"Les plantes fan servir la llum per fabricar</tspan> <tspan x="125" y="523">sucres a partir d’aigua i diòxid de carboni.</tspan> <tspan x="125" y="553">En aquest procés alliberen oxigen."</tspan></text>
 <text x="816" y="236" data-width="383" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">Què heu concretat?</text>
 <text x="816" y="285" data-width="381" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El tema i la tasca d’explicar-lo.</text>

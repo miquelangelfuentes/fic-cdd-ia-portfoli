@@ -3,7 +3,7 @@
 <desc>Dos fragments de la font delimiten qui va intervenir i quan. Corregiu una generalització sense perdre la comparació entre sessions.</desc>
 <rect rx="8" x="80" y="185" width="664" height="254" fill="#D4D4D4"/>
 <rect rx="8" x="82" y="187" width="660" height="250" fill="#FFFFFF"/>
-<text x="103" y="228" data-width="596" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Font original</text>
+<text data-box="94 199 178 48" x="103" y="228" data-width="160" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Font original</text>
 <text x="103" y="276" data-width="620" font-family="Inter" font-size="24" font-weight="400" fill="#111111"><tspan x="103" y="276">"A la segona sessió van intervenir més alumnes</tspan> <tspan x="103" y="313">del grup de 2n que a la primera."</tspan></text>
 <line x1="104" y1="338" x2="721" y2="338" stroke="#D4D4D4" stroke-width="2"/>
 <text x="103" y="391" data-width="225" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Resposta de la IA</text>
@@ -14,6 +14,6 @@
 <text x="818" y="222" data-width="381" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">Retorn del company</text>
 <text x="818" y="275" data-width="384" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="818" y="275">"Recupera la comparació.</tspan> <tspan x="818" y="305">Van parlar més alumnes.</tspan> <tspan x="818" y="335">De quin grup i de quina</tspan> <tspan x="818" y="365">sessió parles?"</tspan></text>
 <rect rx="8" x="80" y="483" width="1120" height="128" fill="#F4F4F4"/>
-<text x="104" y="533" data-width="264" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">Text revisat</text>
+<text data-box="95 502 210 50" x="104" y="533" data-width="192" font-family="Inter" font-size="23" font-weight="700" fill="#0E7C80">Text revisat</text>
 <text x="318" y="528" data-width="840" font-family="Inter" font-size="24" font-weight="700" fill="#111111"><tspan x="318" y="528">A la segona sessió van intervenir més alumnes del grup de 2n</tspan> <tspan x="318" y="568">que a la primera.</tspan></text>
 </svg>

@@ -6,7 +6,7 @@
 <rect x="80" y="254" width="26" height="18" fill="#6D28D9"/>
 <text x="120" y="270" data-width="218" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Preparació</text>
 <rect x="322" y="254" width="26" height="18" fill="#111111"/>
-<text x="362" y="270" data-width="280" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Revisió</text>
+<text data-box="353 242 111 46" x="362" y="270" data-width="93" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Revisió</text>
 <text x="80" y="355" data-width="142" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Sense IA</text>
 <rect x="223" y="322" width="300" height="49" fill="#6D28D9"/>
 <rect x="523" y="322" width="100" height="49" fill="#111111"/>

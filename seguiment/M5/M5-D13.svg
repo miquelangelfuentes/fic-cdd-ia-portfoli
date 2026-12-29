@@ -13,7 +13,7 @@
 <line x1="605" y1="216" x2="594" y2="223" stroke="#C026D3" stroke-width="3"/>
 <line x1="605" y1="216" x2="594" y2="209" stroke="#C026D3" stroke-width="3"/>
 <text x="527" y="199" data-width="60" font-family="Inter" font-size="19" font-weight="700" fill="#C026D3">Sí</text>
-<text x="641" y="223" data-width="554" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Consulteu la font</text>
+<text data-box="632 192 360 54" x="641" y="223" data-width="342" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Consulteu la font</text>
 <text x="641" y="266" data-width="561" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="641" y="266">Busqueu la definició d’evaporació en una</tspan> <tspan x="641" y="294">font científica i conserveu-ne l’enllaç.</tspan></text>
 <circle cx="105" cy="359" r="21" fill="#C026D3"/>
 <text x="98" y="366" data-width="36" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">2</text>

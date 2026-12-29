@@ -6,23 +6,23 @@
 <rect rx="8" x="80" y="254" width="545" height="345" fill="#D4D4D4"/>
 <rect rx="6" x="82" y="256" width="541" height="341" fill="#FFFFFF"/>
 <line x1="128" y1="273" x2="128" y2="576" stroke="#C2410C" stroke-width="2"/>
-<text x="157" y="313" data-width="450" font-family="Inter" font-size="23" font-weight="400" fill="#111111">"Penso que…"</text>
+<text data-box="148 282 332 50" x="157" y="313" data-width="314" font-family="Inter" font-size="23" font-weight="400" fill="#111111">"Penso que…"</text>
 <line x1="154" y1="357" x2="598" y2="357" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="680" cy="308" r="17" fill="#C2410C"/>
 <text x="674" y="315" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">1</text>
-<text x="723" y="314" data-width="476" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Afirmació</text>
+<text data-box="714 284 166 49" x="723" y="314" data-width="148" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Afirmació</text>
 <text x="723" y="355" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quin organisme has triat?</text>
 <text x="157" y="413" data-width="450" font-family="Inter" font-size="23" font-weight="400" fill="#111111">"Al text hi diu que…"</text>
 <line x1="154" y1="457" x2="598" y2="457" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="680" cy="408" r="17" fill="#C2410C"/>
 <text x="674" y="415" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">2</text>
-<text x="723" y="414" data-width="476" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Evidència</text>
+<text data-box="714 384 166 49" x="723" y="414" data-width="148" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Evidència</text>
 <text x="723" y="455" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quina acció descriu la lectura?</text>
 <text x="157" y="513" data-width="450" font-family="Inter" font-size="23" font-weight="400" fill="#111111">"Això ho demostra perquè…"</text>
 <line x1="154" y1="557" x2="598" y2="557" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="680" cy="508" r="17" fill="#C2410C"/>
 <text x="674" y="515" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
-<text x="723" y="514" data-width="476" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Raonament</text>
+<text data-box="714 484 166 49" x="723" y="514" data-width="148" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Raonament</text>
 <text x="723" y="555" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Com es relaciona amb la definició?</text>
 <text x="666" y="210" data-width="535" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Preguntes per revisar el text</text>
 </svg>

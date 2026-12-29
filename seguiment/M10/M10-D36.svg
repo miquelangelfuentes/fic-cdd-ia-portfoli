@@ -22,7 +22,7 @@
 <text x="1075" y="335" data-width="110" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Ona</text>
 <circle cx="104" cy="443" r="20" fill="#15803D"/>
 <text x="96" y="450" data-width="35" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">B</text>
-<text x="149" y="450" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="149" y="450">"Mantenim el rol fins que acaba</tspan> <tspan x="149" y="480">el projecte."</tspan></text>
+<text data-box="140 420 505 53" x="149" y="450" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="149" y="450">"Mantenim el rol fins que acaba</tspan> <tspan x="149" y="480">el projecte."</tspan></text>
 <rect x="660" y="411" width="151" height="64" fill="#15803D"/>
 <rect x="662" y="413" width="147" height="60" fill="#15803D"/>
 <text x="705" y="452" data-width="110" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">Aina</text>

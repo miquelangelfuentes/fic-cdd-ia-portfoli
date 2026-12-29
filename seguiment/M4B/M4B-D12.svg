@@ -25,5 +25,5 @@
 <rect rx="8" x="689" y="249" width="481" height="89" fill="#FAEDFB"/>
 <text x="709" y="284" data-width="450" font-family="Inter" font-size="22" font-weight="700" fill="#111111"><tspan x="709" y="284">"A quina hora surt l’autocar</tspan> <tspan x="709" y="314">de la visita al museu?"</tspan></text>
 <text x="687" y="391" data-width="477" font-family="Inter" font-size="21" font-weight="700" fill="#A21CAF">Què pressuposa la pregunta?</text>
-<text x="687" y="435" data-width="484" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="687" y="435">Que hi haurà un autocar. Demaneu</tspan> <tspan x="687" y="463">si la circular especifica el transport</tspan> <tspan x="687" y="491">i feu que citi el passatge.</tspan></text>
+<text data-box="678 406 502 77" x="687" y="435" data-width="484" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="687" y="435">Que hi haurà un autocar. Demaneu</tspan> <tspan x="687" y="463">si la circular especifica el transport</tspan> <tspan x="687" y="491">i feu que citi el passatge.</tspan></text>
 </svg>

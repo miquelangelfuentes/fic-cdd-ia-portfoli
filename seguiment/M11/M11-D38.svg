@@ -4,7 +4,7 @@
 <text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Intercanvieu les fitxes. Demaneu un exemple abans de proposar un canvi d’etiqueta o d’explicació.</text>
 <text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Quina part de la redacció voldríeu assumir la pròxima vegada? Justifiqueu la tria.</text>
 <text x="80" y="210" data-width="520" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Declaració inicial</text>
-<text x="80" y="267" data-width="507" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="80" y="267">"He revisat el text que m’ha donat</tspan> <tspan x="80" y="298">l’eina."</tspan></text>
+<text data-box="71 236 525 55" x="80" y="267" data-width="507" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="80" y="267">"He revisat el text que m’ha donat</tspan> <tspan x="80" y="298">l’eina."</tspan></text>
 <text x="80" y="370" data-width="467" font-family="Inter" font-size="24" font-weight="700" fill="#111111">Amb suport de la IA</text>
 <line x1="78" y1="360" x2="337" y2="360" stroke="#C026D3" stroke-width="4"/>
 <line x1="213" y1="386" x2="213" y2="443" stroke="#C026D3" stroke-width="3"/>
@@ -19,7 +19,7 @@
 <circle cx="683" cy="233" r="4" fill="#FFFFFF"/>
 <line x1="642" y1="258" x2="635" y2="272" stroke="#C026D3" stroke-width="5"/>
 <line x1="635" y1="272" x2="659" y2="257" stroke="#C026D3" stroke-width="5"/>
-<text x="737" y="232" data-width="456" font-family="Inter" font-size="22" font-weight="700" fill="#111111"><tspan x="737" y="232">"Qui va redactar la primera</tspan> <tspan x="737" y="262">versió?"</tspan></text>
+<text data-box="728 202 474 53" x="737" y="232" data-width="456" font-family="Inter" font-size="22" font-weight="700" fill="#111111"><tspan x="737" y="232">"Qui va redactar la primera</tspan> <tspan x="737" y="262">versió?"</tspan></text>
 <rect rx="8" x="623" y="340" width="82" height="52" fill="#111111"/>
 <circle cx="645" cy="366" r="4" fill="#FFFFFF"/>
 <circle cx="664" cy="366" r="4" fill="#FFFFFF"/>

@@ -15,14 +15,14 @@
 <rect rx="8" x="102" y="339" width="465" height="140" fill="#FCEDF2"/>
 <text x="125" y="389" data-width="402" font-family="Inter" font-size="24" font-weight="700" fill="#111111">"Entenc com et sents.</text>
 <text x="125" y="438" data-width="431" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Sempre seré aquí per a tu."</text>
-<text x="704" y="234" data-width="439" font-family="Inter" font-size="24" font-weight="700" fill="#BE185D">"Entenc"</text>
-<text x="704" y="278" data-width="504" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="704" y="278">Pot semblar que el bot coneix el cas.</tspan> <tspan x="704" y="306">Què sap del que ha passat abans</tspan> <tspan x="704" y="334">d’aquesta conversa?</tspan></text>
+<text data-box="695 202 153 55" x="704" y="234" data-width="135" font-family="Inter" font-size="24" font-weight="700" fill="#BE185D">"Entenc"</text>
+<text data-box="695 249 522 77" x="704" y="278" data-width="504" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="704" y="278">Pot semblar que el bot coneix el cas.</tspan> <tspan x="704" y="306">Què sap del que ha passat abans</tspan> <tspan x="704" y="334">d’aquesta conversa?</tspan></text>
 <line x1="572" y1="382" x2="625" y2="382" stroke="#BE185D" stroke-width="3"/>
 <line x1="625" y1="382" x2="625" y2="228" stroke="#BE185D" stroke-width="3"/>
 <line x1="625" y1="228" x2="682" y2="228" stroke="#BE185D" stroke-width="3"/>
 <circle cx="572" cy="382" r="6" fill="#BE185D"/>
-<text x="704" y="393" data-width="439" font-family="Inter" font-size="24" font-weight="700" fill="#BE185D">"Sempre"</text>
-<text x="704" y="437" data-width="504" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="704" y="437">Pot suggerir una disponibilitat</tspan> <tspan x="704" y="465">permanent. Què passa si el servei</tspan> <tspan x="704" y="493">deixa de funcionar?</tspan></text>
+<text data-box="695 361 153 55" x="704" y="393" data-width="135" font-family="Inter" font-size="24" font-weight="700" fill="#BE185D">"Sempre"</text>
+<text data-box="695 408 522 77" x="704" y="437" data-width="504" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="704" y="437">Pot suggerir una disponibilitat</tspan> <tspan x="704" y="465">permanent. Què passa si el servei</tspan> <tspan x="704" y="493">deixa de funcionar?</tspan></text>
 <line x1="572" y1="431" x2="648" y2="431" stroke="#BE185D" stroke-width="3"/>
 <line x1="648" y1="431" x2="648" y2="387" stroke="#BE185D" stroke-width="3"/>
 <line x1="648" y1="387" x2="682" y2="387" stroke="#BE185D" stroke-width="3"/>

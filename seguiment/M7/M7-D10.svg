@@ -2,7 +2,7 @@
 <title>M7, D10</title>
 <desc>Tres recorreguts mantenen la mateixa base d’accés. Una ajuda temporal es revisa i un sistema de comunicació es manté mentre calgui.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">La intensitat depèn de la necessitat observada i de la valoració educativa. Els exemples són orientatius.</text>
-<text x="80" y="213" data-width="440" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Mesura</text>
+<text data-box="71 182 137 50" x="80" y="213" data-width="119" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Mesura</text>
 <text x="510" y="213" data-width="681" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Suport al llarg de la lectura</text>
 <line x1="80" y1="250" x2="1200" y2="250" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="290" data-width="410" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Universal</text>

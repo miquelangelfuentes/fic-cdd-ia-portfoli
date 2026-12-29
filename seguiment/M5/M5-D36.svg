@@ -23,6 +23,6 @@
 <text x="691" y="263" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="691" y="263">La pista ajuda a pensar o ja revela</tspan> <tspan x="691" y="291">la solució? Reescriviu-la.</tspan></text>
 <text x="691" y="349" data-width="505" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Permisos del codi</text>
 <text x="691" y="392" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="691" y="392">Comproveu el repositori amb un compte</tspan> <tspan x="691" y="420">que no sigui el del propietari.</tspan></text>
-<text x="691" y="478" data-width="505" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Accés al lloc</text>
+<text data-box="682 447 246 54" x="691" y="478" data-width="228" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Accés al lloc</text>
 <text x="691" y="521" data-width="516" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="691" y="521">Obriu el web com a destinatari. Reviseu</tspan> <tspan x="691" y="549">la interacció i els crèdits.</tspan></text>
 </svg>

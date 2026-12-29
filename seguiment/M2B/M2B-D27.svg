@@ -33,7 +33,7 @@
 <line x1="612" y1="330" x2="622" y2="319" stroke="#0F766E" stroke-width="3"/>
 <text x="644" y="334" data-width="529" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Adjunteu només la guia de setembre.</text>
 <line x1="603" y1="382" x2="1171" y2="382" stroke="#D4D4D4" stroke-width="2"/>
-<text x="601" y="439" data-width="573" font-family="Inter" font-size="22" font-weight="700" fill="#0F766E">B. Explicar el canvi</text>
+<text data-box="592 409 256 52" x="601" y="439" data-width="238" font-family="Inter" font-size="22" font-weight="700" fill="#0F766E">B. Explicar el canvi</text>
 <text x="601" y="486" data-width="557" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Què ha canviat entre setembre i gener?</text>
 <rect x="602" y="526" width="24" height="24" fill="#0F766E"/>
 <rect x="604" y="528" width="20" height="20" fill="#FFFFFF"/>

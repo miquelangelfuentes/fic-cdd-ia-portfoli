@@ -24,7 +24,7 @@
 <line x1="673" y1="338" x2="707" y2="338" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="673" y1="350" x2="695" y2="350" stroke="#D4D4D4" stroke-width="3"/>
 <text x="748" y="325" data-width="413" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Cas B. Primer esborrany</text>
-<text x="748" y="367" data-width="427" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="748" y="367">La IA escriu el text. L’alumne</tspan> <tspan x="748" y="395">canvia el títol.</tspan></text>
+<text data-box="739 338 445 52" x="748" y="367" data-width="427" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="748" y="367">La IA escriu el text. L’alumne</tspan> <tspan x="748" y="395">canvia el títol.</tspan></text>
 <line x1="663" y1="442" x2="1188" y2="442" stroke="#D4D4D4" stroke-width="2"/>
 <text x="663" y="495" data-width="530" font-family="Inter" font-size="22" font-weight="700" fill="#111111">La tasca demanava redactar?</text>
 <text x="663" y="540" data-width="522" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="663" y="540">Reviseu si hi ha proves suficients per</tspan> <tspan x="663" y="568">valorar l’escriptura de l’alumne.</tspan></text>

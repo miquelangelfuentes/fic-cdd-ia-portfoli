@@ -30,15 +30,15 @@
 <rect rx="8" x="111" y="544" width="288" height="46" fill="#9F1239"/>
 <text x="130" y="575" data-width="255" font-family="Inter" font-size="20" font-weight="700" fill="#FFFFFF">Comprova la resposta</text>
 <svg x="658" y="206" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide glasses</title><circle cx="6" cy="15" r="4"/><circle cx="18" cy="15" r="4"/><path d="M14 15a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/><path d="M2.5 13 5 7c.7-1.3 1.4-2 3-2"/><path d="M21.5 13 19 7c-.7-1.3-1.5-2-3-2"/></svg>
-<text x="712" y="229" data-width="492" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Visió</text>
+<text data-box="703 199 177 49" x="712" y="229" data-width="159" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Visió</text>
 <text x="712" y="265" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Text ampliable amb bon contrast.</text>
 <svg x="658" y="309" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide ear</title><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></svg>
-<text x="712" y="332" data-width="492" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Audició</text>
+<text data-box="703 302 177 49" x="712" y="332" data-width="159" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Audició</text>
 <text x="712" y="368" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="712" y="368">Transcripció de l’àudio i subtítols</tspan> <tspan x="712" y="396">si el recurs inclou vídeo.</tspan></text>
 <svg x="658" y="412" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide move-horizontal</title><path d="m18 8 4 4-4 4"/><path d="M2 12h20"/><path d="m6 8-4 4 4 4"/></svg>
-<text x="712" y="435" data-width="492" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Mobilitat</text>
-<text x="712" y="471" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="712" y="471">Controls que es poden activar</tspan> <tspan x="712" y="499">amb el teclat.</tspan></text>
+<text data-box="703 405 177 49" x="712" y="435" data-width="159" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Mobilitat</text>
+<text data-box="703 442 498 52" x="712" y="471" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="712" y="471">Controls que es poden activar</tspan> <tspan x="712" y="499">amb el teclat.</tspan></text>
 <svg x="658" y="515" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide puzzle</title><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg>
-<text x="712" y="538" data-width="492" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Comprensió</text>
+<text data-box="703 508 177 49" x="712" y="538" data-width="159" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Comprensió</text>
 <text x="712" y="574" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="712" y="574">Una pregunta concreta i opcions</tspan> <tspan x="712" y="602">amb frases curtes.</tspan></text>
 </svg>

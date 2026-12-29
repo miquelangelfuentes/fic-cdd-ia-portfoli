@@ -71,6 +71,6 @@
 <text x="583" y="475" data-width="112" font-family="Inter" font-size="26" font-weight="700" fill="#FFFFFF">B</text>
 <text x="741" y="254" data-width="462" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">A   Seguir recte</text>
 <text x="741" y="299" data-width="470" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="741" y="299">Hi ha tres persones al pas de</tspan> <tspan x="741" y="329">vianants. Qui queda protegit?</tspan></text>
-<text x="741" y="415" data-width="456" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">B   Desviar-se</text>
-<text x="741" y="463" data-width="466" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="741" y="463">El cotxe impacta contra una</tspan> <tspan x="741" y="493">barrera i posa en risc la persona</tspan> <tspan x="741" y="523">que hi viatja.</tspan></text>
+<text data-box="732 384 212 50" x="741" y="415" data-width="194" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">B   Desviar-se</text>
+<text data-box="732 433 484 79" x="741" y="463" data-width="466" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="741" y="463">El cotxe impacta contra una</tspan> <tspan x="741" y="493">barrera i posa en risc la persona</tspan> <tspan x="741" y="523">que hi viatja.</tspan></text>
 </svg>

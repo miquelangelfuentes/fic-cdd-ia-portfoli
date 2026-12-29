@@ -23,5 +23,5 @@
 <text x="742" y="246" data-width="428" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Frase que cal revisar</text>
 <text x="742" y="307" data-width="433" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="742" y="307">"Entre els dies 2 i 3, el volum</tspan> <tspan x="742" y="338">baixa 30 mL."</tspan></text>
 <text x="742" y="424" data-width="432" font-family="Inter" font-size="22" font-weight="700" fill="#0369A1">Corregiu la resposta</text>
-<text x="742" y="481" data-width="435" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="742" y="481">Citeu els dos valors que heu</tspan> <tspan x="742" y="509">comparat. Expliqueu quin interval</tspan> <tspan x="742" y="537">ha confós el model.</tspan></text>
+<text data-box="733 452 453 77" x="742" y="481" data-width="435" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="742" y="481">Citeu els dos valors que heu</tspan> <tspan x="742" y="509">comparat. Expliqueu quin interval</tspan> <tspan x="742" y="537">ha confós el model.</tspan></text>
 </svg>

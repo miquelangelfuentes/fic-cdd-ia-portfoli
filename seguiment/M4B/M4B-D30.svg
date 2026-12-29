@@ -27,7 +27,7 @@
 <text x="704" y="269" data-width="503" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="704" y="269">Localitzeu qui va enregistrar el vídeo.</tspan> <tspan x="704" y="297">És la persona que l’ha publicat?</tspan></text>
 <line x1="596" y1="281" x2="675" y2="223" stroke="#9D174D" stroke-width="2"/>
 <circle cx="675" cy="223" r="6" fill="#9D174D"/>
-<text x="704" y="358" data-width="490" font-family="Inter" font-size="22" font-weight="700" fill="#9D174D">Vídeo publicat</text>
+<text data-box="695 328 281 52" x="704" y="358" data-width="263" font-family="Inter" font-size="22" font-weight="700" fill="#9D174D">Vídeo publicat</text>
 <text x="704" y="398" data-width="503" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="704" y="398">Busqueu una versió anterior i contrasteu</tspan> <tspan x="704" y="426">la data i el lloc de l’enregistrament.</tspan></text>
 <line x1="596" y1="389" x2="675" y2="352" stroke="#9D174D" stroke-width="2"/>
 <circle cx="675" cy="352" r="6" fill="#9D174D"/>

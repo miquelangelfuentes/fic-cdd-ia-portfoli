@@ -58,7 +58,7 @@
 <line x1="694" y1="353" x2="755" y2="353" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="694" y1="364" x2="733" y2="364" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="783" y1="368" x2="825" y2="368" stroke="#581C87" stroke-width="3"/>
-<text x="845" y="342" data-width="350" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Retrat datat</text>
+<text data-box="836 312 172 49" x="845" y="342" data-width="154" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Retrat datat</text>
 <text x="845" y="381" data-width="344" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="845" y="381">Identitat, indumentària</tspan> <tspan x="845" y="408">i context de l’època</tspan></text>
 <text x="80" y="493" data-width="522" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="493">Hi ha moltes respostes possibles.</tspan> <tspan x="80" y="523">Observeu qui apareix i qui hi falta.</tspan></text>
 <text x="671" y="493" data-width="527" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="671" y="493">Contrasteu els detalls amb fonts d’arxiu.</tspan> <tspan x="671" y="521">La versemblança visual és insuficient.</tspan></text>

@@ -5,7 +5,7 @@
 <text x="80" y="225" data-width="554" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Exemple simulat</text>
 <rect x="80" y="255" width="533" height="142" rx="8" fill="#D4D4D4"/>
 <rect x="82" y="257" width="529" height="138" rx="6" fill="#FFFFFF"/>
-<text x="101" y="301" data-width="489" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Guia del centre</text>
+<text data-box="92 272 212 50" x="101" y="301" data-width="194" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Guia del centre</text>
 <text x="101" y="353" data-width="494" font-family="Inter" font-size="22" font-weight="400" fill="#111111">"La lectura en parella dura 15 minuts."</text>
 <text x="80" y="456" data-width="535" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Resposta de Gemini</text>
 <text x="80" y="501" data-width="555" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="80" y="501">"La sessió dura 15 minuts i millora</tspan> <tspan x="80" y="532">la comprensió de tot l’alumnat."</tspan></text>

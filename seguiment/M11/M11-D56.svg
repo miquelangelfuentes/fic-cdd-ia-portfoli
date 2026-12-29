@@ -5,8 +5,8 @@
 <text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">La tria és provisional. Quina prova o conversa us faria canviar una pràctica de lloc?</text>
 <text x="80" y="214" data-width="278" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Mostra el meu progrés?</text>
 <text x="388" y="214" data-width="791" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Respon a una necessitat de l’estratègia digital del centre?</text>
-<text x="399" y="270" data-width="330" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Encara no</text>
-<text x="829" y="270" data-width="300" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Sí</text>
+<text data-box="390 241 154 48" x="399" y="270" data-width="136" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Encara no</text>
+<text data-box="820 241 76 48" x="829" y="270" data-width="58" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Sí</text>
 <line x1="80" y1="291" x2="1200" y2="291" stroke="#111111" stroke-width="2"/>
 <line x1="342" y1="251" x2="342" y2="575" stroke="#111111" stroke-width="2"/>
 <line x1="766" y1="251" x2="766" y2="575" stroke="#111111" stroke-width="2"/>

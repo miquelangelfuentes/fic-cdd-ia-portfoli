@@ -14,7 +14,7 @@
 <line x1="505" y1="300" x2="581" y2="300" stroke="#1D4ED8" stroke-width="3"/>
 <circle cx="581" cy="300" r="6" fill="#1D4ED8"/>
 <text x="615" y="264" data-width="590" font-family="Inter" font-size="24" font-weight="700" fill="#1D4ED8">Resposta ràpida</text>
-<text x="615" y="315" data-width="595" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"Fes l’avís més breu."</text>
+<text data-box="606 284 466 54" x="615" y="315" data-width="448" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"Fes l’avís més breu."</text>
 <text x="615" y="361" data-width="588" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Comproveu si conserva "abans del 5".</text>
 <line x1="505" y1="493" x2="581" y2="493" stroke="#1D4ED8" stroke-width="3"/>
 <circle cx="581" cy="493" r="6" fill="#1D4ED8"/>

@@ -1,6 +1,8 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**Actualització transversal.** [Icones Lucide i numeració](ICONES-LUCIDE.md). Els 14 mòduls tenen almenys una sèrie al cos. S'han registrat 81 pictogrames en 23 diapositives. El [portfoli](../index.html) incorpora una mostra de cada mòdul i miniatures proporcionals. L'[auditoria de capses](AUDITORIA-CAPSES.md) està feta. Els ajustos de mida queden pendents de revisió visual i aplicació.
+**Actualització transversal.** [Icones Lucide i numeració](ICONES-LUCIDE.md). Els 14 mòduls tenen almenys una sèrie al cos. S'han registrat 81 pictogrames en 23 diapositives. El [portfoli](../index.html) incorpora una mostra de cada mòdul i miniatures proporcionals. 
+
+**Capses de text revisades.** [Resultats i mapes SVG](AUDITORIA-CAPSES.md). S'han corregit els 123 avisos prioritaris i ajustat 1.590 capses en 534 diapositives. Els 14 PDF exportats i les 654 diapositives s'han tornat a comprovar. S'han sincronitzat 152 SVG de contingut. [Registre de dimensions](CAPSES-REVISADES.csv).
 
 **Revisió completada.** Els 12 mòduls de treball estan revisats. M1 i M8 són les referències. El M11 té 59 diapositives després d’ampliar el bloc de pràctiques. No queda cap mòdul pendent.
 

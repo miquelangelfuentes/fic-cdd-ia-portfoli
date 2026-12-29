@@ -13,7 +13,7 @@
 <text x="478" y="357" data-width="335" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="478" y="357">Hi passa més gent i les</tspan> <tspan x="478" y="387">plantes es trepitgen.</tspan></text>
 <line x1="820" y1="280" x2="820" y2="457" stroke="#D4D4D4" stroke-width="2"/>
 <text x="840" y="311" data-width="333" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">Ho comprovarem</text>
-<text x="840" y="357" data-width="335" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="840" y="357">Comptarem els passos</tspan> <tspan x="840" y="387">durant deu minuts a</tspan> <tspan x="840" y="417">cada zona.</tspan></text>
+<text data-box="831 327 353 79" x="840" y="357" data-width="335" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="840" y="357">Comptarem els passos</tspan> <tspan x="840" y="387">durant deu minuts a</tspan> <tspan x="840" y="417">cada zona.</tspan></text>
 <rect x="997" y="464" width="67" height="8" fill="#B45309"/>
 <text x="80" y="530" data-width="320" font-family="Inter" font-size="23" font-weight="700" fill="#B45309">Acord amb el grup</text>
 <text x="405" y="530" data-width="805" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="405" y="530">Aprendrem a comparar dades. Valorarem si la conclusió</tspan> <tspan x="405" y="561">es basa en observacions de les dues zones.</tspan></text>

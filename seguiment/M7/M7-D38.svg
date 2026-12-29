@@ -3,7 +3,7 @@
 <desc>Un enllaç ambigu es transforma en un text descriptiu. Cal comprovar-ne la destinació amb el teclat i revisar el document final.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu una bastida pròpia sense dades personals. Compareu el document inicial amb la versió corregida.</text>
 <text x="80" y="210" data-width="512" font-family="Inter" font-size="23" font-weight="700" fill="#9F1239">Document inicial</text>
-<text x="80" y="273" data-width="522" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Per veure les dades, feu clic</text>
+<text data-box="71 243 320 49" x="80" y="273" data-width="302" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Per veure les dades, feu clic</text>
 <text x="404" y="273" data-width="150" font-family="Inter" font-size="22" font-weight="700" fill="#111111">aquí.</text>
 <line x1="404" y1="281" x2="457" y2="281" stroke="#111111" stroke-width="2"/>
 <text x="80" y="377" data-width="522" font-family="Inter" font-size="23" font-weight="700" fill="#9F1239">Versió revisada</text>

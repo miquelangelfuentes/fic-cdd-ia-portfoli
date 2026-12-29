@@ -12,11 +12,11 @@
 <text x="753" y="231" data-width="457" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Control de la reescriptura</text>
 <rect x="755" y="284" width="24" height="24" fill="#0F766E"/>
 <rect x="757" y="286" width="20" height="20" fill="#FFFFFF"/>
-<text x="800" y="302" data-width="400" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Autorització</text>
+<text data-box="791 273 297 50" x="800" y="302" data-width="279" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Autorització</text>
 <text x="800" y="336" data-width="400" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Abans del 5 de novembre</text>
 <rect x="755" y="374" width="24" height="24" fill="#0F766E"/>
 <rect x="757" y="376" width="20" height="20" fill="#FFFFFF"/>
-<text x="800" y="392" data-width="400" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Sortida</text>
+<text data-box="791 363 297 50" x="800" y="392" data-width="279" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Sortida</text>
 <text x="800" y="426" data-width="400" font-family="Inter" font-size="21" font-weight="400" fill="#111111">12 de novembre</text>
 <rect x="755" y="464" width="24" height="24" fill="#0F766E"/>
 <rect x="757" y="466" width="20" height="20" fill="#FFFFFF"/>

@@ -27,5 +27,5 @@
 <rect x="781" y="532" width="20" height="20" fill="#FFFFFF"/>
 <line x1="784" y1="541" x2="789" y2="547" stroke="#075985" stroke-width="3"/>
 <line x1="789" y1="547" x2="799" y2="536" stroke="#075985" stroke-width="3"/>
-<text x="821" y="550" data-width="379" font-family="Inter" font-size="21" font-weight="700" fill="#075985"><tspan x="821" y="550">Demaneu que es proposi</tspan> <tspan x="821" y="578">una reunió.</tspan></text>
+<text data-box="812 521 397 52" x="821" y="550" data-width="379" font-family="Inter" font-size="21" font-weight="700" fill="#075985"><tspan x="821" y="550">Demaneu que es proposi</tspan> <tspan x="821" y="578">una reunió.</tspan></text>
 </svg>

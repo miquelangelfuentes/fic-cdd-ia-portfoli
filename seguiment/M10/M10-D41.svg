@@ -9,7 +9,7 @@
 <line x1="117" y1="305" x2="146" y2="305" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="117" y1="317" x2="146" y2="317" stroke="#0E7C80" stroke-width="3"/>
 <line x1="117" y1="329" x2="136" y2="329" stroke="#D4D4D4" stroke-width="3"/>
-<text x="179" y="315" data-width="319" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Recurs</text>
+<text data-box="170 285 134 49" x="179" y="315" data-width="116" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Recurs</text>
 <text x="179" y="354" data-width="325" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Pauta d’un projecte XTEC</text>
 <line x1="112" y1="403" x2="471" y2="403" stroke="#D4D4D4" stroke-width="2"/>
 <rect x="109" y="460" width="49" height="61" fill="#0E7C80"/>

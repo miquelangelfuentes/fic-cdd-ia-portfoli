@@ -40,7 +40,7 @@
 <text x="413" y="523" data-width="68" font-family="Inter" font-size="22" font-weight="700" fill="#111111">3/6</text>
 <text x="530" y="522" data-width="145" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Per provar</text>
 <text x="737" y="220" data-width="468" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Diagnòstic docent</text>
-<text x="737" y="272" data-width="472" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="737" y="272">Les tres barres tenen pintada</tspan> <tspan x="737" y="302">la mateixa superfície. Per què</tspan> <tspan x="737" y="332">la web rebutja 2/4?</tspan></text>
+<text data-box="728 242 490 79" x="737" y="272" data-width="472" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="737" y="272">Les tres barres tenen pintada</tspan> <tspan x="737" y="302">la mateixa superfície. Per què</tspan> <tspan x="737" y="332">la web rebutja 2/4?</tspan></text>
 <text x="737" y="397" data-width="470" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Hipòtesi per comprovar</text>
 <text x="737" y="444" data-width="470" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="737" y="444">Potser el programa només accepta</tspan> <tspan x="737" y="474">el text "1/2". Proveu 3/6 i anoteu</tspan> <tspan x="737" y="504">què hauria de passar i què passa.</tspan></text>
 </svg>

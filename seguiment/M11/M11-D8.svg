@@ -36,7 +36,7 @@
 <text x="653" y="332" data-width="550" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Privadesa i governança de les dades</text>
 <rect x="610" y="369" width="22" height="22" fill="#6D28D9"/>
 <rect x="613" y="372" width="16" height="16" fill="#FFFFFF"/>
-<text x="653" y="389" data-width="550" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Transparència</text>
+<text data-box="644 360 428 48" x="653" y="389" data-width="410" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Transparència</text>
 <rect x="610" y="426" width="22" height="22" fill="#6D28D9"/>
 <rect x="613" y="429" width="16" height="16" fill="#FFFFFF"/>
 <text x="653" y="446" data-width="550" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Diversitat, no-discriminació i equitat</text>

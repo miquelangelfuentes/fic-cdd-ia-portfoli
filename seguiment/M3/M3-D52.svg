@@ -3,7 +3,7 @@
 <desc>Relacioneu cada dubte amb un document o una acció de comprovació abans de decidir si el sistema es pot utilitzar.</desc>
 <text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Documenteu què falta per valorar el reforç. Si falten garanties, atureu</tspan> <tspan x="80" y="161">la prova amb dades reals i consulteu el delegat de protecció de dades.</tspan></text>
 <rect x="80" y="189" width="1120" height="62" fill="#0E7490"/>
-<text x="99" y="230" data-width="391" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Comprovació</text>
+<text data-box="90 200 283 52" x="99" y="230" data-width="265" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Comprovació</text>
 <text x="386" y="230" data-width="391" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Pregunta de l’equip</text>
 <text x="820" y="230" data-width="391" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Què demanarem</text>
 <text x="99" y="300" data-width="271" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Risc</text>

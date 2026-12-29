@@ -4,7 +4,7 @@
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu una necessitat real, proveu una modalitat i compartiu el resultat amb una parella.</text>
 <rect x="361" y="194" width="399" height="58" fill="#0369A1"/>
 <rect x="773" y="194" width="426" height="58" fill="#0369A1"/>
-<text x="384" y="232" data-width="354" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">Dictat</text>
+<text data-box="375 201 121 54" x="384" y="232" data-width="103" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">Dictat</text>
 <text x="795" y="232" data-width="387" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF">Conversa per veu</text>
 <text x="80" y="311" data-width="264" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Necessitat</text>
 <text x="371" y="311" data-width="385" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Tenir una consigna escrita.</text>

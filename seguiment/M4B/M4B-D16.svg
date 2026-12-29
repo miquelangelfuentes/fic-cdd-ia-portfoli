@@ -10,13 +10,13 @@
 <circle cx="137" cy="201" r="5" fill="#969696"/>
 <text x="166" y="208" data-width="510" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Esborrany per a les famílies</text>
 <line x1="80" y1="224" x2="685" y2="224" stroke="#D4D4D4" stroke-width="1"/>
-<text x="102" y="269" data-width="520" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Primera consulta</text>
+<text data-box="93 241 211 49" x="102" y="269" data-width="193" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Primera consulta</text>
 <text x="102" y="310" data-width="553" font-family="Inter" font-size="22" font-weight="400" fill="#111111">"A quina hora surt l’autocar?"</text>
 <line x1="624" y1="292" x2="640" y2="308" stroke="#111111" stroke-width="4"/>
 <line x1="640" y1="292" x2="624" y2="308" stroke="#111111" stroke-width="4"/>
 <rect rx="8" x="102" y="340" width="559" height="118" fill="#FAEDFB"/>
-<text x="120" y="375" data-width="527" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="120" y="375">"Fes servir només la circular. Cita el text</tspan> <tspan x="120" y="403">que indica l’hora de sortida. Si hi falta,</tspan> <tspan x="120" y="431">escriu "No consta"."</tspan></text>
-<text x="105" y="504" data-width="522" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Resposta simulada</text>
+<text data-box="111 346 545 77" x="120" y="375" data-width="527" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="120" y="375">"Fes servir només la circular. Cita el text</tspan> <tspan x="120" y="403">que indica l’hora de sortida. Si hi falta,</tspan> <tspan x="120" y="431">escriu "No consta"."</tspan></text>
+<text data-box="96 477 224 47" x="105" y="504" data-width="206" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Resposta simulada</text>
 <text x="105" y="543" data-width="532" font-family="Inter" font-size="21" font-weight="700" fill="#A21CAF">"L’hora de sortida no consta."</text>
 <text x="730" y="217" data-width="472" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Comprovació docent</text>
 <circle cx="750" cy="273" r="17" fill="#A21CAF"/>

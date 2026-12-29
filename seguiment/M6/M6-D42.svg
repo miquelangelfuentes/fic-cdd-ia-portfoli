@@ -4,12 +4,12 @@
 <text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Trieu un criteri i imagineu una resposta que el faci visible. Després, demaneu una tasca a la</tspan> <tspan x="80" y="161">IA. Presenteu la font, la tasca i una resposta. Marqueu-hi la prova que permet valorar el criteri.</tspan></text>
 <text x="80" y="211" data-width="1130" font-family="Inter" font-size="23" font-weight="700" fill="#111111">El criteri del cas demana justificar una comparació amb dues dades del registre.</text>
 <line x1="80" y1="248" x2="1200" y2="248" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="305" data-width="530" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Resposta A</text>
-<text x="80" y="365" data-width="534" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="80" y="365">"Dijous la transparència</tspan> <tspan x="80" y="396">era baixa."</tspan></text>
+<text data-box="71 275 169 52" x="80" y="305" data-width="151" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Resposta A</text>
+<text data-box="71 334 552 55" x="80" y="365" data-width="534" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="80" y="365">"Dijous la transparència</tspan> <tspan x="80" y="396">era baixa."</tspan></text>
 <line x1="88" y1="491" x2="104" y2="507" stroke="#111111" stroke-width="4"/>
 <line x1="104" y1="491" x2="88" y2="507" stroke="#111111" stroke-width="4"/>
 <text x="131" y="507" data-width="480" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Descriu un sol dia.</text>
-<text x="663" y="305" data-width="530" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Resposta B</text>
+<text data-box="654 275 178 52" x="663" y="305" data-width="160" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Resposta B</text>
 <text x="663" y="365" data-width="534" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="663" y="365">"Dilluns la transparència era alta</tspan> <tspan x="663" y="396">i dijous era baixa. Per tant, dijous</tspan> <tspan x="663" y="427">l’aigua es veia menys clara."</tspan></text>
 <line x1="669" y1="499" x2="676" y2="507" stroke="#111111" stroke-width="4"/>
 <line x1="676" y1="507" x2="692" y2="489" stroke="#111111" stroke-width="4"/>

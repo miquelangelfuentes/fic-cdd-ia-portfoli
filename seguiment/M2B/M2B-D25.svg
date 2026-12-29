@@ -29,7 +29,7 @@
 <text x="464" y="493" data-width="369" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="464" y="493">Voleu revisar la proposta</tspan> <tspan x="464" y="521">que prepara l’equip docent.</tspan></text>
 <line x1="464" y1="584" x2="805" y2="584" stroke="#D4D4D4" stroke-width="2"/>
 <text x="464" y="629" data-width="365" font-family="Inter" font-size="20" font-weight="700" fill="#0F766E">Confirmeu el nom i la versió.</text>
-<text x="848" y="227" data-width="355" font-family="Inter" font-size="24" font-weight="700" fill="#0F766E">Quadern</text>
+<text data-box="839 195 153 55" x="848" y="227" data-width="135" font-family="Inter" font-size="24" font-weight="700" fill="#0F766E">Quadern</text>
 <rect x="908" y="277" width="43" height="54" fill="#0F766E"/>
 <rect x="910" y="279" width="39" height="50" fill="#FFFFFF"/>
 <line x1="915" y1="290" x2="944" y2="290" stroke="#D4D4D4" stroke-width="3"/>

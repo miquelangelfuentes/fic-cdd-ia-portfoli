@@ -11,12 +11,12 @@
 <text x="166" y="214" data-width="485" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Lectura de premsa  /  3CatInfo</text>
 <line x1="80" y1="230" x2="660" y2="230" stroke="#D4D4D4" stroke-width="1"/>
 <text x="104" y="277" data-width="524" font-family="Inter" font-size="18" font-weight="400" fill="#111111">Síntesi del 5 de juny de 2026</text>
-<text x="104" y="327" data-width="513" font-family="Inter" font-size="25" font-weight="700" fill="#111111"><tspan x="104" y="327">Anthropic proposa una pausa</tspan> <tspan x="104" y="361">coordinada en el desenvolupament</tspan> <tspan x="104" y="395">de la IA.</tspan></text>
+<text data-box="95 294 531 87" x="104" y="327" data-width="513" font-family="Inter" font-size="25" font-weight="700" fill="#111111"><tspan x="104" y="327">Anthropic proposa una pausa</tspan> <tspan x="104" y="361">coordinada en el desenvolupament</tspan> <tspan x="104" y="395">de la IA.</tspan></text>
 <line x1="104" y1="433" x2="636" y2="433" stroke="#D4D4D4" stroke-width="2"/>
 <text x="104" y="476" data-width="520" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="104" y="476">L’empresa alerta que es podria perdre</tspan> <tspan x="104" y="504">el control del procés. Alguns competidors</tspan> <tspan x="104" y="532">l’acusen de fomentar la por.</tspan></text>
 <line x1="673" y1="321" x2="719" y2="216" stroke="#A21CAF" stroke-width="2"/>
 <circle cx="673" cy="321" r="6" fill="#A21CAF"/>
-<text x="737" y="221" data-width="461" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Proposta</text>
+<text data-box="728 190 248 54" x="737" y="221" data-width="230" font-family="Inter" font-size="23" font-weight="700" fill="#A21CAF">Proposta</text>
 <text x="737" y="260" data-width="469" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="737" y="260">Qui hauria d’aturar què?</tspan> <tspan x="737" y="288">Durant quant de temps?</tspan></text>
 <line x1="673" y1="475" x2="719" y2="351" stroke="#A21CAF" stroke-width="2"/>
 <circle cx="673" cy="475" r="6" fill="#A21CAF"/>

@@ -2,7 +2,7 @@
 <title>M4B, D24</title>
 <desc>Compareu la representació inicial amb els encerts de dues mostres de prova iguals. La diferència és un indici, no una causa demostrada.</desc>
 <text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">En aquesta simulació hi ha quatre encerts de diferència. Per comprovar</tspan> <tspan x="80" y="161">si la causa és la mostra d’entrenament, què canviaríeu i què mantindríeu igual?</tspan></text>
-<text x="80" y="217" data-width="380" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Tipus de calçat</text>
+<text data-box="71 186 280 54" x="80" y="217" data-width="262" font-family="Inter" font-size="23" font-weight="700" fill="#581C87">Tipus de calçat</text>
 <text x="364" y="217" data-width="358" font-family="Inter" font-size="21" font-weight="700" fill="#581C87">100 dibuixos per entrenar</text>
 <text x="753" y="217" data-width="456" font-family="Inter" font-size="21" font-weight="700" fill="#581C87">Prova amb 10 casos per tipus</text>
 <line x1="80" y1="283" x2="97" y2="288" stroke="#111111" stroke-width="3"/>

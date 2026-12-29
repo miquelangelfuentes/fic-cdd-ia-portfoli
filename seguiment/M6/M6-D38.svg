@@ -10,7 +10,7 @@
 <circle cx="137" cy="208" r="5" fill="#969696"/>
 <text x="166" y="215" data-width="637" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Indicació per copiar i adaptar</text>
 <line x1="80" y1="231" x2="812" y2="231" stroke="#D4D4D4" stroke-width="1"/>
-<text x="105" y="282" data-width="682" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="105" y="282">Revisa [activitat] per a [curs] segons [criteri].</tspan> <tspan x="105" y="312">Indica on apareix el criteri a la font adjunta.</tspan> <tspan x="105" y="342">Si no el localitzes, demana’m el fragment.</tspan></text>
+<text data-box="96 252 700 79" x="105" y="282" data-width="682" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="105" y="282">Revisa [activitat] per a [curs] segons [criteri].</tspan> <tspan x="105" y="312">Indica on apareix el criteri a la font adjunta.</tspan> <tspan x="105" y="342">Si no el localitzes, demana’m el fragment.</tspan></text>
 <text x="105" y="412" data-width="677" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="105" y="412">Identifica què decideix el docent i què pot decidir</tspan> <tspan x="105" y="442">l’alumnat. Proposa dues variants que mantinguin</tspan> <tspan x="105" y="472">l’aprenentatge i donin més iniciativa al grup.</tspan></text>
 <text x="105" y="540" data-width="675" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="105" y="540">Per a cadascuna, escriu la consigna i explica quina</tspan> <tspan x="105" y="570">producció permetrà valorar el criteri.</tspan></text>
 <text x="861" y="218" data-width="347" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Prova de contrast</text>

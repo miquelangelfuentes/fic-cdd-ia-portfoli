@@ -2,14 +2,14 @@
 <title>M6, D22</title>
 <desc>Distingiu el nom, la condició d’ús i les instruccions que eviten atribuir al document una proposta del model.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Copieu els camps a l’habilitat. Adapteu la descripció a la tasca que voleu repetir.</text>
-<text x="80" y="209" data-width="387" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Nom</text>
+<text data-box="71 178 105 54" x="80" y="209" data-width="87" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Nom</text>
 <text x="80" y="257" data-width="414" font-family="Inter" font-size="21" font-weight="700" fill="#111111">revisor-objectius-curriculars</text>
-<text x="80" y="349" data-width="380" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Descripció</text>
+<text data-box="71 318 169 54" x="80" y="349" data-width="151" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Descripció</text>
 <text x="80" y="395" data-width="370" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="395">Utilitza aquesta habilitat</tspan> <tspan x="80" y="425">quan et demani que revisis</tspan> <tspan x="80" y="455">un objectiu d’aprenentatge</tspan> <tspan x="80" y="485">a partir d’un PDF de sabers.</tspan></text>
 <line x1="478" y1="191" x2="478" y2="594" stroke="#D4D4D4" stroke-width="2"/>
-<text x="520" y="209" data-width="666" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Instruccions</text>
+<text data-box="511 178 193 54" x="520" y="209" data-width="175" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Instruccions</text>
 <text x="520" y="257" data-width="682" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="520" y="257">Demana’m l’etapa, el curs, l’àrea o matèria i</tspan> <tspan x="520" y="287">l’objectiu inicial. Consulta el PDF adjunt i localitza</tspan> <tspan x="520" y="317">el saber del cicle. Indica el document, la pàgina</tspan> <tspan x="520" y="347">i la columna.</tspan></text>
-<text x="520" y="409" data-width="685" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="520" y="409">Separa el que diu la font de la teva proposta.</tspan> <tspan x="520" y="439">Reformula l’objectiu amb una capacitat, un saber</tspan> <tspan x="520" y="469">i una finalitat. Justifica el canvi.</tspan></text>
+<text data-box="511 379 703 79" x="520" y="409" data-width="685" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="520" y="409">Separa el que diu la font de la teva proposta.</tspan> <tspan x="520" y="439">Reformula l’objectiu amb una capacitat, un saber</tspan> <tspan x="520" y="469">i una finalitat. Justifica el canvi.</tspan></text>
 <rect rx="8" x="508" y="504" width="692" height="95" fill="#FFF0E8"/>
 <text x="524" y="544" data-width="664" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="524" y="544">Si no pots consultar el PDF o no hi trobes el saber,</tspan> <tspan x="524" y="572">atura’t i demana’m la informació que et falta.</tspan></text>
 </svg>

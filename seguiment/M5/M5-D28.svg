@@ -2,7 +2,7 @@
 <title>M5, D28</title>
 <desc>Distingiu entre mostrar un recurs a classe, enviar-lo a un servei extern i publicar-lo. Resoleu els dubtes abans de pujar el fitxer.</desc>
 <text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Abans de pujar un fitxer, comproveu si en podeu autoritzar aquest ús i la publicació posterior.</tspan> <tspan x="80" y="161">Poder mostrar un material a classe no implica que el pugueu enviar a un servei extern.</tspan></text>
-<text x="80" y="211" data-width="509" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Materials de partida</text>
+<text data-box="71 180 365 54" x="80" y="211" data-width="347" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Materials de partida</text>
 <text x="449" y="211" data-width="365" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Què cal verificar?</text>
 <text x="885" y="211" data-width="314" font-family="Inter" font-size="23" font-weight="700" fill="#881337">Si falta permís</text>
 <line x1="80" y1="244" x2="1200" y2="244" stroke="#D4D4D4" stroke-width="2"/>

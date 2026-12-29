@@ -3,10 +3,10 @@
 <desc>Distingiu una imatge que aporta dades d’una imatge que cal generar i trieu la prova segons el format de sortida.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Partiu de la tasca de l’alumnat. Trieu què donareu a la IA i com revisareu el resultat.</text>
 <rect x="80" y="198" width="1120" height="58" fill="#111111"/>
-<text x="99" y="236" data-width="270" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Tasca</text>
-<text x="386" y="236" data-width="270" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Entrada</text>
+<text data-box="90 206 118 52" x="99" y="236" data-width="100" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Tasca</text>
+<text data-box="377 206 135 52" x="386" y="236" data-width="117" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Entrada</text>
 <text x="657" y="236" data-width="270" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Resultat</text>
-<text x="912" y="236" data-width="270" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Prova</text>
+<text data-box="903 206 105 52" x="912" y="236" data-width="87" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Prova</text>
 <text x="99" y="302" data-width="279" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Escriure una consigna</text>
 <text x="386" y="302" data-width="266" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Veu dictada</text>
 <text x="657" y="302" data-width="249" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Text editable</text>

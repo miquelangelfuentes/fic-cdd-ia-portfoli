@@ -4,20 +4,20 @@
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">En quin moment l’eina deixa de preparar una prova i passa a avaluar o supervisar alumnes?</text>
 <line x1="106" y1="308" x2="1160" y2="308" stroke="#D4D4D4" stroke-width="5"/>
 <line x1="480" y1="308" x2="1160" y2="308" stroke="#0E7490" stroke-width="6"/>
-<text x="80" y="244" data-width="330" font-family="Inter" font-size="29" font-weight="700" fill="#0E7490">Abans</text>
+<text data-box="71 207 137 62" x="80" y="244" data-width="119" font-family="Inter" font-size="29" font-weight="700" fill="#0E7490">Abans</text>
 <circle cx="108" cy="308" r="26" fill="#111111"/>
 <circle cx="108" cy="308" r="13" fill="#FFFFFF"/>
-<text x="80" y="393" data-width="362" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Preparació</text>
+<text data-box="71 362 169 54" x="80" y="393" data-width="151" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Preparació</text>
 <text x="80" y="443" data-width="351" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="443">La docent revisa preguntes</tspan> <tspan x="80" y="473">que la IA ha generat amb</tspan> <tspan x="80" y="503">exemples ficticis.</tspan></text>
-<text x="460" y="244" data-width="330" font-family="Inter" font-size="29" font-weight="700" fill="#0E7490">Durant</text>
+<text data-box="451 207 141 62" x="460" y="244" data-width="123" font-family="Inter" font-size="29" font-weight="700" fill="#0E7490">Durant</text>
 <circle cx="488" cy="308" r="26" fill="#0E7490"/>
 <circle cx="488" cy="308" r="13" fill="#FFFFFF"/>
 <text x="460" y="393" data-width="362" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Supervisió de la prova</text>
 <text x="460" y="443" data-width="351" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="460" y="443">El sistema observa el grup</tspan> <tspan x="460" y="473">per detectar conductes</tspan> <tspan x="460" y="503">prohibides a l’examen.</tspan></text>
-<text x="840" y="244" data-width="330" font-family="Inter" font-size="29" font-weight="700" fill="#0E7490">Després</text>
+<text data-box="831 207 161 62" x="840" y="244" data-width="143" font-family="Inter" font-size="29" font-weight="700" fill="#0E7490">Després</text>
 <circle cx="868" cy="308" r="26" fill="#0E7490"/>
 <circle cx="868" cy="308" r="13" fill="#FFFFFF"/>
-<text x="840" y="393" data-width="362" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Avaluació</text>
+<text data-box="831 362 161 54" x="840" y="393" data-width="143" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Avaluació</text>
 <text x="840" y="443" data-width="351" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="840" y="443">El sistema puntua els textos</tspan> <tspan x="840" y="473">de cada alumne i determina</tspan> <tspan x="840" y="503">la nota final.</tspan></text>
 <line x1="475" y1="551" x2="1176" y2="551" stroke="#0E7490" stroke-width="3"/>
 <line x1="475" y1="535" x2="475" y2="551" stroke="#0E7490" stroke-width="3"/>

@@ -10,7 +10,7 @@
 <text x="535" y="284" data-width="344" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="535" y="284">la vegetació i la humitat</tspan> <tspan x="535" y="314">del sòl de dues zones</tspan></text>
 <line x1="535" y1="336" x2="853" y2="336" stroke="#B45309" stroke-width="3"/>
 <text x="535" y="369" data-width="344" font-family="Inter" font-size="20" font-weight="700" fill="#B45309">Saber</text>
-<text x="897" y="284" data-width="308" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="897" y="284">per proposar millores</tspan> <tspan x="897" y="314">al pati.</tspan></text>
+<text data-box="888 254 326 53" x="897" y="284" data-width="308" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="897" y="284">per proposar millores</tspan> <tspan x="897" y="314">al pati.</tspan></text>
 <line x1="897" y1="336" x2="1179" y2="336" stroke="#B45309" stroke-width="3"/>
 <text x="897" y="369" data-width="308" font-family="Inter" font-size="20" font-weight="700" fill="#B45309">Finalitat</text>
 <text x="80" y="453" data-width="212" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Criteri propi</text>

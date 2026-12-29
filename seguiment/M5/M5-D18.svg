@@ -3,7 +3,7 @@
 <desc>Compareu beneficis, costos i capacitat de decisió amb tres intervencions simulades. Demaneu una prova per a cadascuna.</desc>
 <text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Poseu en comú les notícies. Indiqueu a qui afecta cada decisió i quina dada cal contrastar.</tspan> <tspan x="80" y="161">Abans de recomanar res, indiqueu què sabeu, què falta comprovar i qui pot respondre.</tspan></text>
 <text x="80" y="216" data-width="293" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Veus simulades</text>
-<text x="386" y="216" data-width="412" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Argument</text>
+<text data-box="377 185 167 50" x="386" y="216" data-width="149" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Argument</text>
 <text x="850" y="216" data-width="351" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Prova que falta</text>
 <line x1="80" y1="251" x2="1195" y2="251" stroke="#D4D4D4" stroke-width="2"/>
 <rect x="88" y="302" width="40" height="16" fill="#C026D3"/>
@@ -18,7 +18,7 @@
 <line x1="123" y1="296" x2="123" y2="304" stroke="#C026D3" stroke-width="3"/>
 <rect x="119" y="307" width="5" height="5" fill="#FFFFFF"/>
 <text x="149" y="308" data-width="223" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Empresa</text>
-<text x="386" y="301" data-width="431" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="386" y="301">"El projecte crearà feina</tspan> <tspan x="386" y="329">a la comarca."</tspan></text>
+<text data-box="377 272 449 52" x="386" y="301" data-width="431" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="386" y="301">"El projecte crearà feina</tspan> <tspan x="386" y="329">a la comarca."</tspan></text>
 <text x="850" y="301" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="850" y="301">Quants llocs de treball estables</tspan> <tspan x="850" y="328">hi haurà un cop acabada l’obra?</tspan></text>
 <line x1="80" y1="365" x2="1195" y2="365" stroke="#D4D4D4" stroke-width="2"/>
 <rect x="88" y="415" width="16" height="16" fill="#C026D3"/>

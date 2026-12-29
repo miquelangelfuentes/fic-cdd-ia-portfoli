@@ -53,6 +53,6 @@
 <rect x="834" y="431" width="90.44000000000001" height="25" fill="#581C87"/>
 <text x="1114" y="452" data-width="94" font-family="Inter" font-size="21" font-weight="700" fill="#111111">34 %</text>
 <text x="656" y="503" data-width="527" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Bloomberg va analitzar Stable Diffusion.</text>
-<a href="https://www.washingtonpost.com/technology/interactive/2023/ai-generated-images-bias-racism-sexism-stereotypes/"><text x="80" y="656" data-width="520" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">The Washington Post (2023)</text></a>
-<a href="https://www.bloomberg.com/graphics/2023-generative-ai-bias/"><text x="655" y="656" data-width="520" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">Bloomberg (2023)</text></a>
+<a href="https://www.washingtonpost.com/technology/interactive/2023/ai-generated-images-bias-racism-sexism-stereotypes/"><text data-box="71 631 233 45" x="80" y="656" data-width="215" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">The Washington Post (2023)</text></a>
+<a href="https://www.bloomberg.com/graphics/2023-generative-ai-bias/"><text data-box="646 631 170 45" x="655" y="656" data-width="152" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">Bloomberg (2023)</text></a>
 </svg>

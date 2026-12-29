@@ -3,7 +3,7 @@
 <desc>La recerca és pròpia, la redacció rep suport lingüístic i gairebé totes les icones provenen d’una selecció feta per la IA.</desc>
 <text x="80" y="134" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Un docent prepara una presentació. Compareu el que ha fet en cada tasca abans de triar l’etiqueta.</text>
 <text x="80" y="162" data-width="1120" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Quina decisió de l’autor quedaria amagada si poséssim una sola etiqueta a tot el material?</text>
-<text x="80" y="212" data-width="359" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Recerca</text>
+<text data-box="71 181 137 50" x="80" y="212" data-width="119" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Recerca</text>
 <rect x="139" y="274" width="54" height="67" fill="#111111"/>
 <rect x="141" y="276" width="50" height="63" fill="#FFFFFF"/>
 <line x1="149" y1="288" x2="183" y2="288" stroke="#111111" stroke-width="3"/>

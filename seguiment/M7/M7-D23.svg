@@ -25,7 +25,7 @@
 <text x="225" y="302" data-width="340" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Planta aquàtica</text>
 <text x="225" y="344" data-width="351" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="225" y="344">Utilitza la llum per</tspan> <tspan x="225" y="374">fabricar aliment.</tspan></text>
 <text x="225" y="471" data-width="335" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Cargol de la bassa</text>
-<text x="225" y="516" data-width="327" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="225" y="516">Menja les fulles</tspan> <tspan x="225" y="546">de la planta.</tspan></text>
+<text data-box="216 486 345 53" x="225" y="516" data-width="327" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="225" y="516">Menja les fulles</tspan> <tspan x="225" y="546">de la planta.</tspan></text>
 <line x1="526" y1="315" x2="584" y2="315" stroke="#C2410C" stroke-width="4"/>
 <line x1="584" y1="315" x2="642" y2="398" stroke="#C2410C" stroke-width="4"/>
 <line x1="642" y1="398" x2="702" y2="398" stroke="#C2410C" stroke-width="4"/>

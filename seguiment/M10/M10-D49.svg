@@ -2,7 +2,7 @@
 <title>M10, D49</title>
 <desc>Cada línia registra quins alumnes intervenen. A i B parlen en totes dues sessions, C s’hi afegeix a la segona i D encara no intervé.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Adapteu una proposta d’un altre centre. Decidiu què observareu i quan revisareu el pla.</text>
-<text x="80" y="215" data-width="560" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Repte del grup</text>
+<text data-box="71 184 217 50" x="80" y="215" data-width="199" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Repte del grup</text>
 <text x="80" y="263" data-width="510" font-family="Inter" font-size="23" font-weight="700" fill="#111111"><tspan x="80" y="263">En la posada en comú sempre parlen</tspan> <tspan x="80" y="294">les mateixes persones.</tspan></text>
 <text x="80" y="376" data-width="550" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Proposta per provar</text>
 <text x="80" y="422" data-width="503" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="422">Trieu un projecte XTEC i contrasteu-lo</tspan> <tspan x="80" y="450">amb les fonts. En aquest exemple,</tspan> <tspan x="80" y="478">el grup canvia de portaveu.</tspan></text>

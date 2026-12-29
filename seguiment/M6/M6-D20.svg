@@ -35,7 +35,7 @@
 <line x1="500" y1="466" x2="644" y2="466" stroke="#D4D4D4" stroke-width="5"/>
 <line x1="500" y1="487" x2="591" y2="487" stroke="#D4D4D4" stroke-width="5"/>
 <text x="755" y="223" data-width="445" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Abans d’adjuntar el fitxer</text>
-<text x="755" y="274" data-width="450" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="755" y="274">Localitzeu el cicle i marqueu</tspan> <tspan x="755" y="305">el passatge que fareu servir</tspan> <tspan x="755" y="336">per revisar la resposta.</tspan></text>
+<text data-box="746 243 468 83" x="755" y="274" data-width="450" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="755" y="274">Localitzeu el cicle i marqueu</tspan> <tspan x="755" y="305">el passatge que fareu servir</tspan> <tspan x="755" y="336">per revisar la resposta.</tspan></text>
 <text x="755" y="426" data-width="445" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Objectiu inicial de 4t</text>
-<text x="755" y="475" data-width="444" font-family="Inter" font-size="25" font-weight="400" fill="#111111"><tspan x="755" y="475">"Conèixer les plantes</tspan> <tspan x="755" y="509">del pati."</tspan></text>
+<text data-box="746 442 462 57" x="755" y="475" data-width="444" font-family="Inter" font-size="25" font-weight="400" fill="#111111"><tspan x="755" y="475">"Conèixer les plantes</tspan> <tspan x="755" y="509">del pati."</tspan></text>
 </svg>

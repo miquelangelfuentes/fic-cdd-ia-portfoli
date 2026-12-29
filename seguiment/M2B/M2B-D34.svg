@@ -16,13 +16,13 @@
 <text x="80" y="636" data-width="321" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Consell per a l’equip</text>
 <text x="430" y="636" data-width="779" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"Per a aquesta tasca triaria… perquè… Abans de fer-ho, revisaria…"</text>
 <text x="430" y="398" data-width="370" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Cerca amb fonts</text>
-<text x="430" y="444" data-width="366" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Font</text>
+<text data-box="421 417 123 47" x="430" y="444" data-width="105" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Font</text>
 <line x1="488" y1="448" x2="785" y2="448" stroke="#D4D4D4" stroke-width="2"/>
-<text x="430" y="485" data-width="366" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Troballa</text>
+<text data-box="421 458 123 47" x="430" y="485" data-width="105" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Troballa</text>
 <line x1="515" y1="489" x2="785" y2="489" stroke="#D4D4D4" stroke-width="2"/>
 <text x="824" y="398" data-width="370" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Recerca aprofundida</text>
-<text x="824" y="444" data-width="366" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Font</text>
+<text data-box="815 417 129 47" x="824" y="444" data-width="111" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Font</text>
 <line x1="882" y1="448" x2="1179" y2="448" stroke="#D4D4D4" stroke-width="2"/>
-<text x="824" y="485" data-width="366" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Troballa</text>
+<text data-box="815 458 129 47" x="824" y="485" data-width="111" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Troballa</text>
 <line x1="909" y1="489" x2="1179" y2="489" stroke="#D4D4D4" stroke-width="2"/>
 </svg>

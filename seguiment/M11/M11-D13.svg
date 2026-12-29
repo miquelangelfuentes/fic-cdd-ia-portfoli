@@ -5,7 +5,7 @@
 <rect rx="8" x="118" y="214" width="253" height="125" fill="#F5F5F5"/>
 <text x="140" y="294" data-width="204" font-family="Inter" font-size="32" font-weight="700" fill="#6D28D9">{   codi   }</text>
 <line x1="128" y1="318" x2="340" y2="318" stroke="#111111" stroke-width="4"/>
-<text x="80" y="397" data-width="359" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Proveïdor</text>
+<text data-box="71 366 153 50" x="80" y="397" data-width="135" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Proveïdor</text>
 <text x="80" y="443" data-width="349" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="80" y="443">Prova la seguretat i el</tspan> <tspan x="80" y="470">funcionament del sistema.</tspan></text>
 <line x1="531" y1="337" x2="731" y2="337" stroke="#6D28D9" stroke-width="5"/>
 <line x1="538" y1="329" x2="724" y2="329" stroke="#6D28D9" stroke-width="5"/>
@@ -39,7 +39,7 @@
 <circle cx="1077" cy="304" r="22" fill="#6D28D9"/>
 <circle cx="1077" cy="304" r="18" fill="#FFFFFF"/>
 <line x1="1092" y1="319" x2="1111" y2="338" stroke="#6D28D9" stroke-width="6"/>
-<text x="850" y="397" data-width="359" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Docent</text>
+<text data-box="841 366 135 50" x="850" y="397" data-width="117" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Docent</text>
 <text x="850" y="443" data-width="349" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="850" y="443">Contrasta la proposta amb</tspan> <tspan x="850" y="470">el text i rectifica la nota.</tspan></text>
 <line x1="250" y1="526" x2="1010" y2="526" stroke="#6D28D9" stroke-width="3"/>
 <circle cx="250" cy="526" r="8" fill="#6D28D9"/>

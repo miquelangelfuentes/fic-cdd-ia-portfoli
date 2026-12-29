@@ -2,8 +2,8 @@
 <title>M5, D27</title>
 <desc>Comproveu quins avisos s’han de conservar i en quin cas distribuir una versió compilada implica facilitar també el codi font corresponent.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Una escola modifica el vostre programa i en distribueix còpies. Què ha de facilitar a qui les rep?</text>
-<text x="80" y="215" data-width="493" font-family="Inter" font-size="23" font-weight="700" fill="#881337">MIT</text>
-<text x="667" y="215" data-width="495" font-family="Inter" font-size="23" font-weight="700" fill="#881337">GNU GPL v3</text>
+<text data-box="71 184 89 54" x="80" y="215" data-width="71" font-family="Inter" font-size="23" font-weight="700" fill="#881337">MIT</text>
+<text data-box="658 184 190 54" x="667" y="215" data-width="172" font-family="Inter" font-size="23" font-weight="700" fill="#881337">GNU GPL v3</text>
 <rect x="80" y="250" width="86" height="80" fill="#111111"/>
 <rect x="82" y="252" width="82" height="76" fill="#FFFFFF"/>
 <line x1="89" y1="263" x2="156" y2="263" stroke="#111111" stroke-width="3"/>
@@ -43,6 +43,6 @@
 <text x="80" y="539" data-width="534" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="539">La llicència MIT permet distribuir la versió</tspan> <tspan x="80" y="567">modificada sense publicar-ne el codi font.</tspan></text>
 <text x="667" y="425" data-width="545" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="667" y="425">Indiqueu els canvis i la data. Distribuïu l’obra</tspan> <tspan x="667" y="453">derivada sota la GPLv3 i incloeu la llicència.</tspan></text>
 <text x="667" y="513" data-width="542" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="667" y="513">Si distribuïu el programa compilat, faciliteu</tspan> <tspan x="667" y="541">el codi font corresponent segons una de les</tspan> <tspan x="667" y="569">opcions de la secció 6.</tspan></text>
-<a href="https://opensource.org/license/mit"><text x="80" y="655" data-width="530" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">MIT (Open Source Initiative)</text></a>
+<a href="https://opensource.org/license/mit"><text data-box="71 630 233 45" x="80" y="655" data-width="215" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">MIT (Open Source Initiative)</text></a>
 <a href="https://www.gnu.org/licenses/gpl-3.0.html"><text x="667" y="655" data-width="530" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">Seccions 4, 5 i 6 de la GNU GPL v3</text></a>
 </svg>

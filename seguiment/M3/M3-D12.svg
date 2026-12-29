@@ -8,7 +8,7 @@
 <rect x="82" y="291" width="65" height="28" fill="#FFFFFF"/>
 <rect x="87" y="296" width="22" height="18" fill="#075985"/>
 <text x="167" y="315" data-width="443" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Configuració del servei</text>
-<text x="80" y="385" data-width="533" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="385">Comproveu quina regió podeu triar</tspan> <tspan x="80" y="415">amb la vostra edició i quines dades</tspan> <tspan x="80" y="445">cobreix aquesta opció.</tspan></text>
+<text data-box="71 355 551 79" x="80" y="385" data-width="533" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="385">Comproveu quina regió podeu triar</tspan> <tspan x="80" y="415">amb la vostra edició i quines dades</tspan> <tspan x="80" y="445">cobreix aquesta opció.</tspan></text>
 <text x="667" y="225" data-width="554" font-family="Inter" font-size="24" font-weight="700" fill="#075985">Transferència fora de l’EEE</text>
 <line x1="667" y1="249" x2="1191" y2="249" stroke="#075985" stroke-width="2"/>
 <rect x="667" y="282" width="43" height="54" fill="#075985"/>

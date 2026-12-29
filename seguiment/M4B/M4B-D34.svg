@@ -3,7 +3,7 @@
 <desc>Compareu l’abast de l’experiment amb dues conclusions possibles. Distingiu una observació dels models estudiats d’una regla universal.</desc>
 <text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Enverinar les dades vol dir manipular-les per alterar el model. Què va demostrar l’estudi?</tspan> <tspan x="80" y="161">Quines paraules de la segona frase van més enllà de les proves que aporta l’estudi?</tspan></text>
 <text x="80" y="212" data-width="521" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">Experiment publicat el 2025</text>
-<text x="80" y="315" data-width="418" font-family="Inter" font-size="78" font-weight="700" fill="#9D174D">250</text>
+<text data-box="71 229 201 113" x="80" y="315" data-width="183" font-family="Inter" font-size="78" font-weight="700" fill="#9D174D">250</text>
 <text x="80" y="365" data-width="493" font-family="Inter" font-size="26" font-weight="700" fill="#111111">documents manipulats</text>
 <text x="80" y="422" data-width="481" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="422">Els investigadors van observar</tspan> <tspan x="80" y="452">una alteració de les respostes</tspan> <tspan x="80" y="482">en models de mides diferents.</tspan></text>
 <line x1="556" y1="190" x2="556" y2="536" stroke="#D4D4D4" stroke-width="2"/>

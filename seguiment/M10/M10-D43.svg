@@ -16,7 +16,7 @@
 <line x1="485" y1="377" x2="1158" y2="377" stroke="#D4D4D4" stroke-width="2"/>
 <text x="497" y="414" data-width="166" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Llengua</text>
 <text x="691" y="414" data-width="414" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Lectura en veu alta</text>
-<text x="703" y="457" data-width="330" font-family="Inter" font-size="19" font-weight="400" fill="#111111">#lectura</text>
+<text data-box="694 430 122 45" x="703" y="457" data-width="104" font-family="Inter" font-size="19" font-weight="400" fill="#111111">#lectura</text>
 <line x1="485" y1="487" x2="1158" y2="487" stroke="#D4D4D4" stroke-width="2"/>
 <text x="497" y="524" data-width="166" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Ciències</text>
 <text x="691" y="524" data-width="414" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Contrast d’hipòtesis</text>

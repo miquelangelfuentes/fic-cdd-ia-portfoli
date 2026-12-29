@@ -5,15 +5,15 @@
 <rect x="80" y="202" width="530" height="408" rx="8" fill="#D4D4D4"/>
 <rect x="82" y="204" width="526" height="404" rx="6" fill="#FFFFFF"/>
 <rect x="80" y="202" width="530" height="48" rx="8" fill="#2563EB"/>
-<text x="95" y="234" data-width="510" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Entrada al model</text>
-<text x="104" y="299" data-width="470" font-family="Inter" font-size="21" font-weight="700" fill="#2563EB">Indicació</text>
+<text data-box="86 205 218 50" x="95" y="234" data-width="200" font-family="Inter" font-size="21" font-weight="700" fill="#FFFFFF">Entrada al model</text>
+<text data-box="95 270 145 50" x="104" y="299" data-width="127" font-family="Inter" font-size="21" font-weight="700" fill="#2563EB">Indicació</text>
 <text x="104" y="337" data-width="490" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="104" y="337">Adapta el text a 2n d’ESO. Mantén els</tspan> <tspan x="104" y="367">termes "mitosi" i "cromosomes".</tspan></text>
 <line x1="104" y1="406" x2="584" y2="406" stroke="#D4D4D4" stroke-width="2"/>
-<text x="104" y="451" data-width="479" font-family="Inter" font-size="21" font-weight="700" fill="#2563EB">Text de partida</text>
+<text data-box="95 422 209 50" x="104" y="451" data-width="191" font-family="Inter" font-size="21" font-weight="700" fill="#2563EB">Text de partida</text>
 <text x="104" y="493" data-width="487" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="104" y="493">La mitosi és la divisió del nucli. Les</tspan> <tspan x="104" y="523">còpies dels cromosomes es reparteixen</tspan> <tspan x="104" y="553">entre els dos nuclis resultants.</tspan></text>
 <text x="682" y="234" data-width="510" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">Resposta simulada</text>
 <rect x="681" y="263" width="519" height="144" rx="8" fill="#F4F4F4"/>
-<text x="704" y="307" data-width="486" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="704" y="307">"En la mitosi, les còpies dels</tspan> <tspan x="704" y="338">cromosomes es reparteixen entre</tspan> <tspan x="704" y="369">els dos nuclis nous."</tspan></text>
+<text data-box="695 276 504 83" x="704" y="307" data-width="486" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="704" y="307">"En la mitosi, les còpies dels</tspan> <tspan x="704" y="338">cromosomes es reparteixen entre</tspan> <tspan x="704" y="369">els dos nuclis nous."</tspan></text>
 <rect x="682" y="457" width="24" height="24" fill="#2563EB"/>
 <rect x="684" y="459" width="20" height="20" fill="#FFFFFF"/>
 <line x1="687" y1="468" x2="692" y2="474" stroke="#2563EB" stroke-width="3"/>

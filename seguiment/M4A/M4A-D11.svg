@@ -2,7 +2,7 @@
 <title>M4A, D11</title>
 <desc>Useu un cas de fraccions per concretar la tasca, el criteri, l’ajuda i el límit que cal justificar.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Trieu una tasca habitual. Completeu la darrera columna abans de consultar cap assistent.</text>
-<text x="80" y="215" data-width="334" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Decisió</text>
+<text data-box="71 184 137 54" x="80" y="215" data-width="119" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Decisió</text>
 <text x="428" y="215" data-width="452" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Exemple de matemàtiques</text>
 <text x="902" y="215" data-width="286" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">La vostra tasca</text>
 <line x1="80" y1="250" x2="1200" y2="250" stroke="#D4D4D4" stroke-width="2"/>

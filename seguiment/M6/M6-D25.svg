@@ -10,7 +10,7 @@
 <circle cx="137" cy="209" r="5" fill="#969696"/>
 <text x="166" y="216" data-width="455" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Resposta simulada</text>
 <line x1="80" y1="232" x2="630" y2="232" stroke="#D4D4D4" stroke-width="1"/>
-<text x="103" y="278" data-width="507" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="103" y="278">"El currículum de 4t exigeix construir</tspan> <tspan x="103" y="309">una tanca al pati per protegir</tspan> <tspan x="103" y="340">les plantes."</tspan></text>
+<text data-box="94 247 525 83" x="103" y="278" data-width="507" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="103" y="278">"El currículum de 4t exigeix construir</tspan> <tspan x="103" y="309">una tanca al pati per protegir</tspan> <tspan x="103" y="340">les plantes."</tspan></text>
 <text x="103" y="414" data-width="503" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Referència indicada per l’assistent</text>
 <text x="103" y="454" data-width="510" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Sabers de medi, 3r i 4t, pàgina 3</text>
 <text x="693" y="218" data-width="510" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Què diu la font?</text>
@@ -18,5 +18,5 @@
 <text x="693" y="360" data-width="516" font-family="Inter" font-size="23" font-weight="700" fill="#9A3412">Què hi afegeix l’assistent?</text>
 <text x="693" y="404" data-width="512" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="693" y="404">La tanca és una possible intervenció.</tspan> <tspan x="693" y="434">El document no obliga a triar-la.</tspan></text>
 <line x1="80" y1="550" x2="1200" y2="550" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="588" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="588">Comparar la vegetació i la humitat de dues zones del pati per proposar</tspan> <tspan x="80" y="616">una millora que protegeixi les plantes.</tspan></text>
+<text data-box="71 559 1138 52" x="80" y="588" data-width="1120" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="588">Comparar la vegetació i la humitat de dues zones del pati per proposar</tspan> <tspan x="80" y="616">una millora que protegeixi les plantes.</tspan></text>
 </svg>

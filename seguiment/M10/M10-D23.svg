@@ -2,7 +2,7 @@
 <title>M10, D23</title>
 <desc>El calendari diferencia quan es fa el curs, quan es prova una pauta i quan es revisa la feina. La mostra final conserva el comentari inicial i el revisat.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Planifiqueu la formació a partir de la vostra pregunta. Fixeu una data per revisar una mostra de feina.</text>
-<text x="80" y="212" data-width="1110" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Objectiu del pla</text>
+<text data-box="71 181 217 50" x="80" y="212" data-width="199" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Objectiu del pla</text>
 <text x="80" y="262" data-width="1120" font-family="Inter" font-size="28" font-weight="700" fill="#111111">Valorar si els comentaris de la IA ajuden a millorar un escrit.</text>
 <text x="392" y="335" data-width="196" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Setmana 1</text>
 <line x1="392" y1="353" x2="392" y2="531" stroke="#D4D4D4" stroke-width="2"/>
@@ -27,6 +27,6 @@
 <line x1="90" y1="599" x2="124" y2="599" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="90" y1="611" x2="124" y2="611" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="90" y1="623" x2="112" y2="623" stroke="#D4D4D4" stroke-width="3"/>
-<text x="165" y="597" data-width="1000" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Què guardareu a la carpeta?</text>
+<text data-box="156 567 340 49" x="165" y="597" data-width="322" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Què guardareu a la carpeta?</text>
 <text x="165" y="635" data-width="1010" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Deseu el comentari original, la versió revisada i una justificació del canvi.</text>
 </svg>

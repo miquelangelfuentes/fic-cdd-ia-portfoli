@@ -98,5 +98,5 @@
 <circle cx="1064" cy="355" r="11" fill="#111111"/>
 <text x="80" y="494" data-width="308" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="494">L’electricitat alimenta</tspan> <tspan x="80" y="522">els processadors i els</tspan> <tspan x="80" y="550">equips auxiliars.</tspan></text>
 <text x="423" y="494" data-width="450" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="423" y="494">Els servidors processen dades.</tspan> <tspan x="423" y="522">Durant el funcionament, els</tspan> <tspan x="423" y="550">components desprenen calor.</tspan></text>
-<text x="924" y="494" data-width="308" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="924" y="494">L’aire o un líquid</tspan> <tspan x="924" y="522">transporten la calor</tspan> <tspan x="924" y="550">fora dels equips.</tspan></text>
+<text data-box="915 465 326 77" x="924" y="494" data-width="308" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="924" y="494">L’aire o un líquid</tspan> <tspan x="924" y="522">transporten la calor</tspan> <tspan x="924" y="550">fora dels equips.</tspan></text>
 </svg>

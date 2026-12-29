@@ -29,6 +29,6 @@
 <line x1="703" y1="370" x2="1178" y2="370" stroke="#D4D4D4" stroke-width="2"/>
 <text x="703" y="421" data-width="475" font-family="Inter" font-size="21" font-weight="700" fill="#0369A1">Es pot calcular</text>
 <text x="703" y="463" data-width="462" font-family="Inter" font-size="23" font-weight="700" fill="#111111">100 mL − 70 mL = 30 mL</text>
-<text x="703" y="532" data-width="479" font-family="Inter" font-size="21" font-weight="700" fill="#0369A1">Falta informació</text>
+<text data-box="694 503 218 50" x="703" y="532" data-width="200" font-family="Inter" font-size="21" font-weight="700" fill="#0369A1">Falta informació</text>
 <text x="703" y="578" data-width="470" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="703" y="578">No hi ha dades de temperatura ni</tspan> <tspan x="703" y="606">sabem si s’ha retirat aigua.</tspan></text>
 </svg>

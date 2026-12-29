@@ -20,9 +20,9 @@
 <line x1="80" y1="441" x2="1200" y2="441" stroke="#D4D4D4" stroke-width="2"/>
 <rect x="80" y="464" width="45" height="45" fill="#2563EB"/>
 <text x="94" y="495" data-width="44" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">T</text>
-<text x="151" y="494" data-width="268" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Tasca</text>
+<text data-box="142 464 194 52" x="151" y="494" data-width="176" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Tasca</text>
 <text x="421" y="483" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="421" y="483">Quan t’hagi respost, proposa</tspan> <tspan x="421" y="511">una activitat breu per al grup.</tspan></text>
-<text x="917" y="483" data-width="294" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="917" y="483">Defineix què ha</tspan> <tspan x="917" y="510">de preparar.</tspan></text>
+<text data-box="908 455 312 50" x="917" y="483" data-width="294" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="917" y="483">Defineix què ha</tspan> <tspan x="917" y="510">de preparar.</tspan></text>
 <line x1="80" y1="537" x2="1200" y2="537" stroke="#D4D4D4" stroke-width="2"/>
 <rect x="80" y="560" width="45" height="45" fill="#2563EB"/>
 <text x="94" y="591" data-width="44" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">A</text>

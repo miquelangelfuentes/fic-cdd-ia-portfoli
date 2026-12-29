@@ -2,7 +2,7 @@
 <title>M7, D26</title>
 <desc>La pista d’àudio és una simulació. Els tres moments permeten decidir quina ajuda retirar en un segon assaig.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Encàrrec per a la ràdio escolar. Prepareu amb IA una pauta oral que ajudi a justificar la resposta sense dictar-la.</text>
-<text x="80" y="211" data-width="1120" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Indicació per a la IA</text>
+<text data-box="71 180 265 50" x="80" y="211" data-width="247" font-family="Inter" font-size="23" font-weight="700" fill="#C2410C">Indicació per a la IA</text>
 <text x="80" y="260" data-width="1130" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="260">"Escriu tres preguntes breus per preparar una explicació oral de mig minut. Han d’ajudar a triar</tspan> <tspan x="80" y="290">un organisme, citar una pista i justificar la tria. No redactis la resposta."</tspan></text>
 <line x1="96" y1="401" x2="96" y2="417" stroke="#111111" stroke-width="6"/>
 <line x1="112" y1="384" x2="112" y2="434" stroke="#111111" stroke-width="6"/>

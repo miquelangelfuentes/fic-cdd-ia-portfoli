@@ -3,7 +3,7 @@
 <desc>En resumir el text, la IA omet el verb pot i amplia la conclusió a tot l’alumnat. La revisió recupera tant el grau de certesa com el grup estudiat.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Llegiu l’original i el resum de la IA. Quina paraula ha desaparegut i com canvia la conclusió?</text>
 <text x="80" y="211" data-width="520" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Fragment original fictici</text>
-<text x="674" y="211" data-width="510" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Resum de la IA</text>
+<text data-box="665 180 215 50" x="674" y="211" data-width="197" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Resum de la IA</text>
 <line x1="630" y1="188" x2="630" y2="404" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="277" data-width="516" font-family="Inter" font-size="26" font-weight="700" fill="#111111"><tspan x="80" y="277">"En aquest grup, la coavaluació</tspan> <tspan x="80" y="312">pot millorar la justificació de les</tspan> <tspan x="80" y="347">opinions."</tspan></text>
 <text x="674" y="277" data-width="520" font-family="Inter" font-size="26" font-weight="700" fill="#111111"><tspan x="674" y="277">"La coavaluació millora la</tspan> <tspan x="674" y="312">justificació de les opinions</tspan> <tspan x="674" y="347">de tot l’alumnat."</tspan></text>

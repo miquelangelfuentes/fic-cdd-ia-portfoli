@@ -2,7 +2,7 @@
 <title>M6, D29</title>
 <desc>Vegeu per què seguir una pauta o parlar a classe pot deixar intactes totes les decisions importants.</desc>
 <text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Chen i col·laboradors van estudiar 90 seqüències generades amb tres eines. Fixeu-vos</tspan> <tspan x="80" y="161">en dos riscos. En aquests exemples, quina aportació podria canviar la tasca? Expliqueu com.</tspan></text>
-<text x="80" y="214" data-width="520" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Poca iniciativa</text>
+<text data-box="71 183 217 50" x="80" y="214" data-width="199" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Poca iniciativa</text>
 <text x="665" y="214" data-width="534" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Diàleg sense conseqüències</text>
 <rect x="86" y="269" width="24" height="24" fill="#BE123C"/>
 <rect x="88" y="271" width="20" height="20" fill="#FFFFFF"/>

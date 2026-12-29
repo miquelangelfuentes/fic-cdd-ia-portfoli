@@ -9,21 +9,21 @@
 <circle cx="104" cy="285" r="21" fill="#9D174D"/>
 <text x="97" y="293" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">1</text>
 <text x="144" y="291" data-width="304" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Recupereu el rumor</text>
-<text x="451" y="291" data-width="461" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="451" y="291">Alguns comptes van atribuir les</tspan> <tspan x="451" y="318">imatges a Kabul.</tspan></text>
+<text data-box="442 263 479 50" x="451" y="291" data-width="461" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="451" y="291">Alguns comptes van atribuir les</tspan> <tspan x="451" y="318">imatges a Kabul.</tspan></text>
 <rect rx="8" x="958" y="264" width="233" height="54" fill="#FCEDF2"/>
 <text x="978" y="299" data-width="218" font-family="Inter" font-size="20" font-weight="700" fill="#9D174D">Fet documentat</text>
 <line x1="80" y1="346" x2="1197" y2="346" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="104" cy="382" r="21" fill="#9D174D"/>
 <text x="97" y="390" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">2</text>
 <text x="144" y="388" data-width="304" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Identifiqueu el paper de la IA</text>
-<text x="451" y="388" data-width="461" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="451" y="388">Grok va repetir l’atribució abans</tspan> <tspan x="451" y="415">de rectificar.</tspan></text>
+<text data-box="442 360 479 50" x="451" y="388" data-width="461" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="451" y="388">Grok va repetir l’atribució abans</tspan> <tspan x="451" y="415">de rectificar.</tspan></text>
 <rect rx="8" x="958" y="361" width="233" height="54" fill="#FCEDF2"/>
 <text x="978" y="396" data-width="218" font-family="Inter" font-size="20" font-weight="700" fill="#9D174D">Fet documentat</text>
 <line x1="80" y1="443" x2="1197" y2="443" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="104" cy="479" r="21" fill="#9D174D"/>
 <text x="97" y="487" data-width="40" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">3</text>
 <text x="144" y="485" data-width="304" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Interpreteu el motiu</text>
-<text x="451" y="485" data-width="461" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="451" y="485">Potser algú volia sembrar dubtes</tspan> <tspan x="451" y="512">sobre l’atac.</tspan></text>
+<text data-box="442 457 479 50" x="451" y="485" data-width="461" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="451" y="485">Potser algú volia sembrar dubtes</tspan> <tspan x="451" y="512">sobre l’atac.</tspan></text>
 <rect rx="8" x="958" y="458" width="233" height="54" fill="#F0F0F0"/>
 <text x="978" y="493" data-width="218" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Hipòtesi</text>
 <line x1="80" y1="540" x2="1197" y2="540" stroke="#D4D4D4" stroke-width="2"/>

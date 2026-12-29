@@ -2,7 +2,7 @@
 <title>M11, D23</title>
 <desc>La segona declaració diferencia la proposta de la IA de la tria i verificació humanes. Això permet preguntar per les decisions i l’aprenentatge.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Llegiu les dues declaracions. En quina podeu identificar què ha fet la IA i què ha decidit l’autor?</text>
-<text x="80" y="214" data-width="553" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Declaració inicial</text>
+<text data-box="71 183 249 50" x="80" y="214" data-width="231" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Declaració inicial</text>
 <rect rx="8" x="80" y="245" width="518" height="86" fill="#F5F5F5"/>
 <text x="105" y="298" data-width="465" font-family="Inter" font-size="25" font-weight="700" fill="#111111">"He fet servir IA."</text>
 <text x="80" y="395" data-width="548" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Declaració revisada</text>

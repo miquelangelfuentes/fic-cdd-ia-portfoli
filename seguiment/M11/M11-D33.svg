@@ -6,8 +6,8 @@
 <rect rx="8" x="80" y="190" width="535" height="252" fill="#D4D4D4"/>
 <rect rx="8" x="82" y="192" width="531" height="248" fill="#FFFFFF"/>
 <rect rx="8" x="82" y="192" width="531" height="52" fill="#F5F5F5"/>
-<text x="103" y="226" data-width="495" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Cocreació</text>
-<text x="105" y="309" data-width="481" font-family="Inter" font-size="24" font-weight="700" fill="#111111"><tspan x="105" y="309">"Vols més arbres al pati?</tspan> <tspan x="105" y="341">Marca sí o no."</tspan></text>
+<text data-box="94 196 162 49" x="103" y="226" data-width="144" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Cocreació</text>
+<text data-box="96 277 499 56" x="105" y="309" data-width="481" font-family="Inter" font-size="24" font-weight="700" fill="#111111"><tspan x="105" y="309">"Vols més arbres al pati?</tspan> <tspan x="105" y="341">Marca sí o no."</tspan></text>
 <circle cx="117" cy="402" r="11" fill="#111111"/>
 <circle cx="117" cy="402" r="8" fill="#FFFFFF"/>
 <text x="140" y="409" data-width="71" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Sí</text>
@@ -19,7 +19,7 @@
 <rect rx="8" x="662" y="190" width="535" height="252" fill="#D4D4D4"/>
 <rect rx="8" x="664" y="192" width="531" height="248" fill="#FFFFFF"/>
 <rect rx="8" x="664" y="192" width="531" height="52" fill="#F5F5F5"/>
-<text x="685" y="226" data-width="495" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Cocreació</text>
+<text data-box="676 196 156 49" x="685" y="226" data-width="138" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Cocreació</text>
 <text x="687" y="309" data-width="481" font-family="Inter" font-size="24" font-weight="700" fill="#111111"><tspan x="687" y="309">"Quin canvi faries al pati?</tspan> <tspan x="687" y="341">Justifica’l amb una raó."</tspan></text>
 <line x1="687" y1="407" x2="1158" y2="407" stroke="#D4D4D4" stroke-width="2"/>
 <text x="662" y="501" data-width="532" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">La justificació és observable</text>

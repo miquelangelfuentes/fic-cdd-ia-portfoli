@@ -9,7 +9,7 @@
 <text x="80" y="399" data-width="350" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Subscripció de pagament</text>
 <text x="80" y="447" data-width="355" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Pot generar més versions.</text>
 <line x1="80" y1="480" x2="417" y2="480" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="533" data-width="350" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="533">Valoreu els arguments i les</tspan> <tspan x="80" y="561">proves, no el nombre de</tspan> <tspan x="80" y="589">versions.</tspan></text>
+<text data-box="71 504 368 77" x="80" y="533" data-width="350" font-family="Inter" font-size="21" font-weight="700" fill="#111111"><tspan x="80" y="533">Valoreu els arguments i les</tspan> <tspan x="80" y="561">proves, no el nombre de</tspan> <tspan x="80" y="589">versions.</tspan></text>
 <rect rx="8" x="516" y="197" width="245" height="130" fill="#111111"/>
 <rect rx="8" x="525" y="206" width="227" height="111" fill="#F5F5F5"/>
 <line x1="495" y1="337" x2="783" y2="337" stroke="#111111" stroke-width="8"/>

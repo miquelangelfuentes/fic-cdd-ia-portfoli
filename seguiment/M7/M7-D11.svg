@@ -2,7 +2,7 @@
 <title>M7, D11</title>
 <desc>Distingiu l’ajuda per entendre una paraula, relacionar conceptes o expressar la resposta de l’ampliació que demana aplicar el criteri a un cas nou.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Dissenyeu diferents vies per explicar com s’alimenta cada organisme. Es poden combinar en una mateixa tasca.</text>
-<text x="80" y="205" data-width="300" font-family="Inter" font-size="22" font-weight="700" fill="#B35B05">Opció</text>
+<text data-box="71 175 121 49" x="80" y="205" data-width="103" font-family="Inter" font-size="22" font-weight="700" fill="#B35B05">Opció</text>
 <text x="380" y="205" data-width="431" font-family="Inter" font-size="22" font-weight="700" fill="#B35B05">Què ofereix el material?</text>
 <text x="811" y="205" data-width="389" font-family="Inter" font-size="22" font-weight="700" fill="#B35B05">Què fa l’alumnat?</text>
 <line x1="80" y1="226" x2="1200" y2="226" stroke="#D4D4D4" stroke-width="2"/>
@@ -11,8 +11,8 @@
 <text x="811" y="262" data-width="381" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="811" y="262">Localitza una pista de cada</tspan> <tspan x="811" y="290">terme al text.</tspan></text>
 <line x1="80" y1="327" x2="1200" y2="327" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="363" data-width="292" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Suport conceptual</text>
-<text x="380" y="363" data-width="423" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="380" y="363">Un dibuix de la planta, la llum</tspan> <tspan x="380" y="391">i el cargol.</tspan></text>
-<text x="811" y="363" data-width="381" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="811" y="363">Explica què representa</tspan> <tspan x="811" y="391">cada relació.</tspan></text>
+<text data-box="371 334 441 52" x="380" y="363" data-width="423" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="380" y="363">Un dibuix de la planta, la llum</tspan> <tspan x="380" y="391">i el cargol.</tspan></text>
+<text data-box="802 334 399 52" x="811" y="363" data-width="381" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="811" y="363">Explica què representa</tspan> <tspan x="811" y="391">cada relació.</tspan></text>
 <line x1="80" y1="428" x2="1200" y2="428" stroke="#D4D4D4" stroke-width="2"/>
 <text x="80" y="464" data-width="292" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Suport a l’expressió</text>
 <text x="380" y="464" data-width="423" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="380" y="464">L’inici d’una comparació o la</tspan> <tspan x="380" y="492">possibilitat de gravar-la.</tspan></text>

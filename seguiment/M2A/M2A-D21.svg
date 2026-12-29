@@ -2,7 +2,7 @@
 <title>M2A, D21</title>
 <desc>Llegiu la matriu per columnes per identificar què especifica cada indicació i què continua obert, fins i tot a la versió C.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Marqueu només les decisions que cada versió fixa explícitament. Compareu les tres columnes.</text>
-<text x="80" y="216" data-width="345" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">Decisió</text>
+<text data-box="71 185 137 54" x="80" y="216" data-width="119" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">Decisió</text>
 <text x="453" y="216" data-width="66" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">A</text>
 <text x="560" y="216" data-width="66" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">B</text>
 <text x="667" y="216" data-width="66" font-family="Inter" font-size="23" font-weight="700" fill="#2563EB">C</text>

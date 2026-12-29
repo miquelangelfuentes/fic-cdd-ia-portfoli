@@ -26,7 +26,7 @@
 <line x1="167" y1="459" x2="167" y2="480" stroke="#C026D3" stroke-width="3"/>
 <circle cx="190" cy="441" r="8" fill="#C026D3"/>
 <line x1="190" y1="459" x2="190" y2="480" stroke="#C026D3" stroke-width="3"/>
-<text x="230" y="424" data-width="319" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Inferència</text>
+<text data-box="221 394 163 52" x="230" y="424" data-width="145" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Inferència</text>
 <text x="230" y="464" data-width="336" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="230" y="464">Cada consulta requereix</tspan> <tspan x="230" y="491">càlculs nous.</tspan></text>
 <text x="614" y="213" data-width="600" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Centres de dades de tot el món</text>
 <text x="615" y="254" data-width="589" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Consum anual estimat i previst, en TWh</text>

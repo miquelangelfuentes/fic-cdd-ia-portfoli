@@ -12,7 +12,7 @@
 <text x="660" y="386" data-width="542" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"Què volen dir 2 g/cm³ i 1 g/cm³?"</text>
 <text x="660" y="438" data-width="542" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Expliqueu per què A és més dens que B.</text>
 <rect x="80" y="504" width="1120" height="129" rx="8" fill="#F4F4F4"/>
-<text x="103" y="555" data-width="303" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Sense pistes</text>
+<text data-box="94 524 242 54" x="103" y="555" data-width="224" font-family="Inter" font-size="23" font-weight="700" fill="#0F766E">Sense pistes</text>
 <text x="349" y="550" data-width="831" font-family="Inter" font-size="23" font-weight="400" fill="#111111">Un tercer bloc té 90 g i ocupa 45 cm³. Té la densitat d’A o de B?</text>
 <text x="349" y="598" data-width="818" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Justifiqueu-ho i anoteu quina pista us ha ajudat a decidir.</text>
 </svg>

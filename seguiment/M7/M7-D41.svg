@@ -12,7 +12,7 @@
 <line x1="123" y1="322" x2="117" y2="315" stroke="#111111" stroke-width="3"/>
 <rect rx="8" x="140" y="252" width="455" height="139" fill="#F4F4F4"/>
 <text x="160" y="304" data-width="422" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="160" y="304">"El cargol és consumidor.</tspan> <tspan x="160" y="334">No sé com explicar per què."</tspan></text>
-<text x="80" y="452" data-width="530" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Bastida temporal</text>
+<text data-box="71 422 233 49" x="80" y="452" data-width="215" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Bastida temporal</text>
 <text x="80" y="506" data-width="523" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="506">Oferiu l’inici "Ho sé perquè…" i</tspan> <tspan x="80" y="536">demaneu una prova de la lectura.</tspan></text>
 <circle cx="688" cy="325" r="16" fill="#111111"/>
 <circle cx="693" cy="321" r="3" fill="#FFFFFF"/>

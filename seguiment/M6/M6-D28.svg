@@ -11,7 +11,7 @@
 <line x1="104" y1="288" x2="168" y2="288" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="104" y1="299" x2="168" y2="299" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="104" y1="310" x2="144.8" y2="310" stroke="#D4D4D4" stroke-width="3"/>
-<text x="210" y="302" data-width="395" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="210" y="302">"Tothom mesurarà el sòl</tspan> <tspan x="210" y="332">a les nou."</tspan></text>
+<text data-box="201 272 413 53" x="210" y="302" data-width="395" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="210" y="302">"Tothom mesurarà el sòl</tspan> <tspan x="210" y="332">a les nou."</tspan></text>
 <line x1="120" y1="385" x2="136" y2="401" stroke="#111111" stroke-width="4"/>
 <line x1="136" y1="385" x2="120" y2="401" stroke="#111111" stroke-width="4"/>
 <text x="210" y="405" data-width="401" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="210" y="405">L’horari no permet comparar</tspan> <tspan x="210" y="433">el matí i la tarda.</tspan></text>

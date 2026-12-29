@@ -23,6 +23,6 @@
 <text x="645" y="499" data-width="225" font-family="Inter" font-size="19" font-weight="700" fill="#111111">Pagament</text>
 <text x="883" y="499" data-width="319" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Falta el contacte.</text>
 <rect x="80" y="564" width="1120" height="79" rx="8" fill="#F4F4F4"/>
-<text x="101" y="612" data-width="218" font-family="Inter" font-size="22" font-weight="700" fill="#0F766E">Decisió</text>
+<text data-box="92 582 173 52" x="101" y="612" data-width="155" font-family="Inter" font-size="22" font-weight="700" fill="#0F766E">Decisió</text>
 <text x="278" y="612" data-width="919" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Recupereu les condicions i el termini exacte. Compareu els dos textos.</text>
 </svg>

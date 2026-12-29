@@ -26,9 +26,9 @@
 <circle cx="768" cy="344" r="7" fill="#0E7490"/>
 <circle cx="744" cy="373" r="7" fill="#0E7490"/>
 <circle cx="790" cy="373" r="7" fill="#0E7490"/>
-<text x="887" y="317" data-width="320" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="887" y="317">La càmera analitza</tspan> <tspan x="887" y="347">dades biomètriques</tspan> <tspan x="887" y="377">de la cara.</tspan></text>
+<text data-box="878 287 338 79" x="887" y="317" data-width="320" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="887" y="317">La càmera analitza</tspan> <tspan x="887" y="347">dades biomètriques</tspan> <tspan x="887" y="377">de la cara.</tspan></text>
 <text x="80" y="481" data-width="548" font-family="Inter" font-size="22" font-weight="700" fill="#111111">El centre exclou un alumne d’una sortida.</text>
-<text x="80" y="535" data-width="535" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="535">La puntuació condiciona el tracte que rep</tspan> <tspan x="80" y="563">en un context diferent del que va originar</tspan> <tspan x="80" y="591">les dades.</tspan></text>
+<text data-box="71 506 553 77" x="80" y="535" data-width="535" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="535">La puntuació condiciona el tracte que rep</tspan> <tspan x="80" y="563">en un context diferent del que va originar</tspan> <tspan x="80" y="591">les dades.</tspan></text>
 <text x="681" y="481" data-width="537" font-family="Inter" font-size="22" font-weight="700" fill="#111111">El sistema atribueix tristesa a l’alumna.</text>
-<text x="681" y="535" data-width="523" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="681" y="535">La prohibició admet excepcions per motius</tspan> <tspan x="681" y="563">mèdics o de seguretat. En aquest exemple</tspan> <tspan x="681" y="591">no se’n dona cap.</tspan></text>
+<text data-box="672 506 541 77" x="681" y="535" data-width="523" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="681" y="535">La prohibició admet excepcions per motius</tspan> <tspan x="681" y="563">mèdics o de seguretat. En aquest exemple</tspan> <tspan x="681" y="591">no se’n dona cap.</tspan></text>
 </svg>

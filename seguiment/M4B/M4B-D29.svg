@@ -51,6 +51,6 @@
 <line x1="1067" y1="345" x2="1083" y2="362" stroke="#9D174D" stroke-width="5"/>
 <line x1="1083" y1="362" x2="1113" y2="328" stroke="#9D174D" stroke-width="5"/>
 <text x="80" y="464" data-width="332" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="464">Diversos comptes d’X</tspan> <tspan x="80" y="492">atribueixen les imatges</tspan> <tspan x="80" y="520">a Kabul el 2021.</tspan></text>
-<text x="424" y="464" data-width="324" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="424" y="464">Moltes repeticions</tspan> <tspan x="424" y="492">poden tenir un únic</tspan> <tspan x="424" y="520">origen.</tspan></text>
-<text x="781" y="464" data-width="429" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="781" y="464">Grok rectifica i recull que</tspan> <tspan x="781" y="492">diversos mitjans han verificat</tspan> <tspan x="781" y="520">l’atac a Minab.</tspan></text>
+<text data-box="415 435 342 77" x="424" y="464" data-width="324" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="424" y="464">Moltes repeticions</tspan> <tspan x="424" y="492">poden tenir un únic</tspan> <tspan x="424" y="520">origen.</tspan></text>
+<text data-box="772 435 447 77" x="781" y="464" data-width="429" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="781" y="464">Grok rectifica i recull que</tspan> <tspan x="781" y="492">diversos mitjans han verificat</tspan> <tspan x="781" y="520">l’atac a Minab.</tspan></text>
 </svg>

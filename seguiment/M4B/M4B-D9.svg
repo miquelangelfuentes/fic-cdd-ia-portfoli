@@ -10,7 +10,7 @@
 <text x="108" y="429" data-width="392" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="108" y="429">Cada alumne ha de portar</tspan> <tspan x="108" y="459">l’esmorzar i una llibreta.</tspan></text>
 <line x1="108" y1="497" x2="302" y2="497" stroke="#A21CAF" stroke-width="3"/>
 <svg x="564" y="208" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#a21caf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide calendar-x</title><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m14 14-4 4"/><path d="m10 14 4 4"/></svg>
-<text x="625" y="236" data-width="571" font-family="Inter" font-size="22" font-weight="700" fill="#111111">"La visita és dijous."</text>
+<text data-box="616 206 376 52" x="625" y="236" data-width="358" font-family="Inter" font-size="22" font-weight="700" fill="#111111">"La visita és dijous."</text>
 <text x="625" y="279" data-width="585" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Error factual. El dia no coincideix.</text>
 <line x1="565" y1="315" x2="1200" y2="315" stroke="#D4D4D4" stroke-width="2"/>
 <svg x="564" y="340" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#a21caf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide quote</title><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg>

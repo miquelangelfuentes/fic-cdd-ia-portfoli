@@ -44,7 +44,7 @@
 <circle cx="871" cy="425" r="7" fill="#0E7490"/>
 <line x1="871" y1="425" x2="974" y2="359" stroke="#0E7490" stroke-width="3"/>
 <circle cx="974" cy="359" r="15" fill="#0E7490"/>
-<text x="1013" y="351" data-width="196" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490"><tspan x="1013" y="351">Suport</tspan> <tspan x="1013" y="382">individual</tspan></text>
+<text data-box="1004 320 214 55" x="1013" y="351" data-width="196" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490"><tspan x="1013" y="351">Suport</tspan> <tspan x="1013" y="382">individual</tspan></text>
 <text x="80" y="531" data-width="525" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Comproveu el curs i la font.</text>
 <text x="681" y="531" data-width="541" font-family="Inter" font-size="23" font-weight="700" fill="#0E7490">Justifiqueu l’accés als informes.</text>
 <text x="80" y="590" data-width="515" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="590">El xatbot pot citar el calendari i donar</tspan> <tspan x="80" y="620">l’enllaç perquè la família el consulti.</tspan></text>

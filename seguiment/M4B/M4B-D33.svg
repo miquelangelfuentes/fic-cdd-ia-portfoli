@@ -42,5 +42,5 @@
 <text x="461" y="539" data-width="301" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Una sola afirmació</text>
 <text x="818" y="282" data-width="382" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="818" y="282">Les tres pàgines remeten</tspan> <tspan x="818" y="312">al mateix butlletí. Cap no</tspan> <tspan x="818" y="342">aporta dades pròpies.</tspan></text>
 <text x="818" y="439" data-width="384" font-family="Inter" font-size="23" font-weight="700" fill="#9D174D">Què hi falta?</text>
-<text x="818" y="486" data-width="385" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="818" y="486">Una comprovació independent</tspan> <tspan x="818" y="514">o les dades que sustenten</tspan> <tspan x="818" y="542">l’afirmació inicial.</tspan></text>
+<text data-box="809 457 403 77" x="818" y="486" data-width="385" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="818" y="486">Una comprovació independent</tspan> <tspan x="818" y="514">o les dades que sustenten</tspan> <tspan x="818" y="542">l’afirmació inicial.</tspan></text>
 </svg>

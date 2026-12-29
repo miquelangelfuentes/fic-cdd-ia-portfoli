@@ -175,7 +175,7 @@
 <line x1="541" y1="496" x2="541" y2="530" stroke="#111111" stroke-width="3"/>
 <line x1="506" y1="542" x2="576" y2="542" stroke="#B35B05" stroke-width="5"/>
 <line x1="84" y1="599" x2="124" y2="599" stroke="#B35B05" stroke-width="5"/>
-<text x="140" y="606" data-width="280" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Text i àudio</text>
+<text data-box="131 578 241 46" x="140" y="606" data-width="223" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Text i àudio</text>
 <circle cx="364" cy="599" r="8" fill="#B35B05"/>
 <text x="385" y="606" data-width="229" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Guia de lectura</text>
 <text x="678" y="213" data-width="525" font-family="Inter" font-size="23" font-weight="700" fill="#B35B05">Mesura universal</text>

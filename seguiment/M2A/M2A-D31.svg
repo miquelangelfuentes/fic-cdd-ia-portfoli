@@ -9,7 +9,7 @@
 <rect x="665" y="253" width="535" height="268" rx="8" fill="#D4D4D4"/>
 <rect x="667" y="255" width="531" height="264" rx="6" fill="#FFFFFF"/>
 <text x="239" y="402" data-width="351" font-family="Inter" font-size="33" font-weight="700" fill="#111111">Avaluació</text>
-<text x="702" y="314" data-width="440" font-family="Inter" font-size="28" font-weight="700" fill="#111111">Avaluació</text>
+<text data-box="693 278 187 61" x="702" y="314" data-width="169" font-family="Inter" font-size="28" font-weight="700" fill="#111111">Avaluació</text>
 <rect x="702" y="343" width="456" height="104" rx="8" fill="#0F766E"/>
 <text x="722" y="384" data-width="424" font-family="Inter" font-size="25" font-weight="700" fill="#FFFFFF"><tspan x="722" y="384">Repensar què valorem</tspan> <tspan x="722" y="421">i per què importa</tspan></text>
 <text x="702" y="489" data-width="488" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Decisions per millorar el seguiment de l’alumnat.</text>

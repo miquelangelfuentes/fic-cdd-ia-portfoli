@@ -3,7 +3,7 @@
 <desc>Observeu com avançar la baixada del volum deixa espai per a la primera paraula. Apliqueu el mateix criteri de prova al format escollit.</desc>
 <text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Opció 2. Genereu una imatge o una peça original. Canvieu una condició i compareu les versions.</tspan> <tspan x="80" y="161">Deseu les dues versions i expliqueu a l’equip quina funciona millor i com ho heu comprovat.</tspan></text>
 <text x="80" y="217" data-width="687" font-family="Inter" font-size="23" font-weight="700" fill="#111111">La veu entra al segon 5</text>
-<text x="80" y="279" data-width="614" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Volum de la música</text>
+<text data-box="71 251 233 49" x="80" y="279" data-width="215" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Volum de la música</text>
 <line x1="440" y1="293" x2="440" y2="550" stroke="#111111" stroke-width="2"/>
 <text x="423" y="580" data-width="80" font-family="Inter" font-size="19" font-weight="700" fill="#111111">5 s</text>
 <text x="80" y="355" data-width="124" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Prova 1</text>

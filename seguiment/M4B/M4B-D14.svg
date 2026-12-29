@@ -25,7 +25,7 @@
 <text x="207" y="300" data-width="85" font-family="Inter" font-size="20" font-weight="700" fill="#111111">31 %</text>
 <circle cx="583" cy="513" r="10" fill="#111111"/>
 <text x="591" y="492" data-width="85" font-family="Inter" font-size="20" font-weight="700" fill="#111111">0 %</text>
-<text x="708" y="454" data-width="499" font-family="Inter" font-size="23" font-weight="700" fill="#111111">No responien</text>
+<text data-box="699 423 293 54" x="708" y="454" data-width="275" font-family="Inter" font-size="23" font-weight="700" fill="#111111">No responien</text>
 <text x="708" y="502" data-width="494" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="708" y="502">Del 31 % al 0 % en aquesta prova.</tspan> <tspan x="708" y="530">Què mesura aquesta baixada?</tspan></text>
 <text x="173" y="554" data-width="198" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Agost 2024</text>
 <text x="527" y="554" data-width="199" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Agost 2025</text>

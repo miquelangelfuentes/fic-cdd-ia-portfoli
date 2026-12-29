@@ -10,7 +10,7 @@
 <circle cx="137" cy="205" r="5" fill="#969696"/>
 <text x="166" y="212" data-width="608" font-family="Inter" font-size="18" font-weight="700" fill="#111111">ELIZA  /  Simulació d’una regla</text>
 <line x1="80" y1="228" x2="783" y2="228" stroke="#D4D4D4" stroke-width="1"/>
-<text x="105" y="269" data-width="342" font-family="Inter" font-size="20" font-weight="700" fill="#BE185D">Persona</text>
+<text data-box="96 241 128 49" x="105" y="269" data-width="110" font-family="Inter" font-size="20" font-weight="700" fill="#BE185D">Persona</text>
 <text x="108" y="319" data-width="279" font-family="Inter" font-size="23" font-weight="400" fill="#111111">Em preocupa</text>
 <rect rx="8" x="347" y="282" width="353" height="50" fill="#FCEDF2"/>
 <text x="365" y="316" data-width="348" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">canviar de grup</text>
@@ -25,7 +25,7 @@
 <text x="109" y="519" data-width="644" font-family="Inter" font-size="20" font-weight="400" fill="#111111">El programa conserva el fragment destacat.</text>
 <text x="825" y="218" data-width="375" font-family="Inter" font-size="23" font-weight="700" fill="#BE185D">Ara us toca a vosaltres</text>
 <text x="825" y="279" data-width="366" font-family="Inter" font-size="22" font-weight="700" fill="#111111"><tspan x="825" y="279">"Em preocupa parlar</tspan> <tspan x="825" y="309">davant de la classe."</tspan></text>
-<text x="825" y="378" data-width="364" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="825" y="378">Quina part repetirà?</tspan> <tspan x="825" y="408">Escriviu la pregunta</tspan> <tspan x="825" y="438">que generarà el bot.</tspan></text>
+<text data-box="816 348 382 79" x="825" y="378" data-width="364" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="825" y="378">Quina part repetirà?</tspan> <tspan x="825" y="408">Escriviu la pregunta</tspan> <tspan x="825" y="438">que generarà el bot.</tspan></text>
 <line x1="826" y1="503" x2="1195" y2="503" stroke="#BE185D" stroke-width="2"/>
 <a href="https://ca.wikipedia.org/wiki/Efecte_ELIZA"><text x="721" y="661" data-width="480" font-family="Inter" font-size="14" font-weight="400" fill="#111111" text-decoration="underline">Origen de l’efecte ELIZA, Viquipèdia</text></a>
 </svg>

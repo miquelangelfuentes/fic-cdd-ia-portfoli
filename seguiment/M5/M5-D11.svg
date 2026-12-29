@@ -57,12 +57,12 @@
 <circle cx="345" cy="440" r="13" fill="#FFFFFF"/>
 <text x="80" y="507" data-width="516" font-family="Inter" font-size="26" font-weight="700" fill="#111111">26 projectes en estudi</text>
 <text x="80" y="555" data-width="491" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="80" y="555">Cada cercle representa un projecte.</tspan> <tspan x="80" y="582">El recompte no indica quants funcionen.</tspan></text>
-<text x="643" y="218" data-width="536" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Xarxa elèctrica</text>
+<text data-box="634 187 230 54" x="643" y="218" data-width="212" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Xarxa elèctrica</text>
 <text x="643" y="262" data-width="554" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="643" y="262">Quina potència cal reservar en MW?</tspan> <tspan x="643" y="290">Quanta energia es preveu usar en MWh l’any?</tspan></text>
 <line x1="641" y1="317" x2="1194" y2="317" stroke="#D4D4D4" stroke-width="2"/>
-<text x="643" y="361" data-width="536" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Aigua i territori</text>
+<text data-box="634 330 230 54" x="643" y="361" data-width="212" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Aigua i territori</text>
 <text x="643" y="405" data-width="554" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="643" y="405">Quanta aigua consumirà el centre a l’estiu?</tspan> <tspan x="643" y="433">Amb quins altres usos l’haurà de compartir?</tspan></text>
 <line x1="641" y1="460" x2="1194" y2="460" stroke="#D4D4D4" stroke-width="2"/>
-<text x="643" y="504" data-width="536" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Sobirania digital</text>
+<text data-box="634 473 230 54" x="643" y="504" data-width="212" font-family="Inter" font-size="23" font-weight="700" fill="#C026D3">Sobirania digital</text>
 <text x="643" y="548" data-width="554" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="643" y="548">Qui controlarà les dades i qui hi tindrà accés?</tspan> <tspan x="643" y="576">Quines garanties oferirà el proveïdor?</tspan></text>
 </svg>

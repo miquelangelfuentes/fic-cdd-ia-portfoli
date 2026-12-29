@@ -24,7 +24,7 @@
 <line x1="816" y1="233" x2="850" y2="233" stroke="#D4D4D4" stroke-width="3"/>
 <line x1="816" y1="245" x2="838" y2="245" stroke="#D4D4D4" stroke-width="3"/>
 <text x="884" y="236" data-width="315" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">Guia fictícia</text>
-<text x="805" y="315" data-width="395" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="805" y="315">"En aquesta activitat, els grups</tspan> <tspan x="805" y="345">canvien de portaveu a cada</tspan> <tspan x="805" y="375">sessió."</tspan></text>
+<text data-box="796 285 413 79" x="805" y="315" data-width="395" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="805" y="315">"En aquesta activitat, els grups</tspan> <tspan x="805" y="345">canvien de portaveu a cada</tspan> <tspan x="805" y="375">sessió."</tspan></text>
 <line x1="805" y1="433" x2="1200" y2="433" stroke="#15803D" stroke-width="3"/>
 <text x="805" y="490" data-width="395" font-family="Inter" font-size="22" font-weight="700" fill="#15803D">Què cal matisar?</text>
 <text x="805" y="535" data-width="395" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="805" y="535">La guia descriu una activitat.</tspan> <tspan x="805" y="563">No estableix una norma general.</tspan></text>

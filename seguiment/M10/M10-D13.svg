@@ -2,7 +2,7 @@
 <title>M10, D13</title>
 <desc>El centre vol millorar la justificació de les opinions. Un guió per revisar arguments respon més directament a aquesta prioritat que un model de presentació.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Compareu dos recursos de la XTEC. Trieu-ne un i formuleu una pregunta de recerca.</text>
-<text x="80" y="213" data-width="1100" font-family="Inter" font-size="23" font-weight="700" fill="#578016">Prioritat del centre</text>
+<text data-box="71 182 265 50" x="80" y="213" data-width="247" font-family="Inter" font-size="23" font-weight="700" fill="#578016">Prioritat del centre</text>
 <text x="80" y="266" data-width="1120" font-family="Inter" font-size="30" font-weight="700" fill="#111111">L’alumnat expressa opinions, però sovint no les justifica.</text>
 <rect x="80" y="327" width="54" height="67" fill="#111111"/>
 <rect x="82" y="329" width="50" height="63" fill="#FFFFFF"/>
@@ -28,6 +28,6 @@
 <circle cx="127" cy="580" r="22" fill="#578016"/>
 <circle cx="127" cy="580" r="18" fill="#FFFFFF"/>
 <line x1="142" y1="595" x2="161" y2="614" stroke="#578016" stroke-width="6"/>
-<text x="188" y="570" data-width="975" font-family="Inter" font-size="21" font-weight="700" fill="#578016">Pregunta de recerca</text>
+<text data-box="179 541 253 48" x="188" y="570" data-width="235" font-family="Inter" font-size="21" font-weight="700" fill="#578016">Pregunta de recerca</text>
 <text x="188" y="614" data-width="980" font-family="Inter" font-size="23" font-weight="700" fill="#111111">Com ens pot ajudar la IA a revisar si el guió demana proves concretes?</text>
 </svg>

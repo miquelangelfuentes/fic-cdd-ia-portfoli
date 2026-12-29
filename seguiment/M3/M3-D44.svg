@@ -5,9 +5,9 @@
 <circle cx="885" cy="327" r="165" fill="#0E7490"/>
 <circle cx="885" cy="327" r="161" fill="#EFF8FA"/>
 <text x="783" y="287" data-width="278" font-family="Inter" font-size="24" font-weight="700" fill="#0E7490">Ús autoritzat</text>
-<text x="774" y="338" data-width="274" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="774" y="338">Crear preguntes</tspan> <tspan x="774" y="369">amb exemples</tspan> <tspan x="774" y="400">inventats.</tspan></text>
+<text data-box="765 307 292 83" x="774" y="338" data-width="274" font-family="Inter" font-size="23" font-weight="400" fill="#111111"><tspan x="774" y="338">Crear preguntes</tspan> <tspan x="774" y="369">amb exemples</tspan> <tspan x="774" y="400">inventats.</tspan></text>
 <line x1="998" y1="445" x2="1092" y2="524" stroke="#0E7490" stroke-width="3"/>
 <circle cx="1092" cy="524" r="9" fill="#0E7490"/>
-<text x="670" y="563" data-width="532" font-family="Inter" font-size="24" font-weight="700" fill="#0E7490">Fora de l’acord</text>
+<text data-box="661 531 219 55" x="670" y="563" data-width="201" font-family="Inter" font-size="24" font-weight="700" fill="#0E7490">Fora de l’acord</text>
 <text x="670" y="604" data-width="542" font-family="Inter" font-size="23" font-weight="400" fill="#111111">Puntuar les respostes de l’alumnat.</text>
 </svg>

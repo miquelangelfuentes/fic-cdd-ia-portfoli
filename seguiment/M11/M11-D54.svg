@@ -6,7 +6,7 @@
 <text x="80" y="211" data-width="520" font-family="Inter" font-size="23" font-weight="700" fill="#111111">De la intenció al compromís</text>
 <text x="80" y="268" data-width="542" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"Faré un ús responsable de la IA."</text>
 <line x1="80" y1="258" x2="466" y2="258" stroke="#111111" stroke-width="3"/>
-<text x="80" y="346" data-width="512" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què faré i quan?</text>
+<text data-box="71 316 217 49" x="80" y="346" data-width="199" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Què faré i quan?</text>
 <text x="80" y="398" data-width="516" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="80" y="398">"Abans de comunicar una nota suggerida</tspan> <tspan x="80" y="428">per la IA, rellegiré el text i assenyalaré</tspan> <tspan x="80" y="458">quina prova justifica cada puntuació."</tspan></text>
 <text x="80" y="554" data-width="516" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Principi. Rendició de comptes.</text>
 <rect rx="8" x="657" y="190" width="525" height="366" fill="#D4D4D4"/>

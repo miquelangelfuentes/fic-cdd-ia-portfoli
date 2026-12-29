@@ -9,7 +9,7 @@
 <circle cx="101" cy="274" r="5" fill="#9F1239"/>
 <circle cx="119" cy="274" r="5" fill="#969696"/>
 <circle cx="137" cy="274" r="5" fill="#969696"/>
-<text x="166" y="281" data-width="437" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Els ecosistemes</text>
+<text data-box="157 255 195 43" x="166" y="281" data-width="177" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Els ecosistemes</text>
 <line x1="80" y1="297" x2="612" y2="297" stroke="#D4D4D4" stroke-width="1"/>
 <circle cx="101" cy="520" r="3" fill="#111111"/>
 <circle cx="194" cy="316" r="4" fill="#9F1239"/>
@@ -37,10 +37,10 @@
 <text x="109" y="366" data-width="486" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Quin ésser viu és productor?</text>
 <circle cx="127" cy="421" r="12" fill="#111111"/>
 <circle cx="127" cy="421" r="9" fill="#FFFFFF"/>
-<text x="154" y="428" data-width="355" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La planta</text>
+<text data-box="145 399 143 48" x="154" y="428" data-width="125" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La planta</text>
 <circle cx="127" cy="472" r="12" fill="#111111"/>
 <circle cx="127" cy="472" r="9" fill="#FFFFFF"/>
-<text x="154" y="479" data-width="355" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El cargol</text>
+<text data-box="145 450 143 48" x="154" y="479" data-width="125" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El cargol</text>
 <text x="80" y="586" data-width="535" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="80" y="586">Les partícules i el cursor gran competeixen</tspan> <tspan x="80" y="614">amb la pregunta per captar l’atenció.</tspan></text>
 <text x="664" y="213" data-width="530" font-family="Inter" font-size="23" font-weight="700" fill="#9F1239">B. Fons estable i pista de lectura</text>
 <rect rx="8" x="664" y="250" width="532" height="292" fill="#D4D4D4"/>
@@ -49,14 +49,14 @@
 <circle cx="685" cy="274" r="5" fill="#9F1239"/>
 <circle cx="703" cy="274" r="5" fill="#969696"/>
 <circle cx="721" cy="274" r="5" fill="#969696"/>
-<text x="750" y="281" data-width="437" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Els ecosistemes</text>
+<text data-box="741 255 187 43" x="750" y="281" data-width="169" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Els ecosistemes</text>
 <line x1="664" y1="297" x2="1196" y2="297" stroke="#D4D4D4" stroke-width="1"/>
 <text x="693" y="366" data-width="486" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Quin ésser viu és productor?</text>
 <circle cx="711" cy="421" r="12" fill="#111111"/>
 <circle cx="711" cy="421" r="9" fill="#FFFFFF"/>
-<text x="738" y="428" data-width="355" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La planta</text>
+<text data-box="729 399 135 48" x="738" y="428" data-width="117" font-family="Inter" font-size="21" font-weight="400" fill="#111111">La planta</text>
 <circle cx="711" cy="472" r="12" fill="#111111"/>
 <circle cx="711" cy="472" r="9" fill="#FFFFFF"/>
-<text x="738" y="479" data-width="355" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El cargol</text>
+<text data-box="729 450 135 48" x="738" y="479" data-width="117" font-family="Inter" font-size="21" font-weight="400" fill="#111111">El cargol</text>
 <text x="664" y="586" data-width="535" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="664" y="586">Pista. Torna a llegir com obté aliment</tspan> <tspan x="664" y="614">cada organisme.</tspan></text>
 </svg>

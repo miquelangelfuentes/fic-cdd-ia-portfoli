@@ -2,7 +2,7 @@
 <title>M10, D25</title>
 <desc>Distingiu dos resultats d’una mateixa cerca pel que podeu llegir. Una fitxa bibliogràfica sola no permet verificar el mètode.</desc>
 <text x="80" y="141" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040">Cerqueu estudis en català sobre la revisió entre iguals. Trieu el portal i comproveu què podeu llegir.</text>
-<text x="80" y="208" data-width="470" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">On buscareu?</text>
+<text data-box="71 177 201 50" x="80" y="208" data-width="183" font-family="Inter" font-size="23" font-weight="700" fill="#15803D">On buscareu?</text>
 <text x="80" y="277" data-width="286" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Revistes catalanes</text>
 <a href="https://raco.cat/"><text x="380" y="277" data-width="224" font-family="Inter" font-size="21" font-weight="700" fill="#111111" text-decoration="underline">RACO</text></a>
 <line x1="80" y1="303" x2="582" y2="303" stroke="#D4D4D4" stroke-width="2"/>
@@ -24,7 +24,7 @@
 <circle cx="669" cy="222" r="11" fill="#F4F4F4"/>
 <line x1="679" y1="232" x2="693" y2="246" stroke="#15803D" stroke-width="4"/>
 <text x="716" y="233" data-width="464" font-family="Inter" font-size="23" font-weight="700" fill="#111111">"coavaluació"  "escriptura"</text>
-<text x="653" y="303" data-width="531" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Resultats simulats</text>
+<text data-box="644 276 220 45" x="653" y="303" data-width="202" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Resultats simulats</text>
 <rect x="656" y="336" width="43" height="54" fill="#15803D"/>
 <rect x="658" y="338" width="39" height="50" fill="#FFFFFF"/>
 <line x1="663" y1="349" x2="692" y2="349" stroke="#D4D4D4" stroke-width="3"/>

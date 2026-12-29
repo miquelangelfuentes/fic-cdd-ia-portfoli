@@ -10,7 +10,7 @@
 <circle cx="137" cy="205" r="5" fill="#969696"/>
 <text x="166" y="212" data-width="539" font-family="Inter" font-size="18" font-weight="700" fill="#111111">Traducció automàtica  /  Exemple fictici</text>
 <line x1="80" y1="228" x2="714" y2="228" stroke="#D4D4D4" stroke-width="1"/>
-<text x="106" y="276" data-width="539" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Original en anglès</text>
+<text data-box="97 248 223 49" x="106" y="276" data-width="205" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Original en anglès</text>
 <rect rx="8" x="103" y="297" width="582" height="59" fill="#FAEDFB"/>
 <text x="122" y="336" data-width="546" font-family="Inter" font-size="24" font-weight="700" fill="#111111">The school trip is on Wednesday.</text>
 <line x1="120" y1="408" x2="127" y2="416" stroke="#A21CAF" stroke-width="4"/>

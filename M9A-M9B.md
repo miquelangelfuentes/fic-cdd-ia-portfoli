@@ -62,7 +62,7 @@ Compareu A i B amb C. Si canvia la recomanació, identifiqueu quin argument guan
 
 **Exemple de desenvolupament professional.** En una correcció col·lectiva, escoltar dues explicacions encertades pot portar a donar per fet que tothom ha entès l’error. L’equip acorda recollir una explicació individual en la propera sessió i contrastar-la amb la impressió inicial a la reunió de cicle. Aquesta revisió entre iguals concreta l’[OIA-26, p. 29](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=29).
 
-**Idea clau, D16.** La IA pot confirmar una creença sense proves. Per revisar una pràctica, demaneu una objecció i contrasteu-la amb el que passa a l’aula.
+**Idea clau, D16.** La IA pot ampliar les perspectives del docent, però també consolidar els seus prejudicis si les respostes s’accepten sense contrast.
 
 ### 2. Traducció i reescriptura d’un article
 

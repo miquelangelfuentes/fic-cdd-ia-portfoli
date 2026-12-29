@@ -4,11 +4,11 @@
 
 [Presentació del mòdul](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit) · [Fitxes de pràctica](practiques.html#M9A)
 
-### Objectius i indicadors
+### Objectius de la sessió
 
-1. Reflexionar críticament sobre els beneficis, les limitacions i els riscos de la IA en la pràctica docent i el desenvolupament professional (4.A.2.1).
-2. Comparar dues traduccions d’un article i preparar-ne una síntesi, una ampliació i una redacció alternativa per a l’equip docent (1.A.2.1).
-3. Analitzar dades de diverses fonts i elaborar un informe que justifiqui una decisió sobre un projecte de centre (1.A.2.1).
+1. Valorar críticament els beneficis, les limitacions i els riscos de la IA en la pràctica docent i el desenvolupament professional.
+2. Utilitzar la IA per traduir i adaptar textos a diferents destinataris i finalitats, preservant el sentit de l’original.
+3. Analitzar dades de diverses fonts amb l’ajuda de la IA i contrastar les conclusions per fonamentar decisions docents.
 
 ### 1. Criteri professional en l’ús de la IA
 

@@ -960,9 +960,9 @@ Font: [M9A. Gestió de la informació docent](https://docs.google.com/presentati
 
 | Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
 |---|---|---|---|---|
-| 1. Reflexionar críticament sobre els beneficis, les limitacions i els riscos de la IA en la pràctica docent i el desenvolupament professional. | `#065F46` | 7,68:1 | 4.A.2.1 | 1. Criteri professional |
-| 2. Comparar dues traduccions d’un article i preparar-ne una síntesi, una ampliació i una redacció alternativa per a l’equip docent. | `#1D4ED8` | 6,70:1 | 1.A.2.1 | 2. Traducció i reescriptura |
-| 3. Analitzar dades de diverses fonts i elaborar un informe que justifiqui una decisió sobre un projecte de centre. | `#0E7490` | 5,36:1 | 1.A.2.1 | 3. Informe de projecte |
+| 1. Valorar críticament els beneficis, les limitacions i els riscos de la IA en la pràctica docent i el desenvolupament professional. | `#065F46` | 7,68:1 | 4.A.2.1 | 1. Criteri professional |
+| 2. Utilitzar la IA per traduir i adaptar textos a diferents destinataris i finalitats, preservant el sentit de l’original. | `#1D4ED8` | 6,70:1 | 1.A.2.1 | 2. Traducció i reescriptura |
+| 3. Analitzar dades de diverses fonts amb l’ajuda de la IA i contrastar les conclusions per fonamentar decisions docents. | `#0E7490` | 5,36:1 | 1.A.2.1 | 3. Informe de projecte |
 
 ### Mòdul 9B
 

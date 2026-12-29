@@ -10,7 +10,13 @@
 2. Utilitzar la IA per traduir i adaptar textos a diferents destinataris i finalitats, preservant el sentit de l’original.
 3. Analitzar dades de diverses fonts amb l’ajuda de la IA i contrastar les conclusions per fonamentar decisions docents.
 
+### Orientacions del Departament d’Educació i Formació Professional
+
+Les [Orientacions per a l’ús de la intel·ligència artificial als centres educatius](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf) (setembre de 2026) guien les decisions de cada bloc. La diapositiva 55 recull les comprovacions abans de compartir el resultat.
+
 ### 1. Criteri professional en l’ús de la IA
+
+**Decisió pedagògica.** Les [OIA-27 i OIA-28, p. 30–31](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=30) situen la responsabilitat en el docent. Si l’objectiu és que l’alumna expliqui el raonament, descarteu una pista que el resolgui. Anoteu la resposta de l’alumna que justificaria retirar l’ajuda. D’acord amb l’[OIA-26, p. 29](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=29), trieu una habilitat professional per continuar treballant i concreteu quan la revisareu amb el cicle.
 
 **Cas inicial, D6–D9.** Una alumna defensa que un vuitè és més gran que un sisè. Cada docent prepara una primera intervenció sense ajuda i anticipa què escoltarà si l’alumna entén la relació entre les parts i la unitat. Després contrasta la seva intervenció amb el suggeriment de donar la regla de seguida.
 
@@ -31,7 +37,9 @@
 | Secundària | [Using Socratic Seminars in Middle School](https://www.edutopia.org/article/socratic-seminars-middle-school) | 2025 |
 | Secundària | [Tips for Collaborative Learning in Middle School](https://www.edutopia.org/article/tips-collaborative-learning-middle-school/) | 2025 |
 
-**Comparació, D20–D23.** Obriu l’article en dues pestanyes de Chrome. A la primera, activeu la traducció al català. De la segona, copieu tot el text en anglès i enganxeu-lo a Gemini amb aquesta indicació.
+**Ús del text complet.** Segons l’[OIA-11, p. 16](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=16), cal verificar que es disposa dels drets necessaris per introduir el text en una eina d’IA. Si no es pot confirmar el permís o un límit aplicable a l’ús íntegre, feu la comparació amb [Room for a second answer](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/m9a-reading.html), un text preparat per a aquesta activitat. Utilitzeu la mateixa font en totes dues versions.
+
+**Comparació, D20–D23.** Obriu el text en dues pestanyes de Chrome. A la primera, activeu la traducció al català. De la segona, copieu tot el text en anglès i enganxeu-lo a Gemini amb aquesta indicació.
 
 > Tradueix íntegrament al català el text en anglès que hi ha a continuació. Mantén els títols, els apartats, les llistes, els exemples i els matisos. No resumeixis ni afegeixis idees.
 
@@ -45,9 +53,11 @@ Comproveu el primer i el darrer paràgraf i l’ordre dels apartats. Alineeu un 
 
 > Tercera petició. Reescriu el text revisat com una nota de 100 paraules per a una reunió de cicle. Atribueix la idea a l’autor, conserva els matisos i separa la proposta de l’equip.
 
-Contrasteu les tres produccions amb l’original. Distingiu les idees de l’autor, l’exemple generat i la decisió de l’equip. Compartiu l’enllaç a la font i la vostra anàlisi.
+Apliqueu l’[OIA-29, p. 31](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=31). Contrasteu les tres produccions amb l’original. Distingiu les idees de l’autor, l’exemple generat i la decisió de l’equip. Compartiu l’enllaç a la font i la vostra anàlisi.
 
 ### 3. Informe de seguiment d’un projecte
+
+**Privacitat i responsabilitat.** Les [OIA-03, p. 13](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=13) i [OIA-24, p. 26](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=26) orienten el treball amb registres. Utilitzeu només les fonts fictícies del cas. La IA pot ajudar a redactar l’informe. L’equip comprova les xifres i decideix la intervenció. D’acord amb l’[OIA-29, p. 31](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=31), vinculeu cada conclusió amb la fila del registre que la sustenta.
 
 **Projecte H2O, D29–D41.** Creeu un quadern a Gemini Notebook amb el pla, el registre i l’acta de la D51. Feu abans un recompte manual. A *Crea un informe*, trieu *Interactiu* i editeu *Resum executiu* amb el llapis.
 
@@ -59,14 +69,18 @@ Assenyala les frases que atribueixen causes o aprenentatges sense proves. Per a 
 
 Trieu una de les dues opcions. Cada pràctica dura una hora i es lliura a la carpeta d’aprenentatge. Les diapositives 46–56 són materials de consulta.
 
+**Declaració per a les dues opcions.** Seguint l’[OIA-31, p. 33](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=33), identifiqueu l’eina, l’ús que se n’ha fet i la revisió docent. Exemple per a l’hort, si correspon al procés seguit.
+
+> Gemini Notebook ha redactat l’esborrany. L’equip ha contrastat les cinc mesures amb el registre i ha deixat pendent d’aclarir per què no hi consta H3.
+
 #### [Opció 1. Dues traduccions i una proposta d’aula](practiques.html#M9A-D43)
 
 Treball autònom de 60 min. Deseu a la carpeta d’aprenentatge la comparació, les tres versions derivades i una decisió docent justificada.
 
-1. **Lectura i traducció (15 min)**. Trieu un article de la diapositiva 19. Traduïu-lo al català amb Chrome. Enganxeu l’original anglès complet a Gemini i demaneu-ne la traducció íntegra.
+1. **Lectura i traducció (15 min)**. Trieu un text autoritzat o l’alternatiu de la D19. Traduïu-lo amb Chrome. Enganxeu tot l’original anglès a Gemini i demaneu-ne la traducció al català.
 2. **Comparació (15 min)**. Contrasteu tres passatges amb l’original. Justifiqueu quines formulacions conserveu i prepareu la traducció revisada.
 3. **Reescriptura (20 min)**. Demaneu a Gemini una síntesi, una ampliació i una redacció alternativa del text revisat. Distingiu l’exemple afegit de les idees de l’autor.
-4. **Revisió (10 min)**. Citeu l’article. Documenteu un benefici, una limitació, un risc i una habilitat que voleu continuar exercitant sense IA.
+4. **Revisió (10 min)**. Citeu la font i declareu l’ús de la IA i la revisió feta. Expliqueu un benefici, una limitació, un risc i una habilitat que cal mantenir.
 
 #### [Opció 2. Informe de seguiment de l’hort](practiques.html#M9A-D44)
 
@@ -75,7 +89,7 @@ Treball autònom de 60 min. Deseu a la carpeta d’aprenentatge l’informe revi
 1. **Fonts del cas (10 min)**. Copieu les fonts A, B i C de la diapositiva 46 a Gemini Notebook. Compteu els equips i les mesures abans de consultar el quadern.
 2. **Informe (20 min)**. Obriu Crea un informe i personalitzeu el resum executiu. Demaneu xifres per equip, fonts, dubtes i una proposta de seguiment.
 3. **Contrast (15 min)**. Verifiqueu cada xifra. Distingiu una anotació absent d’una mesura que no s’ha fet. Reviseu la recomanació per a divendres.
-4. **Decisió (15 min)**. Justifiqueu un canvi amb la font. Expliqueu un benefici, una limitació, un risc i quin control mantindreu sense IA.
+4. **Decisió (15 min)**. Justifiqueu un canvi amb la font. Declareu l’ús de la IA i el control docent. Valoreu un benefici, una limitació i un risc.
 
 **Cas de l’hort.** Els quatre equips de l’hort, H1, H2, H3 i H4, han de fer dues mesures d’humitat. Dilluns mesuren H1, H2 i H4. Dijous mesuren H2 i H4. No hi ha cap altra anotació. El cicle disposa d’una sessió de camp divendres i ha de concretar quins equips hi participaran. Tres equips tenen registre i dos han repetit la mesura. Cal aclarir la situació d’H3.
 

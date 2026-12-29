@@ -1,8 +1,72 @@
-# Icones Lucide i numeració
-
-Hi ha 24 sèries repartides entre les 14 presentacions. Inclouen 88 pictogrames de contingut diferents. Cada fitxer individual conserva el traçat de Lucide. Els grups editables de Google Slides aproximen les corbes amb segments. Les làmines següents mostren les peces revisades de cada diapositiva.
+# Inventari d’icones Lucide de la versió 4.14
 
 [Guia vigent](../llibre_d_estil_formacio_modular_cdd_ia_v4_13.md#25-icones-de-contingut-i-numeració) | [Llicència de Lucide](lucide/LICENSE.txt) | [Registre](PROGRES-MODULS.md)
+
+## Incorporacions a les 15 presentacions
+
+Les 36 sèries inclouen 132 icones de contingut diferents. El M9A n’aporta 18. Al M8 s’han substituït els pictogrames repetits de les diapositives 13, 15 i 25. Les diapositives 18 i 23 conserven els originals.
+
+Cada fila enllaça amb la diapositiva oficial, la làmina de referència i els SVG individuals. A Google Slides els traçats són grups de segments editables. El color correspon al bloc de la diapositiva.
+
+| Diapositiva | Làmina | Originals SVG | Accent |
+|---|---|---|---|
+| [M1 D46](https://docs.google.com/presentation/d/1lnxRvnzeEwPdQEXFLVh_j-yFpFXw_FH5RnpHhvdoEzQ/edit#slide=id.p38) | [Veure les files](lucide/4.14/M1/M1-D46.svg) | [binary](lucide/4.14/M1/M1-D46-binary.svg), [hash](lucide/4.14/M1/M1-D46-hash.svg), [memory-stick](lucide/4.14/M1/M1-D46-memory-stick.svg), [gpu](lucide/4.14/M1/M1-D46-gpu.svg) | #3730A3 |
+| [M1 D47](https://docs.google.com/presentation/d/1lnxRvnzeEwPdQEXFLVh_j-yFpFXw_FH5RnpHhvdoEzQ/edit#slide=id.p39) | [Veure les files](lucide/4.14/M1/M1-D47.svg) | [key-round](lucide/4.14/M1/M1-D47-key-round.svg), [braces](lucide/4.14/M1/M1-D47-braces.svg), [wrench](lucide/4.14/M1/M1-D47-wrench.svg), [laptop](lucide/4.14/M1/M1-D47-laptop.svg) | #3730A3 |
+| [M2A D9](https://docs.google.com/presentation/d/1c4YvZZvzLbhYJ2hB1_FygebQZ97tI_5uL1aF8RYl0Z0/edit#slide=id.p8) | [Veure les files](lucide/4.14/M2A/M2A-D9.svg) | [backpack](lucide/4.14/M2A/M2A-D9-backpack.svg), [timer](lucide/4.14/M2A/M2A-D9-timer.svg), [flashlight](lucide/4.14/M2A/M2A-D9-flashlight.svg), [sun](lucide/4.14/M2A/M2A-D9-sun.svg) | #2563EB |
+| [M2A D15](https://docs.google.com/presentation/d/1c4YvZZvzLbhYJ2hB1_FygebQZ97tI_5uL1aF8RYl0Z0/edit#slide=id.p14) | [Veure les files](lucide/4.14/M2A/M2A-D15.svg) | [bell](lucide/4.14/M2A/M2A-D15-bell.svg), [atom](lucide/4.14/M2A/M2A-D15-atom.svg), [copy](lucide/4.14/M2A/M2A-D15-copy.svg), [chart-bar](lucide/4.14/M2A/M2A-D15-chart-bar.svg) | #3730A3 |
+| [M2B D8](https://docs.google.com/presentation/d/1I8m1-RY7u_-86JltFutkDWJoGtT0alGNgz4gsyTb4mI/edit#slide=id.p7) | [Veure les files](lucide/4.14/M2B/M2B-D8.svg) | [eraser](lucide/4.14/M2B/M2B-D8-eraser.svg), [columns-3](lucide/4.14/M2B/M2B-D8-columns-3.svg), [arrow-left-right](lucide/4.14/M2B/M2B-D8-arrow-left-right.svg), [landmark](lucide/4.14/M2B/M2B-D8-landmark.svg) | #1D4ED8 |
+| [M2B D32](https://docs.google.com/presentation/d/1I8m1-RY7u_-86JltFutkDWJoGtT0alGNgz4gsyTb4mI/edit#slide=id.p29) | [Veure les files](lucide/4.14/M2B/M2B-D32.svg) | [message-circle](lucide/4.14/M2B/M2B-D32-message-circle.svg), [footprints](lucide/4.14/M2B/M2B-D32-footprints.svg), [radar](lucide/4.14/M2B/M2B-D32-radar.svg), [send](lucide/4.14/M2B/M2B-D32-send.svg) | #0F766E |
+| [M2C D20](https://docs.google.com/presentation/d/1hs4QZuJ_JM3_ob7Vz2FDTH7JNzPWDLCR-Yur8Yy8bFE/edit#slide=id.mcnew_17a) | [Veure les files](lucide/4.14/M2C/M2C-D20.svg) | [binoculars](lucide/4.14/M2C/M2C-D20-binoculars.svg), [calculator](lucide/4.14/M2C/M2C-D20-calculator.svg), [cloud](lucide/4.14/M2C/M2C-D20-cloud.svg) | #0369A1 |
+| [M2C D22](https://docs.google.com/presentation/d/1hs4QZuJ_JM3_ob7Vz2FDTH7JNzPWDLCR-Yur8Yy8bFE/edit#slide=id.p19) | [Veure les files](lucide/4.14/M2C/M2C-D22.svg) | [ratio](lucide/4.14/M2C/M2C-D22-ratio.svg), [layout-grid](lucide/4.14/M2C/M2C-D22-layout-grid.svg), [palette](lucide/4.14/M2C/M2C-D22-palette.svg), [ruler](lucide/4.14/M2C/M2C-D22-ruler.svg) | #3730A3 |
+| [M3 D47](https://docs.google.com/presentation/d/17AWvNYDAFlPVhCOtoknUsLOJgtHLgDRXXWr0Dq-Zj34/edit#slide=id.rev_errors) | [Veure les files](lucide/4.14/M3/M3-D47.svg) | [id-card](lucide/4.14/M3/M3-D47-id-card.svg), [user-round-x](lucide/4.14/M3/M3-D47-user-round-x.svg), [award](lucide/4.14/M3/M3-D47-award.svg), [mail-open](lucide/4.14/M3/M3-D47-mail-open.svg), [camera](lucide/4.14/M3/M3-D47-camera.svg) | #0E7490 |
+| [M3 D63](https://docs.google.com/presentation/d/17AWvNYDAFlPVhCOtoknUsLOJgtHLgDRXXWr0Dq-Zj34/edit#slide=id.nova_Ori26_M3) | [Veure les files](lucide/4.14/M3/M3-D63.svg) | [goal](lucide/4.14/M3/M3-D63-goal.svg), [minimize-2](lucide/4.14/M3/M3-D63-minimize-2.svg), [user-search](lucide/4.14/M3/M3-D63-user-search.svg) | #0E7490 |
+| [M4A D14](https://docs.google.com/presentation/d/1GBF0Z-PsuOrqxXC8vgKtToPWxAJn-NWmOF6v5Chk7g8/edit#slide=id.m4new_114) | [Veure les files](lucide/4.14/M4A/M4A-D14.svg) | [calendar-range](lucide/4.14/M4A/M4A-D14-calendar-range.svg), [grid-3x3](lucide/4.14/M4A/M4A-D14-grid-3x3.svg), [reply](lucide/4.14/M4A/M4A-D14-reply.svg), [bookmark](lucide/4.14/M4A/M4A-D14-bookmark.svg) | #6D28D9 |
+| [M4A D24](https://docs.google.com/presentation/d/1GBF0Z-PsuOrqxXC8vgKtToPWxAJn-NWmOF6v5Chk7g8/edit#slide=id.p26) | [Veure les files](lucide/4.14/M4A/M4A-D24.svg) | [brain-circuit](lucide/4.14/M4A/M4A-D24-brain-circuit.svg), [archive](lucide/4.14/M4A/M4A-D24-archive.svg), [hand-helping](lucide/4.14/M4A/M4A-D24-hand-helping.svg) | #BE185D |
+| [M4B D8](https://docs.google.com/presentation/d/1UiexCmraN1Uv-UjbKFgPe6O5amdZZto9m2WgCzcLt9g/edit#slide=id.p36) | [Veure les files](lucide/4.14/M4B/M4B-D8.svg) | [file-x](lucide/4.14/M4B/M4B-D8-file-x.svg), [cloud-fog](lucide/4.14/M4B/M4B-D8-cloud-fog.svg), [equal-not](lucide/4.14/M4B/M4B-D8-equal-not.svg) | #A21CAF |
+| [M4B D17](https://docs.google.com/presentation/d/1UiexCmraN1Uv-UjbKFgPe6O5amdZZto9m2WgCzcLt9g/edit#slide=id.p16) | [Veure les files](lucide/4.14/M4B/M4B-D17.svg) | [map](lucide/4.14/M4B/M4B-D17-map.svg), [files](lucide/4.14/M4B/M4B-D17-files.svg), [circle-dashed](lucide/4.14/M4B/M4B-D17-circle-dashed.svg), [highlighter](lucide/4.14/M4B/M4B-D17-highlighter.svg), [file-diff](lucide/4.14/M4B/M4B-D17-file-diff.svg) | #A21CAF |
+| [M5 D19](https://docs.google.com/presentation/d/1f7aLmDePKo2BrgsjUdCGiSA0hfgDEQhZvETwRXZS-hg/edit#slide=id.p16) | [Veure les files](lucide/4.14/M5/M5-D19.svg) | [droplets](lucide/4.14/M5/M5-D19-droplets.svg), [zap](lucide/4.14/M5/M5-D19-zap.svg), [fish](lucide/4.14/M5/M5-D19-fish.svg), [vote](lucide/4.14/M5/M5-D19-vote.svg) | #C026D3 |
+| [M5 D35](https://docs.google.com/presentation/d/1f7aLmDePKo2BrgsjUdCGiSA0hfgDEQhZvETwRXZS-hg/edit#slide=id.p33) | [Veure les files](lucide/4.14/M5/M5-D35.svg) | [text-cursor](lucide/4.14/M5/M5-D35-text-cursor.svg), [paintbrush](lucide/4.14/M5/M5-D35-paintbrush.svg), [badge-question-mark](lucide/4.14/M5/M5-D35-badge-question-mark.svg), [code](lucide/4.14/M5/M5-D35-code.svg) | #881337 |
+| [M6 D11](https://docs.google.com/presentation/d/196L6JMRtP0uANf9BjyVE9zRaoZcoqyDjs2DzAhDv9D4/edit#slide=id.p11) | [Veure les files](lucide/4.14/M6/M6-D11.svg) | [calendar-clock](lucide/4.14/M6/M6-D11-calendar-clock.svg), [play](lucide/4.14/M6/M6-D11-play.svg), [map-pinned](lucide/4.14/M6/M6-D11-map-pinned.svg), [inspection-panel](lucide/4.14/M6/M6-D11-inspection-panel.svg) | #B45309 |
+| [M6 D27](https://docs.google.com/presentation/d/196L6JMRtP0uANf9BjyVE9zRaoZcoqyDjs2DzAhDv9D4/edit#slide=id.p28) | [Veure les files](lucide/4.14/M6/M6-D27.svg) | [user-cog](lucide/4.14/M6/M6-D27-user-cog.svg), [microchip](lucide/4.14/M6/M6-D27-microchip.svg), [hand](lucide/4.14/M6/M6-D27-hand.svg) | #BE123C |
+| [M7 D8](https://docs.google.com/presentation/d/1JJoyMWy3qHnKo6aWWlhqYjDif1PJBDMgqsd1AaNzDN4/edit#slide=id.p8) | [Veure les files](lucide/4.14/M7/M7-D8.svg) | [heart-handshake](lucide/4.14/M7/M7-D8-heart-handshake.svg), [panels-top-left](lucide/4.14/M7/M7-D8-panels-top-left.svg), [brush](lucide/4.14/M7/M7-D8-brush.svg) | #B35B05 |
+| [M7 D19](https://docs.google.com/presentation/d/1JJoyMWy3qHnKo6aWWlhqYjDif1PJBDMgqsd1AaNzDN4/edit#slide=id.p25) | [Veure les files](lucide/4.14/M7/M7-D19.svg) | [text-align-justify](lucide/4.14/M7/M7-D19-text-align-justify.svg), [diff](lucide/4.14/M7/M7-D19-diff.svg), [message-square-quote](lucide/4.14/M7/M7-D19-message-square-quote.svg) | #C2410C |
+| [M8 D13](https://docs.google.com/presentation/d/13brG-zx1qiLz-GpyUF6eHQfSPAv99KMkgSEI17diIZQ/edit#slide=id.m8rev_folder) | [Veure les files](lucide/4.14/M8/M8-D13.svg) | [pin](lucide/4.14/M8/M8-D13-pin.svg), [git-pull-request](lucide/4.14/M8/M8-D13-git-pull-request.svg), [life-buoy](lucide/4.14/M8/M8-D13-life-buoy.svg), [chart-line](lucide/4.14/M8/M8-D13-chart-line.svg) | #DC2626 |
+| [M8 D15](https://docs.google.com/presentation/d/13brG-zx1qiLz-GpyUF6eHQfSPAv99KMkgSEI17diIZQ/edit#slide=id.m8rev_terms) | [Veure les files](lucide/4.14/M8/M8-D15.svg) | [book-check](lucide/4.14/M8/M8-D15-book-check.svg), [gauge](lucide/4.14/M8/M8-D15-gauge.svg), [chart-bar-increasing](lucide/4.14/M8/M8-D15-chart-bar-increasing.svg), [square-check](lucide/4.14/M8/M8-D15-square-check.svg) | #DC2626 |
+| [M8 D16](https://docs.google.com/presentation/d/13brG-zx1qiLz-GpyUF6eHQfSPAv99KMkgSEI17diIZQ/edit#slide=id.m8rev_rub) | [Veure les files](lucide/4.14/M8/M8-D16.svg) | [chart-scatter](lucide/4.14/M8/M8-D16-chart-scatter.svg), [equal](lucide/4.14/M8/M8-D16-equal.svg) | #DC2626 |
+| [M8 D25](https://docs.google.com/presentation/d/13brG-zx1qiLz-GpyUF6eHQfSPAv99KMkgSEI17diIZQ/edit#slide=id.m8rev_private) | [Veure les files](lucide/4.14/M8/M8-D25.svg) | [ban](lucide/4.14/M8/M8-D25-ban.svg), [test-tube-diagonal](lucide/4.14/M8/M8-D25-test-tube-diagonal.svg), [shield-user](lucide/4.14/M8/M8-D25-shield-user.svg), [message-circle-reply](lucide/4.14/M8/M8-D25-message-circle-reply.svg) | #991B1B |
+| [M8 D45](https://docs.google.com/presentation/d/13brG-zx1qiLz-GpyUF6eHQfSPAv99KMkgSEI17diIZQ/edit#slide=id.m8rev_gloss) | [Veure les files](lucide/4.14/M8/M8-D45.svg) | [ticket](lucide/4.14/M8/M8-D45-ticket.svg), [folder-open](lucide/4.14/M8/M8-D45-folder-open.svg), [notebook-text](lucide/4.14/M8/M8-D45-notebook-text.svg), [table-2](lucide/4.14/M8/M8-D45-table-2.svg) | #DC2626 |
+| [M9A D6](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.p6) | [Veure les files](lucide/4.14/M9A/M9A-D6.svg) | [users-round](lucide/4.14/M9A/M9A-D6-users-round.svg), [library](lucide/4.14/M9A/M9A-D6-library.svg), [message-square-text](lucide/4.14/M9A/M9A-D6-message-square-text.svg) | #065F46 |
+| [M9A D22](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.p21) | [Veure les files](lucide/4.14/M9A/M9A-D22.svg) | [book-a](lucide/4.14/M9A/M9A-D22-book-a.svg), [mouse-pointer-2](lucide/4.14/M9A/M9A-D22-mouse-pointer-2.svg), [git-branch](lucide/4.14/M9A/M9A-D22-git-branch.svg), [circle-check](lucide/4.14/M9A/M9A-D22-circle-check.svg) | #1D4ED8 |
+| [M9A D33](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.p31) | [Veure les files](lucide/4.14/M9A/M9A-D33.svg) | [map-pin](lucide/4.14/M9A/M9A-D33-map-pin.svg), [chart-column](lucide/4.14/M9A/M9A-D33-chart-column.svg), [hourglass](lucide/4.14/M9A/M9A-D33-hourglass.svg), [database](lucide/4.14/M9A/M9A-D33-database.svg) | #0E7490 |
+| [M9A D38](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.p36) | [Veure les files](lucide/4.14/M9A/M9A-D38.svg) | [file](lucide/4.14/M9A/M9A-D38-file.svg), [bug](lucide/4.14/M9A/M9A-D38-bug.svg), [mic](lucide/4.14/M9A/M9A-D38-mic.svg), [text-cursor-input](lucide/4.14/M9A/M9A-D38-text-cursor-input.svg) | #0E7490 |
+| [M9A D39](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.p44) | [Veure les files](lucide/4.14/M9A/M9A-D39.svg) | [volleyball](lucide/4.14/M9A/M9A-D39-volleyball.svg), [volume-x](lucide/4.14/M9A/M9A-D39-volume-x.svg), [activity](lucide/4.14/M9A/M9A-D39-activity.svg) | #0E7490 |
+| [M9B D13](https://docs.google.com/presentation/d/1cXTMUvGUrR5aGwSrvdUlAJKc0k0JUIhgQaWSzV1SRtM/edit#slide=id.p12) | [Veure les files](lucide/4.14/M9B/M9B-D13.svg) | [database-zap](lucide/4.14/M9B/M9B-D13-database-zap.svg), [key-square](lucide/4.14/M9B/M9B-D13-key-square.svg), [git-fork](lucide/4.14/M9B/M9B-D13-git-fork.svg), [undo-2](lucide/4.14/M9B/M9B-D13-undo-2.svg) | #065F46 |
+| [M9B D21](https://docs.google.com/presentation/d/1cXTMUvGUrR5aGwSrvdUlAJKc0k0JUIhgQaWSzV1SRtM/edit#slide=id.extra9b53) | [Veure les files](lucide/4.14/M9B/M9B-D21.svg) | [mail](lucide/4.14/M9B/M9B-D21-mail.svg), [file-stack](lucide/4.14/M9B/M9B-D21-file-stack.svg), [siren](lucide/4.14/M9B/M9B-D21-siren.svg), [gavel](lucide/4.14/M9B/M9B-D21-gavel.svg) | #1D4ED8 |
+| [M10 D18](https://docs.google.com/presentation/d/1gVkgjIJZKhLbhbM2COv97owa0bAGjThL-PYc_ObvW3c/edit#slide=id.p17) | [Veure les files](lucide/4.14/M10/M10-D18.svg) | [notebook-tabs](lucide/4.14/M10/M10-D18-notebook-tabs.svg), [ribbon](lucide/4.14/M10/M10-D18-ribbon.svg), [badge](lucide/4.14/M10/M10-D18-badge.svg) | #15803D |
+| [M10 D30](https://docs.google.com/presentation/d/1gVkgjIJZKhLbhbM2COv97owa0bAGjThL-PYc_ObvW3c/edit#slide=id.p29) | [Veure les files](lucide/4.14/M10/M10-D30.svg) | [trees](lucide/4.14/M10/M10-D30-trees.svg), [pencil-ruler](lucide/4.14/M10/M10-D30-pencil-ruler.svg), [bookmark-check](lucide/4.14/M10/M10-D30-bookmark-check.svg) | #15803D |
+| [M11 D7](https://docs.google.com/presentation/d/1vbmMup2jFXwFkaQbcJahkleiNIb4Aa-q5ENuKkb3DLs/edit#slide=id.extra11_61) | [Veure les files](lucide/4.14/M11/M11-D7.svg) | [book-lock](lucide/4.14/M11/M11-D7-book-lock.svg), [navigation](lucide/4.14/M11/M11-D7-navigation.svg), [house](lucide/4.14/M11/M11-D7-house.svg) | #6D28D9 |
+| [M11 D35](https://docs.google.com/presentation/d/1vbmMup2jFXwFkaQbcJahkleiNIb4Aa-q5ENuKkb3DLs/edit#slide=id.p42) | [Veure les files](lucide/4.14/M11/M11-D35.svg) | [circle-dot](lucide/4.14/M11/M11-D35-circle-dot.svg), [paperclip](lucide/4.14/M11/M11-D35-paperclip.svg), [chevrons-up](lucide/4.14/M11/M11-D35-chevrons-up.svg), [user-round](lucide/4.14/M11/M11-D35-user-round.svg) | #881337 |
+
+## Altres icones ja presents a les diapositives
+
+La sèrie del M9 anterior al desdoblament correspon ara a [M9A D31](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.m9a_page_31). Els fitxers originals conserven el nom M9 D34.
+
+- [M5 D16](https://docs.google.com/presentation/d/1f7aLmDePKo2BrgsjUdCGiSA0hfgDEQhZvETwRXZS-hg/edit#slide=id.m5new_13a) — search, scan-search, bot-message-square
+- [M2B D16](https://docs.google.com/presentation/d/1I8m1-RY7u_-86JltFutkDWJoGtT0alGNgz4gsyTb4mI/edit#slide=id.p15) — message-circle-question, merge, file-check
+- [M10 D9](https://docs.google.com/presentation/d/1gVkgjIJZKhLbhbM2COv97owa0bAGjThL-PYc_ObvW3c/edit#slide=id.p8) — cpu, pencil, building
+- [M9B D24](https://docs.google.com/presentation/d/1cXTMUvGUrR5aGwSrvdUlAJKc0k0JUIhgQaWSzV1SRtM/edit#slide=id.p22) — sheet, list-check, monitor
+- [M1 D37](https://docs.google.com/presentation/d/1lnxRvnzeEwPdQEXFLVh_j-yFpFXw_FH5RnpHhvdoEzQ/edit#slide=id.p36) — lock-open, lock
+- [M4A D21](https://docs.google.com/presentation/d/1GBF0Z-PsuOrqxXC8vgKtToPWxAJn-NWmOF6v5Chk7g8/edit#slide=id.p22) — list-filter, clock, shield-question
+
+## Reserva per a la llegenda
+
+Les icones funcionals es mantenen a les capçaleres i a la llegenda. Queden excloses de les files de contingut.
+
+`target`, `book-open`, `clipboard-list`, `compass`, `list-ordered`, `lightbulb`, `presentation`, `notebook-pen`.
+
+## Arxiu de sèries anteriors
+
+La numeració correspon a la versió en què es van crear els fitxers. Els noms es mantenen reservats encara que la diapositiva s’hagi desplaçat o substituït.
 
 | Sèrie | Originals SVG | Accent |
 |---|---|---|
@@ -30,16 +94,6 @@ Hi ha 24 sèries repartides entre les 14 presentacions. Inclouen 88 pictogrames 
 | [M10 D26](lucide/M10-D26.svg) | [contact](lucide/M10/M10-D26-contact.svg), [calendar-days](lucide/M10/M10-D26-calendar-days.svg), [folder-search](lucide/M10/M10-D26-folder-search.svg), [funnel](lucide/M10/M10-D26-funnel.svg) | #15803d |
 | [M11 D12](lucide/M11-D12.svg) | [mouse-pointer-click](lucide/M11/M11-D12-mouse-pointer-click.svg), [scan-eye](lucide/M11/M11-D12-scan-eye.svg), [user-round-check](lucide/M11/M11-D12-user-round-check.svg), [megaphone](lucide/M11/M11-D12-megaphone.svg) | #6d28d9 |
 | [M11 D23](lucide/M11-D23.svg) | [handshake](lucide/M11/M11-D23-handshake.svg), [workflow](lucide/M11/M11-D23-workflow.svg), [brain](lucide/M11/M11-D23-brain.svg), [speech](lucide/M11/M11-D23-speech.svg) | #c026d3 |
-
-## Excepcions i comprovació
-
-La llegenda de D5 identifica funcions. Les icones del cos identifiquen conceptes. A M8 D11, D20 i D21 s’han substituït símbols repetits o reservats. D26 i D30 tenen deu pictogrames editables, inclòs "whole-word". A M5 D22 els tres valors es poden considerar en qualsevol ordre.
-
-Altres ajustos de numeració sense afegir pictogrames afecten M2A D15 i D16, M2C D11, M5 D16, D17 i D21, M6 D15, M10 D50 i M11 D46. A M5 D17 l’SVG existent representa la cronologia i conserva les dates. Les capçaleres de notícia es troben fora del gràfic.
-
-## Sèrie històrica fora del recompte
-
-La [D45 del M1](M1/M1-D45.svg) és ara una pràctica de quatre passos. La sèrie vigent del M1 és a la [D37](lucide/M1-D37.svg), fora del bloc de pràctiques.
 
 | Sèrie anterior | Originals SVG | Accent |
 |---|---|---|

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="202" viewBox="0 0 520 202"><rect width="100%" height="100%" fill="white"/><svg x="18" y="21"
+  xmlns="http://www.w3.org/2000/svg"
+  width="36"
+  height="36"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#0E7490"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 13V2l8 4-8 4" />
+  <path d="M20.561 10.222a9 9 0 1 1-12.55-5.29" />
+  <path d="M8.002 9.997a5 5 0 1 0 8.9 2.02" />
+</svg>
+<text x="74" y="45" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Finalitat</text><svg x="18" y="83"
+  xmlns="http://www.w3.org/2000/svg"
+  width="36"
+  height="36"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#0E7490"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m14 10 7-7" />
+  <path d="M20 10h-6V4" />
+  <path d="m3 21 7-7" />
+  <path d="M4 14h6v6" />
+</svg>
+<text x="74" y="107" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Minimització</text><svg x="18" y="145"
+  xmlns="http://www.w3.org/2000/svg"
+  width="36"
+  height="36"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#0E7490"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="10" cy="7" r="4" />
+  <path d="M10.3 15H7a4 4 0 0 0-4 4v2" />
+  <circle cx="17" cy="17" r="3" />
+  <path d="m21 21-1.9-1.9" />
+</svg>
+<text x="74" y="169" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Revisió docent</text></svg>

@@ -1,6 +1,6 @@
 # M2B, Com podem triar les funcions més adequades per a una tasca docent?
 
-**[Auditoria retroactiva del llibre d’estil](AUDITORIA-ESTIL.md).** Els 13 gràfics amb SVG tenen ara 358 elements natius. Les taules reflecteixen la revisió. Els recomptes anteriors del relat corresponen a la conversió inicial.
+**[Auditoria retroactiva del llibre d’estil](AUDITORIA-ESTIL.md).** Els 13 gràfics amb SVG tenen ara 418 elements natius. Les taules reflecteixen la revisió. Els recomptes anteriors del relat corresponen a la conversió inicial.
 
 [Registre de progrés](PROGRES-MODULS.md), Revisat, 37/37 diapositives
 
@@ -26,7 +26,7 @@ La discrepància entre "abans del 5" i "el dia 5" reprèn el cas del M2A per dis
 | [D33](M2B/M2B-D33.svg) | Dues preguntes sobre el mateix pla | Separeu una decisió organitzativa del centre d’una pregunta sobre els efectes de la lectura en parella. | 27 |
 | [D34](M2B/M2B-D34.svg) | Registre comparatiu de fonts | Compareu les dues cerques amb la mateixa pregunta, la mateixa exigència de prova i una recomanació justificada. | 24 |
 | [D35](M2B/M2B-D35.svg) | Càlcul justificat amb dos documents | Detecteu una citació que justifica la durada però no la freqüència. Localitzeu el segon document necessari. | 29 |
-| [D36](M2B/M2B-D36.svg) | Taula de consulta i comprovació | Creueu la necessitat amb el suport i una prova concreta. Si el compte no ofereix la funció, conserveu el criteri de comprovació. | 24 |
+| [D36](M2B/M2B-D36.svg) | Taula de consulta i comprovació | Creueu la necessitat amb el suport i una prova concreta. Si el compte no ofereix la funció, conserveu el criteri de comprovació. | 84 |
 
 ## Guia per a la posada en comú
 

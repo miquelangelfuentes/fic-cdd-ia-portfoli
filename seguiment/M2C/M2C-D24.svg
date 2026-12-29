@@ -6,26 +6,22 @@
 <text x="384" y="215" data-width="462" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Indicació per al vídeo</text>
 <text x="870" y="215" data-width="335" font-family="Inter" font-size="23" font-weight="700" fill="#3730A3">Quan l’escolteu…</text>
 <line x1="80" y1="248" x2="1200" y2="248" stroke="#D4D4D4" stroke-width="2"/>
-<circle cx="101" cy="292" r="19" fill="#3730A3"/>
-<text x="95" y="299" data-width="36" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">1</text>
+<svg x="82" y="273" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide alarm-clock</title><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M5 3 2 6"/><path d="m22 6-3-3"/><path d="M6.38 18.7 4 21"/><path d="M17.64 18.67 20 21"/></svg>
 <text x="140" y="299" data-width="235" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Funció i durada</text>
 <text x="384" y="292" data-width="469" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="384" y="292">"Crea una peça instrumental original</tspan> <tspan x="384" y="320">de 20 segons per obrir un vídeo."</tspan></text>
 <text x="870" y="292" data-width="329" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Cronometreu la peça.</text>
 <line x1="80" y1="348" x2="1200" y2="348" stroke="#D4D4D4" stroke-width="2"/>
-<circle cx="101" cy="392" r="19" fill="#3730A3"/>
-<text x="95" y="399" data-width="36" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">2</text>
+<svg x="82" y="373" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide cloud-sun</title><path d="M12 2v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="M20 12h2"/><path d="m19.07 4.93-1.41 1.41"/><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg>
 <text x="140" y="399" data-width="235" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Ambient</text>
 <text x="384" y="392" data-width="469" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="384" y="392">"Vull un inici tranquil que convidi</tspan> <tspan x="384" y="420">a observar un experiment."</tspan></text>
 <text x="870" y="392" data-width="329" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="870" y="392">L’inici deixa temps</tspan> <tspan x="870" y="420">per mirar la imatge?</tspan></text>
 <line x1="80" y1="448" x2="1200" y2="448" stroke="#D4D4D4" stroke-width="2"/>
-<circle cx="101" cy="492" r="19" fill="#3730A3"/>
-<text x="95" y="499" data-width="36" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
+<svg x="82" y="473" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide guitar</title><path d="m11.9 12.1 4.514-4.514"/><path d="M20.1 2.3a1 1 0 0 0-1.4 0l-1.114 1.114A2 2 0 0 0 17 4.828v1.344a2 2 0 0 1-.586 1.414A2 2 0 0 1 17.828 7h1.344a2 2 0 0 0 1.414-.586L21.7 5.3a1 1 0 0 0 0-1.4z"/><path d="m6 16 2 2"/><path d="M8.23 9.85A3 3 0 0 1 11 8a5 5 0 0 1 5 5 3 3 0 0 1-1.85 2.77l-.92.38A2 2 0 0 0 12 18a4 4 0 0 1-4 4 6 6 0 0 1-6-6 4 4 0 0 1 4-4 2 2 0 0 0 1.85-1.23z"/></svg>
 <text x="140" y="499" data-width="235" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Timbre</text>
 <text x="384" y="492" data-width="469" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="384" y="492">"Fes servir un piano suau, sense</tspan> <tspan x="384" y="520">veus ni percussió prominent."</tspan></text>
 <text x="870" y="492" data-width="329" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="870" y="492">Distingiu el piano?</tspan> <tspan x="870" y="520">Hi apareix alguna veu?</tspan></text>
 <line x1="80" y1="548" x2="1200" y2="548" stroke="#D4D4D4" stroke-width="2"/>
-<circle cx="101" cy="592" r="19" fill="#3730A3"/>
-<text x="95" y="599" data-width="36" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">4</text>
+<svg x="82" y="573" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide chart-spline</title><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7"/></svg>
 <text x="140" y="599" data-width="235" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Evolució</text>
 <text x="384" y="592" data-width="469" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="384" y="592">"Comença a baixar el volum al segon 3.</tspan> <tspan x="384" y="620">Al segon 5 entra la narració."</tspan></text>
 <text x="870" y="592" data-width="329" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="870" y="592">S’entén la primera</tspan> <tspan x="870" y="620">paraula del vídeo?</tspan></text>

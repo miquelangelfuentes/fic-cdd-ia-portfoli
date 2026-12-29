@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" font-family="Inter, sans-serif">
+<title>M1 D45. Icones de contingut</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="40" y="52" font-size="26" font-weight="700">M1 D45 / Icones de contingut</text>
+<path d="M40 80H960" stroke="#D4D4D4"/>
+<svg x="40" y="102" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide circle-help</title><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+<text x="100" y="128" font-size="22">Equívoc</text>
+<text x="960" y="128" text-anchor="end" fill="#525252" font-size="18">circle-help</text>
+<path d="M40 160H960" stroke="#D4D4D4"/>
+<svg x="40" y="182" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide scroll-text</title><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></svg>
+<text x="100" y="208" font-size="22">Definició de l’OSI</text>
+<text x="960" y="208" text-anchor="end" fill="#525252" font-size="18">scroll-text</text>
+<path d="M40 240H960" stroke="#D4D4D4"/>
+<svg x="40" y="262" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide code-xml</title><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+<text x="100" y="288" font-size="22">Pesos i codi</text>
+<text x="960" y="288" text-anchor="end" fill="#525252" font-size="18">code-xml</text>
+<path d="M40 320H960" stroke="#D4D4D4"/>
+<svg x="40" y="342" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide message-square-dashed</title><path d="M14 3h2"/><path d="M16 19h-2"/><path d="M2 12v-2"/><path d="M2 16v5.286a.71.71 0 0 0 1.212.502l1.149-1.149"/><path d="M20 19a2 2 0 0 0 2-2v-1"/><path d="M22 10v2"/><path d="M22 6V5a2 2 0 0 0-2-2"/><path d="M4 3a2 2 0 0 0-2 2v1"/><path d="M8 19h2"/><path d="M8 3h2"/></svg>
+<text x="100" y="368" font-size="22">Preguntes freqüents</text>
+<text x="960" y="368" text-anchor="end" fill="#525252" font-size="18">message-square-dashed</text>
+</svg>

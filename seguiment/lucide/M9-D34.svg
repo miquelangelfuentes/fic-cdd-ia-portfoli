@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" font-family="Inter, sans-serif">
+<title>M9 D34. Icones de contingut</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="40" y="52" font-size="26" font-weight="700">M9 D34 / Icones de contingut</text>
+<path d="M40 80H960" stroke="#D4D4D4"/>
+<svg x="40" y="102" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide folder-tree</title><path d="M20 10a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 3h-2a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"/><path d="M20 21a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-2.9a1 1 0 0 1-.88-.55l-.42-.85a1 1 0 0 0-.92-.6H13a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"/><path d="M3 5a2 2 0 0 0 2 2h3"/><path d="M3 3v13a2 2 0 0 0 2 2h3"/></svg>
+<text x="100" y="128" font-size="22">Organització</text>
+<text x="960" y="128" text-anchor="end" fill="#525252" font-size="18">folder-tree</text>
+<path d="M40 160H960" stroke="#D4D4D4"/>
+<svg x="40" y="182" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide letter-text</title><path d="M15 5h6"/><path d="M15 12h6"/><path d="M3 19h18"/><path d="m3 12 3.553-7.724a.5.5 0 0 1 .894 0L11 12"/><path d="M3.92 10h6.16"/></svg>
+<text x="100" y="208" font-size="22">Consulta i llengua</text>
+<text x="960" y="208" text-anchor="end" fill="#525252" font-size="18">letter-text</text>
+<path d="M40 240H960" stroke="#D4D4D4"/>
+<svg x="40" y="262" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide expand</title><path d="m15 15 6 6"/><path d="m15 9 6-6"/><path d="M21 16v5h-5"/><path d="M21 8V3h-5"/><path d="M3 16v5h5"/><path d="m3 21 6-6"/><path d="M3 8V3h5"/><path d="M9 9 3 3"/></svg>
+<text x="100" y="288" font-size="22">Mida i format</text>
+<text x="960" y="288" text-anchor="end" fill="#525252" font-size="18">expand</text>
+<path d="M40 320H960" stroke="#D4D4D4"/>
+<svg x="40" y="342" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide scan-text</title><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8h8"/><path d="M7 12h10"/><path d="M7 16h6"/></svg>
+<text x="100" y="368" font-size="22">Accessibilitat visual</text>
+<text x="960" y="368" text-anchor="end" fill="#525252" font-size="18">scan-text</text>
+</svg>

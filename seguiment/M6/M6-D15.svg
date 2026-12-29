@@ -6,19 +6,19 @@
 <text x="325" y="200" data-width="463" font-family="Inter" font-size="22" font-weight="700" fill="#B45309">Exemple del pati</text>
 <text x="788" y="200" data-width="412" font-family="Inter" font-size="22" font-weight="700" fill="#B45309">En el vostre cas</text>
 <line x1="80" y1="221" x2="1200" y2="221" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="257" data-width="237" font-family="Inter" font-size="21" font-weight="700" fill="#111111">1   Context</text>
+<text x="80" y="257" data-width="237" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Context</text>
 <text x="325" y="257" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Dues zones amb vegetació diferent.</text>
 <text x="788" y="257" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Què ha observat el grup?</text>
 <line x1="80" y1="303" x2="1200" y2="303" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="339" data-width="237" font-family="Inter" font-size="21" font-weight="700" fill="#111111">2   Repte</text>
+<text x="80" y="339" data-width="237" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Repte</text>
 <text x="325" y="339" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="325" y="339">Protegir les plantes i conservar</tspan> <tspan x="325" y="367">l’espai de joc.</tspan></text>
 <text x="788" y="339" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Quina decisió queda oberta?</text>
 <line x1="80" y1="385" x2="1200" y2="385" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="421" data-width="237" font-family="Inter" font-size="21" font-weight="700" fill="#111111">3   Saber</text>
+<text x="80" y="421" data-width="237" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Saber</text>
 <text x="325" y="421" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="325" y="421">Factors físics i éssers vius</tspan> <tspan x="325" y="449">de l’ecosistema.</tspan></text>
 <text x="788" y="421" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">On ho trobeu al currículum?</text>
 <line x1="80" y1="467" x2="1200" y2="467" stroke="#D4D4D4" stroke-width="2"/>
-<text x="80" y="503" data-width="237" font-family="Inter" font-size="21" font-weight="700" fill="#111111">4   Objectiu</text>
+<text x="80" y="503" data-width="237" font-family="Inter" font-size="21" font-weight="700" fill="#111111">Objectiu</text>
 <text x="325" y="503" data-width="455" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="325" y="503">Comparar les zones per proposar</tspan> <tspan x="325" y="531">una millora.</tspan></text>
 <text x="788" y="503" data-width="404" font-family="Inter" font-size="21" font-weight="400" fill="#111111">Què s’ha d’aprendre i per a què?</text>
 </svg>

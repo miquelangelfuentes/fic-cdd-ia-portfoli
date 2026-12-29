@@ -31,14 +31,11 @@
 <text x="368" y="530" data-width="205" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Després</text>
 <text x="110" y="585" data-width="480" font-family="Inter" font-size="21" font-weight="400" fill="#111111">"L’aigua es veu menys clara…"</text>
 <text x="667" y="225" data-width="530" font-family="Inter" font-size="23" font-weight="700" fill="#BE123C">Qui pren les decisions?</text>
-<circle cx="688" cy="284" r="17" fill="#BE123C"/>
-<text x="682" y="291" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">1</text>
+<svg x="671" y="267" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#be123c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide flask-round</title><path d="M10 2v6.292a7 7 0 1 0 4 0V2"/><path d="M5 15h14"/><path d="M8.5 2h7"/></svg>
 <text x="726" y="292" data-width="478" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Què es vol investigar?</text>
-<circle cx="688" cy="353" r="17" fill="#BE123C"/>
-<text x="682" y="360" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">2</text>
+<svg x="671" y="336" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#be123c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide table-properties</title><path d="M15 3v18"/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M21 9H3"/><path d="M21 15H3"/></svg>
 <text x="726" y="361" data-width="478" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Quins registres es comparen?</text>
-<circle cx="688" cy="422" r="17" fill="#BE123C"/>
-<text x="682" y="429" data-width="35" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
+<svg x="671" y="405" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#be123c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide split</title><path d="M16 3h5v5"/><path d="M8 3H3v5"/><path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3"/><path d="m15 9 6-6"/></svg>
 <text x="726" y="430" data-width="478" font-family="Inter" font-size="22" font-weight="400" fill="#111111">Com s’explica la diferència?</text>
 <line x1="668" y1="471" x2="1197" y2="471" stroke="#D4D4D4" stroke-width="2"/>
 <text x="667" y="517" data-width="530" font-family="Inter" font-size="22" font-weight="400" fill="#111111"><tspan x="667" y="517">Trieu una decisió que obriríeu al grup.</tspan> <tspan x="667" y="547">Quines dades noves podria demanar?</tspan></text>

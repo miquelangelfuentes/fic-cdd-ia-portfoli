@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" font-family="Inter, sans-serif">
+<title>M3 D23. Icones de contingut</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="40" y="52" font-size="26" font-weight="700">M3 D23 / Icones de contingut</text>
+<path d="M40 80H960" stroke="#D4D4D4"/>
+<svg x="40" y="102" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide badge-check</title><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+<text x="100" y="128" font-size="22">Exactitud i fonts</text>
+<text x="960" y="128" text-anchor="end" fill="#525252" font-size="18">badge-check</text>
+<path d="M40 160H960" stroke="#D4D4D4"/>
+<svg x="40" y="182" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide case-sensitive</title><path d="m2 16 4.039-9.69a.5.5 0 0 1 .923 0L11 16"/><path d="M22 9v7"/><path d="M3.304 13h6.392"/><circle cx="18.5" cy="12.5" r="3.5"/></svg>
+<text x="100" y="208" font-size="22">Correcció lingüística</text>
+<text x="960" y="208" text-anchor="end" fill="#525252" font-size="18">case-sensitive</text>
+<path d="M40 240H960" stroke="#D4D4D4"/>
+<svg x="40" y="262" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide contrast</title><circle cx="12" cy="12" r="10"/><path d="M12 18a6 6 0 0 0 0-12v12z"/></svg>
+<text x="100" y="288" font-size="22">Claredat i accessibilitat</text>
+<text x="960" y="288" text-anchor="end" fill="#525252" font-size="18">contrast</text>
+<path d="M40 320H960" stroke="#D4D4D4"/>
+<svg x="40" y="342" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide graduation-cap</title><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+<text x="100" y="368" font-size="22">Adequació didàctica</text>
+<text x="960" y="368" text-anchor="end" fill="#525252" font-size="18">graduation-cap</text>
+<path d="M40 400H960" stroke="#D4D4D4"/>
+<svg x="40" y="422" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide shield-check</title><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+<text x="100" y="448" font-size="22">Dades i autoria</text>
+<text x="960" y="448" text-anchor="end" fill="#525252" font-size="18">shield-check</text>
+</svg>

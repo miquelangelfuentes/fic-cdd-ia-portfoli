@@ -6,23 +6,28 @@
 <text x="99" y="236" data-width="371" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Necessito…</text>
 <text x="486" y="236" data-width="371" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Provaré…</text>
 <text x="828" y="236" data-width="371" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF">Ho comprovaré així</text>
-<text x="99" y="303" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Reescriure un avís</text>
+<text x="154" y="303" data-width="317" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Reescriure un avís</text>
 <text x="486" y="303" data-width="327" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Model de conversa</text>
 <text x="828" y="303" data-width="374" font-family="Inter" font-size="19" font-weight="400" fill="#111111"><tspan x="828" y="303">Compararé les dates amb</tspan> <tspan x="828" y="329">les de l’original.</tspan></text>
 <line x1="80" y1="344" x2="1200" y2="344" stroke="#D4D4D4" stroke-width="2"/>
-<text x="99" y="373" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Trobar el termini vigent</text>
+<text x="154" y="373" data-width="317" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Trobar el termini vigent</text>
 <text x="486" y="373" data-width="327" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Cerca amb fonts</text>
 <text x="828" y="373" data-width="374" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Obriré la darrera rectificació.</text>
 <line x1="80" y1="414" x2="1200" y2="414" stroke="#D4D4D4" stroke-width="2"/>
-<text x="99" y="443" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Contrastar estudis</text>
+<text x="154" y="443" data-width="317" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Contrastar estudis</text>
 <text x="486" y="443" data-width="327" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Recerca aprofundida</text>
 <text x="828" y="443" data-width="374" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Revisaré les mostres i el mètode.</text>
 <line x1="80" y1="484" x2="1200" y2="484" stroke="#D4D4D4" stroke-width="2"/>
-<text x="99" y="513" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Relacionar documents</text>
+<text x="154" y="513" data-width="317" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Relacionar documents</text>
 <text x="486" y="513" data-width="327" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Quadern</text>
 <text x="828" y="513" data-width="374" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Verificaré cada citació.</text>
 <line x1="80" y1="554" x2="1200" y2="554" stroke="#D4D4D4" stroke-width="2"/>
-<text x="99" y="583" data-width="372" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Entendre la densitat</text>
+<text x="154" y="583" data-width="317" font-family="Inter" font-size="20" font-weight="400" fill="#111111">Entendre la densitat</text>
 <text x="486" y="583" data-width="327" font-family="Inter" font-size="20" font-weight="700" fill="#111111">Aprenentatge guiat</text>
 <text x="828" y="583" data-width="374" font-family="Inter" font-size="19" font-weight="400" fill="#111111">Resoldré un cas nou sense pistes.</text>
+<svg x="97" y="282" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide file-pen-line</title><path d="M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z"/><path d="M14.487 7.858A1 1 0 0 1 14 7V2"/><path d="M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516"/><path d="M8 18h1"/></svg>
+<svg x="97" y="352" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide calendar-search</title><path d="M16 2v4"/><path d="M21 11.75V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7.25"/><path d="m22 22-1.875-1.875"/><path d="M3 10h18"/><path d="M8 2v4"/><circle cx="18" cy="18" r="3"/></svg>
+<svg x="97" y="422" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide search-check</title><path d="m8 11 2 2 4-4"/><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+<svg x="97" y="492" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide folders</title><path d="M20 5a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h2.5a1.5 1.5 0 0 1 1.2.6l.6.8a1.5 1.5 0 0 0 1.2.6z"/><path d="M3 8.268a2 2 0 0 0-1 1.738V19a2 2 0 0 0 2 2h11a2 2 0 0 0 1.732-1"/></svg>
+<svg x="97" y="562" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide beaker</title><path d="M4.5 3h15"/><path d="M6 3v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V3"/><path d="M6 14h12"/></svg>
 </svg>

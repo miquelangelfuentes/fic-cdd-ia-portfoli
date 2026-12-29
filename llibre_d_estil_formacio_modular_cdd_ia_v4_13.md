@@ -2,6 +2,8 @@
 
 **Versió 4.13 - diapositives comunes amb fons gris clar i llegenda revisada, 21 de desembre de 2026**
 
+**Criteris vigents.** L'[apartat 25](#25-icones-de-contingut-i-numeració) actualitza l'ús de Lucide i la numeració en totes les presentacions.
+
 Aquest document recull de manera exhaustiva totes les decisions estètiques, tipogràfiques, cromàtiques, estructurals, editorials i tècniques preses durant l'adaptació del **Mòdul 1** (*Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals que utilitzem habitualment al centre?*) al sistema modular minimalista, pensat per estandarditzar la producció i revisió de la resta de mòduls de formació docent en competència digital en intel·ligència artificial.
 
 La revisió incorpora les decisions posteriors de la conversa *Passa imatges i enllaços*, incloent-hi la recuperació dels recursos originals, la revisió amb Declauding i la diversificació de les composicions i dels títols. En cas de discrepància amb una primera proposta de maquetació, prevalen les decisions finals recollides aquí. Els apartats 9-12 incorporen una auditoria dimensional de la presentació nativa de 43 diapositives: per a la reproducció a Presentacions de Google, prevalen les especificacions natives mesurades, sense convertir automàticament les discrepàncies editorials detectades en normes noves.
@@ -144,7 +146,7 @@ La unitat cromàtica de navegació i composició és l'**objectiu d'aprenentatge
 - Cada color didàctic s'ha de comprovar sobre la superfície real. Tots els accents de la matriu 4.8 superen 4,5:1 sobre blanc (mínim calculat 4,66:1); el contrast per parelles entre accents no és una garantia de diferenciació perceptiva. Cal contrastar la projecció i les variants de visió del color; mantenir números i títols, no només el color.
 - La matriu de la secció 16 és la decisió de maquetació adoptada per a les 14 presentacions actuals. Els vincles objectiu-indicador i bloc-objectiu són interpretacions didàctiques de les fonts consultades, no una modificació del marc CDD-IA. Davant d'una revisió dels objectius, actualitzar la matriu i totes les aplicacions associades.
 
-**Numeració:** blocs, objectius, passos i tutorials: `1.`, `2.`, `3.`… sense zeros inicials. La numeració nativa de diapositives conserva el format de marcador de Presentacions de Google.
+**Numeració de contingut.** Numereu únicament els passos d'un procés real, sense zeros inicials. Conserveu la paginació i els identificadors de bloc i d'objectiu que permeten navegar per la formació. Apliqueu l'apartat 25.
 
 ---
 
@@ -1160,7 +1162,7 @@ Aplicació al [M10](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfh
 
 Els vuit pictogrames Lucide del pack funcional són exclusius: cadascun identifica una sola funció didàctica i només es pot utilitzar a la capçalera corresponent o a la llegenda comuna. No reutilitzar-los per representar conceptes, accions, elements d'una infografia, recursos, botons ni altres funcions, encara que canviïn de color o mida. Inventariar també les icones existents, incloses les integrades en grups natius, SVG i imatges; substituir les coincidències per altres pictogrames originals de Lucide no reservats, semànticament adequats. No alterar les icones de tercers, les captures originals ni la declaració fixa de la diapositiva 2.
 
-Mida única de totes les icones de capçalera en totes les presentacions: 24 × 24 pt (32 × 32 px de referència; 1/3 de polzada), relació 1:1, sense deformació ni ajust individual al títol. Separació horitzontal mínima de 12 pt (16 px) respecte de la capsa del títol; reservar una franja exclusiva per a la icona i alinear-la amb la primera línia. Si el títol ocupa més línies, reajustar la capsa, el contingut i la composició, mai reduir o superposar la icona. Comprovar les interseccions de les caixes, inclosos grups i imatges, i revisar en projecció i en les composicions web responsives. La llegenda és l'única excepció dimensional: les vuit icones negres tenen 0,36 × 0,36 polzades (25,92 × 25,92 pt; 34,56 × 34,56 px al llenç de referència); mai canviar-ne una individualment.
+Mida única de totes les icones de capçalera en totes les presentacions: 24 × 24 pt (32 × 32 px de referència; 1/3 de polzada), relació 1:1, sense deformació ni ajust individual al títol. Separació horitzontal mínima de 12 pt (16 px) respecte de la capsa del títol; reservar una franja exclusiva per a la icona i alinear-la amb la primera línia. Si el títol ocupa més línies, reajustar la capsa, el contingut i la composició, mai reduir o superposar la icona. Comprovar les interseccions de les caixes, inclosos grups i imatges, i revisar en projecció i en les composicions web responsives. Dins del sistema d'icones funcionals, la llegenda és l'única excepció dimensional: les vuit icones negres tenen 0,36 × 0,36 polzades (25,92 × 25,92 pt; 34,56 × 34,56 px al llenç de referència); mai canviar-ne una individualment.
 
 Aplicació: llegenda del M10, vuit imatges redimensionades de 36 a 25,92 pt i centrades verticalment a la franja original; les 42 icones de capçalera mantenen 24 pt. Mostra `mostres/m8-v2/d42.svg`, «Orientar la tasca»: substitució de `compass` per `route`, Lucide original. La revisió dels SVG del portfoli ha identificat aquesta coincidència literal de traçat. La resta de presentacions natives i els pictogrames sense identificador o convertits en primitives requereixen inventari visual; no es declara completada una auditoria visual global.
 
@@ -1203,3 +1205,27 @@ La revisió manual del M10 és l'exemplar definitiu de la variant B. S'elimina e
 | Idea clau | Missatge essencial per comprendre els continguts. |
 
 Geometria nativa mesurada en el llenç de referència de 1280 × 720 px: x de la icona 84,776; x de la capsa del nom 152,776; x de la capsa de descripció 509,776. Eix vertical de la primera fila 181,254 px, amb pas de 62 px; capses de text de 40 px d'alçada, amplades de 345,008 i 694,992 px i alineació vertical centrada. Els set filets comencen a x=84,776, tenen amplada de 1120 px i gruix nominal d'1 px. El títol i la numeració es mantenen. Fons #F3F3F3, icones de 34,56 px (25,92 pt) i tipografia Inter sense canvis. Revisió nativa `krBc-AAvfNOgOA`, amb els tres textos alternatius harmonitzats. No es modifica el contingut visible de l'exemplar manual. La mostra SVG, el pack i la representació HTML reprodueixen la revisió vigent; la variant A continua sent històrica.
+
+## 25. Icones de contingut i numeració
+
+### 25.1. Una sèrie per mòdul
+
+Cada presentació ha de tenir almenys una diapositiva amb una sèrie d'icones Lucide al cos. La portada, les capçaleres i la llegenda no compten per assolir aquest mínim. Trieu una comparació en què el símbol ajudi a localitzar cada concepte. Si el diagrama ja explica la relació entre els elements, preserveu-lo i trieu una altra diapositiva.
+
+- Reserveu les vuit icones de la llegenda per a les funcions dels apartats 22 i 23. Aquesta reserva també s'aplica a les variants que es puguin confondre visualment amb el símbol funcional.
+- Cada icona de contingut té un sol ús en el conjunt de les 14 presentacions. Consulteu l'[inventari de Lucide](seguiment/ICONES-LUCIDE.md) i compareu també les formes existents, les imatges i els grups natius. Canviar el color, la mida o l'orientació no crea una icona diferent. Les icones funcionals es repeteixen a la capçalera quan es repeteix la funció.
+- Manteniu l'etiqueta escrita. Utilitzeu el color d'accent de l'objectiu, una mida de referència de 36 × 36 px al cos, un traç coherent i proporcions originals. Centreu el símbol verticalment amb l'etiqueta i reserveu-li un espai propi. Comproveu la separació respecte del text i dels filets. Manteniu intactes les captures, els logotips i l'escala MMM.
+- Prepareu primer l'SVG original de Lucide amb l'accent corresponent. A Google Slides, agrupeu les formes editables de cada pictograma i identifiqueu-les amb el nom de Lucide i una descripció en català. Conserveu la llicència i registreu mòdul, diapositiva, nom i color.
+- Reviseu el resultat exportat i la miniatura del portfoli. En reduir la diapositiva han d'escalar conjuntament la icona, el títol i la separació entre tots dos. El mode de lectura ha de conservar la llegibilitat del text.
+
+### 25.2. Quan cal numerar
+
+Abans de numerar, pregunteu-vos si canviar l'ordre alteraria el procediment o el resultat. Si podeu intercanviar els elements, presenteu-los amb etiquetes, icones o files sense números. L'ordre en què parla el formador no justifica una seqüència.
+
+| Situació | Tractament |
+|---|---|
+| M5 D22. Equitat, dignitat laboral i autonomia | Tres valors independents amb balança, maletí i indicador de camins. |
+| M2A D17. Tipus de suport | Cada fila associa una necessitat amb un suport. Es pot començar per qualsevol fila. |
+| Obrir una eina, introduir les dades i comprovar el resultat | Numereu els passos perquè cada acció depèn de l'anterior. |
+
+Conserveu dates, magnituds, resultats, numeració de pàgina i identificadors necessaris per orientar-se o relacionar un gràfic amb el text. No feu servir aquests identificadors com a decoració. Si una mostra històrica contradiu aquests criteris, preval aquest apartat.

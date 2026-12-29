@@ -1,6 +1,6 @@
 # M4B, Errors, biaixos i verificació de continguts
 
-**[Auditoria retroactiva del llibre d’estil](AUDITORIA-ESTIL.md).** Els 22 gràfics amb SVG tenen ara 986 elements natius. Les taules reflecteixen la revisió. Els recomptes anteriors del relat corresponen a la conversió inicial.
+**[Auditoria retroactiva del llibre d’estil](AUDITORIA-ESTIL.md).** Els 22 gràfics amb SVG tenen ara 1038 elements natius. Les taules reflecteixen la revisió. Els recomptes anteriors del relat corresponen a la conversió inicial.
 
 [Registre de progrés](PROGRES-MODULS.md), Revisat, 42/42 diapositives
 
@@ -18,7 +18,7 @@ S’han comparat les propostes SVG amb el conjunt del mòdul i amb les jerarquie
 | SVG | Títol | Lectura o decisió | Elements |
 |---|---|---|---:|
 | [D8](M4B/M4B-D8.svg) | L’origen del terme "al·lucinació" en la IA | Compareu dues traduccions de la mateixa frase. Localitzeu on es perd la relació amb l’original i poseu nom al fenomen. | 34 |
-| [D9](M4B/M4B-D9.svg) | Errors en les respostes de la IA | Distingiu un fet contrari a la circular, una atribució sense suport i una dada que sí que consta al text. | 26 |
+| [D9](M4B/M4B-D9.svg) | Errors en les respostes de la IA | Distingiu un fet contrari a la circular, una atribució sense suport i una dada que sí que consta al text. | 78 |
 | [D10](M4B/M4B-D10.svg) | Errors en les respostes sobre actualitat | Llegiu tres indicadors de la mateixa auditoria i expliqueu per què no es poden sumar els percentatges. | 16 |
 | [D11](M4B/M4B-D11.svg) | Les al·lucinacions intrínseques i extrínseques | Relacioneu el dia de la visita amb el calendari i el mitjà de transport amb la font complementària que falta. | 38 |
 | [D12](M4B/M4B-D12.svg) | La generació d’informació inventada | Seguiu tres continuacions possibles d’una frase i distingiu una hipòtesi lingüística d’una dada documentada. | 33 |

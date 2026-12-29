@@ -2,7 +2,9 @@
 
 [Registre de progrés](PROGRES-MODULS.md) | [Llibre d’estil v4.13](../llibre_d_estil_formacio_modular_cdd_ia_v4_13.md) | [Matriu cromàtica](../objectius-v4.8.json)
 
-## Tancament de les correccions
+**Revisió posterior.** [Icones Lucide i numeració](ICONES-LUCIDE.md) i [auditoria de capses de text](AUDITORIA-CAPSES.md). A M8 D26 la icona whole-word substitueix el fragment subratllat de la primera revisió.
+
+## Tancament de les correccions inicials
 
 S’han modificat 83 diapositives de set presentacions. Els gràfics s’han preparat en SVG i s’han convertit a formes editables de Google Slides. Les captures originals es conserven.
 

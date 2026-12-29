@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" font-family="Inter, sans-serif">
+<title>M3 D38. Icones de contingut</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="40" y="52" font-size="26" font-weight="700">M3 D38 / Icones de contingut</text>
+<path d="M40 80H960" stroke="#D4D4D4"/>
+<svg x="40" y="102" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide flask-conical</title><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></svg>
+<text x="100" y="128" font-size="22">Preparar exemples ficticis</text>
+<text x="960" y="128" text-anchor="end" fill="#525252" font-size="18">flask-conical</text>
+<path d="M40 160H960" stroke="#D4D4D4"/>
+<svg x="40" y="182" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide text-search</title><path d="M21 5H3"/><path d="M10 12H3"/><path d="M10 19H3"/><circle cx="17" cy="15" r="3"/><path d="m21 19-1.9-1.9"/></svg>
+<text x="100" y="208" font-size="22">Revisar textos genèrics</text>
+<text x="960" y="208" text-anchor="end" fill="#525252" font-size="18">text-search</text>
+<path d="M40 240H960" stroke="#D4D4D4"/>
+<svg x="40" y="262" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide network</title><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>
+<text x="100" y="288" font-size="22">Elaborar esquemes</text>
+<text x="960" y="288" text-anchor="end" fill="#525252" font-size="18">network</text>
+<path d="M40 320H960" stroke="#D4D4D4"/>
+<svg x="40" y="342" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide sliders-horizontal</title><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></svg>
+<text x="100" y="368" font-size="22">Adaptar una fitxa</text>
+<text x="960" y="368" text-anchor="end" fill="#525252" font-size="18">sliders-horizontal</text>
+</svg>

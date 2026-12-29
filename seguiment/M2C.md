@@ -1,6 +1,6 @@
 # M2C, Com podem interactuar amb la IA a través de diferents formats?
 
-**[Auditoria retroactiva del llibre d’estil](AUDITORIA-ESTIL.md).** Els 16 gràfics amb SVG tenen ara 486 elements natius. Les taules reflecteixen la revisió. Els recomptes anteriors del relat corresponen a la conversió inicial.
+**[Auditoria retroactiva del llibre d’estil](AUDITORIA-ESTIL.md).** Els 16 gràfics amb SVG tenen ara 569 elements natius. Les taules reflecteixen la revisió. Els recomptes anteriors del relat corresponen a la conversió inicial.
 
 [Registre de progrés](PROGRES-MODULS.md), Revisat, 39/39 diapositives
 
@@ -24,7 +24,7 @@ La comparació d’etapes del M1, les representacions de dades del M8 i les simu
 | [D20](M2C/M2C-D20.svg) | Recipients a la mateixa escala | Manteniu la forma del recipient i l’escala perquè el canvi de nivell es pugui comparar sense confondre’l amb un canvi de mida. | 48 |
 | [D21](M2C/M2C-D21.svg) | Indicació i control visual | Cada fragment de la indicació té una prova visible, des de l’alineació de les bases fins al nombre de marques. | 28 |
 | [D23](M2C/M2C-D23.svg) | Dues pistes sobre un eix temporal | Alineeu l’entrada de la veu amb la baixada de la música i comproveu a l’escolta si s’entén la primera frase. | 27 |
-| [D24](M2C/M2C-D24.svg) | Encàrrec i prova auditiva | Distingiu la durada, l’ambient, el timbre i el canvi d’intensitat. Relacioneu cada petició amb una comprovació auditiva. | 28 |
+| [D24](M2C/M2C-D24.svg) | Encàrrec i prova auditiva | Distingiu la durada, l’ambient, el timbre i el canvi d’intensitat. Relacioneu cada petició amb una comprovació auditiva. | 111 |
 | [D26](M2C/M2C-D26.svg) | Proves de visió i d’escolta | Per comparar nivells cal veure l’escala. Per seguir una narració cal sentir les paraules. Cada prova demana un ajust diferent. | 52 |
 | [D29](M2C/M2C-D29.svg) | Dos intents del qüestionari | Dues pantalles simulades mostren com ha de reaccionar el recurs davant un error d’interval i davant la resposta correcta. | 46 |
 | [D30](M2C/M2C-D30.svg) | Comportament i prova amb teclat | Relacioneu el comportament demanat amb una prova concreta del càlcul, el retorn, la navegació i el segon intent. | 28 |

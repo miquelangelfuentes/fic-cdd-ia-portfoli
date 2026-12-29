@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" font-family="Inter, sans-serif">
+<title>M11 D23. Icones de contingut</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="40" y="52" font-size="26" font-weight="700">M11 D23 / Icones de contingut</text>
+<path d="M40 80H960" stroke="#D4D4D4"/>
+<svg x="40" y="102" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#c026d3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide handshake</title><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg>
+<text x="100" y="128" font-size="22">Confiança</text>
+<text x="960" y="128" text-anchor="end" fill="#525252" font-size="18">handshake</text>
+<path d="M40 160H960" stroke="#D4D4D4"/>
+<svg x="40" y="182" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#c026d3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide workflow</title><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>
+<text x="100" y="208" font-size="22">Comprensió del procés</text>
+<text x="960" y="208" text-anchor="end" fill="#525252" font-size="18">workflow</text>
+<path d="M40 240H960" stroke="#D4D4D4"/>
+<svg x="40" y="262" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#c026d3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide brain</title><path d="M12 18V5"/><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"/><path d="M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"/><path d="M17.997 5.125a4 4 0 0 1 2.526 5.77"/><path d="M18 18a4 4 0 0 0 2-7.464"/><path d="M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517"/><path d="M6 18a4 4 0 0 1-2-7.464"/><path d="M6.003 5.125a4 4 0 0 0-2.526 5.77"/></svg>
+<text x="100" y="288" font-size="22">Reflexió sobre l’aprenentatge</text>
+<text x="960" y="288" text-anchor="end" fill="#525252" font-size="18">brain</text>
+<path d="M40 320H960" stroke="#D4D4D4"/>
+<svg x="40" y="342" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#c026d3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide speech</title><path d="M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.77 5.77 0 0 1 .029 2.758L2 20"/><path d="M19.8 17.8a7.5 7.5 0 0 0 .003-10.603"/><path d="M17 15a3.5 3.5 0 0 0-.025-4.975"/></svg>
+<text x="100" y="368" font-size="22">Diàleg</text>
+<text x="960" y="368" text-anchor="end" fill="#525252" font-size="18">speech</text>
+</svg>

@@ -6,20 +6,17 @@
 <text x="390" y="217" data-width="423" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Decisió del centre</text>
 <text x="849" y="217" data-width="423" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Comprovació</text>
 <line x1="80" y1="254" x2="1197" y2="254" stroke="#D4D4D4" stroke-width="2"/>
-<circle cx="100" cy="289" r="18" fill="#6D28D9"/>
-<text x="94" y="296" data-width="33" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">1</text>
+<svg x="82" y="271" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide scale</title><path d="M12 3v18"/><path d="m19 8 3 8a5 5 0 0 1-6 0zV7"/><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1"/><path d="m5 8 3 8a5 5 0 0 1-6 0zV7"/><path d="M7 21h10"/></svg>
 <text x="139" y="296" data-width="249" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Equitat</text>
 <text x="390" y="296" data-width="441" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="390" y="296">Oferir una alternativa gratuïta</tspan> <tspan x="390" y="324">amb el mateix objectiu.</tspan></text>
 <text x="849" y="296" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="849" y="296">Una família pot completar</tspan> <tspan x="849" y="323">la tasca sense pagar?</tspan></text>
 <line x1="80" y1="364" x2="1197" y2="364" stroke="#D4D4D4" stroke-width="2"/>
-<circle cx="100" cy="399" r="18" fill="#6D28D9"/>
-<text x="94" y="406" data-width="33" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">2</text>
+<svg x="82" y="381" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide briefcase-business</title><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>
 <text x="139" y="406" data-width="249" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Dignitat laboral</text>
 <text x="390" y="406" data-width="441" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="390" y="406">Demanar informació sobre les</tspan> <tspan x="390" y="434">condicions dels equips de revisió.</tspan></text>
 <text x="849" y="406" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="849" y="406">Qui revisa els textos i amb</tspan> <tspan x="849" y="433">quines garanties laborals?</tspan></text>
 <line x1="80" y1="474" x2="1197" y2="474" stroke="#D4D4D4" stroke-width="2"/>
-<circle cx="100" cy="509" r="18" fill="#6D28D9"/>
-<text x="94" y="516" data-width="33" font-family="Inter" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
+<svg x="82" y="491" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Lucide signpost</title><path d="M12 13v8"/><path d="M12 3v3"/><path d="M2.354 10.354a1.207 1.207 0 0 1 0-1.708l2.06-2.06A2 2 0 0 1 5.828 6h12.344a2 2 0 0 1 1.414.586l2.06 2.06a1.207 1.207 0 0 1 0 1.708l-2.06 2.06a2 2 0 0 1-1.414.586H5.828a2 2 0 0 1-1.414-.586z"/></svg>
 <text x="139" y="516" data-width="249" font-family="Inter" font-size="22" font-weight="700" fill="#111111">Autonomia</text>
 <text x="390" y="516" data-width="441" font-family="Inter" font-size="21" font-weight="400" fill="#111111"><tspan x="390" y="516">Desar una còpia del material en</tspan> <tspan x="390" y="544">un format que es pugui reutilitzar.</tspan></text>
 <text x="849" y="516" data-width="351" font-family="Inter" font-size="20" font-weight="400" fill="#111111"><tspan x="849" y="516">Podem obrir i editar la còpia</tspan> <tspan x="849" y="543">sense accés al servei?</tspan></text>

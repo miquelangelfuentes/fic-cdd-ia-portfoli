@@ -2,11 +2,11 @@
 <title>M5, D21</title>
 <desc>Compareu una subscripció obligatòria, la revisió externalitzada i la retirada d’una funció. Distingiu qui pot modificar cada condició.</desc>
 <text x="80" y="135" data-width="1120" font-family="Inter" font-size="20" font-weight="400" fill="#404040"><tspan x="80" y="135">Trieu un cas fictici i identifiqueu qui troba una barrera. Escriviu</tspan> <tspan x="80" y="161">una pregunta per al proveïdor i una mesura que el centre pugui aplicar ara.</tspan></text>
-<text x="80" y="213" data-width="355" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">1   Tasca a casa</text>
+<text x="80" y="213" data-width="355" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Tasca a casa</text>
 <line x1="80" y1="239" x2="415" y2="239" stroke="#D4D4D4" stroke-width="2"/>
-<text x="464" y="213" data-width="355" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">2   Revisió externa</text>
+<text x="464" y="213" data-width="355" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Revisió externa</text>
 <line x1="464" y1="239" x2="799" y2="239" stroke="#D4D4D4" stroke-width="2"/>
-<text x="848" y="213" data-width="355" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">3   Canvi de pla</text>
+<text x="848" y="213" data-width="355" font-family="Inter" font-size="23" font-weight="700" fill="#6D28D9">Canvi de pla</text>
 <line x1="848" y1="239" x2="1183" y2="239" stroke="#D4D4D4" stroke-width="2"/>
 <circle cx="233" cy="327" r="37" fill="#6D28D9"/>
 <circle cx="233" cy="327" r="29" fill="#FFFFFF"/>

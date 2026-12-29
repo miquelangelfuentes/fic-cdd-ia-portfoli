@@ -1,39 +1,83 @@
-# M9A i M9B. Què podem delegar i com ho comprovem?
-
-[Presentació M9A](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit) · [Presentació M9B](https://docs.google.com/presentation/d/1cXTMUvGUrR5aGwSrvdUlAJKc0k0JUIhgQaWSzV1SRtM/edit) · [Matriu d’objectius i accents](llibre_d_estil_formacio_modular_cdd_ia_v4_13.md) · [Fitxes de pràctica](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/practiques.html#M9A)
-
-## Decisió didàctica
-
-A l’M9A, cada docent produeix i comprova una nota i una taula. A l’M9B, decideix si permetria una operació que afecta documents. El canvi de responsabilitat entre les dues sessions es pot presentar amb una pregunta. Què canvia entre suggerir el nom d’un fitxer i poder canviar-lo?
-
-L’[indicador 1.A.2.1](https://projectes.xtec.cat/ia/competencia-digital-docent-intelligencia-artificial/d1-comprensio-us-segur-ia/d1-etapa-basica/) requereix utilitzar eines. La prova directa és el treball amb Gemini i Gemini Notebook. L’[indicador 4.A.2.1](https://projectes.xtec.cat/ia/competencia-digital-docent-intelligencia-artificial/dimensio-4-desenvolupament-professional-ia/d4-etapa-basica/) requereix reflexionar sobre beneficis, limitacions i riscos per a la pràctica docent i el desenvolupament professional. Les dues sessions demanen una decisió argumentada. Les associacions per objectiu són una proposta didàctica local.
+# M9A i M9B. Criteri professional en l’ús de la IA
 
 ## M9A
 
-**Pregunta inicial.** Una docent visitant sap anglès i arriba per primer cop al centre. Què ha de saber per trobar el grup i respondre a les consultes dels tallers? Feu una primera versió sense IA. Anoteu el temps estimat i marqueu quines expressions i xifres comprovareu.
+[Presentació del mòdul](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit) · [Fitxes de pràctica](practiques.html#M9A)
 
-### Gemini. Una traducció que serveixi per arribar al lloc correcte
+### Objectius i indicadors
 
-1. Doneu els fragments ficticis N1-N7. Demaneu una síntesi de tres frases, una ampliació sobre les places i una redacció alternativa en forma de preguntes i respostes. Identifiqueu la font de cada informació afegida.
-2. Traduïu N1 sense donar cap pista sobre els rètols. Després afegiu que els taulells del vestíbul diuen "Consergeria" i "Secretaria". Conserveu les dues versions encara que coincideixin.
-3. Per evitar que el grup conegui la resposta, reserveu abans de la demostració dues persones que no hagin vist N1. Mostreu a cadascuna una versió i els mateixos dos rètols. Pregunteu "On aniries i quina paraula t’ho indica?". Si tothom coneix el cas, canvieu el punt de trobada i els rètols abans de fer la prova.
-4. Escolliu la versió final. Si totes dues funcionen, expliqueu què fa innecessari el canvi. Si cap funciona, reviseu la indicació i torneu-la a provar. Dues respostes orienten la revisió del text, però no permeten comparar el rendiment general dels models.
+1. Reflexionar críticament sobre els beneficis, les limitacions i els riscos de la IA en la pràctica docent i el desenvolupament professional (4.A.2.1).
+2. Comparar dues traduccions d’un article i preparar-ne una síntesi, una ampliació i una redacció alternativa per a l’equip docent (1.A.2.1).
+3. Analitzar dades de diverses fonts i elaborar un informe que justifiqui una decisió sobre un projecte de centre (1.A.2.1).
 
-**Exemple acceptable.** "Meet us on Friday at 9 am in the entrance hall, at the desk marked ‘Consergeria’." També és vàlida qualsevol versió que permeti reconèixer el lloc i conservi el dia i l’hora.
+### 1. Criteri professional en l’ús de la IA
 
-### Gemini Notebook. Quantes peticions podem atendre?
+**Cas inicial, D6–D9.** Una alumna defensa que un vuitè és més gran que un sisè. Cada docent prepara una primera intervenció sense ajuda i anticipa què escoltarà si l’alumna entén la relació entre les parts i la unitat. Després contrasta la seva intervenció amb el suggeriment de donar la regla de seguida.
 
-Introduïu l’oferta i la demanda per separat. Demaneu el saldo de cada taller i la font de les xifres. Abans d’afegir un canvi, anticipeu quines files modificarà. Recalculeu-les sense l’eina. El saldo és el nombre de places menys el de peticions.
+**Recerca, D10–D13.** La [revisió de l’OCDE (2026)](https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html) recull beneficis del suport pedagògic als tutors i adverteix que el rendiment durant una tasca pot ocultar dificultats posteriors. A l’[assaig de Bastani i col·laboradors (2025)](https://doi.org/10.1073/pnas.2422633122), l’alumnat de matemàtiques que havia practicat amb accés lliure a l’assistent va obtenir resultats inferiors al grup de control en retirar l’ajuda. Les pistes guiades van reduir aquest efecte. L’estudi examina alumnat de secundària i no mesura l’aprenentatge professional dels docents.
 
-| Moment | Ràdio | Teatre | Ciència | Art | Total |
-|---|---:|---:|---:|---:|---:|
-| A i B. Oferta i peticions | 12 − 18 = −6 | 12 − 12 = 0 | 12 − 12 = 0 | 6 − 6 = 0 | −6 |
-| C. Quatre places més de ràdio | 16 − 18 = −2 | 0 | 0 | 0 | −2 |
-| D. Dues places més d’art i dos canvis voluntaris de ràdio a art | 16 − 16 = 0 | 0 | 0 | 8 − 8 = 0 | 0 |
+**Assaig, D14–D16.** Seguint les [orientacions de la Comissió Europea (2026)](https://education.ec.europa.eu/document/guidelines-on-the-ethical-use-of-artificial-intelligence-and-data-in-teaching-and-learning-for-educators), treballeu amb un cas fictici i mantingueu la decisió pedagògica en mans de la docent. En parelles, alterneu els papers, proveu una pista amb dues tires iguals i canvieu una frase després del retorn. Demaneu una nova explicació sense ajuda amb un terç i un quart. Documenteu el benefici observat, una limitació, un risc i una habilitat professional que voleu continuar exercitant. El cas de les fraccions és una proposta didàctica pròpia.
 
-La simulació de la diapositiva 40 és una alternativa a D. Si només s’afegeixen les dues places d’art, sobren dues places d’art i falten dues de ràdio. El total també és zero. Pregunteu què es pot comunicar abans de conèixer les preferències. Una plaça disponible no equival a una assignació individual confirmada.
+### 2. Traducció i reescriptura d’un article
 
-**Transferència.** Sense IA, repetiu la decisió amb 20 places de música i 10 de teatre, i 17 i 13 peticions, respectivament. S’obtenen +3 i −3. Abans de canviar ningú de taller cal consultar les persones afectades. Un company revisa la justificació i indica una dada que l’avala o que hi falta.
+**Tria, D18–D19.** Cada docent escull un article d’Edutopia en anglès i anota autoria, data, enllaç i una idea útil per al grup.
+
+| Etapa | Lectura | Any |
+|---|---|---|
+| Infantil | [Making the Most of Unstructured Play in Preschool](https://www.edutopia.org/article/making-most-unstructured-play-preschool) | 2025 |
+| Infantil | [Sensory Play in Preschool Helps Promote Calm](https://www.edutopia.org/article/sensory-play-preschool-helps-promote-calm) | 2026 |
+| Primària | [Strategies for Empowering Elementary Readers](https://www.edutopia.org/article/empowering-elementary-readers/) | 2026 |
+| Primària | [Just Like Phonics, Comprehension Requires Explicit Teaching](https://www.edutopia.org/article/just-like-phonics-comprehension-requires-explicit-teaching/) | 2026 |
+| Secundària | [Using Socratic Seminars in Middle School](https://www.edutopia.org/article/socratic-seminars-middle-school) | 2025 |
+| Secundària | [Tips for Collaborative Learning in Middle School](https://www.edutopia.org/article/tips-collaborative-learning-middle-school/) | 2025 |
+
+**Comparació, D20–D23.** Obriu l’article en dues pestanyes de Chrome. A la primera, activeu la traducció al català. De la segona, copieu tot el text en anglès i enganxeu-lo a Gemini amb aquesta indicació.
+
+> Tradueix íntegrament al català el text anglès que enganxo. Mantén els títols, els apartats, les llistes, els exemples i els matisos. No resumeixis ni afegeixis idees.
+
+Comproveu el primer i el darrer paràgraf i l’ordre dels apartats. Alineeu un terme, una instrucció i una condició amb les dues versions. Justifiqueu la tria amb l’original, també si totes dues versions són vàlides. Conserveu una versió revisada.
+
+**Tres peticions independents, D24–D28.** Feu-les a Gemini a partir de la mateixa traducció revisada.
+
+> Primera petició. Sintetitza el text revisat en tres frases. Conserva la proposta central i una condició per aplicar-la.
+
+> Segona petició. Amplia una idea amb un exemple per a la meva etapa. Marca’l com a exemple nou.
+
+> Tercera petició. Reescriu el text revisat com una nota de 100 paraules per a una reunió de cicle. Atribueix la idea a l’autor, conserva els matisos i separa la proposta de l’equip.
+
+Contrasteu les tres produccions amb l’original. Distingiu les idees de l’autor, l’exemple generat i la decisió de l’equip. Compartiu l’enllaç a la font i la vostra anàlisi.
+
+### 3. Informe de seguiment d’un projecte
+
+**Projecte H2O, D29–D41.** Creeu un quadern a Gemini Notebook amb el pla, el registre i l’acta de la D51. Feu abans un recompte manual. A *Crea un informe*, trieu *Interactiu* i editeu *Resum executiu* amb el llapis.
+
+> Redacta un informe breu per al cicle. Indica quants equips tenen una o dues observacions i quins no tenen registre. Identifica la font de cada xifra. Separa els resultats de la proposta per a dimecres.
+
+Assenyala les frases que atribueixen causes o aprenentatges sense proves. Per a cada frase, identifica la dada disponible i explica quina evidència faltaria. Cinc equips de sis tenen registre, tres han repetit i hi ha vuit observacions. En recuperar la primera anotació d’E6, hi ha sis equips amb registre, tres amb dues observacions i nou observacions en total. Reserveu la sessió per a E2, E4 i E6. Per valorar si han après a observar millor cal comparar la qualitat de les descripcions.
+
+### Pràctiques autònomes
+
+Trieu una de les dues opcions. Cada pràctica dura una hora i es lliura a la carpeta d’aprenentatge. Les diapositives 46–56 són materials de consulta.
+
+#### [Opció 1. Dues traduccions i una proposta d’aula](practiques.html#M9A-D43)
+
+Treball autònom de 60 min. Deseu a la carpeta d’aprenentatge la comparació, les tres versions derivades i una decisió docent justificada.
+
+1. **Lectura i traducció (15 min)**. Trieu un article de la diapositiva 19. Traduïu-lo al català amb Chrome. Enganxeu l’original anglès complet a Gemini i demaneu-ne la traducció íntegra.
+2. **Comparació (15 min)**. Contrasteu tres passatges amb l’original. Justifiqueu quines formulacions conserveu i prepareu la traducció revisada.
+3. **Reescriptura (20 min)**. Demaneu a Gemini una síntesi, una ampliació i una redacció alternativa del text revisat. Distingiu l’exemple afegit de les idees de l’autor.
+4. **Revisió (10 min)**. Citeu l’article. Documenteu un benefici, una limitació, un risc i una habilitat que voleu continuar exercitant sense IA.
+
+#### [Opció 2. Informe de seguiment de l’hort](practiques.html#M9A-D44)
+
+Treball autònom de 60 min. Deseu a la carpeta d’aprenentatge l’informe revisat, el recompte propi i la proposta per a la sessió de divendres.
+
+1. **Fonts del cas (10 min)**. Copieu les fonts A, B i C de la diapositiva 46 a Gemini Notebook. Compteu els equips i les mesures abans de consultar el quadern.
+2. **Informe (20 min)**. Obriu Crea un informe i personalitzeu el resum executiu. Demaneu xifres per equip, fonts, dubtes i una proposta de seguiment.
+3. **Contrast (15 min)**. Verifiqueu cada xifra. Distingiu una anotació absent d’una mesura que no s’ha fet. Reviseu la recomanació per a divendres.
+4. **Decisió (15 min)**. Justifiqueu un canvi amb la font. Expliqueu un benefici, una limitació, un risc i quin control mantindreu sense IA.
+
+**Cas de l’hort.** Els quatre equips de l’hort, H1, H2, H3 i H4, han de fer dues mesures d’humitat. Dilluns mesuren H1, H2 i H4. Dijous mesuren H2 i H4. No hi ha cap altra anotació. El cicle disposa d’una sessió de camp divendres i ha de concretar quins equips hi participaran. Tres equips tenen registre i dos han repetit la mesura. Cal aclarir la situació d’H3.
 
 ## M9B
 
@@ -58,19 +102,9 @@ Escolliu l’auditoria d’un cas o el redisseny d’un procés. En tots dos iti
 
 ## Com valorar les evidències
 
-| Evidència | Criteri observable | Pregunta de retorn |
-|---|---|---|
-| Nota bilingüe | Conserva dia, hora, lloc i estat de les places. Justifica una tria amb la prova dels rètols. | Quina paraula ha ajudat a trobar el taulell? |
-| Taula de saldos | Relaciona fonts, conserva les 48 peticions i detecta un dèficit encara que el total sigui zero. | Quina fila obliga a revisar el missatge? |
-| Auditoria o redisseny | Delimita permisos, concreta una aturada i descriu com recuperar i comprovar el resultat. | Què faríeu abans que el canvi afectés altres persones? |
-| Reflexió professional | Identifica un benefici o la seva absència, una limitació, una persona afectada, una mesura i una habilitat que cal mantenir. | En quina tasca real comprovareu si la decisió funciona? |
-
-Si falta evidència, demaneu una revisió concreta. Per exemple, si només consta el saldo total, feu comparar ràdio i art. En una sessió posterior, recupereu una decisió i pregunteu què ha canviat. Separeu sempre temps estimat, temps observat i qualitat del resultat.
-
-## Fonament i límits de la proposta
-
-- **Temps de treball.** L’[assaig de l’EEF sobre preparació de classes de ciències](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/choices-in-edtech-using-generative-ai-chatgpt-for-ks3-science-lesson-preparation-2024-teacher-choices-trial) va observar una reducció del 31 % del temps de preparació en el grup amb ChatGPT i una guia. El resultat correspon a aquella tasca i població. Els minuts de l’M9A són simulats i no prediuen l’estalvi amb Gemini.
-- **Pràctica i retorn.** La [guia de desenvolupament professional de l’EEF](https://d2tic4wvo1iusb.cloudfront.net/eef-guidance-reports/effective-professional-development/EEF-Effective-Professional-Development-Guidance-Report.pdf#page=8) destaca la recuperació d’aprenentatges, l’assaig, el retorn i la planificació. D’aquí ve la seqüència de prova inicial, comprovació entre iguals i nova aplicació.
-- **Traducció.** La [recerca sobre el context en traducció automàtica](https://aclanthology.org/2023.acl-long.36/) estudia quan el context lingüístic condiciona la interpretació. El cas dels rètols és una adaptació didàctica sobre el context físic. No pressuposa cap errada de Gemini.
-- **Autonomia.** [Bastani i col·laboradors](https://hamsabastani.github.io/education_llm.pdf#page=1) van estudiar l’ús de tutors generatius en matemàtiques de secundària. El rendiment amb ajuda i el posterior sense ajuda poden divergir. La prova de transferència és una decisió prudent de disseny, no una extrapolació dels efectes a docents.
-- **Supervisió.** El [marc docent de la UNESCO](https://www.unesco.org/en/articles/ai-competency-framework-teachers?hub=365) i les [orientacions de la Comissió Europea](https://education.ec.europa.eu/focus-topics/digital-education/actions/plan/ethical-guidelines-for-educators-on-using-artificial-intelligence) emmarquen la responsabilitat humana i l’ús crític de la IA. La col·lisió de noms és un cas proposat per concretar aquests principis.
+| Evidència | Criteri observable |
+|---|---|
+| Comparació i reescriptura | Justifica la versió triada amb tres passatges i diferencia l’aportació pròpia del contingut de l’article. |
+| Informe de l’hort | Compta cinc mesures de tres equips. Identifica que H2 i H4 repeteixen i deixa oberta la causa de l’absència de registre d’H3. |
+| Auditoria o redisseny | Delimita permisos, concreta una aturada i descriu com recuperar i comprovar el resultat. |
+| Reflexió professional | Relaciona un benefici, una limitació i un risc amb una evidència. Identifica quin control mantindrà i com el practicarà. |

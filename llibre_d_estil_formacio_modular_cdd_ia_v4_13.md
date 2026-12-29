@@ -480,7 +480,7 @@ Els títols i cossos de les composicions amb text esquerre tenen una amplada de 
 ### 10.13. Tancament i recursos (43)
 
 - Fons #111111. Títol `(80,56,1120,44)` en 27 pt blanc; introducció `(80,108,1120,24)` en 15 pt gris #A3A3A3.
-- Graella de tres columnes, filets de 349 × 3 px a `y=286` amb variants clares de cada indicador. Títols blancs a `y=311`, 15,75 pt 700, capses de 29-56 px d'alçada; cos gris alineat a `y=376` en totes tres columnes, capses de 69-112 px; enllaços blancs subratllats en 12 pt 700 alineats a `y=499`, amb capses de 23 px. Amplada de totes les capses: 349,33 px. La posició dels enllaços es recalcula segons el cos més llarg, no segons la longitud de cada columna per separat.
+- Graella de tres columnes, filets de 349 × 3 px a `y=286` amb el color assignat a cada indicador al portfoli. Títols blancs a `y=311`, 15,75 pt 700, capses de 29-56 px d'alçada; cos gris alineat a `y=376` en totes tres columnes, capses de 69-112 px; enllaços blancs subratllats en 12 pt 700 alineats a `y=499`, amb capses de 23 px. Amplada de totes les capses: 349,33 px. La posició dels enllaços es recalcula segons el cos més llarg, no segons la longitud de cada columna per separat.
 - Filet inferior `(80,628,1120,1)` #333333; peu institucional `(80,647,213,17)` en 10,5 pt gris. Mantenir el nombre de columnes d'acord amb els indicadors reals del mòdul.
 
 ### 10.14. Matriu d'autovaloració o acord (M11, diapositiva 4)
@@ -961,8 +961,8 @@ Font: [M9A. Gestió de la informació docent](https://docs.google.com/presentati
 | Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
 |---|---|---|---|---|
 | 1. Reflexionar críticament sobre els beneficis, les limitacions i els riscos de la IA en la pràctica docent i el desenvolupament professional. | `#065F46` | 7,68:1 | 4.A.2.1 | 1. Criteri professional |
-| 2. Fer una síntesi, una ampliació, una redacció alternativa i una traducció amb Gemini per al traspàs entre docents. | `#1D4ED8` | 6,70:1 | 1.A.2.1 | 2. Textos amb Gemini |
-| 3. Cercar informació i analitzar dades amb Gemini Notebook per detectar dèficits de places i justificar una decisió docent. | `#0E7490` | 5,36:1 | 1.A.2.1 | 3. Dades amb Gemini Notebook |
+| 2. Comparar dues traduccions d’un article i preparar-ne una síntesi, una ampliació i una redacció alternativa per a l’equip docent. | `#1D4ED8` | 6,70:1 | 1.A.2.1 | 2. Traducció i reescriptura |
+| 3. Analitzar dades de diverses fonts i elaborar un informe que justifiqui una decisió sobre un projecte de centre. | `#0E7490` | 5,36:1 | 1.A.2.1 | 3. Informe de projecte |
 
 ### Mòdul 9B
 
@@ -974,7 +974,7 @@ Font: [M9B. Agents d’IA i control docent](https://docs.google.com/presentation
 | 2. Identificar les dades, els permisos, les accions i els riscos d’un escenari simulat. | `#1D4ED8` | 6,70:1 | 1.A.2.1, 4.A.2.1 | 2. Funcionament dels agents |
 | 3. Justificar una decisió sobre la delegació de tasques i proposar alternatives sota control humà. | `#0E7490` | 5,36:1 | 1.A.2.1, 4.A.2.1 | 3. Control de les operacions |
 
-L’M9A treballa el traspàs bilingüe entre docents i l’anàlisi de places. L’M9B treballa la delegació i el control humà en simulacions. A l’M9B, l’anàlisi de dades i documents contribueix a l’1.A.2.1 i la decisió sobre els límits de la delegació, al 4.A.2.1. La simulació per si sola no acredita l’ús d’una eina.
+L’M9A treballa el criteri professional, la comparació de traduccions, la reescriptura i l’informe de seguiment. L’M9B treballa la delegació i el control humà en simulacions. A l’M9B, l’anàlisi de dades i documents contribueix a l’1.A.2.1 i la decisió sobre els límits de la delegació, al 4.A.2.1. La simulació per si sola no acredita l’ús d’una eina.
 
 Les dues presentacions comparteixen paleta. Cada accent identifica un objectiu dins de la presentació. Les pràctiques són neutres. Vegeu la [proposta didàctica i les fonts](M9A-M9B.md).
 
@@ -1309,9 +1309,7 @@ Reserveu una columna per a les caselles. Ajusteu totes les files a la mateixa am
 
 ### Enllaços descriptius
 
-Feu que cada enllaç identifiqui la destinació quan es llegeixi aïlladament. Substituïu "Obriu el recurs" pel nom de l’indicador o per una etiqueta breu i específica. Conserveu la destinació en canviar el text.
-
-[M1 D46 en SVG](seguiment/deslop/M1-D46.svg) — "Conceptes fonamentals" i "Paradigmes de la IA" permeten triar el recurs.
+Feu servir etiquetes específiques per als recursos. A *Per saber-ne més*, manteniu el codi i el nom de l’indicador al costat de l’enllaç uniforme **Obrir pàgina de l'indicador**. Conserveu la destinació en canviar el text.
 
 ### Comprovació final
 
@@ -1358,7 +1356,7 @@ Enllaceu exclusivament el nom de l’eina, el títol del recurs o una denominaci
 | Obriu WAVE per revisar un web públic. | WAVE |
 | El segmentador d’OpenAI mostra com es divideix un text en unitats. | segmentador d’OpenAI |
 
-Eviteu etiquetes repetides com "Obriu el recurs" per a destinacions diferents. En canviar el text, contrasteu les adreces amb l’original i reviseu el rang actiu a Google Slides, a l’SVG i al portfoli. Conserveu els crèdits i les referències bibliogràfiques. Comproveu la disponibilitat externa quan l’adreça sigui nova o hagi canviat.
+Fora de *Per saber-ne més*, eviteu etiquetes repetides com "Obriu el recurs" per a destinacions diferents. En canviar el text, contrasteu les adreces amb l’original i reviseu el rang actiu a Google Slides, a l’SVG i al portfoli. Conserveu els crèdits i les referències bibliogràfiques. Comproveu la disponibilitat externa quan l’adreça sigui nova o hagi canviat.
 
 ### 27.3. La forma verbal depèn de la funció
 
@@ -1375,4 +1373,12 @@ Eviteu etiquetes repetides com "Obriu el recurs" per a destinacions diferents. E
 
 **Revisió final.** Llegiu el text en veu alta, verifiqueu que cada imperatiu demani una acció real i comproveu els quatre passos, l’ordre de lectura, els salts de línia i els enllaços a mida de projecció i en miniatura.
 
-[Registre de pràctiques i revisió editorial](seguiment/PRACTIQUES-I-REDACCIO.md) i [galeria de les 51 fitxes de pràctica](practiques.html).
+[Registre de pràctiques i revisió editorial](seguiment/PRACTIQUES-I-REDACCIO.md) i [galeria de les 32 fitxes de pràctica](practiques.html).
+
+
+### 27.4. Criteris de pràctiques i indicadors que prevalen sobre les mostres anteriors
+
+- El títol descriu el contingut o la tasca. Els noms de les eines van al cos.
+- Després del separador de pràctiques hi ha dues o tres opcions autònomes de 60 minuts, una per diapositiva. Cada opció concreta el producte i el destí, la carpeta d’aprenentatge o l’estratègia digital de centre. Els materials auxiliars van fora del bloc.
+- Reserveu les línies decoratives d’accent per als indicadors de la diapositiva *Per saber-ne més*. Cada línia pren el color de l’indicador al portfoli. Els connectors i les marques de dades tenen una funció informativa.
+- A *Per saber-ne més* només hi ha un enllaç per indicador. El text és **Obrir pàgina de l'indicador**. Les fonts de recerca es citen a la diapositiva on es fan servir.

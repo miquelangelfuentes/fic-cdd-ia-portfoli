@@ -26,18 +26,20 @@ Les [Orientacions per a l’ús de la intel·ligència artificial als centres ed
 
 ### 2. Traducció i reescriptura d’un article
 
-**Tria, D18–D19.** Cada docent escull un article d’Edutopia en anglès i anota autoria, data, enllaç i una idea útil per al grup.
+**Tria, D18–D19.** Cada docent escull un article del blog [Teaching](https://teaching.blog.gov.uk/) del Department for Education i identifica una idea aplicable al grup. La segona lectura d’infantil aborda la millora escolar amb un apartat específic sobre l’etapa de 4 i 5 anys.
 
-| Etapa | Lectura | Any |
-|---|---|---|
-| Infantil | [Making the Most of Unstructured Play in Preschool](https://www.edutopia.org/article/making-most-unstructured-play-preschool) | 2025 |
-| Infantil | [Sensory Play in Preschool Helps Promote Calm](https://www.edutopia.org/article/sensory-play-preschool-helps-promote-calm) | 2026 |
-| Primària | [Strategies for Empowering Elementary Readers](https://www.edutopia.org/article/empowering-elementary-readers/) | 2026 |
-| Primària | [Just Like Phonics, Comprehension Requires Explicit Teaching](https://www.edutopia.org/article/just-like-phonics-comprehension-requires-explicit-teaching/) | 2026 |
-| Secundària | [Using Socratic Seminars in Middle School](https://www.edutopia.org/article/socratic-seminars-middle-school) | 2025 |
-| Secundària | [Tips for Collaborative Learning in Middle School](https://www.edutopia.org/article/tips-collaborative-learning-middle-school/) | 2025 |
+| Etapa | Lectura | Autoria | Any | Llicència |
+|---|---|---|---|---|
+| Infantil | [What early language intervention taught me](https://teaching.blog.gov.uk/2026/05/12/what-early-language-intervention-taught-me/) | Sallie Wood | 2026 | [OGL v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
+| Infantil | [One year as a RISE adviser: What I’ve learned about school improvement](https://teaching.blog.gov.uk/2026/02/03/school-improvement-rise-adviser-rise-anniversary-2026/) | Narinder Gill | 2026 | [OGL v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
+| Primària | [How the new Writing Framework can transform primary school teaching](https://teaching.blog.gov.uk/2025/11/17/writing-framework-transforms-primary-school-teaching/) | Sam Creighton | 2025 | [OGL v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
+| Primària | [World Book Day 2026: from one day to everyday reading](https://teaching.blog.gov.uk/2026/03/05/world-book-day-2026/) | Matthew Courtney, Kate Sayer i Debbie Thomas | 2026 | [OGL v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
+| Secundària | [Take Stock and Unlock – the CPD programme that helped transform my literacy strategy](https://teaching.blog.gov.uk/2026/03/25/take-stock-and-unlock/) | Stephanie Welsford | 2026 | [OGL v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
+| Secundària | [Learning from experience to improve secondary mathematics curriculum](https://teaching.blog.gov.uk/2026/11/30/secondary-maths-curriculum-changes/) | Charlie Stripp | 2026 | [OGL v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
 
-**Ús del text complet.** Segons l’[OIA-11, p. 16](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=16), cal verificar que es disposa dels drets necessaris per introduir el text en una eina d’IA. Si no es pot confirmar el permís o un límit aplicable a l’ús íntegre, feu la comparació amb [Room for a second answer](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/m9a-reading.html), un text preparat per a aquesta activitat. Utilitzeu la mateixa font en totes dues versions.
+**Drets i atribució.** D’acord amb l’[OIA-11, p. 16](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=16), comproveu la llicència al peu de l’article. Els sis textos es publiquen amb [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/), que permet copiar-los i adaptar-los amb atribució. Treballeu amb el cos íntegre del text. Excloeu fotografies, comentaris i continguts de tercers. Indiqueu quines transformacions s’han fet i quina eina hi ha intervingut.
+
+**Exemple d’atribució.** Sallie Wood (2026). [What early language intervention taught me](https://teaching.blog.gov.uk/2026/05/12/what-early-language-intervention-taught-me/). Teaching, Department for Education. © Crown copyright. [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Traducció al català amb Gemini i revisió docent.
 
 **Comparació, D20–D23.** Obriu el text en dues pestanyes de Chrome. A la primera, activeu la traducció al català. De la segona, copieu tot el text en anglès i enganxeu-lo a Gemini amb aquesta indicació.
 
@@ -77,10 +79,10 @@ Trieu una de les dues opcions. Cada pràctica dura una hora i es lliura a la car
 
 Treball autònom de 60 min. Deseu a la carpeta d’aprenentatge la comparació, les tres versions derivades i una decisió docent justificada.
 
-1. **Lectura i traducció (15 min)**. Trieu un text autoritzat o l’alternatiu de la D19. Traduïu-lo amb Chrome. Enganxeu tot l’original anglès a Gemini i demaneu-ne la traducció al català.
+1. **Lectura i traducció (15 min)**. Trieu un article de Teaching (D19). Traduïu-lo amb Chrome. Enganxeu el text íntegre en anglès a Gemini i demaneu-ne la traducció al català.
 2. **Comparació (15 min)**. Contrasteu tres passatges amb l’original. Justifiqueu quines formulacions conserveu i prepareu la traducció revisada.
 3. **Reescriptura (20 min)**. Demaneu a Gemini una síntesi, una ampliació i una redacció alternativa del text revisat. Distingiu l’exemple afegit de les idees de l’autor.
-4. **Revisió (10 min)**. Citeu la font i declareu l’ús de la IA i la revisió feta. Expliqueu un benefici, una limitació, un risc i una habilitat que cal mantenir.
+4. **Revisió (10 min)**. Citeu la font i la llicència OGL v3.0. Declareu l’ús de la IA i la revisió feta. Valoreu un benefici, una limitació, un risc i una habilitat que cal mantenir.
 
 #### [Opció 2. Informe de seguiment de l’hort](practiques.html#M9A-D44)
 

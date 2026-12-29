@@ -16,28 +16,36 @@ Les [Orientacions per a l’ús de la intel·ligència artificial als centres ed
 
 ### 1. Criteri professional en l’ús de la IA
 
-**Decisió pedagògica.** Les [OIA-27 i OIA-28, p. 30–31](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=30) situen la responsabilitat en el docent. Si l’objectiu és que l’alumna expliqui el raonament, descarteu una pista que el resolgui. Anoteu la resposta de l’alumna que justificaria retirar l’ajuda. D’acord amb l’[OIA-26, p. 29](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=29), trieu una habilitat professional per continuar treballant i concreteu quan la revisareu amb el cicle.
+**Cas inicial, D6–D7.** En un debat per contrastar arguments, només sis dels 24 alumnes han pres la paraula. L’equip es planteja exigir una intervenció oral per persona. Abans de consultar la IA, cada docent escriu un fet, una possible explicació i una decisió provisional. Cal conservar aquesta resposta.
 
-**Cas inicial, D6–D9.** Una alumna defensa que un vuitè és més gran que un sisè. Cada docent prepara una primera intervenció sense ajuda i anticipa què escoltarà si l’alumna entén la relació entre les parts i la unitat. Després contrasta la seva intervenció amb el suggeriment de donar la regla de seguida.
+**Recerca i criteri docent, D9–D13.** La [revisió de l’OCDE (2026)](https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html) descriu beneficis del suport als tutors en contextos concrets. A [TALIS 2024, taula 1.60, publicada el 2025](https://www.oecd.org/en/publications/results-from-talis-2024_90df6235-en/full-report/teaching-for-today-s-world_eefb146b.html), el 25 % dels docents de secundària obligatòria que utilitzen IA declaren que la fan servir per revisar dades de participació o rendiment, de mitjana a l’OCDE. Aquesta dada descriu un ús i deixa oberta la qüestió de la seva eficàcia.
 
-**Recerca, D10–D13.** La [revisió de l’OCDE (2026)](https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html) recull beneficis del suport pedagògic als tutors i adverteix que el rendiment durant una tasca pot ocultar dificultats posteriors. A l’[assaig de Bastani i col·laboradors (2025)](https://doi.org/10.1073/pnas.2422633122), l’alumnat de matemàtiques que havia practicat amb accés lliure a l’assistent va obtenir resultats inferiors al grup de control en retirar l’ajuda. Les pistes guiades van reduir aquest efecte. L’estudi examina alumnat de secundària i no mesura l’aprenentatge professional dels docents.
+Les [OIA-27 i OIA-28, p. 30–31](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=30) situen la decisió pedagògica en mans del docent. Les [orientacions de la Comissió Europea (2026)](https://education.ec.europa.eu/document/guidelines-on-the-ethical-use-of-artificial-intelligence-and-data-in-teaching-and-learning-for-educators) emmarquen el treball responsable amb la IA. Per a la consulta, feu servir només el cas fictici i ometeu dades personals.
 
-#### Pràctica guiada. Una pista que deixa pensar (D14–D16, 15 minuts)
+#### Pràctica guiada. Una decisió sobre el debat (D14–D15, 15 minuts)
 
-En parelles, recupereu la pista de la D7. Prepareu dues tires de paper iguals. El cas és fictici i no requereix dades personals, d’acord amb les [orientacions de la Comissió Europea (2026)](https://education.ec.europa.eu/document/guidelines-on-the-ethical-use-of-artificial-intelligence-and-data-in-teaching-and-learning-for-educators).
+**1. Consulta en parelles (3 min).** Copieu la indicació a Gemini i conserveu-ne la resposta.
 
-1. **Consulta (3 min).** Copieu aquesta indicació a Gemini.
+> En un debat per contrastar arguments, han parlat 6 dels 24 alumnes. Es proposa fer obligatòria una intervenció per persona. Recomana una decisió i justifica-la.
 
-   > Una alumna diu que 1/8 és més gran que 1/6 perquè 8 és més gran que 6. Proposa dues pistes breus, una de verbal i una de visual, sense donar la solució.
+**2. Contrast (4 min).** Compareu la resposta amb la decisió inicial. Marqueu una aportació útil, si n’hi ha, i una afirmació que caldria comprovar. Indiqueu a qui afectaria un error. Si la resposta ja expressa dubtes, identifiqueu quina informació demana i per què seria útil. Es pot concloure que l’eina no ha aportat cap idea nova.
 
-2. **Tria (3 min).** Compareu les tres pistes. Subratlleu les paraules que ajuden a raonar o que avancen la resposta. Trieu una pista i ajusteu-la si cal. Es pot conservar la pista inicial. Per exemple, si la proposta ja diu quina fracció és més gran, substituïu-la per una indicació com ara *Representa les dues fraccions en tires iguals i explica què observes*.
-3. **Assaig (4 min).** Una persona fa de docent i l’altra, d’alumna. Proveu la pista. Després, sense ajuda, compareu 1/3 i 1/4 i expliqueu el perquè amb dues tires iguals. Qui fa de docent escolta i recull una frase literal. Repetir una regla i justificar la mida de les parts són evidències diferents.
-4. **Revisió (5 min).** Deseu la pista inicial, la triada i la frase recollida. Justifiqueu la decisió amb un benefici observat o la seva absència, una limitació i un risc. Concreteu una habilitat per practicar sense IA i una data de revisió amb el cicle.
+**3. Decisió (3 min).** Sense tornar a consultar la IA, acordeu si adoptareu la ronda. Escriviu el motiu i quina dada us faria canviar de parer.
 
-**Retorn de la persona formadora.** Si la parella només aporta el resultat, demaneu que assenyali a les tires què passa quan es divideix la mateixa unitat en més parts. L’assaig entre adults permet revisar la pista. Caldrà observar l’alumnat a l’aula per valorar-ne l’efecte.
+**4. Revisió sense IA (5 min).** Mostreu la D15 només quan les parelles hagin escrit la decisió. Abans del debat, 21 dels 24 alumnes havien escrit un argument i una objecció. En 5 minuts, reviseu la decisió sense IA i deixeu constància del que heu après com a docents.
 
-**Idea clau.** Si la pista de la IA ja resol el pas clau, l’alumne pot encertar la resposta sense entendre per què.
+| Aspecte | Evidència que recull la parella |
+|---|---|
+| undefined | Citeu una idea de la IA que hagi ampliat la vostra mirada o expliqueu per què no n’hi ha cap. |
+| undefined | Indiqueu què no podia saber l’eina sobre la preparació del grup. |
+| undefined | Expliqueu com afectaria el grup confondre el silenci amb la falta de preparació. |
+| undefined | Manteniu o canvieu la decisió. Justifiqueu-la amb les dues dades. |
+| Autonomia professional | Identifiqueu una part del raonament que convé continuar fent sense IA. |
+| Aprenentatge entre iguals | Acordeu quina observació compartireu amb el cicle després del proper debat. |
 
+**Retorn de la persona formadora.** Les 21 produccions escrites qüestionen la hipòtesi que el silenci sigui degut a falta de preparació. No expliquen per què només sis alumnes han parlat. Es pot mantenir la ronda si es vol garantir un torn oral a tothom o ajornar-la per observar qui intenta intervenir. Valoreu la justificació de la parella i com ha canviat en incorporar la nova dada. D’acord amb l’[OIA-26, p. 29](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8382/ORIENTACIONS_US_IA.pdf#page=29), concreteu quina habilitat convé mantenir sense IA, com ara distingir una observació d’una inferència, i com es contrastarà amb els companys.
+
+**Idea clau, D16.** La IA pot suggerir causes del silenci, però no ha vist el debat. Contrastar-les en equip ajuda a detectar prejudicis i afina el criteri docent.
 
 ### 2. Traducció i reescriptura d’un article
 

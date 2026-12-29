@@ -155,7 +155,7 @@ La unitat cromàtica de navegació i composició és l'**objectiu d'aprenentatge
 ## 4. Tractament del contingut, estructura i neteja editorial
 
 * **Respecte al contingut original:** en una transformació estrictament visual es conserven els textos, enunciats, exemples, activitats, apartats per a les persones formadores i mencions de font. Quan també s'autoritza una revisió editorial, es poden reformular o suprimir títols redundants i simplificar la redacció sense alterar els objectius, el contingut conceptual ni la intencionalitat didàctica. No s'afegeixen subtítols o comentaris externs no sol·licitats.
-* **Títols amb funció comunicativa:** no totes les diapositives necessiten títol. Es prioritzen els títols descriptius breus quan serveixen per situar el contingut; les preguntes es reserven per a l'activació, la reflexió o altres situacions en què tenen una funció didàctica. S'evita convertir sistemàticament tots els títols en interrogacions.
+* **Títols amb funció comunicativa:** no totes les diapositives necessiten títol. Es prioritzen els títols descriptius breus quan serveixen per situar el contingut; les preguntes es reserven per a l'activació, la reflexió o altres situacions en què tenen una funció didàctica. S'evita convertir sistemàticament tots els títols en interrogacions. Eviteu les estructures nominals bimembres que deixen implícita la relació entre les idees (apartat 27.5).
 * **Diapositives sense títol:** quan el missatge principal té prou força i autonomia, pot assumir tot el protagonisme tipogràfic, sense un encapçalament que el repeteixi.
 * **Tutorials i procediments amb captures:** si una seqüència es distribueix en diverses diapositives, es presenta una instrucció numerada per diapositiva amb la captura corresponent, sense un títol genèric repetit que dupliqui la instrucció.
 * **Coherència i navegació de l'índex:** revisar els títols dels blocs i enllaçar cada entrada amb la diapositiva de títol corresponent (apartat 17.5); comprovar les destinacions en mode presentació.
@@ -1382,3 +1382,21 @@ Fora de *Per saber-ne més*, eviteu etiquetes repetides com "Obriu el recurs" pe
 - Després del separador de pràctiques hi ha dues o tres opcions autònomes de 60 minuts, una per diapositiva. Cada opció concreta el producte i el destí, la carpeta d’aprenentatge o l’estratègia digital de centre. Els materials auxiliars van fora del bloc.
 - Reserveu les línies decoratives d’accent per als indicadors de la diapositiva *Per saber-ne més*. Cada línia pren el color de l’indicador al portfoli. Els connectors i les marques de dades tenen una funció informativa.
 - A *Per saber-ne més* només hi ha un enllaç per indicador. El text és **Obrir pàgina de l'indicador**. Les fonts de recerca es citen a la diapositiva on es fan servir.
+
+### 27.5. Estructures nominals bimembres
+
+Eviteu els títols que juxtaposen dos grups nominals i deixen implícita la relació entre ells. A *Dues versions, una decisió* cal llegir la resta de la diapositiva per saber què es compara i amb quin criteri. Apliqueu aquesta pauta també als subtítols, als enunciats i als textos dels diagrames.
+
+Identifiqueu què ha d’entendre o fer el docent. Si la diapositiva explica un concepte, feu explícita la relació entre les idees. Si proposa una tasca, indiqueu què cal comparar, triar o comprovar. Canviar la coma per un guió o un salt de línia manté el mateix problema.
+
+| Formulació que cal evitar | Reformulació segons el contingut |
+|---|---|
+| Dues versions, una decisió | La tria de la traducció que conserva el sentit de l’original |
+| Un mateix compte, dos serveis diferents | L’ús del compte XTEC segons el servei |
+| Tres consultes, un mateix cas | La influència de l’opinió docent en la resposta de la IA |
+| Dotze respostes, una veu minoritària | La informació que es perd en agrupar les respostes |
+| Dues propostes, una prioritat | La tria de millores a partir de les opinions del grup |
+
+En una activitat, la consigna pot precisar encara més la tasca. Per exemple, *Compareu les dues traduccions i justifiqueu quina manté el caràcter opcional de treballar en parelles.*
+
+Conserveu les enumeracions que identifiquen els continguts, com ara *Beneficis, limitacions i riscos de la IA*, i les quantitats que ajuden a fer la tasca. En la revisió final, llegiu el títol sense el cos de la diapositiva i comproveu si permet anticipar què s’hi explica o què s’hi farà.

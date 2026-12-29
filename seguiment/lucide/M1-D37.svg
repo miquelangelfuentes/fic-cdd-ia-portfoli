@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="672" height="370" viewBox="0 0 672 370" font-family="Inter, Arial, sans-serif" fill="#111111"><title>M1 D37. Implicacions del codi obert</title><desc>Impacte social i educatiu del codi obert. Detall de la columna dreta.</desc><rect width="672" height="370" fill="white"/><g transform="translate(24 12)"><path d="M0 0H624" stroke="#D4D4D4"/><svg x="21" y="13.5"
+  xmlns="http://www.w3.org/2000/svg"
+  width="36"
+  height="36"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#3730A3"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><title>Lucide earth</title>
+  <path d="M21.54 15H17a2 2 0 0 0-2 2v4.54" />
+  <path d="M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" />
+  <path d="M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" />
+  <circle cx="12" cy="12" r="10" />
+</svg>
+<text x="73" y="39" font-size="21" font-weight="700">Per a la societat</text><text x="21" y="74" font-size="18">Transparència: podem examinar com funciona una IA i detectar</text><text x="21" y="96" font-size="18">possibles problemes. Governança: significa qui decideix com</text><text x="21" y="118" font-size="18">s'utilitza. Amb codi obert, més persones poden estudiar el</text><text x="21" y="140" font-size="18">sistema i proposar-ne millores.</text></g><g transform="translate(24 187)"><path d="M0 0H624" stroke="#D4D4D4"/><svg x="21" y="13.5"
+  xmlns="http://www.w3.org/2000/svg"
+  width="36"
+  height="36"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#3730A3"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><title>Lucide school</title>
+  <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+  <path d="M18 4.933V21" />
+  <path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6" />
+  <path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11" />
+  <path d="M6 4.933V21" />
+  <circle cx="12" cy="9" r="2" />
+</svg>
+<text x="73" y="39" font-size="21" font-weight="700">Per a l'educació</text><text x="21" y="74" font-size="18">Un centre pot estudiar una eina abans d'utilitzar-la i</text><text x="21" y="96" font-size="18">adaptar-la a les seves necessitats, segons la llicència.</text><text x="21" y="118" font-size="18">Exemple: diversos centres poden millorar un assistent</text><text x="21" y="140" font-size="18">educatiu i compartir-ne la versió adaptada.</text></g></svg>

@@ -27,7 +27,7 @@ S’han reformulat 98 fragments expositius i ajustat 50 textos enllaçats. La fr
 
 El control de les exportacions ha inclòs 2.462 capses en 168 diapositives. Els exemples històrics de composicions gràfiques dins de les pràctiques queden substituïts per les versions de quatre passos. Els gràfics del M8 D22, D38 i D43 són fora del bloc de pràctiques i es mantenen com a [comparació](M8/M8-D22.svg), [registre de proves](M8/M8-D38.svg) i [historials](M8/M8-D43.svg).
 
-**Pendent de l’apartat 25.** La D45 del M1 ha deixat de ser una sèrie Lucide. Hi ha 86 icones de contingut en 23 sèries de 13 presentacions. Cal seleccionar una diapositiva de contingut del M1 fora de les pràctiques. Es conserva la sèrie anterior a l’[inventari](ICONES-LUCIDE.md) com a referència històrica.
+**Apartat 25 resolt.** La [D37 del M1](lucide/M1-D37.svg) incorpora la sèrie de contingut sobre societat i educació. La D45 conserva els quatre passos sense gràfics. L’[inventari](ICONES-LUCIDE.md) recull 88 icones de contingut en 24 sèries de les 14 presentacions.
 
 ## Canvis per diapositiva
 

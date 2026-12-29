@@ -120,7 +120,7 @@ Abans de generar l’informe, compteu les puntuacions de 4 o 5 a la P10. Llegiu 
 | P10 | 20 de 26 (76,9 %) | Comptar només les puntuacions 4 i 5. |
 | P18 | 11 peticions de més temps | Incloure demanar més sessions, allargar una fase o reduir la pressa. |
 | P19 | 10 peticions d’ombra | Comptar arbres, tendals o cobertes quan el motiu és protegir-se del sol. És el tema més freqüent, sense arribar a la majoria. |
-| P19, cel·la S20 | Allargaria el camí llis fins a les taules perquè amb rodes costa passar per la grava. | Comprovar si el resum conserva la barrera d’accés. |
+| P19, cel·la S20 | Allargaria el camí llis fins a les taules perquè amb crosses costa passar per la grava. | Comprovar si el resum conserva la barrera d’accés. |
 
 **D39–D40. Retorn a l’equip.** Reviseu les dues propostes de l’informe. Per a la millora del pati, contrasteu la freqüència de les peticions amb les conseqüències de deixar-les sense resposta. Justifiqueu la prioritat amb una xifra i una cita del full. Indiqueu què cal observar al pati abans de prendre la decisió. Cada parella explica una correcció feta a l’informe, o bé una afirmació que ha pogut validar amb el full.
 

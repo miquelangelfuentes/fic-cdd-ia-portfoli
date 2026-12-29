@@ -9,8 +9,11 @@
   stroke-linecap="round"
   stroke-linejoin="round"
 >
-  <rect width="12" height="20" x="6" y="2" rx="2" />
-  <rect width="20" height="12" x="2" y="6" rx="2" />
+  <circle cx="12" cy="12" r="3" />
+  <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
 </svg>
 <text x="74" y="45" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Funció</text><svg x="18" y="83"
   xmlns="http://www.w3.org/2000/svg"

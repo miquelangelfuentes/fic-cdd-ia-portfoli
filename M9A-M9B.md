@@ -22,7 +22,22 @@ Les [Orientacions per a l’ús de la intel·ligència artificial als centres ed
 
 **Recerca, D10–D13.** La [revisió de l’OCDE (2026)](https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html) recull beneficis del suport pedagògic als tutors i adverteix que el rendiment durant una tasca pot ocultar dificultats posteriors. A l’[assaig de Bastani i col·laboradors (2025)](https://doi.org/10.1073/pnas.2422633122), l’alumnat de matemàtiques que havia practicat amb accés lliure a l’assistent va obtenir resultats inferiors al grup de control en retirar l’ajuda. Les pistes guiades van reduir aquest efecte. L’estudi examina alumnat de secundària i no mesura l’aprenentatge professional dels docents.
 
-**Assaig, D14–D16.** Seguint les [orientacions de la Comissió Europea (2026)](https://education.ec.europa.eu/document/guidelines-on-the-ethical-use-of-artificial-intelligence-and-data-in-teaching-and-learning-for-educators), treballeu amb un cas fictici i mantingueu la decisió pedagògica en mans de la docent. En parelles, alterneu els papers, proveu una pista amb dues tires iguals i canvieu una frase després del retorn. Demaneu una nova explicació sense ajuda amb un terç i un quart. Documenteu el benefici observat, una limitació, un risc i una habilitat professional que voleu continuar exercitant. El cas de les fraccions és una proposta didàctica pròpia.
+#### Pràctica guiada. Una pista que deixa pensar (D14–D16, 15 minuts)
+
+En parelles, recupereu la pista de la D7. Prepareu dues tires de paper iguals. El cas és fictici i no requereix dades personals, d’acord amb les [orientacions de la Comissió Europea (2026)](https://education.ec.europa.eu/document/guidelines-on-the-ethical-use-of-artificial-intelligence-and-data-in-teaching-and-learning-for-educators).
+
+1. **Consulta (3 min).** Copieu aquesta indicació a Gemini.
+
+   > Una alumna diu que 1/8 és més gran que 1/6 perquè 8 és més gran que 6. Proposa dues pistes breus, una de verbal i una de visual, sense donar la solució.
+
+2. **Tria (3 min).** Compareu les tres pistes. Subratlleu les paraules que ajuden a raonar o que avancen la resposta. Trieu una pista i ajusteu-la si cal. Es pot conservar la pista inicial. Per exemple, si la proposta ja diu quina fracció és més gran, substituïu-la per una indicació com ara *Representa les dues fraccions en tires iguals i explica què observes*.
+3. **Assaig (4 min).** Una persona fa de docent i l’altra, d’alumna. Proveu la pista. Després, sense ajuda, compareu 1/3 i 1/4 i expliqueu el perquè amb dues tires iguals. Qui fa de docent escolta i recull una frase literal. Repetir una regla i justificar la mida de les parts són evidències diferents.
+4. **Revisió (5 min).** Deseu la pista inicial, la triada i la frase recollida. Justifiqueu la decisió amb un benefici observat o la seva absència, una limitació i un risc. Concreteu una habilitat per practicar sense IA i una data de revisió amb el cicle.
+
+**Retorn de la persona formadora.** Si la parella només aporta el resultat, demaneu que assenyali a les tires què passa quan es divideix la mateixa unitat en més parts. L’assaig entre adults permet revisar la pista. Caldrà observar l’alumnat a l’aula per valorar-ne l’efecte.
+
+**Idea clau.** Si la pista de la IA ja resol el pas clau, l’alumne pot encertar la resposta sense entendre per què.
+
 
 ### 2. Traducció i reescriptura d’un article
 

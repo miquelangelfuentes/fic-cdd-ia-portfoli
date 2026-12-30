@@ -145,7 +145,7 @@ La unitat cromàtica de navegació i composició és l'**objectiu d'aprenentatge
 - Si dos objectius desdoblen un indicador, assignar-los accents diferents (M7, M9A, M4B). Si un objectiu aglutina indicadors, assignar-li un sol accent (M2B, M2C, M10 i M11). No inventar nous indicadors ni canviar-ne el text per justificar un color.
 - Si un bloc contribueix a diversos objectius, adoptar un accent principal segons la funció didàctica predominant; una diapositiva concreta pot emprar l'accent d'un altre objectiu quan aquest sigui el que treballa. Al M2B i M2C els blocs es poden subdividir en explicació, modelatge i pràctica sense inventar objectius. No alternar accents per ornamentar comparatives o elements equivalents. Si no hi ha objectiu predominant, emprar neutres.
 - Portades, banc del centre i superfícies generals continuen neutres. Al tancament es mostren els indicadors amb els seus codis i variants clares de la paleta de referència, amb contrast verificat; no s'han de crear recursos duplicats per cada objectiu que comparteixi indicador. Si s'hi recuperen objectius, usar-ne els accents locals amb una variant clara adequada.
-- Cada color didàctic s'ha de comprovar sobre la superfície real. Tots els accents de la matriu 4.8 superen 4,5:1 sobre blanc (mínim calculat 4,66:1); el contrast per parelles entre accents no és una garantia de diferenciació perceptiva. Cal contrastar la projecció i les variants de visió del color; mantenir números i títols, no només el color.
+- Cada color didàctic s'ha de comprovar sobre la superfície real. Tots els accents de la matriu 4.8 superen 4,5:1 sobre blanc (mínim calculat 6,86:1); el contrast per parelles entre accents no és una garantia de diferenciació perceptiva. Cal contrastar la projecció i les variants de visió del color; mantenir números i títols, no només el color.
 - La matriu de la secció 16 és la decisió de maquetació adoptada per a les 15 presentacions actuals. Els vincles objectiu-indicador i bloc-objectiu són interpretacions didàctiques de les fonts consultades, no una modificació del marc CDD-IA. Davant d'una revisió dels objectius, actualitzar la matriu i totes les aplicacions associades.
 
 **Numeració de contingut.** Numereu únicament els passos d'un procés real, sense zeros inicials. Conserveu la paginació i els identificadors de bloc i d'objectiu que permeten navegar per la formació. Apliqueu l'apartat 25.
@@ -986,7 +986,7 @@ Font: [presentació consultada](https://docs.google.com/presentation/d/1Mjc1BFHY
 
 | Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
 |---|---|---|---|---|
-| 1. Prioritzar els àmbits de desenvolupament professional en IA a partir de les necessitats competencials detectades. | `#578016` | 4,66:1 | 4.A.1.3, 4.A.1.1 | 1. Prioritats professionals |
+| 1. Prioritzar els àmbits de desenvolupament professional en IA a partir de les necessitats competencials detectades. | `#465C78` | 6,86:1 | 4.A.1.3, 4.A.1.1 | 1. Prioritats professionals |
 | 2. Dissenyar un itinerari personal de formació contínua en IA. | `#15803D` | 5,02:1 | 4.A.1.1, 4.A.1.2 | 2. Formació contínua amb IA |
 | 3. Explorar comunitats d'aprenentatge i xarxes professionals vinculades a la IA per a la formació contínua i la millora de la pràctica educativa. | `#0E7C80` | 4,98:1 | 4.A.1.5, 4.A.2.2 | 3. Aprenentatge professional en xarxa |
 
@@ -1136,7 +1136,7 @@ Es mantenen els cinc lots i les dotze fases. En inventari, protegir la diapositi
 ## 19. Actualització v4.8: revisió cromàtica del Mòdul 10
 
 
-Revisió cromàtica del M10 aprovada per millorar la lluminositat i la diferenciació dels tres objectius en projecció. Objectiu 1: `#578016` (4,66:1 sobre blanc); objectiu 2: `#15803D` (5,02:1, sense canvis); objectiu 3: `#0E7C80` (4,98:1). Substitueixen els accents locals anteriors `#3F6212` i `#065F46` només al M10. Es mantenen la paleta de referència dels indicadors, els altres mòduls, la declaració fixa i els elements neutres. La [matriu vigent](objectius-v4.8.json) i les mostres web reflecteixen aquest canvi. [Presentació M10 actualitzada](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit). Contrast calculat segons la luminància relativa WCAG; mínim dels accents didàctics sobre blanc: 4,66:1. Verificació estructural de la presentació: 50 diapositives, cap dels dos accents locals antics fora de la declaració fixa. Pendent de comprovació visual en projecció i navegador.
+**M10 · Prioritats professionals (4.14).** El primer objectiu fa servir el blau grisenc `#465C78`, amb un contrast de 6,86:1 sobre blanc. S’aplica a les icones, als elements dels gràfics i a les referències al bloc a l’índex, als objectius i als recursos. El segon objectiu conserva el verd `#15803D` i el tercer, el verd blavós `#0E7C80`. Cada diapositiva de contingut utilitza només l’accent del seu bloc. La [matriu vigent](objectius-v4.8.json) i les mostres del [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m10) recullen la mateixa paleta.
 
 ## 20. Actualització v4.9: acabat de captures de pantalla
 

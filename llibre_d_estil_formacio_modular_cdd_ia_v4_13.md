@@ -998,7 +998,7 @@ Font: [presentació consultada](https://docs.google.com/presentation/d/1pImm4pMP
 | Objectiu | Accent | Contrast sobre blanc | Indicadors relacionats | Blocs principals |
 |---|---|---|---|---|
 | 1. Analitzar les implicacions ètiques de la IA i la responsabilitat humana en les decisions educatives. | `#6D28D9` | 7,10:1 | 2.A.1.3, 2.A.3.1 | 1. Ètica i responsabilitat humana |
-| 2. Reflexionar sobre la participació pròpia en la creació amb IA i comunicar-ne l'ús de manera transparent. | `#C026D3` | 4,71:1 | 2.A.3.5 | 2. Transparència en l’ús de la IA |
+| 2. Reflexionar sobre la participació pròpia en la creació amb IA i comunicar-ne l'ús de manera transparent. | `#48675F` | 6,21:1 | 2.A.3.5 | 2. Transparència en l’ús de la IA |
 | 3. Formular una proposta de criteris compartits d'ús de la IA al centre a partir dels aprenentatges de la formació. | `#881337` | 9,57:1 | 2.A.1.3, 2.A.3.1, 2.A.3.5 | 3. Criteris compartits de centre |
 
 **Matís de traçabilitat, objectiu 3:** Objectiu integrador: recupera els tres indicadors del tancament per formular una proposta de centre; no és un indicador nou ni implica aprovació institucional.
@@ -1135,6 +1135,8 @@ Es mantenen els cinc lots i les dotze fases. En inventari, protegir la diapositi
 
 ## 19. Actualització v4.8: revisió cromàtica del Mòdul 10
 
+
+**M11 · Transparència en l’ús de la IA (4.14).** El segon bloc utilitza el verd grisenc `#48675F`, amb un contrast de 6,21:1 sobre blanc. L’ajust afecta només aquest objectiu de l’M11 i les seves referències al portfoli. Es mantenen els colors dels indicadors i dels altres mòduls.
 
 **M10 · Prioritats professionals (4.14).** El primer objectiu fa servir el blau grisenc `#465C78`, amb un contrast de 6,86:1 sobre blanc. S’aplica a les icones, als elements dels gràfics i a les referències al bloc a l’índex, als objectius i als recursos. El segon objectiu conserva el verd `#15803D` i el tercer, el verd blavós `#0E7C80`. Cada diapositiva de contingut utilitza només l’accent del seu bloc. La [matriu vigent](objectius-v4.8.json) i les mostres del [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m10) recullen la mateixa paleta.
 

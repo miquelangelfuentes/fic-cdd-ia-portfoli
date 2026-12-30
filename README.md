@@ -107,7 +107,7 @@ La declaració fixa d'ús de la IA queda exclosa del mostrari de cada mòdul: é
 
 ## Actualització v4.8 (21 de desembre de 2026)
 
-Revisió cromàtica del M10 aprovada per millorar la lluminositat i la diferenciació dels tres objectius en projecció. Objectiu 1: `#578016` (4,66:1 sobre blanc); objectiu 2: `#15803D` (5,02:1, sense canvis); objectiu 3: `#0E7C80` (4,98:1). Substitueixen els accents locals anteriors `#3F6212` i `#065F46` només al M10. Es mantenen la paleta de referència dels indicadors, els altres mòduls, la declaració fixa i els elements neutres. La [matriu vigent](objectius-v4.8.json) i les mostres web reflecteixen aquest canvi. [Presentació M10 actualitzada](https://docs.google.com/presentation/d/1eEeEq5o0hzJtEV-THRfhN5xDltKp0JDgZZonHnISE1c/edit). Contrast calculat segons la luminància relativa WCAG; mínim dels accents didàctics sobre blanc: 4,66:1. Verificació estructural de la presentació: 50 diapositives, cap dels dos accents locals antics fora de la declaració fixa. Pendent de comprovació visual en projecció i navegador.
+**M10 · Prioritats professionals (4.14).** El primer objectiu fa servir el blau grisenc `#465C78`, amb un contrast de 6,86:1 sobre blanc. S’aplica a les icones, als elements dels gràfics i a les referències al bloc a l’índex, als objectius i als recursos. El segon objectiu conserva el verd `#15803D` i el tercer, el verd blavós `#0E7C80`. Cada diapositiva de contingut utilitza només l’accent del seu bloc. La [matriu vigent](objectius-v4.8.json) i les mostres del [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m10) recullen la mateixa paleta.
 
 
 ## Actualització v4.9 (21 de desembre de 2026)

@@ -1362,6 +1362,8 @@ Fora de *Per saber-ne més*, eviteu etiquetes repetides com "Obriu el recurs" pe
 
 ### 27.3. La forma verbal depèn de la funció
 
+**Inici directe dels títols i les frases.** Eviteu les construccions encapçalades per «Quan…» als títols, les introduccions, les idees clau, les consignes i els textos dels gràfics. Comenceu pel concepte, l’efecte o la decisió que cal entendre. Si la condició és necessària, integreu-la després de la idea principal sense alterar-ne el sentit. A l’M9A, el títol «La complaença de la IA» identifica directament el fenomen. En la revisió final, cerqueu «quan» a totes les diapositives, incloses les taules i les formes agrupades, i reformuleu les construccions temporals. Respecteu les citacions literals i els títols de les fonts.
+
 **Exposició.** Un títol pot anomenar la relació que es mostra, com ara "Comparació de dues versions". Al cos, expliqueu què mostra l’exemple o plantegeu la pregunta que ajuda a interpretar-lo. Eviteu encadenar "compareu", "observeu", "llegiu" o "fixeu-vos" si la diapositiva ja presenta el resultat. Eviteu també convertir cada frase en una successió de substantius.
 
 **Acció.** Mantingueu l’imperatiu quan el grup hagi de fer una prova, prendre una decisió o seguir una precaució. Respecteu les citacions i els exemples d’indicacions. Una mateixa diapositiva pot combinar explicació i consigna si cada frase té una funció clara.

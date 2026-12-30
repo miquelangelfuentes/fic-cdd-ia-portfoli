@@ -107,6 +107,8 @@ La declaració fixa d'ús de la IA queda exclosa del mostrari de cada mòdul: é
 
 ## Actualització v4.8 (21 de desembre de 2026)
 
+**M11 · Transparència en l’ús de la IA (4.14).** El segon bloc utilitza el verd grisenc `#48675F`, amb un contrast de 6,21:1 sobre blanc. L’ajust afecta només aquest objectiu de l’M11 i les seves referències al portfoli. Es mantenen els colors dels indicadors i dels altres mòduls.
+
 **M10 · Prioritats professionals (4.14).** El primer objectiu fa servir el blau grisenc `#465C78`, amb un contrast de 6,86:1 sobre blanc. S’aplica a les icones, als elements dels gràfics i a les referències al bloc a l’índex, als objectius i als recursos. El segon objectiu conserva el verd `#15803D` i el tercer, el verd blavós `#0E7C80`. Cada diapositiva de contingut utilitza només l’accent del seu bloc. La [matriu vigent](objectius-v4.8.json) i les mostres del [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m10) recullen la mateixa paleta.
 
 

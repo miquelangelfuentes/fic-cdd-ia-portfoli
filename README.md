@@ -7,7 +7,7 @@ Obriu el [directori dels 15 mòduls](https://miquelangelfuentes.github.io/fic-cd
 L’[auditoria de les idees clau](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/idees-clau.html) agrupa els 51 tancaments de bloc i les dues ampliacions. Els tancaments de la sessió comuna tracten 44 orientacions. L’OIA-42 queda fora de l’abast acordat. El [registre en CSV](4.14/idees-clau.csv) conserva els textos anteriors, el fragment literal de cada pàgina i la decisió que es treballa a cada diapositiva.
 
 - [Galeria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges.html). Les 81 fotografies d’Unsplash, les 91 captures i les 14 altres imatges es poden consultar per separat.
-- [Galeria d’icones Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html). Consulteu les 261 icones de contingut, les 8 funcionals i el registre de retirades.
+- [Galeria d’icones Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html). Consulteu les 274 icones de contingut, les 8 funcionals i el registre de retirades.
 - [Guies docents](4.14/guies/README.md). El llibre d’estil s’acompanya del patró de cada mòdul, els validadors i l’[inventari de termes](4.14/guies/termes.csv).
 - [Mapa de les diapositives](4.14/diapositives.csv). L’ID natiu permet seguir els canvis de numeració. El [manifest dels ZIP](4.14/materials.json) recull els 176 fitxers dels paquets.
 
@@ -19,7 +19,7 @@ L’[auditoria de les idees clau](https://miquelangelfuentes.github.io/fic-cdd-i
 
 ## Referència vigent de la versió 4.14
 
-El [llibre d’estil 4.14](llibre_d_estil_formacio_modular_cdd_ia_v4_14.md#25-icones-de-contingut-i-numeració) exclou les icones amb estrelles o espurnes. L’única excepció és `user-star`, que identifica la decisió docent al M9A. L’[auditoria de Lucide](seguiment/ICONES-LUCIDE.md) recull 261 icones de contingut en 82 diapositives de les 15 presentacions.
+El [llibre d’estil 4.14](llibre_d_estil_formacio_modular_cdd_ia_v4_14.md#25-icones-de-contingut-i-numeració) exclou les icones amb estrelles o espurnes. L’única excepció és `user-star`, que identifica la decisió docent al M9A. L’[auditoria de Lucide](seguiment/ICONES-LUCIDE.md) recull 274 icones de contingut en 86 diapositives de les 15 presentacions.
 
 [Claredat de les consignes i dels gràfics](llibre_d_estil_formacio_modular_cdd_ia_v4_14.md#26-claredat-de-les-consignes-i-dels-gràfics). L’apartat 26 incorpora deu criteris de l’auditoria Deslop UI amb exemples al [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#criteris).
 

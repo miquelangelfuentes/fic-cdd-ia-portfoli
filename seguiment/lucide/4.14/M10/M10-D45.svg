@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="176" viewBox="0 0 680 176" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="480" viewBox="0 0 680 480" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
 <title id="tit">Icones de M10 D45</title>
-<desc id="desc">Itinerari personal de formació (map-pin-check-inside). Indagació sobre la pràctica docent (file-chart-line).</desc>
-<rect width="680" height="176" fill="white"/>
+<desc id="desc">Itinerari personal de formació (map-pin-check-inside). Indagació sobre la pràctica docent (file-chart-line). Punt de partida (zoom-in). Recursos (square-library). Aplicació (lectern). Seguiment (calendar-sync).</desc>
+<rect width="680" height="480" fill="white"/>
 <svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7C80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
   <path d="m9 10 2 2 4-4" /></svg>
 <text x="79" y="46" font-size="19" font-weight="600">Itinerari personal de formació</text>
@@ -12,4 +12,35 @@
   <path d="m16 13-3.5 3.5-2-2L8 17" /></svg>
 <text x="79" y="122" font-size="19" font-weight="600">Indagació sobre la pràctica docent</text>
 <text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">file-chart-line</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7C80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Punt de partida</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">zoom-in</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7C80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M7 7v10" />
+  <path d="M11 7v10" />
+  <path d="m15 7 2 10" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">Recursos</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">square-library</text>
+<path d="M22 316h636" stroke="#D4D4D4"/>
+<svg x="22" y="336" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7C80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 12h3a2 2 0 0 0 1.902-1.38l1.056-3.333A1 1 0 0 0 21 6H3a1 1 0 0 0-.958 1.287l1.056 3.334A2 2 0 0 0 5 12h3" />
+  <path d="M18 6V3a1 1 0 0 0-1-1h-3" />
+  <rect width="8" height="12" x="8" y="10" rx="1" /></svg>
+<text x="79" y="350" font-size="19" font-weight="600">Aplicació</text>
+<text x="79" y="374" font-family="monospace" font-size="15" fill="#435663">lectern</text>
+<path d="M22 392h636" stroke="#D4D4D4"/>
+<svg x="22" y="412" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7C80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 10v4h4" />
+  <path d="m11 14 1.535-1.605a5 5 0 0 1 8 1.5" />
+  <path d="M16 2v4" />
+  <path d="m21 18-1.535 1.605a5 5 0 0 1-8-1.5" />
+  <path d="M21 22v-4h-4" />
+  <path d="M21 8.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4.3" />
+  <path d="M3 10h4" />
+  <path d="M8 2v4" /></svg>
+<text x="79" y="426" font-size="19" font-weight="600">Seguiment</text>
+<text x="79" y="450" font-family="monospace" font-size="15" fill="#435663">calendar-sync</text>
 </svg>

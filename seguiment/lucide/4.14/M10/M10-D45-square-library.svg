@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7C80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="tit desc">
+<title id="tit">Recursos</title>
+<desc id="desc">Lucide square-library. El pla recull les fonts triades i explica com s’han seleccionat.</desc>
+<rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M7 7v10" />
+  <path d="M11 7v10" />
+  <path d="m15 7 2 10" />
+</svg>

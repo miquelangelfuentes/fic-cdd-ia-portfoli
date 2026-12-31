@@ -1,44 +1,80 @@
 modul,diapositiva,id_unsplash,url,autoria
-"M1","6","fgNgbnMdgBM","https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-desk-next-to-a-calculator-fgNgbnMdgBM","Jakub Żerdzicki"
-"M1","8","PulU3AxfJtQ","https://unsplash.com/photos/black-and-gray-camera-on-tripod-on-road-during-daytime-PulU3AxfJtQ","Denny Müller"
-"M1","9","lUa-Q73KLC8","https://unsplash.com/photos/a-brown-bear-walking-across-a-lush-green-forest-lUa-Q73KLC8","Dear Sunflower"
-"M1","16","1Uew2SZWUQw","https://unsplash.com/photos/a-close-up-of-a-puzzle-piece-on-a-table-1Uew2SZWUQw","Jametlene Reskp"
-"M1","20","AB0r9z7eRYg","https://unsplash.com/photos/two-doctors-examining-a-brain-mri-scan-together-AB0r9z7eRYg","Vitaly Gariev"
-"M1","29","C2Dt2kSU9Jk","https://unsplash.com/photos/robot-arm-playing-chess-with-a-human-hand-C2Dt2kSU9Jk","Amos K"
-"M1","37","MChSQHxGZrQ","https://unsplash.com/photos/men-sitting-in-front-of-their-laptop-computer-MChSQHxGZrQ","Annie Spratt"
-"M1","41","KdCJ1nIkgOU","https://unsplash.com/photos/an-unlocked-padlock-rests-on-a-computer-keyboard-KdCJ1nIkgOU","Sasun Bughdaryan"
-"M2A","9","a1MHEv62kdo","https://unsplash.com/photos/a-person-typing-on-a-laptop-on-a-desk-a1MHEv62kdo","Jakub Żerdzicki"
-"M2A","26","45u1mboQtQE","https://unsplash.com/photos/person-is-working-on-a-laptop-and-writing-in-a-notebook-45u1mboQtQE","MJ Duford"
-"M2A","33","pu95Yl-Qp34","https://unsplash.com/photos/a-desk-with-a-pen-notebook-and-a-laptop-on-it-pu95Yl-Qp34","Anil Jose Xavier"
-"M3","28","3Hcz2zvPqBI","https://unsplash.com/photos/a-desk-with-papers-pens-and-a-highlighter-3Hcz2zvPqBI","Yen Vu"
-"M3","51","_hOBZR_vbDc","https://unsplash.com/photos/person-writing-notes-in-a-notebook-outdoors-_hOBZR_vbDc","Stephen Tettey Atsu"
-"M4A","15","VSx2aKAj1HY","https://unsplash.com/photos/a-desk-with-a-notebook-glasses-pen-and-a-laptop-VSx2aKAj1HY","Fiona Murray-deGraaff"
-"M4A","24","FVwy7PBiSUo","https://unsplash.com/photos/desk-with-calculator-charts-and-binders-FVwy7PBiSUo","Cht Gsml"
-"M4A","33","hbBv0oug60o","https://unsplash.com/photos/a-robotic-arm-holding-a-screwdriver-on-top-of-a-table-hbBv0oug60o","Mason C"
-"M4B","18","DSuDNY41ev8","https://unsplash.com/photos/an-open-book-with-a-magnifying-glass-on-top-of-it-DSuDNY41ev8","Charly Álvarez"
-"M4B","27","lckpJgGdtk8","https://unsplash.com/photos/a-pair-of-white-high-heeled-shoes-sitting-on-the-ground-lckpJgGdtk8","Sandie Clarke"
-"M4B","37","P_5mirRrg0k","https://unsplash.com/photos/magnifying-glass-sits-near-a-laptop-on-a-table-P_5mirRrg0k","MJ Duford"
-"M5","12","M5tzZtFCOfs","https://unsplash.com/photos/cable-network-M5tzZtFCOfs","Taylor Vick"
-"M5","16","gBEZbDy-nc8","https://unsplash.com/photos/an-aerial-view-of-a-rock-formation-with-a-pool-of-water-gBEZbDy-nc8","Claudio Schwarz"
-"M5","23","kLZX63Ct6Ko","https://unsplash.com/photos/a-classroom-is-empty-with-sunlight-reflecting-kLZX63Ct6Ko","Allen Y"
-"M5","30","qPQX5q6Su5w","https://unsplash.com/photos/books-sit-open-on-a-desk-illuminated-by-light-qPQX5q6Su5w","Ivona Rož"
-"M5","37","ZtI4l8EvyUw","https://unsplash.com/photos/assorted-books-ZtI4l8EvyUw","Emil Widlund"
-"M6","16","zXmPL7WT150","https://unsplash.com/photos/empty-classroom-with-chairs-and-tables-zXmPL7WT150","Susana Bartolome"
-"M6","26","lbz2bWUb0tw","https://unsplash.com/photos/glasses-rest-on-an-open-book-surrounded-by-papers-lbz2bWUb0tw","Arturo Añez"
-"M6","35","yJuSGc9V9yY","https://unsplash.com/photos/a-book-with-a-bunch-of-wooden-puzzles-on-it-yJuSGc9V9yY","Grant Durr"
-"M6","40","GIlKHdKpvGY","https://unsplash.com/photos/a-black-and-white-desk-with-a-pen-holder-and-two-pencils-GIlKHdKpvGY","Debby Hudson"
-"M7","16","cx13wNqcqZ0","https://unsplash.com/photos/books-and-glasses-on-a-table-by-the-window-cx13wNqcqZ0","Jun Ren"
-"M7","28","iUsJNCu8vBo","https://unsplash.com/photos/a-building-under-construction-with-scaffolding-iUsJNCu8vBo","Salvador Rios"
-"M7","39","4MoIpDcSlr4","https://unsplash.com/photos/person-using-braille-writer-4MoIpDcSlr4","Compagnons"
-"M8","24","EWrKR7VAZm8","https://unsplash.com/photos/sticky-notes-with-handwritten-text-arranged-on-a-surface-EWrKR7VAZm8","Yen Vu"
-"M8","46","bZ-fBRecCkc","https://unsplash.com/photos/magnifying-glass-examines-small-paper-with-text-bZ-fBRecCkc","Alejandro García Cordero"
-"M8","54","fmyZcoCaSac","https://unsplash.com/photos/a-wooden-sign-pointing-to-two-different-directions-fmyZcoCaSac","Jametlene Reskp"
-"M9","13","Aiu_QeLt23s","https://unsplash.com/photos/a-desk-with-a-notebook-pen-and-pencil-on-it-Aiu_QeLt23s","Kawê Rodrigues"
-"M9","27","GQOylIn892U","https://unsplash.com/photos/laptop-screen-displaying-code-and-data-charts-GQOylIn892U","Daniil Komov"
-"M9","45","tq8kyKMwjYk","https://unsplash.com/photos/a-chess-board-with-a-chessboard-tq8kyKMwjYk","Christopher John"
-"M10","14","HNjWq8WPyoY","https://unsplash.com/photos/desk-with-open-book-laptop-and-study-materials-HNjWq8WPyoY","Yen Vu"
-"M10","38","07d1RdYYRjM","https://unsplash.com/photos/research-design-book-on-a-desk-with-notebooks-07d1RdYYRjM","Yen Vu"
-"M10","47","cs8Wcpp7yTA","https://unsplash.com/photos/three-people-sitting-at-desks-in-a-library-cs8Wcpp7yTA","Ilya Semenov"
-"M11","21","MhqUBTxQ3Hw","https://unsplash.com/photos/two-people-reviewing-documents-at-a-table-MhqUBTxQ3Hw","Olena Kholina"
-"M11","39","hBdaqrr5Z3k","https://unsplash.com/photos/an-open-notebook-and-pens-on-a-desk-hBdaqrr5Z3k","Kelly Sikkema"
-"M11","50","fQOyF0D0cDU","https://unsplash.com/photos/a-wall-with-a-bunch-of-sticky-notes-on-it-fQOyF0D0cDU","Jakub Żerdzicki"
+M1,9,PulU3AxfJtQ,https://unsplash.com/photos/black-and-gray-camera-on-tripod-on-road-during-daytime-PulU3AxfJtQ,Denny Müller
+M1,10,lUa-Q73KLC8,https://unsplash.com/photos/a-brown-bear-walking-across-a-lush-green-forest-lUa-Q73KLC8,Dear Sunflower
+M1,16,bvHe1nCG-dU,https://unsplash.com/photos/close-up-of-a-partially-completed-jigsaw-puzzle-bvHe1nCG-dU,Hans Tilstra
+M1,17,Fp7N0fyD7yg,https://unsplash.com/photos/autumn-leaves-acorns-and-seed-pods-arranged-creatively-Fp7N0fyD7yg,Anya Chernykh
+M1,22,9GYOPnHryD0,https://unsplash.com/photos/a-chess-board-with-pieces-of-chess-on-it-9GYOPnHryD0,Heriberto Murrieta
+M1,33,bYyytCaEAOY,https://unsplash.com/photos/a-classroom-with-windows-and-computers-sits-empty-bYyytCaEAOY,Emma Zhang
+M1,37,MChSQHxGZrQ,https://unsplash.com/photos/men-sitting-in-front-of-their-laptop-computer-MChSQHxGZrQ,Annie Spratt
+M1,41,Sz5vOCNCDMg,https://unsplash.com/photos/close-up-of-a-circuit-board-with-a-processor-Sz5vOCNCDMg,unavailable parts
+M1,50,KdCJ1nIkgOU,https://unsplash.com/photos/an-unlocked-padlock-rests-on-a-computer-keyboard-KdCJ1nIkgOU,Sasun Bughdaryan
+M2A,12,a1MHEv62kdo,https://unsplash.com/photos/a-person-typing-on-a-laptop-on-a-desk-a1MHEv62kdo,Jakub Żerdzicki
+M2A,18,5A-c-nsycb4,https://unsplash.com/photos/assortment-of-pencils-and-art-supplies-in-a-container-5A-c-nsycb4,Geunchan Lee
+M2A,28,45u1mboQtQE,https://unsplash.com/photos/person-is-working-on-a-laptop-and-writing-in-a-notebook-45u1mboQtQE,MJ Duford
+M2A,30,aJXIEhxzvew,https://unsplash.com/photos/person-writing-in-a-small-notebook-with-a-pencil-aJXIEhxzvew,Iuliia Pilipeichenko
+M2A,41,dzo0DSwKHxQ,https://unsplash.com/photos/a-red-pen-sitting-on-top-of-a-notebook-dzo0DSwKHxQ,- Landsmann -
+M2B,14,1ZJRMbQrj64,https://unsplash.com/photos/person-working-on-laptop-and-notebook-at-desk-1ZJRMbQrj64,Julio Lopez
+M2B,22,xjw9yKRJ5QY,https://unsplash.com/photos/a-magnifying-glass-sitting-on-top-of-an-open-book-xjw9yKRJ5QY,COPPERTIST WU
+M2B,33,vT7r4YYbX0w,https://unsplash.com/photos/shelves-filled-with-colorful-binders-and-folders-vT7r4YYbX0w,Richard Heinen
+M2B,41,h718zf5h7mk,https://unsplash.com/photos/a-set-of-stairs-leading-up-to-a-bookshelf-filled-with-books-h718zf5h7mk,Declan Sun
+M2C,15,5UyLdjbHcLA,https://unsplash.com/photos/white-headphones-on-brown-wooden-table-5UyLdjbHcLA,Lasse Jensen
+M2C,22,5GjcMIiAOwg,https://unsplash.com/photos/a-close-up-of-a-magnifying-glass-5GjcMIiAOwg,Townsend Walton
+M2C,33,GGl9drzlVw4,https://unsplash.com/photos/headphones-on-music-book-GGl9drzlVw4,Kai Dahms
+M2C,46,FCMR8z-lFX8,https://unsplash.com/photos/monitor-showing-html-codes-FCMR8z-lFX8,Markus Spiske
+M3,17,cX8kNl8X0Ys,https://unsplash.com/photos/padlock-and-keys-resting-on-a-computer-keyboard-cX8kNl8X0Ys,Sasun Bughdaryan
+M3,31,Iz0Q3qtqvjU,https://unsplash.com/photos/a-person-signs-a-document-with-a-pen-Iz0Q3qtqvjU,Haim Charbit
+M3,39,3Hcz2zvPqBI,https://unsplash.com/photos/a-desk-with-papers-pens-and-a-highlighter-3Hcz2zvPqBI,Yen Vu
+M3,56,_hOBZR_vbDc,https://unsplash.com/photos/person-writing-notes-in-a-notebook-outdoors-_hOBZR_vbDc,Stephen Tettey Atsu
+M3,57,AT77Q0Njnt0,https://unsplash.com/photos/pen-om-paper-AT77Q0Njnt0,Isaac Smith
+M4A,19,VSx2aKAj1HY,https://unsplash.com/photos/a-desk-with-a-notebook-glasses-pen-and-a-laptop-VSx2aKAj1HY,Fiona Murray-deGraaff
+M4A,21,FVwy7PBiSUo,https://unsplash.com/photos/desk-with-calculator-charts-and-binders-FVwy7PBiSUo,Cht Gsml
+M4A,23,GdRFpVQqjHA,https://unsplash.com/photos/a-classroom-with-supplies-desk-and-a-chalkboard-GdRFpVQqjHA,Andri Aeschlimann
+M4A,25,jIBMSMs4_kA,https://unsplash.com/photos/closeup-photo-of-white-robot-arm-jIBMSMs4_kA,Franck V.
+M4A,28,RW5KA6pvSXs,https://unsplash.com/photos/hands-typing-on-a-laptop-and-looking-at-the-screen-RW5KA6pvSXs,Christian Medina
+M4B,19,DSuDNY41ev8,https://unsplash.com/photos/an-open-book-with-a-magnifying-glass-on-top-of-it-DSuDNY41ev8,Charly Álvarez
+M4B,24,BI9NjChWn6s,https://unsplash.com/photos/white-leather-pointed-toe-stiletto-BI9NjChWn6s,Jonathan Borba
+M4B,27,5JETkmRSH1I,https://unsplash.com/photos/art-supplies-on-a-desk-5JETkmRSH1I,Annie Spratt
+M4B,29,FB78RLMvPRw,https://unsplash.com/photos/blue-and-pink-colored-pencils-FB78RLMvPRw,Lucas George Wendt
+M4B,33,IhW9k4f18kI,https://unsplash.com/photos/a-pile-of-open-books-sitting-on-top-of-a-table-IhW9k4f18kI,Jason Leung
+M4B,35,fhHPAWYsBqU,https://unsplash.com/photos/a-long-row-of-books-in-a-library-fhHPAWYsBqU,Anthony Tilke
+M5,9,iZe21DzHnUg,https://unsplash.com/photos/close-up-of-server-cooling-fans-in-a-vibrant-data-center-iZe21DzHnUg,Winston Chen
+M5,20,k27hkqXuveo,https://unsplash.com/photos/two-server-racks-filled-with-electronic-components-and-wires-k27hkqXuveo,Eric Stoynov
+M5,25,kLZX63Ct6Ko,https://unsplash.com/photos/a-classroom-is-empty-with-sunlight-reflecting-kLZX63Ct6Ko,Allen Y
+M5,30,ZtI4l8EvyUw,https://unsplash.com/photos/assorted-books-ZtI4l8EvyUw,Emil Widlund
+M5,39,qPQX5q6Su5w,https://unsplash.com/photos/books-sit-open-on-a-desk-illuminated-by-light-qPQX5q6Su5w,Ivona Rož
+M6,9,J7vp4RK-FPY,https://unsplash.com/photos/desk-with-laptop-sticky-notes-and-sunlight-J7vp4RK-FPY,Richard Stachmann
+M6,15,zXmPL7WT150,https://unsplash.com/photos/empty-classroom-with-chairs-and-tables-zXmPL7WT150,Susana Bartolome
+M6,25,lbz2bWUb0tw,https://unsplash.com/photos/glasses-rest-on-an-open-book-surrounded-by-papers-lbz2bWUb0tw,Arturo Añez
+M6,30,zDy4AsnXCU4,https://unsplash.com/photos/building-blocks-and-instruction-manual-on-a-wooden-table-zDy4AsnXCU4,Maciej Karoń
+M6,31,GIlKHdKpvGY,https://unsplash.com/photos/a-black-and-white-desk-with-a-pen-holder-and-two-pencils-GIlKHdKpvGY,Debby Hudson
+M6,38,ezFAew1dUJg,https://unsplash.com/photos/a-classroom-filled-with-desks-and-a-chalkboard-ezFAew1dUJg,cin .
+M7,14,cx13wNqcqZ0,https://unsplash.com/photos/books-and-glasses-on-a-table-by-the-window-cx13wNqcqZ0,Jun Ren
+M7,16,9FZELrrgwbc,https://unsplash.com/photos/low-angle-photograph-of-construction-site-9FZELrrgwbc,Tobias Nii Kwatei Quartey
+M7,20,c9NlNPByu_o,https://unsplash.com/photos/a-person-writing-on-a-notebook-with-a-pencil-c9NlNPByu_o,Towfiqu barbhuiya
+M7,32,4MoIpDcSlr4,https://unsplash.com/photos/person-using-braille-writer-4MoIpDcSlr4,Compagnons
+M7,40,CGaQ5V1ynX0,https://unsplash.com/photos/a-notebook-with-a-pen-and-pencils-next-to-it-CGaQ5V1ynX0,Anna Evans
+M8,11,h6pUcouJ9BA,https://unsplash.com/photos/papers-pens-and-highlighters-are-laid-out-for-studying-h6pUcouJ9BA,sara sanchez sabogal
+M8,20,EWrKR7VAZm8,https://unsplash.com/photos/sticky-notes-with-handwritten-text-arranged-on-a-surface-EWrKR7VAZm8,Yen Vu
+M8,23,72NpWZJOskU,https://unsplash.com/photos/a-book-with-a-magnifying-glass-on-top-of-it-72NpWZJOskU,ethan
+M8,30,B-vXpPrLRl4,https://unsplash.com/photos/red-click-pen-on-white-printer-paper-B-vXpPrLRl4,Nathan Dumlao
+M8,35,fmyZcoCaSac,https://unsplash.com/photos/a-wooden-sign-pointing-to-two-different-directions-fmyZcoCaSac,Jametlene Reskp
+M8,39,ViEBSoZH6M4,https://unsplash.com/photos/brown-pencil-on-equation-paper-ViEBSoZH6M4,Chris Liverani
+M9A,10,u0vgcIOQG08,https://unsplash.com/photos/two-roads-between-trees-u0vgcIOQG08,Jens Lelie
+M9A,16,ZBGANqQqHZQ,https://unsplash.com/photos/a-person-writing-on-a-notepad-with-a-pen-ZBGANqQqHZQ,Julia Taubitz
+M9A,28,weJ7qyjHYwk,https://unsplash.com/photos/someone-is-checking-items-off-a-checklist-weJ7qyjHYwk,Jakub Żerdzicki
+M9A,41,1c-YonlQjUE,https://unsplash.com/photos/man-planning-on-sticky-notes-wall-in-office-1c-YonlQjUE,Vitaly Gariev
+M9B,14,snNHKZ-mGfE,https://unsplash.com/photos/stacks-of-paper-documents-and-file-folders-snNHKZ-mGfE,Wesley Tingey
+M9B,18,Aiu_QeLt23s,https://unsplash.com/photos/a-desk-with-a-notebook-pen-and-pencil-on-it-Aiu_QeLt23s,Kawê Rodrigues
+M9B,27,GQOylIn892U,https://unsplash.com/photos/laptop-screen-displaying-code-and-data-charts-GQOylIn892U,Daniil Komov
+M9B,29,qLf_ML_Rfq8,https://unsplash.com/photos/hand-operating-laptop-displaying-data-spreadsheet-on-a-desk-qLf_ML_Rfq8,Gorilla ROI Data Connector
+M9B,39,SrpHUjjKbX8,https://unsplash.com/photos/red-emergency-stop-button-on-metal-pole-SrpHUjjKbX8,Tobias Westphal
+M9B,41,eDLsRfSnrC0,https://unsplash.com/photos/empty-classroom-with-desks-and-chairs-eDLsRfSnrC0,Allen Y
+M10,15,HNjWq8WPyoY,https://unsplash.com/photos/desk-with-open-book-laptop-and-study-materials-HNjWq8WPyoY,Yen Vu - 烟雨
+M10,25,3K6Qcxm6Jig,https://unsplash.com/photos/a-library-with-books-on-shelves-3K6Qcxm6Jig,Andy Wang
+M10,36,07d1RdYYRjM,https://unsplash.com/photos/research-design-book-on-a-desk-with-notebooks-07d1RdYYRjM,Yen Vu - 烟雨
+M10,41,lMScFOdgRNg,https://unsplash.com/photos/hands-typing-on-a-laptop-keyboard-at-a-desk-lMScFOdgRNg,Vitaly Gariev
+M10,43,isRBqJiIEhY,https://unsplash.com/photos/two-hands-pointing-at-a-map-on-a-table-isRBqJiIEhY,Patrick Hendry
+M10,46,WTgGFO_gGW8,https://unsplash.com/photos/hands-signing-a-document-on-a-desk-WTgGFO_gGW8,Jakub Żerdzicki
+M11,18,MhqUBTxQ3Hw,https://unsplash.com/photos/two-people-reviewing-documents-at-a-table-MhqUBTxQ3Hw,Olena Kholina
+M11,32,hBdaqrr5Z3k,https://unsplash.com/photos/an-open-notebook-and-pens-on-a-desk-hBdaqrr5Z3k,Kelly Sikkema
+M11,48,fQOyF0D0cDU,https://unsplash.com/photos/a-wall-with-a-bunch-of-sticky-notes-on-it-fQOyF0D0cDU,Jakub Żerdzicki

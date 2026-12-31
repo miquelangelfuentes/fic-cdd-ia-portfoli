@@ -2,6 +2,8 @@
 
 Les 15 presentacions contenen **235 icones de contingut diferents en 73 diapositives**. Cada icona de contingut apareix una sola vegada. El [registre en CSV](ICONES-LUCIDE.csv) recull el rètol, el text alternatiu, el color i la posició de cada icona a la diapositiva.
 
+[Obre la galeria de Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html)
+
 ## Com triar una icona
 
 L’[apartat 25 del llibre d’estil](../llibre_d_estil_formacio_modular_cdd_ia_v4_14.md#25-icones-de-contingut-i-numeració) prohibeix les icones amb estrelles o espurnes, incloses `star`, `stars`, `sparkle`, `sparkles` i les variants que incorporin aquests motius. **L’única excepció és `user-star`**. Ja es fa servir al M9A.

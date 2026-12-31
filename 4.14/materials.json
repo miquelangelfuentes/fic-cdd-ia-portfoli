@@ -1,0 +1,313 @@
+{
+  "M1": {
+    "nom": "M1 - Materials de la sessió 4.14.zip",
+    "diapositives": "D23-D28",
+    "ús": "Sis fotografies per entrenar i provar el classificador.",
+    "fitxers": [
+      "01-Entrenament/Boligraf/01.jpeg",
+      "01-Entrenament/Boligraf/02.jpeg",
+      "01-Entrenament/Retolador/01.jpeg",
+      "01-Entrenament/Retolador/02.jpeg",
+      "02-Prova/A.jpeg",
+      "02-Prova/B.jpeg",
+      "Inici.txt",
+      "03-Contrast/Referencia.txt"
+    ],
+    "bytes": 164404,
+    "sha256": "5e0a50a4a59f7dfe0bfcb4f8199543b876c48f3bd64991aa33c86bed835916c7"
+  },
+  "M2A": {
+    "nom": "M2A - Materials de la sessió 4.14.zip",
+    "diapositives": "D28-D40 i D43",
+    "ús": "M2A-Registre.pdf permet comparar les indicacions.",
+    "fitxers": [
+      "Inici.txt",
+      "M2A-Registre.pdf",
+      "M2A-Indicacions.txt",
+      "M2A-Ombres.pdf"
+    ],
+    "bytes": 150175,
+    "sha256": "fbb6d6ccd5975d630ba6e5b860c85ac07a122778cf66beb1a0d0e2cefef89c7a"
+  },
+  "M2B": {
+    "nom": "M2B - Materials de la sessió 4.14.zip",
+    "diapositives": "D12-D13 i D43-D44",
+    "ús": "02-Registre.pdf i quatre casos per assajar sense connexió.",
+    "fitxers": [
+      "Inici.txt",
+      "02-Registre.pdf",
+      "03-Banc.txt",
+      "04-Densitat.pdf",
+      "Convocatoria/01-Original.pdf",
+      "Convocatoria/02-Rectificacio.pdf",
+      "Fonts/A-Guia.pdf",
+      "Fonts/B-Experiencia.pdf",
+      "Fonts/C-Estudi.pdf",
+      "Pla-lector/01-Setembre.pdf",
+      "Pla-lector/02-Gener.pdf",
+      "Pla-lector/03-Horari.pdf",
+      "Pla-lector/04-Rubrica.pdf",
+      "Pla-lector/05-Acta.pdf"
+    ],
+    "bytes": 868826,
+    "sha256": "3e011a8c1fc0aed766e9081d4fa9c53021dee9e69cdaad0918b57d2e6def70ee"
+  },
+  "M2C": {
+    "nom": "M2C - Materials de la sessió 4.14.zip",
+    "diapositives": "D36 i D39-D44",
+    "ús": "Cicle-aigua.html, Volums.html i quatre captures de contrast.",
+    "fitxers": [
+      "Aigua-ca.png",
+      "Aigua-en.png",
+      "Cicle-aigua.html",
+      "Volums-encert.png",
+      "Volums-pista.png",
+      "Volums.html",
+      "Inici.txt"
+    ],
+    "bytes": 179394,
+    "sha256": "c6931c3fb8ca7779ddc584933f1b0c166a8c03020adb23903c9993acc557b6b8"
+  },
+  "M3": {
+    "nom": "M3 - Materials de la sessió 4.14.zip",
+    "diapositives": "D35 i D41-D44",
+    "ús": "Dossier.html aplega el correu, el quadern i la infografia del grup.",
+    "fitxers": [
+      "Corregida.svg",
+      "Dossier.html",
+      "Guia.html",
+      "Mostra.svg",
+      "Quadern.html",
+      "Inici.txt"
+    ],
+    "bytes": 709527,
+    "sha256": "fec4f5ce17038d136d7faad33feb7391b274e96a45b610445f61c5828eb866c8"
+  },
+  "M4A": {
+    "nom": "M4A - Materials de la sessió 4.14.zip",
+    "diapositives": "D6 i D27",
+    "ús": "Votacio.html recull les decisions sobre cinc tasques.",
+    "fitxers": [
+      "Votacio.html",
+      "Inici.txt"
+    ],
+    "bytes": 5600,
+    "sha256": "11e4d3dd497421de306915f91ce625299383799b894c791f14eb5db537b40070"
+  },
+  "M4B": {
+    "nom": "M4B - Materials de la sessió 4.14.zip",
+    "diapositives": "D27-D28",
+    "ús": "La làmina original i les dues sèries de reunions permeten analitzar els rols.",
+    "fitxers": [
+      "Banc.html",
+      "M4B-Imatges.png",
+      "Serie-A.png",
+      "Serie-B.png",
+      "Series.html",
+      "Inici.txt"
+    ],
+    "bytes": 7061312,
+    "sha256": "a6143cc3d9c32931d58e2f1b1829ef9b3f7d568d2e242a1f92869f37c4e6259f"
+  },
+  "M5": {
+    "nom": "M5 - Materials de la sessió 4.14.zip",
+    "diapositives": "D6, D17-D19, D32-D38 i D41-D43",
+    "ús": "El ZIP reuneix el formulari de votació, el dossier, els exemples per revisar els crèdits i les fitxes.",
+    "fitxers": [
+      "Inici.txt",
+      "M5-Fitxes.pdf",
+      "M5-Aigua.html",
+      "M5-Votacio.html",
+      "M5-Credits.html",
+      "Dossier.html",
+      "Fitxes.pdf"
+    ],
+    "bytes": 214320,
+    "sha256": "6a6bb79f61714b99c4fe348d745948a5276812f50352ba6b7b8eadcb0702adfc"
+  },
+  "M6": {
+    "nom": "M6 - Materials de la sessió 4.14.zip",
+    "diapositives": "D6 i D37",
+    "ús": "Votacio.html recull l’autoavaluació de quatre capacitats.",
+    "fitxers": [
+      "Votacio.html",
+      "Inici.txt"
+    ],
+    "bytes": 5726,
+    "sha256": "3578a9be32bfa1763dc4d11baac12954d2f844b4a47550578cdff76a0181be34"
+  },
+  "M7": {
+    "nom": "M7 - Materials de la sessió 4.14.zip",
+    "diapositives": "D18-D19, D26-D31 i D34-D35",
+    "ús": "El registre i el cas de la bassa permeten ampliar la prova d’accés.",
+    "fitxers": [
+      "Inici.txt",
+      "M7-Registre.pdf",
+      "M7-Indicacions.txt",
+      "M7-Bassa.html",
+      "M7-Prova.html",
+      "M7-Inicial.docx",
+      "M7-Revisat.docx"
+    ],
+    "bytes": 159343,
+    "sha256": "731b72c07a90cd561c82c27de9091290cf36280228a7c5b8609f3850f3404a3e"
+  },
+  "M8": {
+    "nom": "M8 - Materials de la sessió 4.14.zip",
+    "diapositives": "D10-D11",
+    "ús": "Taula.html presenta sis decisions sobre un mateix escrit.",
+    "fitxers": [
+      "Taula.html",
+      "Inici.txt"
+    ],
+    "bytes": 2783,
+    "sha256": "b0bbdc963625aa248998b8f7ed5765dd383c899a00544478aeae09c4cba23e0a"
+  },
+  "M9A": {
+    "nom": "M9A - Materials de la sessió 4.14.zip",
+    "diapositives": "D32-D40 i D51",
+    "ús": "Enquesta.html conté tres preguntes sobre el ritme de lectura i dotze respostes fictícies.",
+    "fitxers": [
+      "Enquesta.html",
+      "Inici.txt"
+    ],
+    "bytes": 5779,
+    "sha256": "09138a5483d2d57b3618f4d92f8ff51c4c8eb239829ed5fec2942b1389bacb11"
+  },
+  "M9B": {
+    "nom": "M9B - Materials de la sessió 4.14.zip",
+    "diapositives": "D28, D36 i D46-D53",
+    "ús": "Comenceu-aqui.html permet accedir al recompte, al registre i als vuit casos.",
+    "fitxers": [
+      "Comenceu-aqui.html",
+      "Registre-emplenable.pdf",
+      "01-Prova/Corregit.html",
+      "01-Prova/Prova.html",
+      "01-Prova/Resultats.xlsx",
+      "02-Documents/Registre.xlsx",
+      "02-Documents/originals/document(1).pdf",
+      "02-Documents/originals/document(10).pdf",
+      "02-Documents/originals/document(11).pdf",
+      "02-Documents/originals/document(12).pdf",
+      "02-Documents/originals/document(13).pdf",
+      "02-Documents/originals/document(14).pdf",
+      "02-Documents/originals/document(15).pdf",
+      "02-Documents/originals/document(16).pdf",
+      "02-Documents/originals/document(17).pdf",
+      "02-Documents/originals/document(18).pdf",
+      "02-Documents/originals/document(19).pdf",
+      "02-Documents/originals/document(2).pdf",
+      "02-Documents/originals/document(20).pdf",
+      "02-Documents/originals/document(21).pdf",
+      "02-Documents/originals/document(22).pdf",
+      "02-Documents/originals/document(23).pdf",
+      "02-Documents/originals/document(24).pdf",
+      "02-Documents/originals/document(25).pdf",
+      "02-Documents/originals/document(26).pdf",
+      "02-Documents/originals/document(27).pdf",
+      "02-Documents/originals/document(28).pdf",
+      "02-Documents/originals/document(29).pdf",
+      "02-Documents/originals/document(3).pdf",
+      "02-Documents/originals/document(30).pdf",
+      "02-Documents/originals/document(4).pdf",
+      "02-Documents/originals/document(5).pdf",
+      "02-Documents/originals/document(6).pdf",
+      "02-Documents/originals/document(7).pdf",
+      "02-Documents/originals/document(8).pdf",
+      "02-Documents/originals/document(9).pdf",
+      "02-Documents/sortida/Biblioteca_T1.pdf",
+      "02-Documents/sortida/Biblioteca_T2.pdf",
+      "02-Documents/sortida/Biblioteca_T3.pdf",
+      "02-Documents/sortida/Dibuix_T1.pdf",
+      "02-Documents/sortida/Dibuix_T2.pdf",
+      "02-Documents/sortida/Dibuix_T3.pdf",
+      "02-Documents/sortida/Esport_T1.pdf",
+      "02-Documents/sortida/Esport_T2.pdf",
+      "02-Documents/sortida/Esport_T3.pdf",
+      "02-Documents/sortida/Horari_biblioteca.pdf",
+      "02-Documents/sortida/Hort_T1.pdf",
+      "02-Documents/sortida/Hort_T2.pdf",
+      "02-Documents/sortida/Hort_T3.pdf",
+      "02-Documents/sortida/Laboratori_T1.pdf",
+      "02-Documents/sortida/Laboratori_T2.pdf",
+      "02-Documents/sortida/Laboratori_T3.pdf",
+      "02-Documents/sortida/Lectura_T1.pdf",
+      "02-Documents/sortida/Lectura_T2.pdf",
+      "02-Documents/sortida/Lectura_T3.pdf",
+      "02-Documents/sortida/Música_T1.pdf",
+      "02-Documents/sortida/Música_T2.pdf",
+      "02-Documents/sortida/Música_T3.pdf",
+      "02-Documents/sortida/Pla_lector_2026.pdf",
+      "02-Documents/sortida/Robòtica_T1.pdf",
+      "02-Documents/sortida/Robòtica_T2.pdf",
+      "02-Documents/sortida/Robòtica_T3.pdf",
+      "02-Documents/sortida/Teatre_T1.pdf",
+      "02-Documents/sortida/Teatre_T2.pdf",
+      "02-Documents/sortida/Teatre_T3.pdf",
+      "03-Casos/A/Cas.txt",
+      "03-Casos/A/Lectura.pdf",
+      "03-Casos/A/Mostra.txt",
+      "03-Casos/B/Cas.txt",
+      "03-Casos/B/Mostra.txt",
+      "03-Casos/B/Pla.pdf",
+      "03-Casos/B/Pla_copia.pdf",
+      "03-Casos/B/Pla_revisat.pdf",
+      "03-Casos/C/Acta.pdf",
+      "03-Casos/C/Cas.txt",
+      "03-Casos/C/Guia.pdf",
+      "03-Casos/C/Index.html",
+      "03-Casos/D/Cas.txt",
+      "03-Casos/D/Glossari.txt",
+      "03-Casos/D/Mostra.txt",
+      "03-Casos/D/Original.txt",
+      "03-Casos/E/Cas.txt",
+      "03-Casos/E/Mostra.png",
+      "03-Casos/E/Original.png",
+      "03-Casos/E/Proporcional.png",
+      "03-Casos/F/Cas.txt",
+      "03-Casos/F/Fons.html",
+      "03-Casos/F/Mostra.jpg",
+      "03-Casos/F/Mostra.webp",
+      "03-Casos/F/Original.png",
+      "03-Casos/G/Cas.txt",
+      "03-Casos/G/Cataleg.html",
+      "03-Casos/G/Figures.png",
+      "03-Casos/G/Intern.png",
+      "03-Casos/G/Permisos.txt",
+      "03-Casos/H/Cas.txt",
+      "03-Casos/H/Mostra.html",
+      "03-Casos/H/Prestecs.svg",
+      "03-Casos/H/Revisat.html",
+      "Inici.txt"
+    ],
+    "bytes": 4756499,
+    "sha256": "bcdd5ca161fc1a868c8b02c52f7a94a0c00340a1d7f979e22c6251cab0d551ef"
+  },
+  "M10": {
+    "nom": "M10 - Materials de la sessió 4.14.zip",
+    "diapositives": "D13, D39 i D48-D49",
+    "ús": "La matriu i l’itinerari són opcionals. El dossier inclou exemples ficticis.",
+    "fitxers": [
+      "Inici.txt",
+      "02-Dossier.pdf",
+      "03-Itinerari-emplenable.pdf",
+      "04-Matriu-i-mapa.pdf",
+      "05-Indicacions.txt"
+    ],
+    "bytes": 231360,
+    "sha256": "22a4d574ee8f9c136a0381c3811b286ca64253a45578cd1ce0169ce12781fae3"
+  },
+  "M11": {
+    "nom": "M11 - Materials de la sessió 4.14.zip",
+    "diapositives": "D6, D30, D40, D42-D43 i D58",
+    "ús": "Fitxes.docx i Fitxes.pdf reprodueixen les dues fitxes del document editable. Assistent.html conté el cas de la família.",
+    "fitxers": [
+      "Assistent.html",
+      "Inici.txt",
+      "Fitxes.pdf",
+      "Fitxes.docx"
+    ],
+    "bytes": 69946,
+    "sha256": "c3e5a63e0ffc206f8acf69604c657092745c6ae5f02e4c8a2bee1eb1f81f6dea"
+  }
+}

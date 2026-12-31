@@ -1,0 +1,151 @@
+Mòdul,Ordre,Terme,Sigla,Àmbit
+M1,1,intel·ligència artificial,IA,Fonaments
+M1,2,intel·ligència artificial generativa,,Generació
+M1,3,aprenentatge automàtic,,Fonaments
+M1,4,entrenament,,Models
+M1,5,dades d’entrenament,,Models
+M1,6,intel·ligència artificial simbòlica,,Fonaments
+M1,7,model d’aprenentatge automàtic,,Fonaments
+M1,8,xarxa neuronal artificial,XNA,Models
+M1,9,aprenentatge profund,,Models
+M1,10,model de llenguatge,,Models
+M2A,1,indicació,,Consulta
+M2A,2,formulació d’indicacions,,Consulta
+M2A,3,resposta de recuperació,,Consulta
+M2A,4,formulació d’indicacions sense exemples,,Consulta
+M2A,5,formulació d’indicacions amb un exemple,,Consulta
+M2A,6,formulació d’indicacions amb exemples,,Redacció
+M2A,7,enginyeria d’indicacions,,Consulta
+M2A,8,formulació d’indicacions per cadena de pensament,,Redacció
+M2A,9,segment textual,,Redacció
+M2A,10,segmentador,,Redacció
+M2B,1,cerca,,Selecció
+M2B,2,representació de coneixements,,Fonts
+M2B,3,intel·ligència artificial d’ús general,,Selecció
+M2B,4,intel·ligència artificial especialitzada,,Fonts
+M2B,5,model de llenguatge gran,MLG,Models
+M2B,6,model de llenguatge petit,MLP,Models
+M2B,7,graf de coneixements,,Fonts
+M2B,8,immersió vectorial,,Cerca
+M2B,9,aprenentatge conjunt,,Models
+M2B,10,aprendibilitat,,Models
+M2C,1,reconeixement de la parla,,Entrada
+M2C,2,assistent de veu,,Entrada
+M2C,3,visió artificial,,Entrada
+M2C,4,model de llenguatge gran multimodal,MLGM,Formats
+M2C,5,imatge per indicació,,Creació
+M2C,6,programació per intenció,,Creació
+M2C,7,llenguatge de marcatge,,Creació
+M2C,8,detecció d’objectes,,Entrada
+M2C,9,segmentació d’imatges,,Entrada
+M2C,10,model de difusió,,Creació
+M3,1,dades sintètiques,,Dades
+M3,2,intel·ligència artificial a l’ombra,,Protecció
+M3,3,seguretat de la intel·ligència artificial,,Protecció
+M3,4,barrera de seguretat d’intel·ligència artificial,,Protecció
+M3,5,reconeixement facial,,Dades
+M3,6,injecció d’indicacions,,Protecció
+M3,7,aprenentatge d’adversari,,Fiabilitat
+M3,8,computació multipart segura,,Dades
+M3,9,privacitat diferencial,,Dades
+M3,10,aprenentatge federat,,Protecció
+M4A,1,amplificació per IA,,Delegació
+M4A,2,assumpció,,Delegació
+M4A,3,raonament,,Delegació
+M4A,4,anàlisi de sentiments,,Judici
+M4A,5,raonament transparent,,Judici
+M4A,6,raonament multipàs,,Judici
+M4A,7,resolució de problemes,,Judici
+M4A,8,espai d’estats,,Cerca
+M4A,9,aprenentatge per reforçament,,Entrenament
+M4A,10,aprenentatge per reforçament amb retroacció humana,,Entrenament
+M4B,1,al·lucinació,,Contrast
+M4B,2,biaix algorísmic,,Contrast
+M4B,3,notícia falsa,,Contrast
+M4B,4,hipertrucatge,,Contrast
+M4B,5,conjunt de dades,,Contrast
+M4B,6,aprenentatge supervisat,,Entrenament
+M4B,7,aprenentatge no supervisat,,Entrenament
+M4B,8,decalatge de dades,,Riscos
+M4B,9,enverinament de dades,,Riscos
+M4B,10,equip vermell,,Riscos
+M5,1,centre de dades,,Recursos
+M5,2,informàtica al núvol,,Recursos
+M5,3,raspat web,,Impacte
+M5,4,etiquetatge de dades,,Impacte
+M5,5,centre de dades d’hiperescala,,Recursos
+M5,6,informàtica a la perifèria,,Recursos
+M5,7,supercomputació,,Recursos
+M5,8,compressió de models,,Recursos
+M5,9,quantització de models,,Recursos
+M5,10,destil·lació de coneixements,,Models
+M6,1,assistent d’intel·ligència artificial,,Disseny
+M6,2,model generatiu,,Disseny
+M6,3,comprensió del llenguatge natural,,Llengua
+M6,4,intel·ligència artificial participativa,,Llengua
+M6,5,model fonamental,,Models
+M6,6,model preentrenat,,Models
+M6,7,afinament,,Models
+M6,8,generació augmentada per recuperació,RAG,Fonts
+M6,9,aprenentatge per transferència,,Entrenament
+M6,10,aprenentatge autosupervisat,,Models
+M7,1,formulació d’indicacions per instruccions,,Redacció
+M7,2,interacció persona-màquina,,Delegació
+M7,3,generació de llenguatge natural,GLN,Llengua
+M7,4,model fonamental multimodal,,Formats
+M7,5,immersió contextual,,Llengua
+M7,6,reconeixement de patrons,,Formats
+M7,7,aprenentatge per currículum,,Entrenament
+M7,8,aprenentatge per demostració,,Entrenament
+M7,9,reducció de soroll,,Suports
+M7,10,segmentació,,Formats
+M8,1,patró,,Models
+M8,2,concordança de patrons,,Validació
+M8,3,robustesa,,Riscos
+M8,4,interpretabilitat,,Detectors
+M8,5,soroll,,Dades
+M8,6,sobreajustament,,Riscos
+M8,7,validació encreuada,,Validació
+M8,8,sistema expert transparent,,Resultats
+M8,9,verificació de models,,Validació
+M8,10,optimització,,Resultats
+M9A,1,complaença,,Delegació
+M9A,2,traducció automàtica,TA,Llengua
+M9A,3,processament del llenguatge natural,PLN,Llengua
+M9A,4,ciència de dades,,Text
+M9A,5,mineria de dades,,Dades
+M9A,6,immersió de paraules,,Llengua
+M9A,7,datificació,,Dades
+M9A,8,dades enllaçades,,Dades
+M9A,9,magatzem de dades,,Dades
+M9A,10,dades obertes,,Impacte
+M9B,1,agent,,Agents
+M9B,2,intel·ligència artificial agentiva,,Agents
+M9B,3,automatització amb IA,,Agents
+M9B,4,robotització de processos,RPA,Agents
+M9B,5,amb intervenció humana,,Control
+M9B,6,enginyeria d’agents d’IA,,Agents
+M9B,7,flux de treball d’agents d’IA,,Control
+M9B,8,sistema multiagent,SMA,Agents
+M9B,9,orquestració,,Control
+M9B,10,orquestrador,,Control
+M10,1,metadada,,Dades
+M10,2,resum per intel·ligència artificial,,Text
+M10,3,fitxa del model,,Formació
+M10,4,test de referència,,Validació
+M10,5,dades FAIR,,Dades
+M10,6,model d’intel·ligència artificial capdavanter,,Models
+M10,7,aprenentatge permanent,,Models
+M10,8,marató de dades,,Recerca
+M10,9,especialista en ciència de dades,,Professions
+M10,10,enginyer d’indicacions o enginyera d’indicacions,,Professions
+M11,1,governança de la intel·ligència artificial,,Criteris
+M11,2,governança algorísmica,,Criteris
+M11,3,alineament de la intel·ligència artificial,,Criteris
+M11,4,intel·ligència artificial fiable,,Criteris
+M11,5,explicabilitat,,Criteris
+M11,6,intel·ligència artificial explicable,,Gestió
+M11,7,simulació d’adversari,,Gestió
+M11,8,dades massives,,Gestió
+M11,9,llac de dades,,Gestió
+M11,10,pantà de dades,,Gestió

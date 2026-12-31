@@ -4,6 +4,18 @@
 
 L’[apartat 25](#25-icones-de-contingut-i-numeració) estableix quines icones de contingut es poden utilitzar. L’[auditoria de Lucide](seguiment/ICONES-LUCIDE.md) identifica les que ja apareixen a les 15 presentacions. Podeu consultar la [versió 4.13 del llibre d’estil](llibre_d_estil_formacio_modular_cdd_ia_v4_13.md).
 
+El [directori 4.14](4.14/README.md) identifica les presentacions i els materials vigents. Per revisar la documentació docent, apliqueu també el [llibre d’estil de les guies](4.14/guies/Llibre-estil-guies-4.14.md).
+
+## Criteris vigents per a la revisió 4.14
+
+Aquests acords prevalen sobre les instruccions de les edicions anteriors quan hi ha diferències.
+
+- Redacteu els títols de contingut com a explicacions breus. Reserveu les preguntes per als casos en què el grup hagi d’observar, contrastar o justificar una decisió. Manteniu literals els títols oficials de les portades.
+- Expliciteu amb un verb la relació entre idees. Eviteu les estructures nominals bimembres. Presenteu el context la primera vegada que esmenteu un cas, també als textos alternatius. Feu servir cometes rectes dobles i guionets curts. El punt volat es conserva a la ela geminada.
+- Identifiqueu el problema didàctic de cada diapositiva abans de dibuixar. Dissenyeu cada il·lustració individualment, sense generar sèries a partir de plantilles. Reviseu les propostes SVG i traslladeu els elements aprovats a formes natives editables. Manteniu "Per saber-ne més" en horitzontal.
+- No indiqueu durades a les presentacions. La guia recull el temps de sessió i els rangs de cada segment. Els textos de les pràctiques han de correspondre als materials que s’utilitzen. Els indicadors oficials han de coincidir literalment a la guia i a la presentació. Conserveu íntegres els glossaris.
+- A 1280 × 720, les captures de pantalla tenen cantonades arrodonides i una vora grisa d’1 px de color #D4D4D4. La imatge de M8 D32 es conserva sense vora. Feu servir els distintius originals de la Comissió Europea per identificar el contingut generat o modificat amb IA.
+
 **Actualització de l’M9.** La matriu de l’apartat 16 distingeix l’M9A i l’M9B. Les mostres anteriors identificades com a M9 es conserven com a exemples històrics de composició.
 
 **Criteris vigents.** L’[apartat 27](#27-pràctiques-enllaços-i-redacció-expositiva) concreta el format de les pràctiques, el text dels enllaços i la redacció expositiva. L'[apartat 25](#25-icones-de-contingut-i-numeració) actualitza l'ús de Lucide i la numeració en totes les presentacions. L’[apartat 26](#26-claredat-de-les-consignes-i-dels-gràfics) incorpora els criteris de l’auditoria Deslop UI.
@@ -1232,6 +1244,8 @@ Geometria nativa mesurada en el llenç de referència de 1280 × 720 px: x de la
 
 ### 25.1. Com triar les icones de contingut
 
+A la [galeria d’icones](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html) podeu cercar cada nom i veure el dibuix amb el color que té a la diapositiva.
+
 **No utilitzeu estrelles ni espurnes com a icones.** La prohibició inclou `star`, `stars`, `sparkle`, `sparkles` i qualsevol variant que incorpori aquests motius, encara que canviïn de nom, de color o de mida. **L’única excepció és `user-star`**. A la [diapositiva 6 del M9A](seguiment/lucide/4.14/M9A/M9A-D6.svg) identifica la decisió que es reserva el docent. Aquesta excepció també està subjecta a la regla d’un sol ús.
 
 Quan representeu una eina d’IA, trieu una icona que ajudi a reconèixer l’acció o el resultat. A la [diapositiva 49 del M9A](seguiment/lucide/4.14/M9A/M9A-D49.svg), `captions` identifica el text traduït amb Gemini. A la [diapositiva 22 del M11](seguiment/lucide/4.14/M11/M11-D22.svg), `file-plus` identifica l’aportació que revisa l’autor.
@@ -1430,5 +1444,7 @@ Abans d’incorporar-la, cal comprovar a la fitxa original l’autoria i la disp
 El peu va sota la fotografia, en Inter Regular de 10,5 pt, amb el format *Nom de l’autor o autora via Unsplash. Llicència Unsplash*. El nom i *via Unsplash* enllacen a la fitxa de la fotografia. *Llicència Unsplash* enllaça a la llicència. Cal descriure el contingut visible en el text alternatiu.
 
 ### 28.2. Comprovació final
+
+La [galeria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges.html) separa les fotografies d’Unsplash de les captures i de les altres imatges. Comproveu també les referències retirades.
 
 La revisió parteix dels separadors de la presentació. Entre dos separadors consecutius hi ha d’haver exactament una idea clau i ha d’ocupar l’última posició. Cal comprovar-ne la fotografia, el retall i els dos enllaços. Després de moure o fusionar diapositives, cal revisar la numeració, les referències internes i els enllaços de l’[inventari de fotografies](seguiment/IMATGES-UNSPLASH.md).

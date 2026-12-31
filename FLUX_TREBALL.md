@@ -4,6 +4,10 @@ El protocol del 31 de desembre de 2026 s’aplica a les 15 presentacions dels 11
 
 Abans de triar les icones, consulteu l’[auditoria de Lucide](seguiment/ICONES-LUCIDE.md). Verifiqueu el nom i el traçat. L’[apartat 25](llibre_d_estil_formacio_modular_cdd_ia_v4_14.md#25-icones-de-contingut-i-numeració) prohibeix les estrelles i les espurnes amb l’única excepció de `user-star`.
 
+## Punt de partida de la versió 4.14
+
+Obriu el [directori de treball](4.14/README.md). Localitzeu la presentació, la guia i el ZIP corresponents al mòdul. L’[inventari de diapositives](4.14/diapositives.csv) permet distingir la numeració actual de la que figura a les propostes gràfiques. Abans d’afegir una imatge, consulteu el [registre de fotografies](4.14/imatges/README.md) i el [de captures i altres recursos](4.14/imatges/recursos.csv).
+
 ## Lots per presentació
 
 | Lot | Fase | Tasca i lliurable |

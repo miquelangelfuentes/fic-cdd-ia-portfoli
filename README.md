@@ -1,5 +1,16 @@
 # Portfoli de disseny de la formació modular CDD-IA
 
+## Per treballar amb la versió 4.14
+
+Obriu el [directori dels 15 mòduls](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/4.14/) per localitzar cada presentació, la guia i el ZIP de materials. El [directori de treball](4.14/README.md) explica com reprendre una revisió des d’un altre ordinador.
+
+- [Galeria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges.html). Les 79 fotografies d’Unsplash, les 91 captures i les 14 altres imatges es poden consultar per separat.
+- [Galeria d’icones Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html). Consulteu les 235 icones de contingut, les 8 funcionals i el registre de retirades.
+- [Guies docents](4.14/guies/README.md). El llibre d’estil s’acompanya del patró de cada mòdul, els validadors i l’[inventari de termes](4.14/guies/termes.csv).
+- [Mapa de les diapositives](4.14/diapositives.csv). L’ID natiu permet seguir els canvis de numeració. El [manifest dels ZIP](4.14/materials.json) recull els 176 fitxers dels paquets.
+
+## Revisions anteriors del disseny
+
 [Pràctiques i revisió editorial](seguiment/PRACTIQUES-I-REDACCIO.md). L’apartat 27 del llibre d’estil incorpora la pauta de quatre passos, els enllaços al nom del recurs i la redacció expositiva. [Galeria de les 47 pràctiques](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/practiques.html).
 
 [Auditoria final i propostes SVG](seguiment/AUDITORIA-FINAL.md). S’han corregit 36 etiquetes, 13 descripcions alternatives i 9 icones en 24 diapositives de 10 presentacions.

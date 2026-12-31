@@ -1,0 +1,108 @@
+1
+00:00:02,000 --> 00:00:08,310
+Mòdul dos A. Com es formulen indicacions
+útils per a les tasques docents?
+
+2
+00:00:09,390 --> 00:00:13,767
+En aquest mòdul, es partirà de situacions
+habituals de la pràctica docent
+
+3
+00:00:13,850 --> 00:00:16,321
+per identificar quina informació necessita
+
+4
+00:00:16,404 --> 00:00:21,310
+un assistent d'intel·ligència artificial
+per respondre adequadament a un encàrrec.
+
+5
+00:00:22,480 --> 00:00:26,737
+Si una indicació deixa algun requisit
+obert, el model pot fer suposicions
+
+6
+00:00:26,820 --> 00:00:31,585
+que alterin el sentit de la resposta o que
+la facin poc adequada als destinataris.
+
+7
+00:00:31,668 --> 00:00:35,117
+Es treballarà com concretar la finalitat
+
+8
+00:00:35,200 --> 00:00:38,917
+de l'encàrrec i les condicions
+que ha de complir el resultat,
+
+9
+00:00:39,000 --> 00:00:43,147
+aportant el context necessari
+sense incloure dades personals.
+
+10
+00:00:43,230 --> 00:00:46,807
+Si falta informació rellevant,
+es pot demanar a l'assistent
+
+11
+00:00:46,890 --> 00:00:49,750
+que plantegi preguntes abans de respondre.
+
+12
+00:00:50,850 --> 00:00:54,296
+La tria del suport dependrà
+de la naturalesa de la tasca.
+
+13
+00:00:54,379 --> 00:00:57,380
+Per reformular un text,
+es pot comprovar el resultat
+
+14
+00:00:57,463 --> 00:00:59,287
+a partir del document original.
+
+15
+00:00:59,370 --> 00:01:02,135
+Si l'encàrrec requereix
+informació actualitzada,
+
+16
+00:01:02,218 --> 00:01:04,850
+caldrà consultar fonts vigents.
+
+17
+00:01:05,930 --> 00:01:09,347
+Quan la primera resposta
+contingui errors o omissions,
+
+18
+00:01:09,430 --> 00:01:13,881
+s'haurà d'identificar
+què cal corregir i precisar la indicació.
+
+19
+00:01:13,964 --> 00:01:16,317
+Comparar les versions permetrà comprovar
+
+20
+00:01:16,400 --> 00:01:20,459
+si el canvi resol el problema
+i si es mantenen els requisits inicials.
+
+21
+00:01:20,542 --> 00:01:25,220
+Correspon al docent validar
+el resultat abans d'utilitzar-lo.
+
+22
+00:01:26,160 --> 00:01:30,337
+Una indicació ben formulada permet
+orientar l'ajuda de la intel·ligència
+
+23
+00:01:30,420 --> 00:01:33,520
+artificial d'acord
+amb les necessitats docents.

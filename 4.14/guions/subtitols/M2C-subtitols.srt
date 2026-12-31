@@ -1,0 +1,121 @@
+1
+00:00:02,000 --> 00:00:06,777
+Mòdul dos C. Quins formats permeten
+interactuar amb la intel·ligència
+
+2
+00:00:06,860 --> 00:00:11,991
+artificial? En aquest mòdul, s'exploraran
+diferents formats d'interacció
+
+3
+00:00:12,074 --> 00:00:15,016
+amb la intel·ligència
+artificial i la seva utilitat
+
+4
+00:00:15,099 --> 00:00:16,570
+en la pràctica educativa.
+
+5
+00:00:17,720 --> 00:00:21,103
+El dictat permet convertir
+un missatge oral en text,
+
+6
+00:00:21,186 --> 00:00:23,481
+mentre que la conversa per veu facilita
+
+7
+00:00:23,564 --> 00:00:25,800
+l'intercanvi de preguntes i respostes.
+
+8
+00:00:26,432 --> 00:00:28,197
+En tots dos casos, una paraula
+
+9
+00:00:28,280 --> 00:00:31,398
+mal interpretada pot alterar
+el sentit de la consulta.
+
+10
+00:00:31,481 --> 00:00:35,550
+Cal comprovar que l'assistent
+ha interpretat correctament el missatge.
+
+11
+00:00:36,366 --> 00:00:39,367
+Els models multimodals
+també poden processar imatges
+
+12
+00:00:39,450 --> 00:00:42,209
+i relacionar-ne
+el contingut amb una consulta.
+
+13
+00:00:42,292 --> 00:00:46,351
+En descriure una imatge, però,
+poden presentar una deducció com si fos
+
+14
+00:00:46,434 --> 00:00:49,787
+un fet visible.
+Comparar la resposta amb l'original permet
+
+15
+00:00:49,870 --> 00:00:52,341
+distingir la informació
+que conté la imatge
+
+16
+00:00:52,424 --> 00:00:54,366
+de les interpretacions del model.
+
+17
+00:00:54,449 --> 00:00:57,979
+Pel que fa a la creació
+de materials educatius, es treballarà
+
+18
+00:00:58,062 --> 00:01:01,121
+com generar imatges i sons
+que facilitin la percepció
+
+19
+00:01:01,204 --> 00:01:06,028
+de la informació que l'alumnat necessita
+per aprendre. La intel·ligència artificial
+
+20
+00:01:06,111 --> 00:01:08,876
+també pot generar
+el codi d'un recurs interactiu
+
+21
+00:01:08,959 --> 00:01:10,724
+a partir d'un disseny elaborat
+
+22
+00:01:10,807 --> 00:01:14,749
+per l'alumnat. El docent pot traslladar
+aquestes decisions a l'eina.
+
+23
+00:01:14,832 --> 00:01:18,774
+Abans d'utilitzar el recurs,
+cal comprovar si funciona amb el teclat
+
+24
+00:01:18,857 --> 00:01:22,858
+i si les pistes permeten revisar
+els errors sense revelar la solució.
+
+25
+00:01:22,941 --> 00:01:25,353
+La tria del format ha de respondre a allò
+
+26
+00:01:25,436 --> 00:01:27,848
+que l'alumnat necessita comprendre o fer.

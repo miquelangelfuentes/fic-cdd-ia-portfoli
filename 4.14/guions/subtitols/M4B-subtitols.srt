@@ -1,0 +1,131 @@
+1
+00:00:02,000 --> 00:00:04,397
+Mòdul quatre B. Com es verifica
+
+2
+00:00:04,480 --> 00:00:09,540
+la informació i es detecten biaixos en les
+respostes de la intel·ligència artificial?
+
+3
+00:00:10,790 --> 00:00:14,085
+En aquest mòdul,
+es treballarà com identificar els errors
+
+4
+00:00:14,168 --> 00:00:18,051
+i els possibles biaixos dels continguts
+generats amb intel·ligència
+
+5
+00:00:18,134 --> 00:00:20,605
+artificial abans d'utilitzar-los a l'aula.
+
+6
+00:00:21,415 --> 00:00:23,357
+La qualitat formal d'una resposta
+
+7
+00:00:23,440 --> 00:00:26,780
+pot transmetre una falsa
+sensació de veracitat.
+
+8
+00:00:27,322 --> 00:00:30,087
+Una referència
+bibliogràfica pot semblar precisa
+
+9
+00:00:30,170 --> 00:00:33,383
+i correspondre a una obra inexistent.
+
+10
+00:00:33,466 --> 00:00:35,467
+Cal comprovar en un catàleg fiable
+
+11
+00:00:35,550 --> 00:00:40,230
+si l'obra existeix i consultar-la
+per determinar si avala l'afirmació.
+
+12
+00:00:41,349 --> 00:00:43,467
+Les dades d'entrenament i el disseny
+
+13
+00:00:43,550 --> 00:00:46,870
+dels sistemes també
+poden condicionar els resultats.
+
+14
+00:00:47,450 --> 00:00:51,307
+Per detectar possibles biaixos
+en una mostra d'imatges o textos,
+
+15
+00:00:51,390 --> 00:00:55,890
+convé observar quines persones
+hi apareixen i quines en queden fora.
+
+16
+00:00:56,411 --> 00:01:00,647
+La distribució dels papers i les
+responsabilitats pot revelar estereotips
+
+17
+00:01:00,730 --> 00:01:04,967
+que passarien desapercebuts
+si només es comptessin les aparicions.
+
+18
+00:01:05,050 --> 00:01:08,490
+Les conclusions s'han
+de limitar a la mostra analitzada.
+
+19
+00:01:09,413 --> 00:01:12,237
+Pel que fa al contrast
+de la informació, diverses
+
+20
+00:01:12,320 --> 00:01:15,816
+publicacions poden reproduir
+una mateixa dada errònia.
+
+21
+00:01:15,899 --> 00:01:18,017
+Es treballarà com rastrejar l'origen
+
+22
+00:01:18,100 --> 00:01:21,540
+de les afirmacions
+i localitzar proves independents.
+
+23
+00:01:22,625 --> 00:01:26,037
+El docent podrà decidir,
+a partir d'aquestes comprovacions,
+
+24
+00:01:26,120 --> 00:01:30,962
+quins continguts convé mantenir
+i quins cal corregir o descartar.
+
+25
+00:01:31,045 --> 00:01:33,987
+Fer visible el procés
+de revisió permetrà treballar
+
+26
+00:01:34,070 --> 00:01:36,451
+aquestes estratègies amb l'alumnat.
+
+27
+00:01:36,534 --> 00:01:40,417
+Aprendre a contrastar les respostes
+de la intel·ligència artificial
+
+28
+00:01:40,500 --> 00:01:43,380
+contribueix
+a desenvolupar el pensament crític.

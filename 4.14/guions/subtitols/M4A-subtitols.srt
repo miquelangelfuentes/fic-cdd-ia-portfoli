@@ -1,0 +1,128 @@
+1
+00:00:02,000 --> 00:00:06,157
+Mòdul quatre A.
+Com es pot reduir la càrrega
+
+2
+00:00:06,240 --> 00:00:11,300
+de treball amb intel·ligència artificial
+sense delegar el criteri pedagògic?
+
+3
+00:00:12,522 --> 00:00:14,287
+En aquest mòdul, es treballarà
+
+4
+00:00:14,370 --> 00:00:18,900
+com determinar quines tasques es poden
+delegar en la intel·ligència artificial
+
+5
+00:00:18,983 --> 00:00:23,170
+i quines decisions
+han de continuar corresponent al docent.
+
+6
+00:00:24,330 --> 00:00:28,627
+Quan s'encarrega habitualment un raonament
+a la intel·ligència artificial,
+
+7
+00:00:28,710 --> 00:00:30,487
+es poden perdre oportunitats
+
+8
+00:00:30,570 --> 00:00:33,837
+d'exercitar les habilitats
+necessàries per elaborar-lo.
+
+9
+00:00:33,920 --> 00:00:39,017
+Comparar alternatives i justificar
+les decisions educatives ajuda
+
+10
+00:00:39,100 --> 00:00:41,420
+a mantenir el criteri professional.
+
+11
+00:00:42,720 --> 00:00:47,877
+En el cas de l'alumnat, una ajuda pot
+facilitar la comprensió d'una activitat,
+
+12
+00:00:47,960 --> 00:00:52,180
+però també pot anticipar el raonament
+que l'alumne hauria de construir.
+
+13
+00:00:52,970 --> 00:00:55,487
+Per determinar quin suport és adequat,
+
+14
+00:00:55,570 --> 00:00:58,470
+cal tenir present
+l'objectiu d'aprenentatge.
+
+15
+00:00:59,307 --> 00:01:02,837
+La decisió d'incorporar
+una eina també pot estar condicionada
+
+16
+00:01:02,920 --> 00:01:05,391
+pels interessos
+comercials dels proveïdors.
+
+17
+00:01:05,474 --> 00:01:09,037
+S'examinarà
+com contrastar les promeses d'estalvi
+
+18
+00:01:09,120 --> 00:01:14,600
+de temps amb la qualitat dels resultats
+i la feina que exigeix revisar-los.
+
+19
+00:01:15,810 --> 00:01:21,147
+La confiança en aquestes eines
+pot augmentar per la manera com responen.
+
+20
+00:01:21,230 --> 00:01:24,127
+S'abordarà l'antropomorfització,
+
+21
+00:01:24,210 --> 00:01:29,130
+la tendència a atribuir qualitats humanes
+als sistemes d'intel·ligència artificial.
+
+22
+00:01:30,110 --> 00:01:34,687
+Un xatbot pot respondre amb un to
+empàtic sense experimentar emocions.
+
+23
+00:01:34,770 --> 00:01:38,297
+Des de la tutoria, es pot ajudar l'alumnat
+
+24
+00:01:38,380 --> 00:01:41,617
+a comprendre aquests límits
+i a identificar persones
+
+25
+00:01:41,700 --> 00:01:45,980
+de confiança a qui recórrer
+davant d'una situació de malestar.
+
+26
+00:01:47,085 --> 00:01:51,027
+Reduir la càrrega de treball
+ha de ser compatible amb el manteniment
+
+27
+00:01:51,110 --> 00:01:54,790
+del criteri professional
+i de l'autonomia de l'alumnat.

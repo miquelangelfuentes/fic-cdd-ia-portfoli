@@ -1,0 +1,138 @@
+1
+00:00:02,000 --> 00:00:07,057
+Mòdul deu. Com pot la intel·ligència
+artificial contribuir al desenvolupament
+
+2
+00:00:07,140 --> 00:00:09,800
+continu de la competència digital docent?
+
+3
+00:00:10,541 --> 00:00:14,777
+En aquest mòdul, es partirà de
+les dificultats que el professorat detecta
+
+4
+00:00:14,860 --> 00:00:19,096
+en la seva pràctica educativa per
+identificar les necessitats de formació
+
+5
+00:00:19,179 --> 00:00:21,172
+en intel·ligència artificial.
+
+6
+00:00:21,255 --> 00:00:23,667
+Revisar una tasca feta amb aquestes eines
+
+7
+00:00:23,750 --> 00:00:27,869
+permet concretar
+què necessita aprendre cada docent.
+
+8
+00:00:27,952 --> 00:00:31,247
+Si diverses persones
+comparteixen una mateixa dificultat,
+
+9
+00:00:31,330 --> 00:00:34,770
+es pot establir una prioritat
+de formació del claustre.
+
+10
+00:00:35,355 --> 00:00:37,297
+Repetir la diagnosi en condicions
+
+11
+00:00:37,380 --> 00:00:40,380
+comparables permetrà
+valorar-ne l'evolució.
+
+12
+00:00:41,142 --> 00:00:43,437
+La intel·ligència artificial pot ajudar
+
+13
+00:00:43,520 --> 00:00:47,546
+a identificar recursos
+i proposar itineraris formatius.
+
+14
+00:00:47,629 --> 00:00:50,277
+Es treballarà
+com seleccionar les oportunitats
+
+15
+00:00:50,360 --> 00:00:53,537
+de formació segons el canvi
+que el docent vol introduir
+
+16
+00:00:53,620 --> 00:00:57,209
+a l'aula i les evidències
+que permetran comprovar-ne l'efecte.
+
+17
+00:00:58,090 --> 00:01:02,293
+La recerca educativa pot aportar
+criteris per orientar aquesta tria.
+
+18
+00:01:02,376 --> 00:01:05,377
+Abans d'aplicar
+els resultats d'un estudi localitzat
+
+19
+00:01:05,460 --> 00:01:08,872
+amb intel·ligència artificial,
+cal contrastar-ne la síntesi
+
+20
+00:01:08,955 --> 00:01:11,426
+amb l'original i valorar si les condicions
+
+21
+00:01:11,509 --> 00:01:15,115
+de l'estudi són comparables
+a les del context educatiu propi.
+
+22
+00:01:15,840 --> 00:01:20,944
+L'intercanvi d'experiències entre docents
+permet ampliar aquesta reflexió.
+
+23
+00:01:21,027 --> 00:01:24,557
+Amb el suport dels centres
+de recursos pedagògics, els equips
+
+24
+00:01:24,640 --> 00:01:28,111
+de diferents centres
+poden analitzar necessitats compartides
+
+25
+00:01:28,194 --> 00:01:31,195
+i contrastar els resultats
+de les pràctiques d'aula.
+
+26
+00:01:31,278 --> 00:01:34,331
+Aquest intercanvi
+ha de preservar la privacitat
+
+27
+00:01:34,414 --> 00:01:39,193
+de l'alumnat i distingir les experiències
+reals dels exemples ficticis.
+
+28
+00:01:39,276 --> 00:01:41,747
+El desenvolupament
+professional es concreta
+
+29
+00:01:41,830 --> 00:01:46,010
+en els canvis que la formació
+permet introduir i comprovar a l'aula.

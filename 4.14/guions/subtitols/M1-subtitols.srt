@@ -1,0 +1,131 @@
+1
+00:00:02,000 --> 00:00:05,597
+Mòdul u. Què és la intel·ligència
+artificial generativa
+
+2
+00:00:05,680 --> 00:00:09,600
+i com es diferencia
+de les eines digitals convencionals?
+
+3
+00:00:10,260 --> 00:00:14,017
+En aquest mòdul, es partirà
+de les eines digitals d'ús habitual
+
+4
+00:00:14,100 --> 00:00:18,689
+als centres educatius per identificar
+quines funcions incorporen intel·ligència
+
+5
+00:00:18,772 --> 00:00:23,080
+artificial i què les diferencia
+de les que segueixen regles programades.
+
+6
+00:00:24,167 --> 00:00:27,697
+Aquesta distinció permetrà
+introduir l'aprenentatge automàtic
+
+7
+00:00:27,780 --> 00:00:31,604
+i comprendre com els models
+aprenen patrons a partir de les dades.
+
+8
+00:00:31,687 --> 00:00:36,917
+La selecció dels exemples
+d'entrenament condiciona els resultats:
+
+9
+00:00:37,000 --> 00:00:40,257
+si no representen prou bé
+allò que es vol reconèixer,
+
+10
+00:00:40,340 --> 00:00:43,020
+el model pot cometre
+errors de classificació.
+
+11
+00:00:43,722 --> 00:00:47,017
+Obtenir bons resultats
+amb les dades d'entrenament, però,
+
+12
+00:00:47,100 --> 00:00:51,477
+no garanteix que el model funcioni
+correctament en altres situacions.
+
+13
+00:00:51,560 --> 00:00:54,157
+Per comprovar si és capaç de generalitzar,
+
+14
+00:00:54,240 --> 00:00:56,820
+cal posar-lo a prova amb exemples nous.
+
+15
+00:00:57,854 --> 00:01:00,737
+A partir del funcionament
+dels models, s'explicarà
+
+16
+00:01:00,820 --> 00:01:02,703
+la diferència entre els sistemes
+
+17
+00:01:02,786 --> 00:01:06,186
+que classifiquen informació
+i els que generen continguts.
+
+18
+00:01:06,269 --> 00:01:08,387
+Conèixer com s'obtenen els resultats
+
+19
+00:01:08,470 --> 00:01:12,310
+permet valorar què cal verificar
+abans d'utilitzar-los.
+
+20
+00:01:13,261 --> 00:01:16,967
+El mòdul també abordarà
+com es poden treballar aquests conceptes
+
+21
+00:01:17,050 --> 00:01:21,777
+amb l'alumnat menor de catorze anys.
+Si s'utilitza una eina d'intel·ligència
+
+22
+00:01:21,860 --> 00:01:23,917
+artificial de propòsit general,
+
+23
+00:01:24,000 --> 00:01:26,321
+el docent farà les consultes.
+
+24
+00:01:26,404 --> 00:01:28,757
+L'alumnat podrà comparar les prediccions
+
+25
+00:01:28,840 --> 00:01:31,311
+del model
+i reflexionar sobre els resultats
+
+26
+00:01:31,394 --> 00:01:35,557
+sense haver d'interactuar directament
+amb l'eina. Aquests coneixements
+
+27
+00:01:35,640 --> 00:01:39,464
+són la base per fer un ús segur
+i responsable de la intel·ligència
+
+28
+00:01:39,547 --> 00:01:40,900
+artificial en educació.

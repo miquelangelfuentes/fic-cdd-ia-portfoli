@@ -1,0 +1,133 @@
+1
+00:00:02,000 --> 00:00:06,577
+Mòdul nou B. Com es valoren
+els riscos i els límits dels agents
+
+2
+00:00:06,660 --> 00:00:09,600
+d'intel·ligència artificial
+en la gestió docent?
+
+3
+00:00:10,172 --> 00:00:14,467
+En aquest mòdul, s'analitzarà què implica
+delegar tasques de gestió docent
+
+4
+00:00:14,550 --> 00:00:19,905
+en un sistema d'intel·ligència artificial
+que pot actuar sobre documents o dades.
+
+5
+00:00:19,988 --> 00:00:23,047
+Un assistent
+de conversa pot suggerir un canvi perquè
+
+6
+00:00:23,130 --> 00:00:25,150
+el docent decideixi si l'aplica.
+
+7
+00:00:25,870 --> 00:00:30,587
+Un agent pot efectuar-lo i determinar
+quina operació farà a continuació.
+
+8
+00:00:30,670 --> 00:00:35,690
+Les automatitzacions convencionals
+segueixen regles preestablertes.
+
+9
+00:00:36,279 --> 00:00:37,927
+La intel·ligència artificial
+
+10
+00:00:38,010 --> 00:00:41,947
+pot facilitar les tasques
+administratives sota supervisió humana.
+
+11
+00:00:42,030 --> 00:00:44,787
+S'examinarà
+com limitar els permisos d'un agent
+
+12
+00:00:44,870 --> 00:00:48,567
+a les operacions
+i les dades necessàries per a la tasca.
+
+13
+00:00:48,650 --> 00:00:52,533
+Cal mantenir les dades personals
+fora de les eines d'intel·ligència
+
+14
+00:00:52,616 --> 00:00:54,490
+artificial de propòsit general.
+
+15
+00:00:55,240 --> 00:00:59,057
+La descripció que fa un agent
+de les seves operacions no acredita
+
+16
+00:00:59,140 --> 00:01:01,199
+que les hagi executat correctament.
+
+17
+00:01:01,282 --> 00:01:04,287
+Cal contrastar els resultats
+amb les dades originals
+
+18
+00:01:04,370 --> 00:01:07,490
+i comprovar els canvis
+per un procediment independent.
+
+19
+00:01:08,158 --> 00:01:11,747
+Un agent pot encadenar accions
+a partir d'una decisió errònia,
+
+20
+00:01:11,830 --> 00:01:14,447
+fins i tot amb permisos restringits.
+
+21
+00:01:14,530 --> 00:01:17,472
+Per això,
+es desaconsella l'ús de la intel·ligència
+
+22
+00:01:17,555 --> 00:01:19,970
+artificial agentiva en entorns educatius.
+
+23
+00:01:20,626 --> 00:01:23,097
+Per estudiar aquests riscos,
+només es faran
+
+24
+00:01:23,180 --> 00:01:25,710
+proves amb Antigravity
+si estan expressament
+
+25
+00:01:25,793 --> 00:01:30,264
+autoritzades i es disposa d'un entorn
+tècnicament aïllat amb dades fictícies.
+
+26
+00:01:30,347 --> 00:01:35,221
+En cas contrari, s'analitzaran
+els casos sense executar-los.
+
+27
+00:01:35,304 --> 00:01:38,657
+Es valorarà si la mateixa
+tasca es pot resoldre manualment
+
+28
+00:01:38,740 --> 00:01:43,560
+o amb una automatització convencional,
+amb menys risc i sota control docent.

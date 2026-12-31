@@ -1,0 +1,125 @@
+1
+00:00:02,000 --> 00:00:04,917
+Mòdul cinc. Com es poden crear
+
+2
+00:00:05,000 --> 00:00:09,637
+i compartir materials amb intel·ligència
+artificial de manera ètica,
+
+3
+00:00:09,720 --> 00:00:13,140
+sostenible i respectuosa
+amb els drets d'autoria?
+
+4
+00:00:13,884 --> 00:00:17,237
+En aquest mòdul,
+s'examinaran les conseqüències ambientals
+
+5
+00:00:17,320 --> 00:00:21,026
+i socials de les decisions
+que es prenen quan es creen materials
+
+6
+00:00:21,109 --> 00:00:23,679
+educatius amb intel·ligència artificial.
+
+7
+00:00:23,762 --> 00:00:26,057
+Els centres de dades necessiten energia
+
+8
+00:00:26,140 --> 00:00:29,788
+per funcionar i poden consumir
+aigua per refrigerar els equips.
+
+9
+00:00:29,871 --> 00:00:34,817
+Generar noves versions d'un
+material implica utilitzar recursos.
+
+10
+00:00:34,900 --> 00:00:38,901
+Abans de fer-ho, convé valorar
+si es pot aprofitar un recurs existent
+
+11
+00:00:38,984 --> 00:00:42,680
+i quina millora educativa
+justifica una nova generació.
+
+12
+00:00:43,800 --> 00:00:47,377
+La selecció de les eines
+també té conseqüències socials.
+
+13
+00:00:47,460 --> 00:00:50,417
+Si una activitat
+requereix funcions de pagament,
+
+14
+00:00:50,500 --> 00:00:54,160
+una part de l'alumnat pot tenir
+dificultats per participar-hi.
+
+15
+00:00:54,765 --> 00:00:59,177
+Es treballarà com valorar les condicions
+d'accés als serveis, la distribució
+
+16
+00:00:59,260 --> 00:01:03,100
+del treball i la dependència
+del centre respecte dels proveïdors.
+
+17
+00:01:03,670 --> 00:01:05,567
+La creació de recursos comporta,
+
+18
+00:01:05,650 --> 00:01:09,430
+a més, decisions relacionades
+amb la propietat intel·lectual.
+
+19
+00:01:09,962 --> 00:01:14,257
+Disposar d'un material de tercers
+no implica tenir permís per facilitar-lo
+
+20
+00:01:14,340 --> 00:01:19,540
+a una eina d'intel·ligència artificial,
+transformar-lo o difondre'n una adaptació.
+
+21
+00:01:20,146 --> 00:01:22,617
+S'analitzarà
+com comprovar aquests permisos
+
+22
+00:01:22,700 --> 00:01:25,524
+i reconèixer l'autoria
+dels materials de partida.
+
+23
+00:01:25,607 --> 00:01:29,877
+En compartir el resultat,
+caldrà explicar com hi ha intervingut
+
+24
+00:01:29,960 --> 00:01:34,800
+la intel·ligència artificial i indicar
+les condicions en què es pot reutilitzar.
+
+25
+00:01:35,850 --> 00:01:39,547
+La creació responsable
+de materials educatius exigeix tenir
+
+26
+00:01:39,630 --> 00:01:42,730
+en compte els efectes
+que comporta cada decisió.

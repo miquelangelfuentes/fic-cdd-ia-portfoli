@@ -1,0 +1,124 @@
+1
+00:00:02,000 --> 00:00:05,757
+Mòdul dos B.
+Com es trien les funcions d'intel·ligència
+
+2
+00:00:05,840 --> 00:00:08,900
+artificial més adequades
+per a una tasca docent?
+
+3
+00:00:09,486 --> 00:00:13,957
+En aquest mòdul, s'analitzarà com la
+finalitat d'una tasca docent i les fonts
+
+4
+00:00:14,040 --> 00:00:18,460
+disponibles condicionen la tria de
+les funcions d'intel·ligència artificial.
+
+5
+00:00:19,280 --> 00:00:23,818
+Per comparar dos models de conversa,
+convé plantejar-los el mateix encàrrec
+
+6
+00:00:23,901 --> 00:00:25,490
+en les mateixes condicions.
+
+7
+00:00:25,573 --> 00:00:28,397
+La tria es podrà justificar
+a partir de la manera
+
+8
+00:00:28,480 --> 00:00:32,360
+com cada model respecta els requisits
+i fonamenta les conclusions.
+
+9
+00:00:33,346 --> 00:00:35,817
+Quan la tasca
+requereix informació externa,
+
+10
+00:00:35,900 --> 00:00:38,877
+es pot recórrer a funcions de cerca.
+
+11
+00:00:38,960 --> 00:00:42,431
+Un estudi citat per la intel·ligència
+artificial pot tractar
+
+12
+00:00:42,514 --> 00:00:45,867
+el tema de la consulta
+i arribar a una conclusió diferent.
+
+13
+00:00:45,950 --> 00:00:48,892
+Per això,
+cal comprovar què van estudiar els autors
+
+14
+00:00:48,975 --> 00:00:51,799
+i en quines condicions
+van obtenir els resultats.
+
+15
+00:00:51,882 --> 00:00:54,262
+Si es treballa amb documents propis,
+
+16
+00:00:54,345 --> 00:00:57,562
+cal verificar quina versió
+ha consultat l'assistent,
+
+17
+00:00:57,645 --> 00:01:02,112
+si era vigent i si els fragments
+citats avalen les afirmacions.
+
+18
+00:01:02,195 --> 00:01:03,960
+Els documents que es facilitin
+
+19
+00:01:04,043 --> 00:01:08,816
+a les eines autoritzades no han de
+contenir dades personals ni confidencials.
+
+20
+00:01:08,899 --> 00:01:12,547
+També es treballarà el mode
+d'aprenentatge guiat, que el centre
+
+21
+00:01:12,630 --> 00:01:16,983
+ha de configurar per defecte, si l'eina
+ho permet, per a l'alumnat a partir
+
+22
+00:01:17,066 --> 00:01:21,361
+dels catorze anys, amb autorització
+familiar en el cas dels menors d'edat.
+
+23
+00:01:21,444 --> 00:01:26,141
+Les pistes que ofereix l'assistent han
+de deixar marge perquè l'alumne decideixi
+
+24
+00:01:26,224 --> 00:01:30,551
+com continuar i pugui aplicar
+després el raonament sense ajuda.
+
+25
+00:01:30,634 --> 00:01:33,517
+Cada funció s'ha
+de triar d'acord amb la finalitat
+
+26
+00:01:33,600 --> 00:01:35,420
+educativa que es vol assolir.

@@ -1,0 +1,141 @@
+1
+00:00:02,000 --> 00:00:05,977
+Mòdul onze.
+Com es poden establir criteris d'ús
+
+2
+00:00:06,060 --> 00:00:08,943
+de la intel·ligència
+artificial al centre educatiu
+
+3
+00:00:09,026 --> 00:00:13,740
+per garantir la transparència
+i la responsabilitat de docents i alumnat?
+
+4
+00:00:15,052 --> 00:00:16,817
+En aquest mòdul, es treballarà
+
+5
+00:00:16,900 --> 00:00:21,253
+com establir criteris compartits
+perquè la comunitat educativa pugui actuar
+
+6
+00:00:21,336 --> 00:00:25,360
+de manera responsable quan utilitza
+la intel·ligència artificial.
+
+7
+00:00:26,340 --> 00:00:29,857
+Quan aquesta tecnologia intervé
+en una decisió educativa,
+
+8
+00:00:29,940 --> 00:00:33,217
+cal identificar qui
+n'assumeix la responsabilitat.
+
+9
+00:00:33,300 --> 00:00:36,297
+Les persones afectades
+n'han d'estar informades
+
+10
+00:00:36,380 --> 00:00:41,700
+i han de poder conèixer la finalitat
+de la decisió i com demanar-ne la revisió.
+
+11
+00:00:42,493 --> 00:00:44,317
+La transparència també s'aplica
+
+12
+00:00:44,400 --> 00:00:45,989
+a l'elaboració de materials
+
+13
+00:00:46,072 --> 00:00:47,720
+i als treballs de l'alumnat.
+
+14
+00:00:47,803 --> 00:00:50,215
+Es treballarà com declarar la intervenció
+
+15
+00:00:50,298 --> 00:00:55,063
+de la intel·ligència artificial en cada
+tasca per explicar què ha proposat l'eina,
+
+16
+00:00:55,146 --> 00:00:58,986
+què ha modificat l'autor
+i com ha comprovat el resultat.
+
+17
+00:00:59,775 --> 00:01:01,717
+En l'àmbit del centre, els acords
+
+18
+00:01:01,800 --> 00:01:03,977
+han de delimitar els usos autoritzats
+
+19
+00:01:04,060 --> 00:01:07,677
+i establir qui
+en farà el seguiment i quan es revisaran.
+
+20
+00:01:07,760 --> 00:01:10,857
+Un xatbot d'informació
+del centre, per exemple,
+
+21
+00:01:10,940 --> 00:01:13,529
+s'ha d'identificar
+com a sistema automatitzat
+
+22
+00:01:13,612 --> 00:01:17,415
+i ha de proporcionar
+informació pública acotada i vigent.
+
+23
+00:01:17,498 --> 00:01:20,204
+Les famílies han de disposar
+de canals oficials
+
+24
+00:01:20,287 --> 00:01:23,640
+per confirmar les dades
+o sol·licitar orientació personal.
+
+25
+00:01:24,450 --> 00:01:27,274
+També s'abordarà
+l'acompanyament de les famílies.
+
+26
+00:01:27,357 --> 00:01:31,652
+El centre pot oferir-los pautes
+per contrastar amb els fills les respostes
+
+27
+00:01:31,735 --> 00:01:35,971
+de la intel·ligència artificial
+i acordar quines eines es poden utilitzar
+
+28
+00:01:36,054 --> 00:01:37,903
+a casa i en quines condicions.
+
+29
+00:01:37,986 --> 00:01:41,987
+Els acords de centre han de facilitar
+que tota la comunitat educativa
+
+30
+00:01:42,070 --> 00:01:46,410
+comparteixi criteris i assumeixi
+les responsabilitats que li corresponen.

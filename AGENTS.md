@@ -43,4 +43,4 @@ El repositori és públic. Mantén fora del repositori les exportacions natives 
 
 ## Vídeos d’idees clau
 
-Per a treball audiovisual amb Codex, aplica el [flux específic de vídeo](FLUX_TREBALL_VIDEOS.md). Conserva els materials originals, centra cada vídeo en les idees clau vigents i no iniciïs la producció en massa abans de l’aprovació humana de la veu i del pilot. No contractis serveis ni utilitzis Remotion. Registra les verificacions i els bloquejos reals.
+Per a treball audiovisual amb Codex, aplica el [flux específic de vídeo](FLUX_TREBALL_VIDEOS.md). Conserva els materials originals, centra cada vídeo en les idees clau vigents i no iniciïs la producció en massa abans de l’aprovació humana del pilot. Els vídeos són silenciosos: no generis veu, música ni efectes sonors. No contractis serveis ni utilitzis Remotion. Registra les verificacions i els bloquejos reals.

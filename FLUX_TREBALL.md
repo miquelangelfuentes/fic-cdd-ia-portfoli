@@ -112,4 +112,4 @@ Geometria nativa mesurada en el llenç de referència de 1280 × 720 px: x de la
 
 ## Producció audiovisual amb Codex
 
-Per crear els quinze vídeos educatius de 100–120 segons, seguiu el [protocol audiovisual específic](FLUX_TREBALL_VIDEOS.md). Aquest flux parteix de les 53 idees clau vigents, prioritza la prova de locució nativa en català i un pilot M1, i no modifica les presentacions ni les guies. La producció es fa en un projecte local separat, sense Remotion ni serveis de pagament addicionals no autoritzats.
+Per crear els quinze vídeos educatius de 100–120 segons, seguiu el [protocol audiovisual específic](FLUX_TREBALL_VIDEOS.md). Aquest flux parteix de les 53 idees clau vigents, prioritza la prova visual silenciosa i un pilot M1, i no modifica les presentacions ni les guies. La producció es fa en un projecte local separat, sense Remotion ni serveis de pagament addicionals no autoritzats.

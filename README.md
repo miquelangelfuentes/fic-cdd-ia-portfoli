@@ -219,4 +219,4 @@ Geometria nativa mesurada en el llenç de referència de 1280 × 720 px: x de la
 
 ## Vídeos educatius d’idees clau
 
-[Flux de producció audiovisual amb Codex](FLUX_TREBALL_VIDEOS.md). Protocol per a quinze vídeos de 100–120 segons, amb narració femenina en català, SVG i fotografies d’Unsplash sense cares. Fase inicial: prova de veu i pilot M1; els vídeos encara no s’han produït.
+[Flux de producció audiovisual amb Codex](FLUX_TREBALL_VIDEOS.md). Protocol per a quinze vídeos de 100–120 segons, sense àudio, amb text en català, SVG i fotografies d’Unsplash sense cares. Fase inicial: prova visual i pilot M1; els vídeos encara no s’han produït.

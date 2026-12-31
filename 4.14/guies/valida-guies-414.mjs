@@ -1,3 +1,6 @@
+import { createHash } from "node:crypto"
+
+// El patró públic conserva el títol del glossari i una empremta per a cada paràgraf posterior.
 function comprova(doc, ref) {
   const tab = doc?.tabs?.[0]
   const body = tab?.body ?? tab?.documentTab?.body
@@ -62,7 +65,7 @@ function comprova(doc, ref) {
   const iniciGlossari = paragrafs.findIndex(p => !p.cella && p.text === ref.glossari[0])
   const final = iniciGlossari < 0 ? paragrafs.length : iniciGlossari
   const glossari = paragrafs.slice(final).filter(ambText).map(p => p.text)
-  const canvi = ref.glossari.findIndex((t, i) => t !== glossari[i])
+  const canvi = ref.glossari.findIndex((t, i) => t !== (i === 0 || glossari[i] === undefined ? glossari[i] : createHash("sha256").update(glossari[i], "utf8").digest("hex")))
   if (canvi !== -1 || glossari.length !== ref.glossari.length) {
     errors.add("El text del glossari difereix del patró a partir del paràgraf " +
       ((canvi < 0 ? ref.glossari.length : canvi) + 1) + ".")

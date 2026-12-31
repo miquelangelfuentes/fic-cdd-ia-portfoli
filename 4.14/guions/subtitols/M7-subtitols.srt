@@ -1,108 +1,112 @@
 1
-00:00:02,000 --> 00:00:05,837
+00:00:02,000 --> 00:00:03,459
 Mòdul set.
-Com es pot personalitzar l'aprenentatge
 
 2
+00:00:03,542 --> 00:00:05,837
+Com es pot personalitzar l'aprenentatge
+
+3
 00:00:05,920 --> 00:00:09,340
 i crear recursos accessibles
 amb intel·ligència artificial?
 
-3
+4
 00:00:10,549 --> 00:00:13,197
 En aquest mòdul,
 es partirà de les dificultats
 
-4
-00:00:13,280 --> 00:00:17,986
-que experimenta l'alumnat per valorar com
-la intel·ligència artificial pot ajudar
-
 5
-00:00:18,069 --> 00:00:22,945
-a reduir les barreres a l'aprenentatge.
-La intel·ligència artificial pot suggerir
+00:00:13,280 --> 00:00:17,339
+que experimenta l'alumnat per valorar
+com la intel·ligència artificial
 
 6
-00:00:23,028 --> 00:00:25,793
-adaptacions
-que complementin les mesures del pla
+00:00:17,422 --> 00:00:20,625
+pot ajudar
+a reduir les barreres a l'aprenentatge.
 
 7
-00:00:25,876 --> 00:00:30,347
-de suport individualitzat. Les decisions
-sobre els suports que necessita cada
+00:00:20,708 --> 00:00:24,767
+La intel·ligència artificial
+pot suggerir adaptacions que complementin
 
 8
-00:00:30,430 --> 00:00:33,313
-alumne corresponen
-als professionals responsables.
+00:00:24,850 --> 00:00:27,498
+les mesures del pla
+de suport individualitzat.
 
 9
-00:00:33,396 --> 00:00:38,581
-En elaborar informes psicopedagògics,
-només es pot recórrer a la intel·ligència
+00:00:27,581 --> 00:00:30,876
+Les decisions sobre els suports
+que necessita cada alumne
 
 10
-00:00:38,664 --> 00:00:42,312
-artificial per revisar l'estil
-del text un cop presa la decisió
+00:00:30,959 --> 00:00:33,430
+corresponen
+als professionals responsables.
 
 11
-00:00:42,395 --> 00:00:46,160
-professional, sense compartir
-dades sensibles ni identificatives.
+00:00:33,513 --> 00:00:37,514
+En elaborar informes psicopedagògics,
+només es pot recórrer
 
 12
-00:00:47,194 --> 00:00:49,077
-Es treballarà com crear bastides
+00:00:37,597 --> 00:00:41,774
+a la intel·ligència artificial
+per revisar l'estil del text un cop presa
 
 13
-00:00:49,160 --> 00:00:53,320
-de suport que ajudin l'alumnat
-a avançar sense anticipar la resposta.
+00:00:41,857 --> 00:00:46,269
+la decisió professional, sense compartir
+dades sensibles ni identificatives.
 
 14
-00:00:53,940 --> 00:00:58,473
+00:00:47,206 --> 00:00:49,677
+Es treballarà com crear bastides de suport
+
+15
+00:00:49,760 --> 00:00:53,320
+que ajudin l'alumnat a avançar
+sense anticipar la resposta.
+
+16
+00:00:53,820 --> 00:00:58,737
 A mesura que l'alumne guanya autonomia,
 es poden retirar les ajudes temporals.
 
-15
-00:00:58,556 --> 00:01:00,557
+17
+00:00:58,820 --> 00:01:02,526
 Els suports necessaris per accedir
-
-16
-00:01:00,640 --> 00:01:02,346
 a la tasca s'han de mantenir.
 
-17
-00:01:02,429 --> 00:01:06,910
-Per incorporar la intel·ligència
-artificial a l'acompanyament de l'alumnat,
-
 18
-00:01:06,993 --> 00:01:08,817
-el personal d'atenció educativa
+00:01:02,609 --> 00:01:05,083
+Per incorporar
+la intel·ligència artificial
 
 19
-00:01:08,900 --> 00:01:11,371
-necessita l'autorització prèvia del docent
+00:01:05,166 --> 00:01:07,637
+a l'acompanyament de l'alumnat,
+el personal
 
 20
-00:01:11,454 --> 00:01:13,278
-referent i de l'equip directiu.
+00:01:07,720 --> 00:01:10,662
+d'atenció educativa
+necessita l'autorització prèvia
 
 21
-00:01:13,361 --> 00:01:16,362
+00:01:10,745 --> 00:01:13,216
+del docent referent i de l'equip directiu.
+
+22
+00:01:13,299 --> 00:01:16,300
 Si detecta
 que una ajuda pot comprometre l'autonomia
 
-22
-00:01:16,445 --> 00:01:18,269
-de l'alumne, ho ha de comunicar
-
 23
-00:01:18,352 --> 00:01:20,517
+00:01:16,383 --> 00:01:19,972
+de l'alumne, ho ha de comunicar
 de seguida al docent referent.
 
 24
@@ -116,19 +120,16 @@ Caldrà comprovar l'accessibilitat
 de cada versió i verificar
 
 26
-00:01:27,540 --> 00:01:32,792
+00:01:27,540 --> 00:01:32,610
 que totes permeten assolir l'objectiu comú
 sense reduir l'exigència del raonament.
 
 27
-00:01:32,875 --> 00:01:34,817
+00:01:32,693 --> 00:01:35,517
 La personalització ha de permetre
+que cada alumne
 
 28
-00:01:34,900 --> 00:01:37,371
-que cada alumne participi
-en l'aprenentatge
-
-29
-00:01:37,454 --> 00:01:39,925
+00:01:35,600 --> 00:01:39,659
+participi en l'aprenentatge
 i progressi amb els suports que necessita.

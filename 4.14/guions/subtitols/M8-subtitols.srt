@@ -1,131 +1,144 @@
 1
-00:00:02,000 --> 00:00:05,757
-Mòdul vuit. Com es poden dissenyar
-instruments d'avaluació
+00:00:02,000 --> 00:00:03,418
+Mòdul vuit.
 
 2
-00:00:05,840 --> 00:00:09,907
-amb suport d'intel·ligència artificial?
-En aquest mòdul, es treballarà
+00:00:03,501 --> 00:00:06,149
+Com es poden dissenyar
+instruments d'avaluació
 
 3
-00:00:09,990 --> 00:00:12,167
-com dissenyar instruments d'avaluació
+00:00:06,232 --> 00:00:08,527
+amb suport d'intel·ligència artificial?
 
 4
-00:00:12,250 --> 00:00:14,192
-que ajudin a comprendre el procés
+00:00:08,610 --> 00:00:12,552
+En aquest mòdul, es treballarà
+com dissenyar instruments d'avaluació
 
 5
-00:00:14,275 --> 00:00:15,923
-d'aprenentatge de l'alumnat.
+00:00:12,635 --> 00:00:14,577
+que ajudin a comprendre el procés
 
 6
-00:00:16,006 --> 00:00:19,443
-A partir dels criteris
-d'avaluació definits pel docent,
+00:00:14,660 --> 00:00:16,308
+d'aprenentatge de l'alumnat.
 
 7
-00:00:19,526 --> 00:00:23,409
+00:00:16,391 --> 00:00:19,828
+A partir dels criteris d'avaluació
+definits pel docent,
+
+8
+00:00:19,911 --> 00:00:23,794
 la intel·ligència artificial
 pot proposar descriptors i instruments
 
-8
-00:00:23,492 --> 00:00:26,633
+9
+00:00:23,877 --> 00:00:27,018
 que permetin observar
 diferents nivells d'assoliment.
 
-9
-00:00:26,716 --> 00:00:29,717
+10
+00:00:27,101 --> 00:00:30,102
 Cal comprovar
 si recullen les evidències necessàries
 
-10
-00:00:29,800 --> 00:00:32,329
+11
+00:00:30,185 --> 00:00:32,601
 per valorar què ha après l'alumne.
 
-11
-00:00:32,412 --> 00:00:34,707
+12
+00:00:32,684 --> 00:00:34,979
 Avaluar els resultats de l'aprenentatge
 
-12
-00:00:34,790 --> 00:00:39,467
-mitjançant intel·ligència
-artificial es considera un ús d'alt risc.
-
 13
-00:00:39,550 --> 00:00:43,910
+00:00:35,062 --> 00:00:39,481
+mitjançant intel·ligència artificial
+es considera un ús d'alt risc.
+
+14
+00:00:39,564 --> 00:00:43,924
 La valoració de les evidències
 i la qualificació corresponen al docent.
 
-14
-00:00:44,456 --> 00:00:46,457
-Davant dels dubtes sobre l'autoria
-
 15
-00:00:46,540 --> 00:00:50,658
-dels treballs, s'examinaran les
-limitacions dels detectors de contingut
+00:00:44,488 --> 00:00:48,077
+Davant dels dubtes sobre l'autoria
+dels treballs, s'examinaran
 
 16
-00:00:50,741 --> 00:00:55,257
-generat amb intel·ligència artificial,
-l'ús dels quals es desaconsella.
+00:00:48,160 --> 00:00:51,102
+les limitacions
+dels detectors de contingut generat
 
 17
-00:00:55,340 --> 00:00:59,811
-Els resultats d'aquests detectors no
-demostren l'autoria i enviar-hi treballs
+00:00:51,185 --> 00:00:55,257
+amb intel·ligència artificial,
+l'ús dels quals es desaconsella.
 
 18
-00:00:59,894 --> 00:01:02,997
-de l'alumnat
-pot comprometre la seva privacitat.
+00:00:55,340 --> 00:00:58,576
+Els resultats
+d'aquests detectors no demostren l'autoria
 
 19
-00:01:03,080 --> 00:01:05,897
-L'anàlisi
-dels esborranys i les explicacions
+00:00:58,659 --> 00:01:02,997
+i enviar-hi treballs de l'alumnat
+pot comprometre la seva privacitat.
 
 20
-00:01:05,980 --> 00:01:10,297
-de l'alumne permet obtenir
-informació sobre el procés de resolució.
+00:01:03,080 --> 00:01:05,897
+L'anàlisi dels esborranys
+i les explicacions
 
 21
-00:01:10,380 --> 00:01:15,477
-Una tasca nova, feta sense ajuda, pot
-mostrar si ha consolidat l'aprenentatge,
+00:01:05,980 --> 00:01:10,297
+de l'alumne permet obtenir informació
+sobre el procés de resolució.
 
 22
-00:01:15,560 --> 00:01:20,345
-encara que no permeti determinar l'autoria
-d'un treball anterior. Es treballarà
+00:01:10,380 --> 00:01:13,426
+Una tasca nova,
+feta sense ajuda, pot mostrar
 
 23
-00:01:20,428 --> 00:01:24,017
-com establir els usos permesos
-de la intel·ligència artificial
+00:01:13,509 --> 00:01:17,862
+si ha consolidat l'aprenentatge,
+encara que no permeti determinar l'autoria
 
 24
-00:01:24,100 --> 00:01:28,453
-en cada fase d'una activitat, d'acord
-amb el raonament que es vol observar.
+00:01:17,945 --> 00:01:19,522
+d'un treball anterior.
 
 25
-00:01:28,536 --> 00:01:31,242
-L'alumnat haurà
-de conèixer aquestes condicions
+00:01:19,605 --> 00:01:24,017
+Es treballarà com establir els usos
+permesos de la intel·ligència artificial
 
 26
-00:01:31,325 --> 00:01:34,192
-i saber declarar l'ajuda que ha rebut.
+00:01:24,100 --> 00:01:27,218
+en cada fase d'una activitat,
+d'acord amb el raonament
 
 27
+00:01:27,301 --> 00:01:28,478
+que es vol observar.
+
+28
+00:01:28,561 --> 00:01:31,267
+L'alumnat
+haurà de conèixer aquestes condicions
+
+29
+00:01:31,350 --> 00:01:34,192
+i saber declarar l'ajuda que ha rebut.
+
+30
 00:01:34,275 --> 00:01:36,687
 L'avaluació ha de proporcionar evidències
 
-28
+31
 00:01:36,770 --> 00:01:39,630
 que permetin orientar
 el progrés de l'alumnat.

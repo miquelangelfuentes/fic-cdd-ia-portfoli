@@ -1,135 +1,146 @@
 1
-00:00:02,000 --> 00:00:07,497
-Mòdul nou A. Com es pot utilitzar
-la intel·ligència artificial per gestionar
+00:00:02,000 --> 00:00:03,950
+Mòdul nou A.
 
 2
-00:00:07,580 --> 00:00:10,960
-la informació docent
-sense perdre criteri professional?
+00:00:04,033 --> 00:00:06,857
+Com es pot utilitzar
+la intel·ligència artificial
 
 3
+00:00:06,940 --> 00:00:10,960
+per gestionar la informació docent
+sense perdre criteri professional?
+
+4
 00:00:12,417 --> 00:00:14,947
 En aquest mòdul,
 es treballarà com utilitzar
 
-4
-00:00:15,030 --> 00:00:16,678
-la intel·ligència artificial
-
 5
-00:00:16,761 --> 00:00:18,938
-per tractar informació que pot ajudar
+00:00:15,030 --> 00:00:17,972
+la intel·ligència artificial
+per tractar informació
 
 6
-00:00:19,021 --> 00:00:23,738
-el professorat a prendre decisions.
-Les recomanacions d'un assistent
+00:00:18,055 --> 00:00:19,761
+que pot ajudar el professorat
 
 7
-00:00:23,821 --> 00:00:28,568
-poden estar condicionades per les
-preferències expressades en una consulta.
+00:00:19,844 --> 00:00:21,291
+a prendre decisions.
 
 8
-00:00:28,651 --> 00:00:30,240
-Aquesta tendència, coneguda
+00:00:21,374 --> 00:00:24,727
+Les recomanacions
+d'un assistent poden estar condicionades
 
 9
-00:00:30,323 --> 00:00:34,371
+00:00:24,810 --> 00:00:28,117
+per les preferències
+expressades en una consulta.
+
+10
+00:00:28,200 --> 00:00:29,789
+Aquesta tendència, coneguda
+
+11
+00:00:29,872 --> 00:00:34,153
 com a complaença,
 pot reforçar les idees prèvies del docent.
 
-10
-00:00:34,454 --> 00:00:36,925
+12
+00:00:34,236 --> 00:00:36,707
 Per detectar-la,
 convé plantejar objeccions
 
-11
-00:00:37,008 --> 00:00:41,294
+13
+00:00:36,790 --> 00:00:41,270
 a les recomanacions i comprovar
 si també afecten les altres alternatives.
 
-12
-00:00:43,067 --> 00:00:46,597
+14
+00:00:42,880 --> 00:00:46,410
 En traduir o reescriure textos
 amb intel·ligència artificial,
 
-13
-00:00:46,680 --> 00:00:50,267
+15
+00:00:46,493 --> 00:00:50,080
 una redacció fluida
 pot ocultar canvis de significat.
 
-14
-00:00:50,350 --> 00:00:54,703
+16
+00:00:50,163 --> 00:00:54,403
 Una obligació, per exemple,
 pot acabar presentada com una recomanació.
 
-15
-00:00:54,786 --> 00:00:57,257
-Es treballarà com contrastar les diferents
-
-16
-00:00:57,340 --> 00:01:02,164
-versions amb l'original per conservar-ne
-el sentit i distingir les idees de l'autor
-
 17
-00:01:02,247 --> 00:01:03,953
-de les aportacions del model.
+00:00:54,486 --> 00:00:58,310
+Es treballarà com contrastar
+les diferents versions amb l'original
 
 18
-00:01:04,036 --> 00:01:07,744
-La intel·ligència
-artificial també pot ajudar
+00:00:58,393 --> 00:01:01,805
+per conservar-ne el sentit
+i distingir les idees de l'autor
 
 19
-00:01:07,827 --> 00:01:10,684
+00:01:01,888 --> 00:01:03,594
+de les aportacions del model.
+
+20
+00:01:03,677 --> 00:01:07,385
+La intel·ligència artificial
+també pot ajudar
+
+21
+00:01:07,468 --> 00:01:10,325
 a elaborar informes
 a partir de dades agregades.
 
-20
-00:01:10,767 --> 00:01:13,297
-En sintetitzar
-les respostes d'una consulta,
-
-21
-00:01:13,380 --> 00:01:17,086
-però, pot ometre opinions
-minoritàries que expressen necessitats
-
 22
-00:01:17,169 --> 00:01:22,052
-educatives rellevants. Abans d'acordar una
-actuació de millora, l'equip docent haurà
+00:01:10,408 --> 00:01:13,965
+En sintetitzar les respostes
+d'una consulta, però, pot ometre
 
 23
-00:01:22,135 --> 00:01:24,606
-de contrastar les conclusions de l'informe
+00:01:14,048 --> 00:01:18,150
+opinions minoritàries que expressen
+necessitats educatives rellevants.
 
 24
-00:01:24,689 --> 00:01:26,278
-amb els recomptes originals
+00:01:18,233 --> 00:01:21,410
+Abans d'acordar una actuació de millora,
+l'equip docent
 
 25
-00:01:26,361 --> 00:01:28,886
-i recuperar els comentaris que hi faltin.
+00:01:21,493 --> 00:01:22,611
+haurà de contrastar
 
 26
-00:01:28,969 --> 00:01:33,028
-També caldrà determinar quines
-dades permetran comprovar posteriorment
+00:01:22,694 --> 00:01:25,930
+les conclusions de l'informe
+amb els recomptes originals
 
 27
-00:01:33,111 --> 00:01:35,089
-si l'actuació ha estat adequada.
+00:01:26,013 --> 00:01:28,425
+i recuperar els comentaris que hi faltin.
 
 28
-00:01:35,172 --> 00:01:37,996
-El tractament
-de la informació amb intel·ligència
+00:01:28,508 --> 00:01:32,567
+També caldrà determinar quines dades
+permetran comprovar posteriorment
 
 29
-00:01:38,079 --> 00:01:42,572
-artificial ha de facilitar la presa
-de decisions fonamentades en evidències.
+00:01:32,650 --> 00:01:34,628
+si l'actuació ha estat adequada.
+
+30
+00:01:34,711 --> 00:01:38,182
+El tractament de la informació
+amb intel·ligència artificial
+
+31
+00:01:38,265 --> 00:01:42,111
+ha de facilitar la presa de decisions
+fonamentades en evidències.

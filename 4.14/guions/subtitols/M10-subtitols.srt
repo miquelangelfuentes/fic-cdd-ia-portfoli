@@ -1,138 +1,143 @@
 1
-00:00:02,000 --> 00:00:07,057
-Mòdul deu. Com pot la intel·ligència
-artificial contribuir al desenvolupament
+00:00:02,000 --> 00:00:03,296
+Mòdul deu.
 
 2
-00:00:07,140 --> 00:00:09,800
-continu de la competència digital docent?
+00:00:03,379 --> 00:00:05,497
+Com pot la intel·ligència artificial
 
 3
-00:00:10,541 --> 00:00:14,777
-En aquest mòdul, es partirà de
-les dificultats que el professorat detecta
+00:00:05,580 --> 00:00:09,800
+contribuir al desenvolupament continu
+de la competència digital docent?
 
 4
-00:00:14,860 --> 00:00:19,096
-en la seva pràctica educativa per
-identificar les necessitats de formació
+00:00:10,649 --> 00:00:13,297
+En aquest mòdul,
+es partirà de les dificultats
 
 5
-00:00:19,179 --> 00:00:21,172
-en intel·ligència artificial.
+00:00:13,380 --> 00:00:16,616
+que el professorat detecta
+en la seva pràctica educativa
 
 6
+00:00:16,699 --> 00:00:21,172
+per identificar les necessitats
+de formació en intel·ligència artificial.
+
+7
 00:00:21,255 --> 00:00:23,667
 Revisar una tasca feta amb aquestes eines
 
-7
+8
 00:00:23,750 --> 00:00:27,869
 permet concretar
 què necessita aprendre cada docent.
 
-8
+9
 00:00:27,952 --> 00:00:31,247
 Si diverses persones
 comparteixen una mateixa dificultat,
 
-9
+10
 00:00:31,330 --> 00:00:34,770
 es pot establir una prioritat
 de formació del claustre.
 
-10
-00:00:35,355 --> 00:00:37,297
-Repetir la diagnosi en condicions
-
 11
-00:00:37,380 --> 00:00:40,380
-comparables permetrà
-valorar-ne l'evolució.
+00:00:35,348 --> 00:00:37,937
+Repetir la diagnosi
+en condicions comparables
 
 12
-00:00:41,142 --> 00:00:43,437
-La intel·ligència artificial pot ajudar
+00:00:38,020 --> 00:00:40,380
+permetrà valorar-ne l'evolució.
 
 13
-00:00:43,520 --> 00:00:47,546
-a identificar recursos
-i proposar itineraris formatius.
+00:00:41,228 --> 00:00:44,817
+La intel·ligència artificial
+pot ajudar a identificar recursos
 
 14
+00:00:44,900 --> 00:00:47,546
+i proposar itineraris formatius.
+
+15
 00:00:47,629 --> 00:00:50,277
 Es treballarà
 com seleccionar les oportunitats
 
-15
-00:00:50,360 --> 00:00:53,537
-de formació segons el canvi
-que el docent vol introduir
-
 16
-00:00:53,620 --> 00:00:57,209
-a l'aula i les evidències
-que permetran comprovar-ne l'efecte.
+00:00:50,360 --> 00:00:54,066
+de formació segons el canvi
+que el docent vol introduir a l'aula
 
 17
-00:00:58,090 --> 00:01:02,293
+00:00:54,149 --> 00:00:57,208
+i les evidències
+que permetran comprovar-ne l'efecte.
+
+18
+00:00:57,962 --> 00:01:02,165
 La recerca educativa pot aportar
 criteris per orientar aquesta tria.
 
-18
-00:01:02,376 --> 00:01:05,377
+19
+00:01:02,248 --> 00:01:05,249
 Abans d'aplicar
 els resultats d'un estudi localitzat
 
-19
-00:01:05,460 --> 00:01:08,872
+20
+00:01:05,332 --> 00:01:08,744
 amb intel·ligència artificial,
 cal contrastar-ne la síntesi
 
-20
-00:01:08,955 --> 00:01:11,426
+21
+00:01:08,827 --> 00:01:11,298
 amb l'original i valorar si les condicions
 
-21
-00:01:11,509 --> 00:01:15,115
+22
+00:01:11,381 --> 00:01:14,987
 de l'estudi són comparables
 a les del context educatiu propi.
 
-22
-00:01:15,840 --> 00:01:20,944
+23
+00:01:15,759 --> 00:01:20,863
 L'intercanvi d'experiències entre docents
 permet ampliar aquesta reflexió.
 
-23
-00:01:21,027 --> 00:01:24,557
+24
+00:01:20,946 --> 00:01:24,476
 Amb el suport dels centres
 de recursos pedagògics, els equips
 
-24
-00:01:24,640 --> 00:01:28,111
+25
+00:01:24,559 --> 00:01:28,030
 de diferents centres
 poden analitzar necessitats compartides
 
-25
-00:01:28,194 --> 00:01:31,195
+26
+00:01:28,113 --> 00:01:31,114
 i contrastar els resultats
 de les pràctiques d'aula.
 
-26
-00:01:31,278 --> 00:01:34,331
-Aquest intercanvi
-ha de preservar la privacitat
-
 27
-00:01:34,414 --> 00:01:39,193
-de l'alumnat i distingir les experiències
-reals dels exemples ficticis.
+00:01:31,197 --> 00:01:34,870
+Aquest intercanvi
+ha de preservar la privacitat de l'alumnat
 
 28
-00:01:39,276 --> 00:01:41,747
-El desenvolupament
-professional es concreta
+00:01:34,953 --> 00:01:38,988
+i distingir les experiències
+reals dels exemples ficticis.
 
 29
-00:01:41,830 --> 00:01:46,010
-en els canvis que la formació
-permet introduir i comprovar a l'aula.
+00:01:39,071 --> 00:01:42,366
+El desenvolupament professional
+es concreta en els canvis
+
+30
+00:01:42,449 --> 00:01:45,929
+que la formació permet introduir
+i comprovar a l'aula.

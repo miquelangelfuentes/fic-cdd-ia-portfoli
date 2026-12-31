@@ -1,143 +1,147 @@
 1
-00:00:02,000 --> 00:00:05,937
+00:00:02,000 --> 00:00:03,383
 Mòdul tres.
-Quines garanties de seguretat i privacitat
 
 2
+00:00:03,466 --> 00:00:05,937
+Quines garanties de seguretat i privacitat
+
+3
 00:00:06,020 --> 00:00:10,300
 calen abans d'utilitzar una eina
 d'intel·ligència artificial al centre?
 
-3
+4
 00:00:11,175 --> 00:00:14,587
 En aquest mòdul,
 es treballaran els criteris per determinar
 
-4
-00:00:14,670 --> 00:00:17,906
-en quines condicions
-es pot incorporar la intel·ligència
-
 5
-00:00:17,989 --> 00:00:20,173
-artificial a la pràctica educativa.
+00:00:14,670 --> 00:00:18,553
+en quines condicions es pot incorporar
+la intel·ligència artificial
 
 6
-00:00:20,256 --> 00:00:22,727
-Eliminar el nom d'un
-alumne no és suficient
+00:00:18,636 --> 00:00:20,173
+a la pràctica educativa.
 
 7
+00:00:20,256 --> 00:00:22,727
+Eliminar el nom
+d'un alumne no és suficient
+
+8
 00:00:22,810 --> 00:00:25,666
 si altres detalls permeten identificar-lo.
 
-8
+9
 00:00:25,749 --> 00:00:27,867
 Cal limitar la informació compartida
 
-9
-00:00:27,950 --> 00:00:29,480
-amb les eines autoritzades
-
 10
-00:00:29,563 --> 00:00:34,137
-a la que sigui imprescindible per a
-la tasca, sense incloure dades personals.
+00:00:27,950 --> 00:00:30,362
+amb les eines autoritzades a la que sigui
 
 11
+00:00:30,445 --> 00:00:34,137
+imprescindible per a la tasca,
+sense incloure dades personals.
+
+12
 00:00:34,220 --> 00:00:37,103
 També es recomana
 desactivar la memòria persistent
 
-12
+13
 00:00:37,186 --> 00:00:39,834
 i l'entrenament
 dels models amb les converses.
 
-13
+14
 00:00:39,917 --> 00:00:42,447
 Aquestes mesures
 no impliquen necessàriament
 
-14
+15
 00:00:42,530 --> 00:00:44,135
 que s'elimini l'historial.
 
-15
+16
 00:00:44,218 --> 00:00:47,277
 El risc associat
 a la intel·ligència artificial depèn
 
-16
-00:00:47,360 --> 00:00:50,655
-de la finalitat
-amb què s'utilitza i de les conseqüències
-
 17
-00:00:50,738 --> 00:00:54,797
-que pot tenir per a l'alumnat.
-S'analitzarà quins usos estan prohibits
+00:00:47,360 --> 00:00:49,361
+de la finalitat amb què s'utilitza
 
 18
-00:00:54,880 --> 00:00:58,637
+00:00:49,444 --> 00:00:52,503
+i de les conseqüències
+que pot tenir per a l'alumnat.
+
+19
+00:00:52,586 --> 00:00:54,881
+S'analitzarà quins usos estan prohibits
+
+20
+00:00:54,964 --> 00:00:58,670
 i quins es consideren d'alt risc
 i requereixen complir requisits
 
-19
-00:00:58,720 --> 00:01:01,603
+21
+00:00:58,753 --> 00:01:01,636
 legals i documentals
 abans d'utilitzar el sistema.
 
-20
-00:01:01,686 --> 00:01:05,897
-Pel que fa a l'accés de l'alumnat,
-entre els catorze i els disset
-
-21
-00:01:05,980 --> 00:01:09,267
-anys es recomana recollir
-l'autorització familiar.
-
 22
-00:01:09,350 --> 00:01:11,450
-Alguns serveis l'exigeixen.
+00:01:01,719 --> 00:01:06,270
+Pel que fa a l'accés de l'alumnat,
+entre els catorze i els disset anys
 
 23
-00:01:11,533 --> 00:01:14,828
+00:01:06,353 --> 00:01:09,300
+es recomana recollir
+l'autorització familiar.
+
+24
+00:01:09,383 --> 00:01:11,483
+Alguns serveis l'exigeixen.
+
+25
+00:01:11,566 --> 00:01:14,861
 En qualsevol cas,
 el centre ha de respectar l'edat mínima
 
-24
-00:01:14,911 --> 00:01:19,066
+26
+00:01:14,944 --> 00:01:19,139
 establerta pel proveïdor
 i limitar l'accés als usos autoritzats.
 
-25
-00:01:19,149 --> 00:01:20,797
-Els materials generats també
-
-26
-00:01:20,880 --> 00:01:23,307
-requereixen una revisió docent.
-
 27
+00:01:19,222 --> 00:01:20,517
+Els materials generats
+
+28
+00:01:20,600 --> 00:01:23,307
+també requereixen una revisió docent.
+
+29
 00:01:23,390 --> 00:01:27,449
 Encara que la informació sigui correcta,
 cal comprovar si els recursos
 
-28
+30
 00:01:27,532 --> 00:01:31,238
 són accessibles i permeten
 assolir els objectius d'aprenentatge.
 
-29
-00:01:31,321 --> 00:01:33,439
-La incorporació de la intel·ligència
-
-30
-00:01:33,522 --> 00:01:35,640
-artificial al centre ha de preservar
-
 31
-00:01:35,723 --> 00:01:37,076
+00:01:31,321 --> 00:01:34,027
+La incorporació
+de la intel·ligència artificial
+
+32
+00:01:34,110 --> 00:01:36,934
+al centre ha de preservar
 els drets de l'alumnat.

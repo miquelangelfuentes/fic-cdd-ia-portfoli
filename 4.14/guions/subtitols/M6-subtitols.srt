@@ -1,134 +1,138 @@
 1
-00:00:02,000 --> 00:00:05,377
+00:00:02,000 --> 00:00:03,365
 Mòdul sis.
-Com es poden cocrear amb intel·ligència
 
 2
-00:00:05,460 --> 00:00:09,120
-artificial recursos adequats
-als objectius d'aprenentatge?
+00:00:03,448 --> 00:00:06,331
+Com es poden cocrear
+amb intel·ligència artificial
 
 3
+00:00:06,414 --> 00:00:09,120
+recursos adequats
+als objectius d'aprenentatge?
+
+4
 00:00:09,742 --> 00:00:11,507
 En aquest mòdul, es treballarà
 
-4
-00:00:11,590 --> 00:00:15,591
-com crear i millorar recursos
-didàctics amb intel·ligència artificial
-
 5
-00:00:15,674 --> 00:00:18,675
-a partir de les necessitats
-educatives de l'alumnat.
+00:00:11,590 --> 00:00:15,591
+com crear i millorar recursos didàctics
+amb intel·ligència artificial
 
 6
-00:00:19,316 --> 00:00:21,317
-El disseny d'una activitat comença
+00:00:15,674 --> 00:00:18,675
+a partir de les necessitats educatives
+de l'alumnat.
 
 7
-00:00:21,400 --> 00:00:23,283
-per determinar què ha d'aprendre
+00:00:19,175 --> 00:00:20,705
+El disseny d'una activitat
 
 8
-00:00:23,366 --> 00:00:25,425
+00:00:20,788 --> 00:00:25,200
+comença per determinar què ha d'aprendre
 l'alumnat i com ho podrà demostrar.
 
 9
-00:00:25,508 --> 00:00:30,214
+00:00:25,283 --> 00:00:29,989
 Si l'objectiu és aprendre a argumentar,
 cal que l'alumne seleccioni la informació
 
 10
-00:00:30,297 --> 00:00:33,997
+00:00:30,072 --> 00:00:33,925
 que fonamenta la seva opinió
 i expliqui per què és pertinent.
 
 11
-00:00:34,080 --> 00:00:38,538
+00:00:34,008 --> 00:00:38,466
 L'ajuda de la intel·ligència artificial
 ha de preservar aquest raonament.
 
 12
-00:00:38,621 --> 00:00:41,327
+00:00:38,549 --> 00:00:41,255
 Per elaborar propostes
 ajustades al currículum,
 
 13
-00:00:41,410 --> 00:00:43,763
+00:00:41,338 --> 00:00:43,691
 es poden configurar assistents educatius
 
 14
-00:00:43,846 --> 00:00:46,141
+00:00:43,774 --> 00:00:46,069
 personalitzats amb fonts de referència.
 
 15
-00:00:46,224 --> 00:00:50,636
-Es treballarà com orientar-ne les
-respostes perquè diferenciïn els requisits
+00:00:46,152 --> 00:00:48,623
+Es treballarà
+com orientar-ne les respostes
 
 16
-00:00:50,719 --> 00:00:53,367
-curriculars
-de les activitats que suggereixen.
+00:00:48,706 --> 00:00:51,236
+perquè diferenciïn
+els requisits curriculars
 
 17
-00:00:53,450 --> 00:00:57,098
+00:00:51,319 --> 00:00:53,320
+de les activitats que suggereixen.
+
+18
+00:00:53,403 --> 00:00:57,051
 Caldrà comprovar aquesta distinció
 consultant el text original.
 
-18
-00:00:57,181 --> 00:00:59,299
-En revisar les activitats generades,
-
 19
-00:00:59,382 --> 00:01:03,206
+00:00:57,134 --> 00:01:01,311
+En revisar les activitats generades,
 també s'examinaran les oportunitats
-de participació que ofereixen.
 
 20
-00:01:03,289 --> 00:01:07,519
-Una consigna que estableix tot
-el procediment pot limitar la iniciativa
+00:01:01,394 --> 00:01:03,159
+de participació que ofereixen.
 
 21
-00:01:07,602 --> 00:01:11,019
-de l'alumnat
-i excloure altres estratègies vàlides.
+00:01:03,242 --> 00:01:05,871
+Una consigna
+que estableix tot el procediment
 
 22
-00:01:11,102 --> 00:01:15,220
-La cocreació amb intel·ligència
-artificial permet explorar alternatives
+00:01:05,954 --> 00:01:10,951
+pot limitar la iniciativa de l'alumnat
+i excloure altres estratègies vàlides.
 
 23
-00:01:15,303 --> 00:01:17,439
-que redueixin aquestes barreres.
+00:01:11,034 --> 00:01:15,152
+La cocreació amb intel·ligència artificial
+permet explorar alternatives
 
 24
-00:01:17,522 --> 00:01:21,052
-Es valorarà si les noves
-propostes mantenen el repte cognitiu
+00:01:15,235 --> 00:01:17,371
+que redueixin aquestes barreres.
 
 25
-00:01:21,135 --> 00:01:23,547
-i permeten que l'alumne prengui decisions
+00:01:17,454 --> 00:01:20,984
+Es valorarà si les noves propostes
+mantenen el repte cognitiu
 
 26
-00:01:23,630 --> 00:01:26,454
+00:01:21,067 --> 00:01:23,479
+i permeten que l'alumne prengui decisions
+
+27
+00:01:23,562 --> 00:01:26,386
 que influeixin
 en el procediment o en el resultat
 
-27
-00:01:26,537 --> 00:01:28,714
+28
+00:01:26,469 --> 00:01:28,646
 i que en pugui justificar els motius.
 
-28
-00:01:28,797 --> 00:01:32,094
-La cocreació
-de recursos ha d'afavorir la participació
-
 29
-00:01:32,177 --> 00:01:34,697
-activa de l'alumnat
+00:01:28,729 --> 00:01:33,024
+La cocreació de recursos ha d'afavorir
+la participació activa de l'alumnat
+
+30
+00:01:33,107 --> 00:01:34,629
 en el seu aprenentatge.

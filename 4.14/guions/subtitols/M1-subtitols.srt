@@ -1,84 +1,85 @@
 1
-00:00:02,000 --> 00:00:05,597
-Mòdul u. Què és la intel·ligència
-artificial generativa
+00:00:02,000 --> 00:00:03,077
+Mòdul u.
 
 2
-00:00:05,680 --> 00:00:09,600
+00:00:03,160 --> 00:00:05,808
+Què és la intel·ligència artificial
+generativa
+
+3
+00:00:05,891 --> 00:00:09,600
 i com es diferencia
 de les eines digitals convencionals?
 
-3
-00:00:10,260 --> 00:00:14,017
-En aquest mòdul, es partirà
-de les eines digitals d'ús habitual
-
 4
-00:00:14,100 --> 00:00:18,689
-als centres educatius per identificar
-quines funcions incorporen intel·ligència
+00:00:10,168 --> 00:00:12,992
+En aquest mòdul,
+es partirà de les eines digitals
 
 5
-00:00:18,772 --> 00:00:23,080
-artificial i què les diferencia
-de les que segueixen regles programades.
+00:00:13,075 --> 00:00:15,134
+d'ús habitual als centres educatius
 
 6
+00:00:15,217 --> 00:00:19,159
+per identificar quines funcions
+incorporen intel·ligència artificial
+
+7
+00:00:19,242 --> 00:00:23,117
+i què les diferencia
+de les que segueixen regles programades.
+
+8
 00:00:24,167 --> 00:00:27,697
 Aquesta distinció permetrà
 introduir l'aprenentatge automàtic
 
-7
+9
 00:00:27,780 --> 00:00:31,604
 i comprendre com els models
 aprenen patrons a partir de les dades.
 
-8
+10
 00:00:31,687 --> 00:00:36,917
 La selecció dels exemples
 d'entrenament condiciona els resultats:
 
-9
+11
 00:00:37,000 --> 00:00:40,257
-si no representen prou bé
-allò que es vol reconèixer,
+si no representen prou bé allò
+que es vol reconèixer,
 
-10
+12
 00:00:40,340 --> 00:00:43,020
 el model pot cometre
 errors de classificació.
 
-11
+13
 00:00:43,722 --> 00:00:47,017
 Obtenir bons resultats
 amb les dades d'entrenament, però,
 
-12
+14
 00:00:47,100 --> 00:00:51,477
 no garanteix que el model funcioni
 correctament en altres situacions.
 
-13
-00:00:51,560 --> 00:00:54,157
+15
+00:00:51,560 --> 00:00:56,820
 Per comprovar si és capaç de generalitzar,
-
-14
-00:00:54,240 --> 00:00:56,820
 cal posar-lo a prova amb exemples nous.
 
-15
-00:00:57,854 --> 00:01:00,737
-A partir del funcionament
-dels models, s'explicarà
-
 16
-00:01:00,820 --> 00:01:02,703
-la diferència entre els sistemes
+00:00:57,671 --> 00:01:01,377
+A partir del funcionament dels models,
+s'explicarà la diferència
 
 17
-00:01:02,786 --> 00:01:06,186
-que classifiquen informació
-i els que generen continguts.
+00:01:01,460 --> 00:01:06,186
+entre els sistemes que classifiquen
+informació i els que generen continguts.
 
 18
 00:01:06,269 --> 00:01:08,387
@@ -95,37 +96,42 @@ El mòdul també abordarà
 com es poden treballar aquests conceptes
 
 21
-00:01:17,050 --> 00:01:21,777
+00:01:17,050 --> 00:01:19,779
 amb l'alumnat menor de catorze anys.
-Si s'utilitza una eina d'intel·ligència
 
 22
-00:01:21,860 --> 00:01:23,917
-artificial de propòsit general,
+00:01:19,862 --> 00:01:21,157
+Si s'utilitza una eina
 
 23
-00:01:24,000 --> 00:01:26,321
-el docent farà les consultes.
+00:01:21,240 --> 00:01:22,829
+d'intel·ligència artificial
 
 24
-00:01:26,404 --> 00:01:28,757
-L'alumnat podrà comparar les prediccions
+00:01:22,912 --> 00:01:26,251
+de propòsit general,
+el docent farà les consultes.
 
 25
-00:01:28,840 --> 00:01:31,311
-del model
-i reflexionar sobre els resultats
+00:01:26,334 --> 00:01:29,217
+L'alumnat podrà comparar
+les prediccions del model
 
 26
-00:01:31,394 --> 00:01:35,557
-sense haver d'interactuar directament
-amb l'eina. Aquests coneixements
+00:01:29,300 --> 00:01:31,242
+i reflexionar sobre els resultats
 
 27
-00:01:35,640 --> 00:01:39,464
-són la base per fer un ús segur
-i responsable de la intel·ligència
+00:01:31,325 --> 00:01:34,530
+sense haver d'interactuar
+directament amb l'eina.
 
 28
-00:01:39,547 --> 00:01:40,900
-artificial en educació.
+00:01:34,613 --> 00:01:38,437
+Aquests coneixements són la base
+per fer un ús segur i responsable
+
+29
+00:01:38,520 --> 00:01:41,050
+de la intel·ligència artificial
+en educació.

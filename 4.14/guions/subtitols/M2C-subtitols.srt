@@ -1,121 +1,134 @@
 1
-00:00:02,000 --> 00:00:06,777
-Mòdul dos C. Quins formats permeten
-interactuar amb la intel·ligència
+00:00:02,000 --> 00:00:03,540
+Mòdul dos C.
 
 2
-00:00:06,860 --> 00:00:11,991
-artificial? En aquest mòdul, s'exploraran
-diferents formats d'interacció
+00:00:04,340 --> 00:00:08,282
+Quins formats permeten interactuar
+amb la intel·ligència artificial?
 
 3
-00:00:12,074 --> 00:00:15,016
-amb la intel·ligència
-artificial i la seva utilitat
+00:00:08,856 --> 00:00:12,327
+En aquest mòdul, s'exploraran
+diferents formats d'interacció
 
 4
-00:00:15,099 --> 00:00:16,570
-en la pràctica educativa.
+00:00:12,410 --> 00:00:15,352
+amb la intel·ligència artificial
+i la seva utilitat
 
 5
-00:00:17,720 --> 00:00:21,103
-El dictat permet convertir
-un missatge oral en text,
+00:00:15,435 --> 00:00:16,906
+en la pràctica educativa.
 
 6
-00:00:21,186 --> 00:00:23,481
-mentre que la conversa per veu facilita
+00:00:17,720 --> 00:00:22,497
+El dictat permet convertir un missatge
+oral en text, mentre que la conversa
 
 7
-00:00:23,564 --> 00:00:25,800
-l'intercanvi de preguntes i respostes.
+00:00:22,580 --> 00:00:25,800
+per veu facilita l'intercanvi
+de preguntes i respostes.
 
 8
-00:00:26,432 --> 00:00:28,197
-En tots dos casos, una paraula
+00:00:26,451 --> 00:00:29,157
+En tots dos casos,
+una paraula mal interpretada
 
 9
-00:00:28,280 --> 00:00:31,398
-mal interpretada pot alterar
-el sentit de la consulta.
+00:00:29,240 --> 00:00:31,417
+pot alterar el sentit de la consulta.
 
 10
-00:00:31,481 --> 00:00:35,550
+00:00:31,500 --> 00:00:35,559
 Cal comprovar que l'assistent
 ha interpretat correctament el missatge.
 
 11
-00:00:36,366 --> 00:00:39,367
+00:00:36,059 --> 00:00:39,060
 Els models multimodals
 també poden processar imatges
 
 12
-00:00:39,450 --> 00:00:42,209
-i relacionar-ne
-el contingut amb una consulta.
+00:00:39,143 --> 00:00:41,955
+i relacionar-ne el contingut
+amb una consulta.
 
 13
-00:00:42,292 --> 00:00:46,351
+00:00:42,038 --> 00:00:45,450
 En descriure una imatge, però,
-poden presentar una deducció com si fos
+poden presentar una deducció
 
 14
-00:00:46,434 --> 00:00:49,787
-un fet visible.
-Comparar la resposta amb l'original permet
+00:00:45,533 --> 00:00:47,220
+com si fos un fet visible.
 
 15
-00:00:49,870 --> 00:00:52,341
-distingir la informació
-que conté la imatge
+00:00:47,303 --> 00:00:48,480
+Comparar la resposta
 
 16
-00:00:52,424 --> 00:00:54,366
-de les interpretacions del model.
+00:00:48,563 --> 00:00:51,740
+amb l'original permet
+distingir la informació que conté
 
 17
-00:00:54,449 --> 00:00:57,979
+00:00:51,823 --> 00:00:54,294
+la imatge
+de les interpretacions del model.
+
+18
+00:00:54,377 --> 00:00:57,907
 Pel que fa a la creació
 de materials educatius, es treballarà
 
-18
-00:00:58,062 --> 00:01:01,121
-com generar imatges i sons
-que facilitin la percepció
-
 19
-00:01:01,204 --> 00:01:06,028
-de la informació que l'alumnat necessita
-per aprendre. La intel·ligència artificial
+00:00:57,990 --> 00:00:59,520
+com generar imatges i sons
 
 20
-00:01:06,111 --> 00:01:08,876
-també pot generar
-el codi d'un recurs interactiu
+00:00:59,603 --> 00:01:02,898
+que facilitin la percepció
+de la informació que l'alumnat
 
 21
-00:01:08,959 --> 00:01:10,724
-a partir d'un disseny elaborat
+00:01:02,981 --> 00:01:04,334
+necessita per aprendre.
 
 22
-00:01:10,807 --> 00:01:14,749
-per l'alumnat. El docent pot traslladar
-aquestes decisions a l'eina.
+00:01:04,417 --> 00:01:07,535
+La intel·ligència artificial
+també pot generar el codi
 
 23
-00:01:14,832 --> 00:01:18,774
+00:01:07,618 --> 00:01:10,148
+d'un recurs interactiu
+a partir d'un disseny
+
+24
+00:01:10,231 --> 00:01:11,584
+elaborat per l'alumnat.
+
+25
+00:01:11,667 --> 00:01:14,726
+El docent pot traslladar
+aquestes decisions a l'eina.
+
+26
+00:01:14,809 --> 00:01:18,751
 Abans d'utilitzar el recurs,
 cal comprovar si funciona amb el teclat
 
-24
-00:01:18,857 --> 00:01:22,858
+27
+00:01:18,834 --> 00:01:22,835
 i si les pistes permeten revisar
 els errors sense revelar la solució.
 
-25
-00:01:22,941 --> 00:01:25,353
+28
+00:01:22,918 --> 00:01:25,330
 La tria del format ha de respondre a allò
 
-26
-00:01:25,436 --> 00:01:27,848
+29
+00:01:25,413 --> 00:01:27,825
 que l'alumnat necessita comprendre o fer.

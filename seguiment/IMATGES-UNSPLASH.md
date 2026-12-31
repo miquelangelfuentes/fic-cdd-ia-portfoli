@@ -1,6 +1,6 @@
 # Fotografies d’Unsplash de la versió 4.14
 
-Les 15 presentacions fan servir **79 fotografies diferents**. Abans d’afegir una fotografia, comproveu l’identificador tant en aquest inventari com al [registre de referències retirades](../4.14/imatges/retirades.csv).
+Les 15 presentacions fan servir **81 fotografies diferents**. Abans d’afegir una fotografia, comproveu l’identificador tant en aquest inventari com al [registre de referències retirades](../4.14/imatges/retirades.csv).
 
 [Registre amb la posició i el títol accessible](../4.14/imatges/fotografies.csv) | [Com s’han verificat els crèdits](../4.14/imatges/README.md) | [Llicència d’Unsplash](https://unsplash.com/license)
 
@@ -33,10 +33,11 @@ Les 15 presentacions fan servir **79 fotografies diferents**. Abans d’afegir u
 | [M2C D33](https://docs.google.com/presentation/d/1hs4QZuJ_JM3_ob7Vz2FDTH7JNzPWDLCR-Yur8Yy8bFE/edit#slide=id.clau414_M2C_30) | [Kai Dahms](https://unsplash.com/photos/headphones-on-music-book-GGl9drzlVw4) | `GGl9drzlVw4` | Auriculars sobre la partitura |
 | [M2C D46](https://docs.google.com/presentation/d/1hs4QZuJ_JM3_ob7Vz2FDTH7JNzPWDLCR-Yur8Yy8bFE/edit#slide=id.clau414_M2C_41) | [Markus Spiske](https://unsplash.com/photos/monitor-showing-html-codes-FCMR8z-lFX8) | `FCMR8z-lFX8` | Fragment de codi |
 | [M3 D17](https://docs.google.com/presentation/d/17AWvNYDAFlPVhCOtoknUsLOJgtHLgDRXXWr0Dq-Zj34/edit#slide=id.clau414_M3_16) | [Sasun Bughdaryan](https://unsplash.com/photos/padlock-and-keys-resting-on-a-computer-keyboard-cX8kNl8X0Ys) | `cX8kNl8X0Ys` | Cadenat damunt d’un teclat |
-| [M3 D31](https://docs.google.com/presentation/d/17AWvNYDAFlPVhCOtoknUsLOJgtHLgDRXXWr0Dq-Zj34/edit#slide=id.p44) | [Haim Charbit](https://unsplash.com/photos/a-person-signs-a-document-with-a-pen-Iz0Q3qtqvjU) | `Iz0Q3qtqvjU` | Signatura d’un document |
-| [M3 D39](https://docs.google.com/presentation/d/17AWvNYDAFlPVhCOtoknUsLOJgtHLgDRXXWr0Dq-Zj34/edit#slide=id.p28) | [Yen Vu](https://unsplash.com/photos/a-desk-with-papers-pens-and-a-highlighter-3Hcz2zvPqBI) | `3Hcz2zvPqBI` | Apunts i text subratllat |
-| [M3 D56](https://docs.google.com/presentation/d/17AWvNYDAFlPVhCOtoknUsLOJgtHLgDRXXWr0Dq-Zj34/edit#slide=id.p50) | [Stephen Tettey Atsu](https://unsplash.com/photos/person-writing-notes-in-a-notebook-outdoors-_hOBZR_vbDc) | `_hOBZR_vbDc` | Anotació en una llibreta |
-| [M3 D57](https://docs.google.com/presentation/d/17AWvNYDAFlPVhCOtoknUsLOJgtHLgDRXXWr0Dq-Zj34/edit#slide=id.p51) | [Isaac Smith](https://unsplash.com/photos/pen-om-paper-AT77Q0Njnt0) | `AT77Q0Njnt0` | Gràfic de línies sobre paper |
+| [M3 D27](https://docs.google.com/presentation/d/17AWvNYDAFlPVhCOtoknUsLOJgtHLgDRXXWr0Dq-Zj34/edit#slide=id.oia44_M3_risc) | [Wolfgang Weiser](https://unsplash.com/photos/construction-barriers-blocking-a-road-zsBS1g-78xY) | `zsBS1g-78xY` | Tanques que barren el pas |
+| [M3 D33](https://docs.google.com/presentation/d/17AWvNYDAFlPVhCOtoknUsLOJgtHLgDRXXWr0Dq-Zj34/edit#slide=id.p44) | [Haim Charbit](https://unsplash.com/photos/a-person-signs-a-document-with-a-pen-Iz0Q3qtqvjU) | `Iz0Q3qtqvjU` | Signatura d’un document |
+| [M3 D41](https://docs.google.com/presentation/d/17AWvNYDAFlPVhCOtoknUsLOJgtHLgDRXXWr0Dq-Zj34/edit#slide=id.p28) | [Yen Vu](https://unsplash.com/photos/a-desk-with-papers-pens-and-a-highlighter-3Hcz2zvPqBI) | `3Hcz2zvPqBI` | Apunts i text subratllat |
+| [M3 D58](https://docs.google.com/presentation/d/17AWvNYDAFlPVhCOtoknUsLOJgtHLgDRXXWr0Dq-Zj34/edit#slide=id.p50) | [Stephen Tettey Atsu](https://unsplash.com/photos/person-writing-notes-in-a-notebook-outdoors-_hOBZR_vbDc) | `_hOBZR_vbDc` | Anotació en una llibreta |
+| [M3 D59](https://docs.google.com/presentation/d/17AWvNYDAFlPVhCOtoknUsLOJgtHLgDRXXWr0Dq-Zj34/edit#slide=id.p51) | [Isaac Smith](https://unsplash.com/photos/pen-om-paper-AT77Q0Njnt0) | `AT77Q0Njnt0` | Gràfic de línies sobre paper |
 | [M4A D19](https://docs.google.com/presentation/d/1GBF0Z-PsuOrqxXC8vgKtToPWxAJn-NWmOF6v5Chk7g8/edit#slide=id.p15) | [Fiona Murray-deGraaff](https://unsplash.com/photos/a-desk-with-a-notebook-glasses-pen-and-a-laptop-VSx2aKAj1HY) | `VSx2aKAj1HY` | Material per prendre notes |
 | [M4A D21](https://docs.google.com/presentation/d/1GBF0Z-PsuOrqxXC8vgKtToPWxAJn-NWmOF6v5Chk7g8/edit#slide=id.p22) | [Cht Gsml](https://unsplash.com/photos/desk-with-calculator-charts-and-binders-FVwy7PBiSUo) | `FVwy7PBiSUo` | Gràfics impresos sobre la taula |
 | [M4A D23](https://docs.google.com/presentation/d/1GBF0Z-PsuOrqxXC8vgKtToPWxAJn-NWmOF6v5Chk7g8/edit#slide=id.clau414_M4A_22) | [Andri Aeschlimann](https://unsplash.com/photos/a-classroom-with-supplies-desk-and-a-chalkboard-GdRFpVQqjHA) | `GdRFpVQqjHA` | Taula de treball a l’aula |
@@ -85,10 +86,11 @@ Les 15 presentacions fan servir **79 fotografies diferents**. Abans d’afegir u
 | [M10 D36](https://docs.google.com/presentation/d/1gVkgjIJZKhLbhbM2COv97owa0bAGjThL-PYc_ObvW3c/edit#slide=id.p38) | [Yen Vu - 烟雨](https://unsplash.com/photos/research-design-book-on-a-desk-with-notebooks-07d1RdYYRjM) | `07d1RdYYRjM` | Manual de metodologia de la recerca |
 | [M10 D41](https://docs.google.com/presentation/d/1gVkgjIJZKhLbhbM2COv97owa0bAGjThL-PYc_ObvW3c/edit#slide=id.p44) | [Vitaly Gariev](https://unsplash.com/photos/hands-typing-on-a-laptop-keyboard-at-a-desk-lMScFOdgRNg) | `lMScFOdgRNg` | Escriptura en un portàtil |
 | [M10 D43](https://docs.google.com/presentation/d/1gVkgjIJZKhLbhbM2COv97owa0bAGjThL-PYc_ObvW3c/edit#slide=id.p46) | [Patrick Hendry](https://unsplash.com/photos/two-hands-pointing-at-a-map-on-a-table-isRBqJiIEhY) | `isRBqJiIEhY` | Consulta compartida d’un mapa |
-| [M10 D46](https://docs.google.com/presentation/d/1gVkgjIJZKhLbhbM2COv97owa0bAGjThL-PYc_ObvW3c/edit#slide=id.p47) | [Jakub Żerdzicki](https://unsplash.com/photos/hands-signing-a-document-on-a-desk-WTgGFO_gGW8) | `WTgGFO_gGW8` | Anotació en un document imprès |
+| [M10 D46](https://docs.google.com/presentation/d/1gVkgjIJZKhLbhbM2COv97owa0bAGjThL-PYc_ObvW3c/edit#slide=id.p47) | [Van Tay Media](https://unsplash.com/photos/people-having-meeting-beside-table-YK1AJT_5e5Q) | `YK1AJT_5e5Q` | Un grup revisa un cartell |
 | [M11 D18](https://docs.google.com/presentation/d/1vbmMup2jFXwFkaQbcJahkleiNIb4Aa-q5ENuKkb3DLs/edit#slide=id.p21) | [Olena Kholina](https://unsplash.com/photos/two-people-reviewing-documents-at-a-table-MhqUBTxQ3Hw) | `MhqUBTxQ3Hw` | Revisió d’un document imprès |
 | [M11 D32](https://docs.google.com/presentation/d/1vbmMup2jFXwFkaQbcJahkleiNIb4Aa-q5ENuKkb3DLs/edit#slide=id.p39) | [Kelly Sikkema](https://unsplash.com/photos/an-open-notebook-and-pens-on-a-desk-hBdaqrr5Z3k) | `hBdaqrr5Z3k` | Quadern obert amb les pàgines en blanc |
 | [M11 D48](https://docs.google.com/presentation/d/1vbmMup2jFXwFkaQbcJahkleiNIb4Aa-q5ENuKkb3DLs/edit#slide=id.p50) | [Jakub Żerdzicki](https://unsplash.com/photos/a-wall-with-a-bunch-of-sticky-notes-on-it-fQOyF0D0cDU) | `fQOyF0D0cDU` | Notes adhesives en una pissarra |
+| [M11 D51](https://docs.google.com/presentation/d/1vbmMup2jFXwFkaQbcJahkleiNIb4Aa-q5ENuKkb3DLs/edit#slide=id.oia44_M11_families) | [ergonofis](https://unsplash.com/photos/a-woman-sitting-at-a-table-with-a-child-using-a-laptop-Yt-xvKkXtCc) | `Yt-xvKkXtCc` | Un infant i una persona adulta comparteixen taula |
 
 ## Historial
 

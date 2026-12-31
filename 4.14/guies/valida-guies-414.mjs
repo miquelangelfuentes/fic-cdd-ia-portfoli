@@ -23,7 +23,7 @@ function comprova(doc, ref) {
     "Desenvolupament de la sessió (temps orientatius)", "Documentació del procés d’aprenentatge"
   ])
   const blocs = Object.keys(ref.blocs)
-  const retols = ["Coneixements previs", ...blocs, (blocs.length + 1) + ". Pràctiques del mòdul", "Tancament"]
+  const retols = ["Coneixements previs", ...blocs, (Math.max(...blocs.map(t => parseInt(t, 10))) + 1) + ". Pràctiques del mòdul", "Tancament"]
   const estils = tab.documentTab?.namedStyles ?? tab.namedStyles ?? doc.namedStyles
   const estilsPerNom = new Map((estils?.styles ?? []).map(s => [s.namedStyleType, s]))
   const normal = estilsPerNom.get("NORMAL_TEXT")
@@ -154,7 +154,8 @@ function comprova(doc, ref) {
        color(cel.estil?.backgroundColor) !== "#F2F2F2" ||
        !p.runs.some(r => r.textStyle?.link?.url?.includes(cami))) errors.add("Reviseu la capsa de font de l’apartat "+(j+2)+".")
   }
-  if (sessio?.files.length !== 9) errors.add("Calen vuit segments de desenvolupament.")
+  const nSegments = ref.segments ?? 8
+  if (sessio?.files.length !== nSegments + 1) errors.add("Calen " + nSegments + " segments de desenvolupament.")
   if (!sessio?.estils[0]?.tableHeader) errors.add("La capçalera del desenvolupament s’ha de repetir a cada pàgina.")
   if (sessio?.estils.slice(1).some(fila => !fila?.preventOverflow)) errors.add("Una fila del desenvolupament es podria partir entre pàgines.")
   const dins = t => cos.filter(p => p.cella?.taula === t)
@@ -202,7 +203,7 @@ function comprova(doc, ref) {
     const negreta = Boolean(h || cap || codi || pas || rang.test(text) ||
       (cella && cella.taula === conceptes && cella.c === 0))
     const accent = Object.hasOwn(ref.blocs, text) && bloc ? ref.blocs[text].toUpperCase() : undefined
-    const prefix = accent ? text.match(/^\d+\. /)?.[0].length ?? 0 : 0
+    const prefix = accent ? text.match(/^\d+[ab]?\. /)?.[0].length ?? 0 : 0
     const fons = color(cella?.estil?.backgroundColor)
     if (cap && fons && fons !== negre) avisa(p, "El fons de la capçalera ha de ser " + negre + ".")
     let inici = 0

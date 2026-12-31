@@ -85,55 +85,72 @@ La v4.7 consolida les decisions del M8 v2. La nova portada, la declaració fixa 
   * Negres i grisos foscos: `#111111`, `#262626`, `#404040`, `#525252`, `#666666` (gris funcional de text i numeració sobre blanc).
   * Grisos mitjans i clars: `#737373`, `#888888`, `#A3A3A3`, `#D4D4D4`, `#E5E5E5`, `#F7F7F7`.
   * Blanc pur: `#FFFFFF`.
-* **Diapositiva final ("Per saber-ne més"):** es presenta sobre fons fosc (`#111111`) amb línies superiors en variants clares d'alt contrast per assegurar una bona lectura sobre superfície negra.
+* **Diapositiva "Per saber-ne més".** Sobre fons `#111111`, apliqueu a cada filet la variant clara del codi corresponent de la taula de l’apartat 3.2.
 
 ### 3.2. Paleta de referència per famílies d'indicadors CDD-IA
-Cada família d'indicadors té assignada una gamma cromàtica de referència. Aquesta paleta identifica els indicadors, no obliga a assignar un únic color a totes les diapositives que treballin un mateix indicador. Al M1 es mantenen els accents dels tres objectius i blocs ja establerts. Per a la resta, preval la matriu didàctica de les seccions 3.4 i 16:
 
-* **Família 1.A - Comprensió i ús bàsic (Gamma de blaus):**
-  * **1.A.1.3 - Eines d'IA i tecnologies digitals** (Bloc 01 - Eines digitals): blau cel profund `#0277B5` (variant clara sobre fons fosc: `#38BDF8`).
-  * **1.A.1.1 - Conceptes fonamentals** (Bloc 02 - Models d'IA): blau petroli `#0F766E` (variant clara sobre fons fosc: `#2DD4BF`).
-  * **1.A.1.2 - Paradigmes de la IA** (Bloc 03 - Tipus de sistemes d'IA): blau marí índigo `#3730A3` (variant clara sobre fons fosc: `#818CF8`).
-  * Resta d'indicadors `1.A` recollits a la paleta:
-    * `1.A.1.4`: `#1E3A8A`
-    * `1.A.2.1`: `#1D4ED8`
-    * `1.A.2.2`: `#2563EB`
-    * `1.A.2.3`: `#0369A1`
-    * `1.A.3.1`: `#4338CA`
-    * `1.A.3.2`: `#0E7490`
-    * `1.A.3.3` (mesures de seguretat i privacitat): `#075985` (7,56:1 sobre blanc).
+A la diapositiva "Per saber-ne més", cada indicador conserva el mateix color a tots els mòduls. El filet superior utilitza la variant clara de l’indicador sobre el fons #111111. El codi i l’enunciat complet permeten identificar-lo també sense distingir els colors. La paleta dels blocs identifica els objectius de cada mòdul. Els filets de "Per saber-ne més" segueixen els codis del marc. Si un bloc treballa diversos indicadors, cadascun conserva el seu filet.
 
-* **Família 2.A - Ètica, crítica i sostenibilitat (Gamma de violetes, magentes i granats):**
-  * `2.A.1.1`: `#7E22CE`
-  * `2.A.1.2`: `#6D28D9`
-  * `2.A.1.3`: `#581C87`
-  * `2.A.2.1`: `#A21CAF`
-  * `2.A.2.2`: `#BE185D`
-  * `2.A.2.3`: `#86198F`
-  * `2.A.2.4`: `#9D174D`
-  * `2.A.3.1`: `#9333EA`
-  * `2.A.3.2`: `#C026D3`
-  * `2.A.3.4`: `#881337`
-  * `2.A.3.5`: `#701A75`
+Aquesta matriu recull els 37 indicadors de l’etapa bàsica. La columna de referència mostra l’accent sobre blanc. La darrera parella de columnes mostra la variant clara que s’aplica sobre fons fosc i el seu contrast. Els 37 filets assoleixen com a mínim un contrast de 5,46:1 sobre el fons #111111. El càlcul es basa en la luminància relativa segons les WCAG 2.2. La comprovació de la llegibilitat en projecció es fa en cada context.
 
-* **Família 3.A - Aplicació pedagògica i avaluació (Gamma de terracotes, taronges i vermells):**
-  * `3.A.1.1`: `#C2410C`
-  * `3.A.1.2`: `#EA580C`
-  * `3.A.1.3`: `#9A3412`
-  * `3.A.2.1`: `#D97706`
-  * `3.A.2.2`: `#B45309`
-  * `3.A.3.1`: `#DC2626`
-  * `3.A.3.2`: `#B91C1C`
-  * `3.A.3.3`: `#991B1B`
+#### Família 1.A. Comprensió i ús bàsic
 
-* **Família 4.A - Desenvolupament professional (Gamma de verds i olives):**
-  * `4.A.1.1`: `#15803D`
-  * `4.A.1.2`: `#047857`
-  * `4.A.1.3`: `#3F6212`
-  * `4.A.1.5`: `#166534`
-  * `4.A.2.1`: `#065F46`
-  * `4.A.2.2`: `#4D7C0F`
+| Codi | Accent de referència | Contrast sobre blanc | Filet sobre `#111111` | Contrast sobre fons fosc |
+|---|---|---:|---|---:|
+| 1.A.1.1 | `#0F766E` | 5,47:1 | `#2DD4BF` | 10,14:1 |
+| 1.A.1.2 | `#3730A3` | 9,93:1 | `#818CF8` | 6,33:1 |
+| 1.A.1.3 | `#0277B5` | 4,87:1 | `#38BDF8` | 8,81:1 |
+| 1.A.1.4 | `#1E3A8A` | 10,36:1 | `#BFDBFE` | 13,29:1 |
+| 1.A.2.1 | `#1D4ED8` | 6,70:1 | `#60A5FA` | 7,43:1 |
+| 1.A.2.2 | `#2563EB` | 5,17:1 | `#93C5FD` | 10,47:1 |
+| 1.A.2.3 | `#0369A1` | 5,93:1 | `#7DD3FC` | 11,33:1 |
+| 1.A.3.1 | `#4338CA` | 7,90:1 | `#A5B4FC` | 9,47:1 |
+| 1.A.3.2 | `#0E7490` | 5,36:1 | `#22D3EE` | 10,45:1 |
+| 1.A.3.3 | `#075985` | 7,56:1 | `#67E8F9` | 13,03:1 |
 
+#### Família 2.A. Ètica, crítica i sostenibilitat
+
+| Codi | Accent de referència | Contrast sobre blanc | Filet sobre `#111111` | Contrast sobre fons fosc |
+|---|---|---:|---|---:|
+| 2.A.1.1 | `#7E22CE` | 6,98:1 | `#C084FC` | 7,15:1 |
+| 2.A.1.2 | `#6D28D9` | 7,10:1 | `#A78BFA` | 6,94:1 |
+| 2.A.1.3 | `#581C87` | 10,88:1 | `#D8B4FE` | 10,68:1 |
+| 2.A.2.1 | `#A21CAF` | 6,32:1 | `#E879F9` | 7,67:1 |
+| 2.A.2.2 | `#BE185D` | 6,04:1 | `#F472B6` | 7,13:1 |
+| 2.A.2.3 | `#86198F` | 8,24:1 | `#F0ABFC` | 10,73:1 |
+| 2.A.2.4 | `#9D174D` | 7,88:1 | `#F9A8D4` | 10,41:1 |
+| 2.A.3.1 | `#9333EA` | 5,38:1 | `#B794F4` | 7,69:1 |
+| 2.A.3.2 | `#C026D3` | 4,71:1 | `#F5D0FE` | 13,79:1 |
+| 2.A.3.3 | `#BE123C` | 6,29:1 | `#FB7185` | 7,02:1 |
+| 2.A.3.4 | `#881337` | 9,57:1 | `#FDA4AF` | 9,99:1 |
+| 2.A.3.5 | `#701A75` | 10,03:1 | `#D946EF` | 5,46:1 |
+
+#### Família 3.A. Aplicació pedagògica i avaluació
+
+| Codi | Accent de referència | Contrast sobre blanc | Filet sobre `#111111` | Contrast sobre fons fosc |
+|---|---|---:|---|---:|
+| 3.A.1.1 | `#C2410C` | 5,18:1 | `#FB923C` | 8,34:1 |
+| 3.A.1.2 | `#EA580C` | 3,56:1 | `#FDBA74` | 11,20:1 |
+| 3.A.1.3 | `#9A3412` | 7,31:1 | `#FED7AA` | 13,95:1 |
+| 3.A.2.1 | `#D97706` | 3,19:1 | `#FBBF24` | 11,31:1 |
+| 3.A.2.2 | `#B45309` | 5,02:1 | `#FCD34D` | 13,10:1 |
+| 3.A.3.1 | `#DC2626` | 4,83:1 | `#F87171` | 6,83:1 |
+| 3.A.3.2 | `#B91C1C` | 6,47:1 | `#FCA5A5` | 9,95:1 |
+| 3.A.3.3 | `#991B1B` | 8,31:1 | `#FECACA` | 13,05:1 |
+
+#### Família 4.A. Desenvolupament professional
+
+| Codi | Accent de referència | Contrast sobre blanc | Filet sobre `#111111` | Contrast sobre fons fosc |
+|---|---|---:|---|---:|
+| 4.A.1.1 | `#15803D` | 5,02:1 | `#4ADE80` | 10,84:1 |
+| 4.A.1.2 | `#047857` | 5,48:1 | `#34D399` | 9,82:1 |
+| 4.A.1.3 | `#3F6212` | 7,08:1 | `#A3E635` | 12,52:1 |
+| 4.A.1.4 | `#115E59` | 7,58:1 | `#5EEAD4` | 12,76:1 |
+| 4.A.1.5 | `#166534` | 7,13:1 | `#86EFAC` | 13,45:1 |
+| 4.A.2.1 | `#065F46` | 7,68:1 | `#6EE7B7` | 12,39:1 |
+| 4.A.2.2 | `#4D7C0F` | 4,99:1 | `#BEF264` | 14,45:1 |
+
+Al M1, el bloc de les eines digitals treballa l’indicador 1.A.1.3, el dels models tracta l’1.A.1.1 i el dels paradigmes aborda l’1.A.1.2. L’indicador 1.A.1.4 amplia la valoració de les funcions d’IA. A la versió 4.14 s’incorporen també els accents del 2.A.3.3 al M4B i del 4.A.1.4 al M10. Els accents de navegació de cada mòdul es mantenen d’acord amb les seccions 3.4 i 16.
 
 ### 3.3. Ús accessible dels colors
 
@@ -149,7 +166,7 @@ Els colors de la secció 3.2 identifiquen indicadors; els accents de les seccion
 | Turquesa de tancament 1.A.1.1 | `#2DD4BF` | `#111111` | 10,14:1 |
 | Índigo clar de tancament 1.A.1.2 | `#818CF8` | `#111111` | 6,33:1 |
 
-S'han calculat les relacions de contrast de els 35 accents de referència de l'apartat 3.2 contra blanc. Hi ha dues excepcions que no arriben a 4,5:1: `#EA580C` (3.A.1.2, 3,56:1) i `#D97706` (3.A.2.1, 3,19:1). Es mantenen com a colors identificatius, però no s'han d'utilitzar per a text de mida normal sobre blanc ni com a fons de text blanc de mida normal. Es pot emprar text neutre d'alt contrast o una variant més fosca del mateix accent. Les variants `#C74A0A` (4,76:1) i `#B35B05` (4,76:1), respectivament, es mantenen com a variants de contrast, no com a substitucions dels codis de la paleta d'indicadors. La v4.4 adopta `#B35B05` per a l'objectiu 1 del M7. La resta d'accents locals es documenten a la secció 16. Vegeu l'apartat 15.2.
+S’ha calculat el contrast dels 37 accents de referència de l’apartat 3.2 sobre blanc. Hi ha dues excepcions que no arriben a 4,5:1: `#EA580C` (3.A.1.2, 3,56:1) i `#D97706` (3.A.2.1, 3,19:1). Es mantenen com a colors identificatius, però no s'han d'utilitzar per a text de mida normal sobre blanc ni com a fons de text blanc de mida normal. Es pot emprar text neutre d'alt contrast o una variant més fosca del mateix accent. Les variants `#C74A0A` (4,76:1) i `#B35B05` (4,76:1), respectivament, es mantenen com a variants de contrast, no com a substitucions dels codis de la paleta d'indicadors. La v4.4 adopta `#B35B05` per a l'objectiu 1 del M7. La resta d'accents locals es documenten a la secció 16. Vegeu l'apartat 15.2.
 
 
 ### 3.4. Paleta didàctica per objectius (norma v4.4)
@@ -160,7 +177,7 @@ La unitat cromàtica de navegació i composició és l'**objectiu d'aprenentatge
 - Triar dins de la gamma cromàtica de la dimensió relacionada: blaus, cian, turquesa i índigo per a 1.A; violetes, magentes i bordeus per a 2.A; ocres, taronges i vermells per a 3.A; verds, oliva i verds blavosos per a 4.A. En un mòdul amb més d'una dimensió, es poden combinar gammes segons l'objectiu (M9A i M9B). Es poden reutilitzar colors entre presentacions, però no entre objectius diferents de la mateixa presentació.
 - Si dos objectius desdoblen un indicador, assignar-los accents diferents (M7, M9A, M4B). Si un objectiu aglutina indicadors, assignar-li un sol accent (M2B, M2C, M10 i M11). No inventar nous indicadors ni canviar-ne el text per justificar un color.
 - Si un bloc contribueix a diversos objectius, adoptar un accent principal segons la funció didàctica predominant; una diapositiva concreta pot emprar l'accent d'un altre objectiu quan aquest sigui el que treballa. Al M2B i M2C els blocs es poden subdividir en explicació, modelatge i pràctica sense inventar objectius. No alternar accents per ornamentar comparatives o elements equivalents. Si no hi ha objectiu predominant, emprar neutres.
-- Portades, banc del centre i superfícies generals continuen neutres. Al tancament es mostren els indicadors amb els seus codis i variants clares de la paleta de referència, amb contrast verificat; no s'han de crear recursos duplicats per cada objectiu que comparteixi indicador. Si s'hi recuperen objectius, utilitzar-ne els accents locals amb una variant clara adequada.
+- Les portades, el banc del centre i les superfícies generals continuen en colors neutres. A "Per saber-ne més", conserveu una sola fitxa per codi encara que l’indicador es treballi en més d’un objectiu. Si s’hi recuperen objectius, distingiu-los dels indicadors i manteniu-ne l’accent local amb una variant clara adequada.
 - Cada color didàctic s'ha de comprovar sobre la superfície real. Tots els accents de la matriu 4.8 superen 4,5:1 sobre blanc (mínim calculat 6,86:1); el contrast per parelles entre accents no és una garantia de diferenciació perceptiva. Cal contrastar la projecció i les variants de visió del color; mantenir números i títols, no només el color.
 - La matriu de la secció 16 és la decisió de maquetació adoptada per a les 15 presentacions actuals. Els vincles objectiu-indicador i bloc-objectiu són interpretacions didàctiques de les fonts consultades, no una modificació del marc CDD-IA. Davant d'una revisió dels objectius, actualitzar la matriu i totes les aplicacions associades.
 
@@ -495,10 +512,14 @@ Cada bloc o subbloc de contingut acaba amb una única idea clau amb fotografia g
 - Fons blanc, text Inter 12,75 pt; capçalera i primera columna en 700, dades en 400, alineació vertical centrada. Accent de l'objectiu només a les classificacions que ho requereixen (a l'exemplar: `Obert (pesos)` en #3730A3, 700).
 - Nota de lectura `(80,537,1120,47)` en 13,5 pt #525252; font `(80,647,w,17)`. No traslladar les dades concretes del Mòdul 1 als altres mòduls.
 
-### 10.13. Tancament i recursos (43)
+### 10.13. Com es mostren els indicadors a "Per saber-ne més"
+
+A la versió 4.14, cada fitxa inclou el codi, l’enunciat literal del marc i un enllaç. Distribuïu les fitxes horitzontalment. Al M1 i al M4B hi ha quatre columnes. Al M10 hi ha dues files de tres. Els altres mòduls tenen dues o tres columnes segons els indicadors que s’hi treballen. Manteniu l’ordre de lectura d’esquerra a dreta i, si hi ha dues files, de dalt a baix. Utilitzeu la variant clara de l’apartat 3.2 per als filets. Conserveu un sol enllaç per indicador i una etiqueta breu que identifiqui el recurs, com ara "Fitxa de la XTEC". Manteniu la destinació de la presentació i comproveu que el rang actiu correspon a l’etiqueta sencera.
+
+Les mesures següents corresponen a l’exemple de tres columnes. Per a les altres distribucions, ajusteu l’amplada útil i els salts de línia a l’enunciat més llarg de cada fila.
 
 - Fons #111111. Títol `(80,56,1120,44)` en 27 pt blanc; introducció `(80,108,1120,24)` en 15 pt gris #A3A3A3.
-- Graella de tres columnes, filets de 349 × 3 px a `y=286` amb el color assignat a cada indicador al portfoli. Títols blancs a `y=311`, 15,75 pt 700, capses de 29-56 px d'alçada; cos gris alineat a `y=376` en totes tres columnes, capses de 69-112 px; enllaços blancs subratllats en 12 pt 700 alineats a `y=499`, amb capses de 23 px. Amplada de totes les capses: 349,33 px. La posició dels enllaços es recalcula segons el cos més llarg, no segons la longitud de cada columna per separat.
+- Graella de tres columnes, filets de 349 × 3 px a `y=286` amb la variant clara assignada al codi de cada indicador. Títols blancs a `y=311`, 15,75 pt 700, capses de 29-56 px d'alçada; cos gris alineat a `y=376` en totes tres columnes, capses de 69-112 px; enllaços blancs subratllats en 12 pt 700 alineats a `y=499`, amb capses de 23 px. Amplada de totes les capses: 349,33 px. La posició dels enllaços es recalcula segons el cos més llarg, no segons la longitud de cada columna per separat.
 - Filet inferior `(80,628,1120,1)` #333333; peu institucional `(80,647,213,17)` en 10,5 pt gris. Mantenir el nombre de columnes d'acord amb els indicadors reals del mòdul.
 
 ### 10.14. Matriu d'autovaloració o acord (M11, diapositiva 4)
@@ -1019,7 +1040,7 @@ Font: [presentació consultada](https://docs.google.com/presentation/d/1pImm4pMP
 
 **Matís de traçabilitat, objectiu 3:** Objectiu integrador: recupera els tres indicadors del tancament per formular una proposta de centre; no és un indicador nou ni implica aprovació institucional.
 
-La gamma violeta, magenta i bordeus manté la dimensió 2.A amb tres accents locals diferenciats; la paleta de referència dels 35 indicadors no canvia. El Banc del centre i la declaració de transparència final es tracten com a composicions transversals neutres. Les etiquetes MMM no es recoloregen segons els objectius.
+La gamma violeta, magenta i bordeus manté la dimensió 2.A amb tres accents locals diferenciats; la paleta vigent identifica els 37 indicadors bàsics amb les variants clares de l’apartat 3.2. El Banc del centre i la declaració de transparència final es tracten com a composicions transversals neutres. Les etiquetes MMM no es recoloregen segons els objectius.
 
 ---
 
@@ -1337,7 +1358,7 @@ Reserveu una columna per a les caselles. Ajusteu totes les files a la mateixa am
 
 ### Enllaços descriptius
 
-Feu servir etiquetes específiques per als recursos. A *Per saber-ne més*, manteniu el codi i el nom de l’indicador al costat de l’enllaç uniforme **Obrir pàgina de l'indicador**. Conserveu la destinació en canviar el text.
+Feu servir etiquetes específiques per als recursos. A *Per saber-ne més*, manteniu el codi i l’enunciat literal de l’indicador al costat de l’enllaç. Conserveu un sol enllaç per indicador i una etiqueta breu que identifiqui el recurs, com ara "Fitxa de la XTEC". Manteniu la destinació de la presentació i comproveu que el rang actiu correspon a l’etiqueta sencera.
 
 ### Comprovació final
 
@@ -1410,8 +1431,8 @@ Fora de *Per saber-ne més*, eviteu etiquetes repetides com "Obriu el recurs" pe
 
 - El títol descriu el contingut o la tasca. Els noms de les eines van al cos.
 - Després del separador de pràctiques hi ha dues o tres opcions autònomes de 60 minuts, una per diapositiva. Cada opció concreta el producte i el destí, la carpeta d’aprenentatge o l’estratègia digital de centre. Els materials auxiliars van fora del bloc.
-- Reserveu les línies decoratives d’accent per als indicadors de la diapositiva *Per saber-ne més*. Cada línia pren el color de l’indicador al portfoli. Els connectors i les marques de dades tenen una funció informativa.
-- A *Per saber-ne més* només hi ha un enllaç per indicador. El text és **Obrir pàgina de l'indicador**. Les fonts de recerca es citen a la diapositiva on es fan servir.
+- Reserveu les línies decoratives d’accent per als indicadors de la diapositiva *Per saber-ne més*. Cada línia pren la variant clara que correspon a l’indicador segons l’apartat 3.2. Els connectors i les marques de dades tenen una funció informativa.
+- A *Per saber-ne més*, conserveu un únic enllaç per indicador amb una etiqueta breu com "Fitxa de la XTEC". Les fonts de recerca es citen a la diapositiva on es fan servir.
 
 ### 27.5. Estructures nominals bimembres
 
@@ -1433,9 +1454,26 @@ Conserveu les enumeracions que identifiquen els continguts, com ara *Beneficis, 
 
 ## 28. Tancament dels blocs amb una idea clau
 
+La sessió comuna de la versió 4.14 tracta 44 orientacions en 51 tancaments. L’OIA-42 queda fora de l’abast acordat. Les dues ampliacions optatives del M1 i el M3 completen el registre de 53 idees. Els subblocs 2a i 2b del M3 i 3a i 3b del M11 tenen separadors i tancaments propis. Si una mateixa decisió es fonamenta en dues orientacions, citeu-ne cada passatge amb el codi, la pàgina i l’enllaç corresponents. Comproveu que el grup hagi pogut analitzar la situació abans del tancament i que la guia indiqui quina evidència cal observar.
+
 Cada bloc de contingut acaba amb **una única diapositiva d’idea clau**. Si es divideix en subblocs amb separador propi, cadascun té el seu tancament. Per exemple, el 3a acaba just abans del separador del 3b i el 3b acaba just abans del separador següent. El darrer bloc de contingut es tanca abans de les pràctiques del mòdul.
 
 Els exemples, les activitats, les votacions de retorn i les síntesis parcials van abans de la idea clau. Si hi ha dos missatges de tancament, cal integrar-los en una sola idea que el docent pugui aplicar en altres situacions. Les pràctiques autònomes, els annexos i les ampliacions queden fora del recompte.
+
+### Correspondència amb els índexs de la versió 4.14
+
+Per al M3 i el M11, aquesta distribució actualitza la numeració i els títols de les matrius anteriors. La D4 de cada presentació i la guia conserven els mateixos objectius.
+
+| Mòdul | Tram de la sessió | Bloc o subbloc | Accent | Tancament |
+|---|---|---|---|---|
+| M3 | D6-D17 | 1. Protecció de dades | #075985 | D17 |
+| M3 | D18-D27 | 2a. El risc segons la finalitat de la IA | #0E7490 | D27 |
+| M3 | D28-D33 | 2b. Condicions d’accés de l’alumnat | #0E7490 | D33 |
+| M3 | D34-D41 | 3. Revisió de materials creats amb IA | #4338CA | D41 |
+| M11 | D8-D18 | 1. Ètica i responsabilitat humana | #6D28D9 | D18 |
+| M11 | D19-D32 | 2. Transparència en l’ús de la IA | #48675F | D32 |
+| M11 | D33-D48 | 3a. Criteris compartits de centre | #881337 | D48 |
+| M11 | D49-D51 | 3b. L’acompanyament de les famílies | #881337 | D51 |
 
 ### 28.1. Fotografia i atribució
 

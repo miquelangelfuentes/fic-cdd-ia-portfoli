@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="328" viewBox="0 0 680 328" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M11 D66</title>
+<desc id="desc">Versions de la producció (git-commit-horizontal). Registre de connexions (plug). Explicació dels canvis (message-circle-check). Traça de navegació (mouse-pointer).</desc>
+<rect width="680" height="328" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3" />
+  <line x1="3" x2="9" y1="12" y2="12" />
+  <line x1="15" x2="21" y1="12" y2="12" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Versions de la producció</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">git-commit-horizontal</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5" />
+  <path d="M15 8V2" />
+  <path d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z" />
+  <path d="M9 8V2" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Registre de connexions</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">plug</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+  <path d="m9 12 2 2 4-4" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Explicació dels canvis</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">message-circle-check</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 12.586 19 19" />
+  <path d="M3.688 3.037a.497.497 0 0 0-.651.651l6.5 15.999a.501.501 0 0 0 .947-.062l1.569-6.083a2 2 0 0 1 1.448-1.479l6.124-1.579a.5.5 0 0 0 .063-.947z" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">Traça de navegació</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">mouse-pointer</text>
+</svg>

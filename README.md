@@ -4,9 +4,9 @@
 
 Obriu el [directori dels 15 mòduls](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/4.14/) per localitzar cada presentació, la guia i el ZIP de materials. El [directori de treball](4.14/README.md) explica com reprendre una revisió des d’un altre ordinador.
 
-L’[auditoria de les idees clau](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/idees-clau.html) agrupa els 49 tancaments de bloc i les dues ampliacions segons les Orientacions. El [registre en CSV](4.14/idees-clau.csv) conserva els textos anteriors, el fragment literal de cada pàgina i la decisió que es treballa a cada diapositiva.
+L’[auditoria de les idees clau](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/idees-clau.html) agrupa els 51 tancaments de bloc i les dues ampliacions. Els tancaments de la sessió comuna tracten 44 orientacions. L’OIA-42 queda fora de l’abast acordat. El [registre en CSV](4.14/idees-clau.csv) conserva els textos anteriors, el fragment literal de cada pàgina i la decisió que es treballa a cada diapositiva.
 
-- [Galeria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges.html). Les 79 fotografies d’Unsplash, les 91 captures i les 14 altres imatges es poden consultar per separat.
+- [Galeria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges.html). Les 81 fotografies d’Unsplash, les 91 captures i les 14 altres imatges es poden consultar per separat.
 - [Galeria d’icones Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html). Consulteu les 235 icones de contingut, les 8 funcionals i el registre de retirades.
 - [Guies docents](4.14/guies/README.md). El llibre d’estil s’acompanya del patró de cada mòdul, els validadors i l’[inventari de termes](4.14/guies/termes.csv).
 - [Mapa de les diapositives](4.14/diapositives.csv). L’ID natiu permet seguir els canvis de numeració. El [manifest dels ZIP](4.14/materials.json) recull els 176 fitxers dels paquets.

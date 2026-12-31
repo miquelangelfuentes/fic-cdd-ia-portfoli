@@ -70,7 +70,7 @@
   },
   "M3": {
     "nom": "M3 - Materials de la sessió 4.14.zip",
-    "diapositives": "D35 i D41-D44",
+    "diapositives": "D37 i D43-D46",
     "ús": "Dossier.html aplega el correu, el quadern i la infografia del grup.",
     "fitxers": [
       "Corregida.svg",
@@ -80,8 +80,8 @@
       "Quadern.html",
       "Inici.txt"
     ],
-    "bytes": 709527,
-    "sha256": "fec4f5ce17038d136d7faad33feb7391b274e96a45b610445f61c5828eb866c8"
+    "bytes": 709750,
+    "sha256": "f34f55964823d66254c896d9757c333142d9e0644da708f2b3a52f871dfc8980"
   },
   "M4A": {
     "nom": "M4A - Materials de la sessió 4.14.zip",
@@ -299,7 +299,7 @@
   },
   "M11": {
     "nom": "M11 - Materials de la sessió 4.14.zip",
-    "diapositives": "D6, D30, D40, D42-D43 i D58",
+    "diapositives": "D6, D30, D40, D42-D43 i D61",
     "ús": "Fitxes.docx i Fitxes.pdf reprodueixen les dues fitxes del document editable. Assistent.html conté el cas de la família.",
     "fitxers": [
       "Assistent.html",
@@ -307,7 +307,7 @@
       "Fitxes.pdf",
       "Fitxes.docx"
     ],
-    "bytes": 69946,
-    "sha256": "c3e5a63e0ffc206f8acf69604c657092745c6ae5f02e4c8a2bee1eb1f81f6dea"
+    "bytes": 69998,
+    "sha256": "bf41bf6009e24cf870ed84e6321cbf8463fa80b48188d0579647da56c137cc2c"
   }
 }

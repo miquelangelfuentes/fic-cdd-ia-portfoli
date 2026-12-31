@@ -3,7 +3,8 @@
     "titol": "Mòdul 1. Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals?",
     "orientacions": [
       "[OIA-06] Cal adquirir coneixements bàsics per fer un ús segur i responsable de la IA",
-      "[OIA-23] És recomanable alfabetitzar en IA l’alumnat menor de 14 anys"
+      "[OIA-23] És recomanable alfabetitzar en IA l’alumnat menor de 14 anys",
+      "[OIA-01] L’alumnat menor de 14 anys no hauria de fer servir la IA de propòsit general de manera autònoma"
     ],
     "indicadors": [
       "1.A.1.1 Reconeix els conceptes fonamentals de la IA i la terminologia bàsica (algoritme, xarxa neuronal, model, entrenament, inferència, aprenentatge automàtic, etc.).",
@@ -178,7 +179,8 @@
     "titol": "Mòdul 2C. Quins formats permeten interactuar amb la IA?",
     "orientacions": [
       "[OIA-30] És possible dissenyar situacions d’aprenentatge amb suport de la IA",
-      "[OIA-31] És recomanable declarar l’ús de la IA"
+      "[OIA-31] És recomanable declarar l’ús de la IA",
+      "[OIA-34] És possible ampliar l’abast i la complexitat de les tasques de l’alumnat"
     ],
     "indicadors": [
       "1.A.2.1 Utilitza eines d’IA de referència per a tasques generals com la recerca i el processament de la informació (traducció, síntesi, ampliació, redacció alternativa, anàlisi de dades, etc.).",
@@ -237,7 +239,11 @@
     "titol": "Mòdul 3. Quines garanties de seguretat i privacitat calen abans d’utilitzar una eina d’IA al centre?",
     "orientacions": [
       "[OIA-03] Cal evitar introduir dades personals pròpies o de terceres persones",
-      "[OIA-08] És recomanable desactivar les opcions d’entrenament de dades i de memòria persistent"
+      "[OIA-08] És recomanable desactivar les opcions d’entrenament de dades i de memòria persistent",
+      "[OIA-02] Autorització per a l’ús de la IA per part de l’alumnat de 14 a 18 anys",
+      "[OIA-04] Cal respectar les prohibicions d’ús de la IA",
+      "[OIA-05] Cal complir els requisits abans d’utilitzar la IA per a usos d’alt risc",
+      "[OIA-16] És necessari gestionar les autoritzacions perquè l’alumnat pugui utilitzar la IA"
     ],
     "indicadors": [
       "1.A.3.1 Coneix els riscos principals i els principis bàsics de protecció de dades i ús responsable de la IA, d’acord amb la normativa vigent i l’entorn educatiu.",
@@ -246,7 +252,8 @@
     ],
     "blocs": {
       "1. Protecció de dades": "#075985",
-      "2. Riscos i garanties d’ús": "#0E7490",
+      "2a. El risc segons la finalitat de la IA": "#0E7490",
+      "2b. Condicions d’accés de l’alumnat": "#0E7490",
       "3. Revisió de materials creats amb IA": "#4338CA"
     },
     "glossari": [
@@ -463,7 +470,9 @@
     "titol": "Mòdul 6. Com es poden cocrear amb IA recursos adequats als objectius d’aprenentatge?",
     "orientacions": [
       "[OIA-30] És possible dissenyar situacions d’aprenentatge amb suport de la IA",
-      "[OIA-32] És recomanable dissenyar activitats centrades en l’aportació personal de l’alumnat"
+      "[OIA-32] És recomanable dissenyar activitats centrades en l’aportació personal de l’alumnat",
+      "[OIA-28] Cal garantir el criteri docent en la presa de decisions educatives en l’ús de la IA amb l’alumnat",
+      "[OIA-35] És possible crear assistents educatius personalitzats"
     ],
     "indicadors": [
       "3.A.1.1 Explora, identifica i selecciona recursos digitals amb IA que s’ajusten als objectius d’aprenentatge.",
@@ -521,7 +530,9 @@
     "titol": "Mòdul 7. Com es pot personalitzar l’aprenentatge i crear recursos accessibles amb IA?",
     "orientacions": [
       "[OIA-12] Cal ser curós en l’ús de la IA en l’acompanyament a alumnat NESE",
-      "[OIA-29] Cal verificar i validar la informació generada per la IA"
+      "[OIA-29] Cal verificar i validar la informació generada per la IA",
+      "[OIA-39] Cal extremar la cautela en l’ús de la IA per a l’elaboració d’informes psicopedagògics, de reconeixement i d’orientació",
+      "[OIA-41] Cal seguir el criteri pedagògic del docent referent en l’ús de la IA"
     ],
     "indicadors": [
       "3.A.2.1 Comprèn els avantatges i les limitacions d’integrar la IA per a l’aprenentatge personalitzat.",
@@ -578,7 +589,9 @@
     "titol": "Mòdul 8. Com es poden dissenyar instruments d'avaluació amb suport d'IA?",
     "orientacions": [
       "[OIA-37] Es considera d’alt risc avaluar tasques amb IA",
-      "[OIA-38] Es desaconsella l’ús dels detectors de contingut generat amb IA"
+      "[OIA-38] Es desaconsella l’ús dels detectors de contingut generat amb IA",
+      "[OIA-33] Cal establir condicions per a un aprenentatge profund en un context d’IA",
+      "[OIA-36] És recomanable desplaçar el focus de l’avaluació del producte a la del procés"
     ],
     "indicadors": [
       "3.A.3.1 Incorpora la IA com a suport per dissenyar instruments d’avaluació.",
@@ -636,7 +649,8 @@
     "titol": "Mòdul 9A. Com es pot utilitzar la IA per gestionar la informació docent sense perdre criteri professional?",
     "orientacions": [
       "[OIA-24] És possible optimitzar tasques docents amb el suport de la IA",
-      "[OIA-29] Cal verificar i validar la informació generada per la IA"
+      "[OIA-29] Cal verificar i validar la informació generada per la IA",
+      "[OIA-18] És possible analitzar grans volums d’informació per a la presa de decisions informada amb el suport de la IA"
     ],
     "indicadors": [
       "1.A.2.1 Utilitza eines d’IA de referència per a tasques generals com la recerca i el processament de la informació (traducció, síntesi, ampliació, redacció alternativa, anàlisi de dades, etc.).",
@@ -693,7 +707,8 @@
     "titol": "Mòdul 9B. Com es valoren els riscos i els límits dels agents d’IA en la gestió docent?",
     "orientacions": [
       "[OIA-10] Cal evitar fer ús de la IA agentiva",
-      "[OIA-17] És possible automatitzar i agilitzar processos administratius i de gestió als centres educatius amb el suport de la IA"
+      "[OIA-17] És possible automatitzar i agilitzar processos administratius i de gestió als centres educatius amb el suport de la IA",
+      "[OIA-43] Cal garantir la protecció de les dades personals en les tasques administratives assistides per IA"
     ],
     "indicadors": [
       "1.A.2.1 Utilitza eines d’IA de referència per a tasques generals com la recerca i el processament de la informació (traducció, síntesi, ampliació, redacció alternativa, anàlisi de dades, etc.).",
@@ -751,7 +766,9 @@
     "titol": "Mòdul 10. Com pot la IA contribuir al desenvolupament continu de la competència digital docent?",
     "orientacions": [
       "[OIA-20] Cal disposar d’un pla formatiu per al claustre",
-      "[OIA-26] És necessari comprometre’s amb la formació contínua"
+      "[OIA-26] És necessari comprometre’s amb la formació contínua",
+      "[OIA-14] És recomanable fer una diagnosi de competència digital docent en IA del claustre",
+      "[OIA-40] És convenient dinamitzar l’alfabetització en IA del territori"
     ],
     "indicadors": [
       "4.A.1.1 Planifica el seu propi itinerari de formació en competència digital en IA.",
@@ -810,7 +827,10 @@
     "titol": "Mòdul 11. Com es poden establir criteris d'ús de la IA al centre educatiu per garantir la transparència i la responsabilitat de docents i alumnat?",
     "orientacions": [
       "[OIA-15] És recomanable fer un marc d’ús responsable de la IA",
-      "[OIA-31] És recomanable declarar l’ús de la IA"
+      "[OIA-31] És recomanable declarar l’ús de la IA",
+      "[OIA-19] És possible crear xatbots d’informació de centre",
+      "[OIA-44] Cal promoure la corresponsabilitat entre les famílies en l’acompanyament de l’ús de la IA en l’àmbit domèstic",
+      "[OIA-45] És recomanable afavorir l’alfabetització de les famílies en intel·ligència artificial"
     ],
     "indicadors": [
       "2.A.1.3 Comprèn què és la rendició de comptes, amb responsables humans identificats en totes les fases de disseny, aplicació i explotació de la IA.",
@@ -821,7 +841,8 @@
     "blocs": {
       "1. Ètica i responsabilitat humana": "#6D28D9",
       "2. Transparència en l’ús de la IA": "#48675F",
-      "3. Criteris compartits de centre": "#881337"
+      "3a. Criteris compartits de centre": "#881337",
+      "3b. L’acompanyament de les famílies": "#881337"
     },
     "glossari": [
       "6. Glossari",
@@ -861,6 +882,7 @@
       "39ec6fee8fe6dae3202681a4c5ddcf35a08a44985017efc69c11bf05f949f15e",
       "ea116a3434afe0ffe39e5aa83a548bc1dccff46da7552ef4af5bcd2415709321",
       "6ce50b29399b08766236f0d51e6187064bebade315c21a0342e72a3bcf298777"
-    ]
+    ],
+    "segments": 9
   }
 }

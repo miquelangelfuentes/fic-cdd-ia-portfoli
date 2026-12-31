@@ -87,7 +87,9 @@ Obriu amb "Coneixements previs". Reproduïu, en el mateix ordre, els blocs de l�
 
 Per als trams d’una sola diapositiva, escriviu "Diapositiva 45". Per als altres, feu servir el guionet, com a "Diapositives 42-44". Verifiqueu que els trams siguin consecutius i sumin 120 minuts. Al M11, el tancament inclou la selecció de materials per a la carpeta i el centre.
 
-Deixeu en negre el número, el punt i l’espai. Apliqueu el color d’accent només al nom del bloc. Els textos generals, els minuts, les referències, els enllaços, les pràctiques i els encapçalaments comuns van en blanc i negre.
+Cada subbloc amb separador propi té un tancament. Conserveu al guió i a l’índex les subdivisions 2a i 2b del M3 i 3a i 3b del M11. El M11 té nou segments. La resta de guies en tenen vuit.
+
+Deixeu en negre el número, la lletra del subbloc si n’hi ha, el punt i l’espai. Apliqueu el color d’accent només al nom del bloc. Els textos generals, els minuts, les referències, els enllaços, les pràctiques i els encapçalaments comuns van en blanc i negre.
 
 ## 5. Pràctiques del mòdul (1 hora)
 
@@ -127,7 +129,8 @@ Les referències segueixen els títols dels índexs de la versió 4.14. El bloc 
 | M2C | 3. Resultats visuals i sonors | #3730A3 |
 | M2C | 4. Recursos web interactius | #3730A3 |
 | M3 | 1. Protecció de dades | #075985 |
-| M3 | 2. Riscos i garanties d’ús | #0E7490 |
+| M3 | 2a. El risc segons la finalitat de la IA | #0E7490 |
+| M3 | 2b. Condicions d’accés de l’alumnat | #0E7490 |
 | M3 | 3. Revisió de materials creats amb IA | #4338CA |
 | M4A | 1. La delegació cognitiva | #6D28D9 |
 | M4A | 2. Els interessos comercials | #A21CAF |
@@ -158,4 +161,5 @@ Les referències segueixen els títols dels índexs de la versió 4.14. El bloc 
 | M10 | 3. Aprenentatge professional en xarxa | #0E7C80 |
 | M11 | 1. Ètica i responsabilitat humana | #6D28D9 |
 | M11 | 2. Transparència en l’ús de la IA | #48675F |
-| M11 | 3. Criteris compartits de centre | #881337 |
+| M11 | 3a. Criteris compartits de centre | #881337 |
+| M11 | 3b. L’acompanyament de les famílies | #881337 |

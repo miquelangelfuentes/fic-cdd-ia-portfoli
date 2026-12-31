@@ -239,7 +239,9 @@ main.wrap{max-width:1180px}.module-nav{margin:1.6rem 0 2rem;padding:.8rem 0;bord
 <label for="bgm-duck">Volum sota la veu (<span id="bgm-duck-out">10 %</span>)<input id="bgm-duck" type="range" min="0" max="35" step="1" value="10"></label>
 <label for="bgm-fade-in">Durada del fade-in (<span id="bgm-fi-out">1,5 s</span>)<input id="bgm-fade-in" type="range" min="0.5" max="4.0" step="0.5" value="1.5"></label>
 <label for="bgm-fade-out">Durada del fade-out (<span id="bgm-fo-out">2,5 s</span>)<input id="bgm-fade-out" type="range" min="0.5" max="5.0" step="0.5" value="2.5"></label>
-<div class="bgm-controls"><button type="button" class="primary" id="bgm-test">Reprodueix la prova combinada</button><button type="button" id="bgm-stop">Atura amb fade-out</button></div>
+<label for="bgm-intro-sec">Intro sense veu (<span id="bgm-in-out">3,0 s</span>)<input id="bgm-intro-sec" type="range" min="0" max="10" step="0.5" value="3.0"></label>
+<label for="bgm-outro-sec">Outro sense veu (<span id="bgm-out-out">4,0 s</span>)<input id="bgm-outro-sec" type="range" min="0" max="10" step="0.5" value="4.0"></label>
+<div class="bgm-controls"><button type="button" class="primary" id="bgm-test">Reprodueix la prova combinada</button><button type="button" id="bgm-test-end">Prova el final (8 s + outro)</button><button type="button" id="bgm-stop">Atura amb fade-out</button></div>
 <p class="bgm-status" id="bgm-status" aria-live="polite">Seleccioneu una música de fons per activar la prova combinada.</p>
 <audio id="bgm-player" loop preload="none"></audio>
 </div>
@@ -352,11 +354,16 @@ const baseIn=document.getElementById("bgm-base");
 const duckIn=document.getElementById("bgm-duck");
 const fiIn=document.getElementById("bgm-fade-in");
 const foIn=document.getElementById("bgm-fade-out");
+const introIn=document.getElementById("bgm-intro-sec");
+const outroIn=document.getElementById("bgm-outro-sec");
 const baseOut=document.getElementById("bgm-base-out");
 const duckOut=document.getElementById("bgm-duck-out");
 const fiOut=document.getElementById("bgm-fi-out");
 const foOut=document.getElementById("bgm-fo-out");
+const introOut=document.getElementById("bgm-in-out");
+const outroOut=document.getElementById("bgm-out-out");
 const testBtn=document.getElementById("bgm-test");
+const testEndBtn=document.getElementById("bgm-test-end");
 const stopBtn=document.getElementById("bgm-stop");
 const statusEl=document.getElementById("bgm-status");
 const bgmPlayer=document.getElementById("bgm-player");
@@ -373,6 +380,8 @@ const baseVol=()=>Number(baseIn.value)/100;
 const duckVol=()=>Math.min(Number(duckIn.value)/100,baseVol());
 const fiSec=()=>Number(fiIn.value);
 const foSec=()=>Number(foIn.value);
+const introSec=()=>Number(introIn.value);
+const outroSec=()=>Number(outroIn.value);
 const setStatus=t=>{statusEl.textContent=t};
 
 function syncLabels(){
@@ -380,8 +389,10 @@ function syncLabels(){
   duckOut.textContent=duckIn.value+" %";
   fiOut.textContent=fmtSec(fiIn.value);
   foOut.textContent=fmtSec(foIn.value);
+  introOut.textContent=fmtSec(introIn.value);
+  outroOut.textContent=fmtSec(outroIn.value);
 }
-[baseIn,duckIn,fiIn,foIn].forEach(el=>el.addEventListener("input",()=>{
+[baseIn,duckIn,fiIn,foIn,introIn,outroIn].forEach(el=>el.addEventListener("input",()=>{
   syncLabels();
   if(!bgmGain||!ctx||phase==="idle"||phase==="fading-out")return;
   if(phase==="intro"||phase==="outro")bgmGain.gain.setTargetAtTime(baseVol(),ctx.currentTime,0.08);
@@ -437,11 +448,11 @@ function stopPreviews(except){
   previews.forEach(p=>{if(p!==except&&!p.paused)p.pause()});
 }
 
-function fadeOutBed(label){
+function fadeOutBed(label,customDur){
   clearTimers();
   if(rafId){cancelAnimationFrame(rafId);rafId=0}
   phase="fading-out";
-  const dur=foSec();
+  const dur=typeof customDur==="number"?customDur:foSec();
   if(bgmPlayer.paused){phase="idle";if(label)setStatus(label);return}
   setStatus(label||"Fade-out final de la música.");
   if(bgmGain&&ctx){
@@ -463,18 +474,25 @@ function fadeOutBed(label){
   }
 }
 
-function startBedWithFadeIn(targetVoice){
+function startBedWithFadeIn(targetVoice,customFadeIn,startGain){
   if(!bedSel.value)return;
   stopPreviews();
   setBedSrc(bedSel.value);
   const hasWA=ensureAudio(targetVoice);
   clearTimers();
+  const fi=typeof customFadeIn==="number"?customFadeIn:fiSec();
+  const target=typeof startGain==="number"?startGain:baseVol();
   if(hasWA){
     const now=ctx.currentTime;
     bgmGain.gain.cancelScheduledValues(now);
-    bgmGain.gain.setValueAtTime(0.0001,now);
-    bgmGain.gain.linearRampToValueAtTime(baseVol(),now+fiSec());
-    fadeInEnd=performance.now()+fiSec()*1000;
+    if(fi>0){
+      bgmGain.gain.setValueAtTime(0.0001,now);
+      bgmGain.gain.linearRampToValueAtTime(target,now+fi);
+      fadeInEnd=performance.now()+fi*1000;
+    }else{
+      bgmGain.gain.setValueAtTime(target,now);
+      fadeInEnd=performance.now();
+    }
   }else{
     bgmPlayer.volume=baseVol();
   }
@@ -526,15 +544,21 @@ function startCombined(mod){
   isSpeaking=false;
   lastSpeechTs=0;
   phase="intro";
-  startBedWithFadeIn(v);
-  const introDelay=Math.round(Math.min(1200,fiSec()*800));
-  setStatus("Fade-in de la música abans de la locució "+mod+".");
+  const iSec=introSec();
+  const fi=iSec>0?Math.min(fiSec(),iSec):0;
+  startBedWithFadeIn(v,fi,iSec>0?baseVol():duckVol());
+  if(iSec<=0){
+    phase="duck";
+    v.play().catch(()=>{});
+    return;
+  }
+  setStatus("Intro sense veu ("+fmtSec(iSec)+") abans de la locució "+mod+".");
   introTimer=setTimeout(()=>{
     introTimer=0;
     if(activeVoice!==v)return;
     phase="duck";
     v.play().catch(()=>{});
-  },introDelay);
+  },Math.round(iSec*1000));
 }
 
 voices.forEach(v=>{
@@ -567,12 +591,15 @@ voices.forEach(v=>{
     if(rafId){cancelAnimationFrame(rafId);rafId=0}
     if(bgmPlayer.paused||!bedSel.value){phase="idle";return}
     phase="outro";
-    if(bgmGain&&ctx)bgmGain.gain.setTargetAtTime(baseVol(),ctx.currentTime,0.3);
-    setStatus("Tancament musical abans del fade-out final.");
+    const oSec=outroSec();
+    const fadeDur=oSec>0?Math.min(foSec(),oSec):foSec();
+    const holdMs=Math.round(Math.max(0,oSec-fadeDur)*1000);
+    if(bgmGain&&ctx)bgmGain.gain.setTargetAtTime(baseVol(),ctx.currentTime,0.28);
+    setStatus("Outro sense veu ("+fmtSec(oSec)+") amb fade-out final.");
     outroTimer=setTimeout(()=>{
       outroTimer=0;
-      fadeOutBed("Fade-out final de la música.");
-    },800);
+      fadeOutBed("Fade-out final de la música.",fadeDur);
+    },holdMs);
   });
 });
 
@@ -598,7 +625,33 @@ bedSel.addEventListener("change",()=>{
   setStatus("Música seleccionada: "+name+". Premeu Reprodueix la prova combinada o qualsevol locució.");
 });
 
+function startEndPreview(mod){
+  if(!bedSel.value){
+    setStatus("Seleccioneu una música de fons per provar el final amb outro.");
+    bedSel.focus();
+    return;
+  }
+  const v=voices.find(a=>a.dataset.mod===mod);
+  if(!v)return;
+  clearTimers();
+  stopPreviews();
+  voices.forEach(a=>{if(a!==v&&!a.paused)a.pause()});
+  const launch=()=>{
+    const dur=Number.isFinite(v.duration)&&v.duration>0?v.duration:90;
+    v.currentTime=Math.max(0,dur-8);
+    activeVoice=v;
+    isSpeaking=true;
+    lastSpeechTs=performance.now();
+    startBedWithFadeIn(v,0.4,duckVol());
+    phase="duck";
+    setStatus("Provant els últims 8 s de "+mod+" amb outro de "+fmtSec(outroSec())+".");
+    v.play().catch(()=>{});
+  };
+  if(v.readyState>=1){launch()}else{v.addEventListener("loadedmetadata",launch,{once:true});v.load()}
+}
+
 testBtn.addEventListener("click",()=>startCombined(modSel.value));
+testEndBtn.addEventListener("click",()=>startEndPreview(modSel.value));
 
 stopBtn.addEventListener("click",()=>{
   clearTimers();

@@ -21,3 +21,26 @@ Quinze guions, del M1 al M11, incloses les subdivisions. Textos revisats editori
 | M9B | [Com es valoren els riscos i els límits dels agents d'intel·ligència artificial en la gestió docent?](M9B-guio.md) | [Escolta M9B](audio/M9B-audio.mp3) | 1 min 34 s |
 | M10 | [Com pot la intel·ligència artificial contribuir al desenvolupament continu de la competència digital docent?](M10-guio.md) | [Escolta M10](audio/M10-audio.mp3) | 1 min 36 s |
 | M11 | [Com es poden establir criteris d'ús de la intel·ligència artificial al centre educatiu per garantir la transparència i la responsabilitat de docents i alumnat?](M11-guio.md) | [Escolta M11](audio/M11-audio.mp3) | 1 min 36 s |
+
+## Candidates a música de fons
+
+Setze peces instrumentals originals de Silent Partner (`320 kbps` MP3) per provar l'acompanyament musical dels vídeos amb autoducking, fade-in i fade-out a la pàgina dels guions.
+
+| Peça | Autor | Àudio | Durada | Mida |
+|---|---|---|---|---|
+| Blue Skies | Silent Partner | [Escolta Blue Skies](bgm/silent-partner-blue-skies.mp3) | 2 min 44 s | 6,24 MB |
+| Close My Mouth | Silent Partner | [Escolta Close My Mouth](bgm/silent-partner-close-my-mouth.mp3) | 2 min 20 s | 5,33 MB |
+| Heartland | Silent Partner | [Escolta Heartland](bgm/silent-partner-heartland.mp3) | 2 min 34 s | 5,89 MB |
+| Hit My Soul | Silent Partner | [Escolta Hit My Soul](bgm/silent-partner-hit-my-soul.mp3) | 2 min 11 s | 5,00 MB |
+| Jack in the Box | Silent Partner | [Escolta Jack in the Box](bgm/silent-partner-jack-in-the-box.mp3) | 1 min 59 s | 4,55 MB |
+| Lake Eerie | Silent Partner | [Escolta Lake Eerie](bgm/silent-partner-lake-eerie.mp3) | 2 min 01 s | 4,61 MB |
+| Lunar Landing | Silent Partner | [Escolta Lunar Landing](bgm/silent-partner-lunar-landing.mp3) | 3 min 59 s | 9,12 MB |
+| Making Rounds | Silent Partner | [Escolta Making Rounds](bgm/silent-partner-making-rounds.mp3) | 1 min 54 s | 4,36 MB |
+| Parasail | Silent Partner | [Escolta Parasail](bgm/silent-partner-parasail.mp3) | 3 min 04 s | 7,03 MB |
+| Runaways | Silent Partner | [Escolta Runaways](bgm/silent-partner-runaways.mp3) | 3 min 05 s | 7,06 MB |
+| Scrapbook | Silent Partner | [Escolta Scrapbook](bgm/silent-partner-scrapbook.mp3) | 3 min 05 s | 7,04 MB |
+| Seasonal | Silent Partner | [Escolta Seasonal](bgm/silent-partner-seasonal.mp3) | 2 min 19 s | 5,30 MB |
+| The Engagement | Silent Partner | [Escolta The Engagement](bgm/silent-partner-the-engagement.mp3) | 2 min 26 s | 5,59 MB |
+| Weekend In The City | Silent Partner | [Escolta Weekend In The City](bgm/silent-partner-weekend-in-the-city.mp3) | 2 min 43 s | 6,23 MB |
+| Wise | Silent Partner | [Escolta Wise](bgm/silent-partner-wise.mp3) | 2 min 30 s | 5,72 MB |
+| Yard Sale | Silent Partner | [Escolta Yard Sale](bgm/silent-partner-yard-sale.mp3) | 2 min 24 s | 5,50 MB |

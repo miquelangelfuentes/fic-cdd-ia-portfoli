@@ -162,24 +162,26 @@ Treball autònom de 60 min. Deseu a la carpeta d’aprenentatge l’informe revi
 
 ## M9B
 
-**Pregunta inicial.** Un equip vol obtenir còpies de trenta documents amb noms descriptius. Quines decisions corresponen al docent en cada modalitat? Treballeu només amb el cas fictici, sense activar agents ni connectar comptes.
+[Presentació 4.14](https://docs.google.com/presentation/d/1cXTMUvGUrR5aGwSrvdUlAJKc0k0JUIhgQaWSzV1SRtM/edit) i [guia docent](https://docs.google.com/document/d/1GCiRS6ey_delTDd_ngyXH3AbVxxS1jZjHSjn8OidN7o/edit). Referència de recuperació: [M9B 4.13, preservada](https://docs.google.com/presentation/d/1O5JzflPh06d6StwGcitdy0GfmMI1f7vkwHZuam444Aw/edit) i [M9 anterior al desdoblament](https://docs.google.com/presentation/d/1aR4IC7kGhFfB1KnSpz9wMg12dRWIP9HivsZGXvi4lfU/edit).
 
-| Modalitat | Què fa l’eina? | Què comprova el docent? |
-|---|---|---|
-| Assistent | Proposa noms en una resposta de text. | Contrasta les propostes amb els documents. |
-| Regla fixa | Aplica una convenció definida prèviament. | Revisa la selecció, les excepcions i les coincidències de noms. |
-| Agent simulat | Proposa una seqüència i pot requerir permisos per executar-la. | Decideix què pot llegir, on podria escriure i en quin moment s’hauria d’aturar. |
+### Condicions de la prova
 
-### Pràctica individual de 60 minuts
+L’OIA-10 indica que cal evitar l’ús de la IA agentiva. La proposta formativa no constitueix una excepció reconeguda per les Orientacions. Si l’organització autoritza expressament una prova, cal comprovar que l’entorn està tècnicament aïllat, sense dades personals, sense accés a fitxers o serveis del centre i amb autorització humana de cada ordre. No utilitzeu els modes automàtics ni Turbo. Si algun control no es pot garantir, manteniu l’anàlisi dels casos i les mostres del ZIP sense executar agents. Una indicació no substitueix els controls tècnics d’accés.
 
-Escolliu l’auditoria d’un cas o el redisseny d’un procés. En tots dos itineraris feu explícits el resultat esperat, l’accés mínim, un criteri d’aturada i la manera de verificar la recuperació.
+### Exploracions pràctiques
 
-1. **Necessitat.** Justifiqueu per què caldria delegar la tasca. Què es podria resoldre amb una regla fixa?
-2. **Abast.** Distingiu la lectura dels documents, la proposta de noms i la creació de còpies. Manteniu els originals fora de les operacions d’escriptura.
-3. **Incidència.** Dues còpies tindrien el mateix nom. Abans de veure el model de resposta, trieu si cal continuar, aturar o demanar una decisió. Indiqueu quina evidència us faria canviar d’opinió.
-4. **Decisió.** Justifiqueu l’alternativa. Expliqueu com comprovaríeu que els originals es mantenen intactes i que cada còpia té un origen identificable. Incloeu el cost de supervisió i una habilitat que voleu continuar exercint.
+Obriu només una còpia del cas fictici en un projecte local d’Antigravity. No instal·leu programes durant les operacions ni connecteu serveis externs. Manteniu els originals i les mostres protegits, i deseu els fitxers nous en una carpeta `sortida-prova` separada. Abans d’autoritzar cada ordre, comproveu-ne l’abast. Si no es pot garantir que l’ordre es limita al cas, atureu-la.
 
-**Proposta per a la posada en comú.** Intercanvieu les decisions. Canvieu una sola condició del cas, per exemple, la carpeta de destinació passa a ser compartida. Reviseu l’autorització i expliqueu què ha canviat. La simulació permet observar el raonament sobre riscos. Si l’M9B es cursa de manera independent, per recollir també evidència directa de l’1.A.2.1 es pot demanar a una eina autoritzada que sintetitzi el registre fictici de la prova i contrastar-lo amb l’original, sense accés a fitxers reals.
+1. **D22–D29. Dades i visualitzador.** Demaneu un pla per crear un full de 20 respostes fictícies a 8–10 preguntes i un solucionari. Reviseu-lo abans d’autoritzar la creació. Podeu partir de les dades del ZIP, `01-Prova/Resultats.xlsx`. Demaneu un visualitzador HTML i comproveu-ne els percentatges amb un càlcul independent. En l’exemple, 12 encerts de 20 donen el 60 % i 12 de 16 el 75 %.
+2. **D34–D35. Noms descriptius.** A `02-Documents`, demaneu una taula amb el nom original i el nom proposat de cada PDF triat. Reviseu els conflictes abans d’autoritzar les còpies. No sobreescriviu els fitxers existents. Conserveu un registre de correspondències i comproveu-lo fitxer per fitxer.
+3. **D36–D41 i D46–D53. Documents i imatges.** Trieu un cas de `03-Casos`. Utilitzeu la indicació de la diapositiva corresponent. Verifiqueu el resultat i compareu-lo amb una alternativa manual o basada en regles fixes.
+
+### Pràctica individual (60 minuts)
+
+- **[Opció 1. Visualitzador de resultats](practiques.html#M9B-D43).** Trieu una prova fictícia amb solucionari, reviseu el pla i els permisos. Genereu el recurs si s’autoritza o auditeu el de mostra. Refeu els càlculs, documenteu les discrepàncies i justifiqueu l’alternativa.
+- **[Opció 2. Documents a partir d’una plantilla](practiques.html#M9B-D44).** Prepareu una plantilla i un full de dades fictícies. Demaneu un document per fila, reviseu el pla i autoritzeu només les còpies si es compleixen les condicions. Contrasteu els resultats amb les dades i la plantilla o analitzeu el pla. Compareu el temps i la càrrega de revisió amb un procediment per regles fixes.
+
+Deseu les evidències a la carpeta d’aprenentatge personal. Distingiu les operacions executades de les previstes i declareu la contribució de la IA. La prova no acredita que el procés sigui adequat per a la gestió real del centre.
 
 ## Com valorar les evidències
 

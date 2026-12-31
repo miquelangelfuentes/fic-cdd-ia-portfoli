@@ -1,6 +1,6 @@
 1
 00:00:02,000 --> 00:00:03,077
-Mòdul u.
+Mòdul 1.
 
 2
 00:00:03,160 --> 00:00:05,808
@@ -97,7 +97,7 @@ com es poden treballar aquests conceptes
 
 21
 00:01:17,050 --> 00:01:19,779
-amb l'alumnat menor de catorze anys.
+amb l'alumnat menor de 14 anys.
 
 22
 00:01:19,862 --> 00:01:21,157

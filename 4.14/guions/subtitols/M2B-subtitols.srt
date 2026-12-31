@@ -1,6 +1,6 @@
 1
 00:00:02,000 --> 00:00:03,498
-Mòdul dos B.
+Mòdul 2B.
 
 2
 00:00:03,581 --> 00:00:06,640
@@ -97,43 +97,43 @@ autoritzades no han de contenir
 dades personals ni confidencials.
 
 22
-00:01:09,032 --> 00:01:10,150
+00:01:09,077 --> 00:01:10,195
 També es treballarà
 
 23
-00:01:10,233 --> 00:01:12,704
+00:01:10,278 --> 00:01:12,749
 el mode d'aprenentatge guiat,
 que el centre
 
 24
-00:01:12,787 --> 00:01:16,611
+00:01:12,832 --> 00:01:15,715
 ha de configurar per defecte,
-si l'eina ho permet, per a l'alumnat
+si l'eina ho permet,
 
 25
-00:01:16,694 --> 00:01:19,753
-a partir dels catorze anys,
+00:01:15,798 --> 00:01:19,504
+per a l'alumnat a partir dels 14 anys,
 amb autorització familiar
 
 26
-00:01:19,836 --> 00:01:21,542
+00:01:19,587 --> 00:01:21,293
 en el cas dels menors d'edat.
 
 27
-00:01:21,625 --> 00:01:25,684
+00:01:21,376 --> 00:01:25,435
 Les pistes que ofereix l'assistent
 han de deixar marge perquè l'alumne
 
 28
-00:01:25,767 --> 00:01:30,428
+00:01:25,518 --> 00:01:30,359
 decideixi com continuar i pugui aplicar
 després el raonament sense ajuda.
 
 29
-00:01:30,511 --> 00:01:33,394
+00:01:30,442 --> 00:01:33,325
 Cada funció s'ha de triar
 d'acord amb la finalitat
 
 30
-00:01:33,477 --> 00:01:35,183
+00:01:33,408 --> 00:01:35,228
 educativa que es vol assolir.

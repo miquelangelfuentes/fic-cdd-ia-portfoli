@@ -1,15 +1,15 @@
 Mòdul nou B. Com es valoren els riscos i els límits dels agents d'intel·ligència artificial en la gestió docent?
 
-En aquest mòdul, s'analitzarà què canvia quan una eina d'intel·ligència artificial pot actuar sobre documents o dades per resoldre una tasca docent.
+En aquest mòdul, s'analitzarà què implica delegar tasques de gestió docent en un sistema d'intel·ligència artificial que pot actuar sobre documents o dades.
 
-Un assistent pot suggerir un canvi que el docent revisa abans d'aplicar-lo. Un agent pot executar aquest canvi i determinar com continuar en funció del resultat. En una automatització convencional, les operacions segueixen regles definides prèviament.
+Un assistent de conversa pot suggerir un canvi perquè el docent decideixi si l'aplica. Un agent pot efectuar-lo i determinar quina operació farà a continuació. Les automatitzacions convencionals segueixen regles preestablertes.
 
-La intel·ligència artificial pot facilitar les tasques administratives sota supervisió humana. Es treballarà com delimitar els permisos de l'agent perquè només pugui accedir a les dades necessàries per a la tasca. Cal evitar introduir dades personals en eines d'intel·ligència artificial de propòsit general.
+La intel·ligència artificial pot facilitar les tasques administratives sota supervisió humana. S'examinarà com limitar els permisos d'un agent a les operacions i les dades necessàries per a la tasca. Cal mantenir les dades personals fora de les eines d'intel·ligència artificial de propòsit general.
 
-La descripció que fa un agent de les seves operacions no acredita que les hagi executat correctament. Per comprovar-ho, cal contrastar els resultats amb les dades originals i verificar els canvis sense dependre del mateix agent.
+La descripció que fa un agent de les seves operacions no acredita que les hagi executat correctament. Cal contrastar els resultats amb les dades originals i comprovar els canvis per un procediment independent.
 
 Un agent pot encadenar accions a partir d'una decisió errònia, fins i tot amb permisos restringits. Per això, es desaconsella l'ús de la intel·ligència artificial agentiva en entorns educatius.
 
-Amb finalitat formativa, només es faran proves amb Antigravity si estan expressament autoritzades i es disposa d'un entorn tècnicament aïllat amb dades fictícies. En cas contrari, s'analitzaran els casos sense executar-los.
+Per estudiar aquests riscos, només es faran proves amb Antigravity si estan expressament autoritzades i es disposa d'un entorn tècnicament aïllat amb dades fictícies. En cas contrari, s'analitzaran els casos sense executar-los.
 
-Es valorarà si un procediment manual o una automatització convencional permet resoldre la mateixa tasca amb menys risc i sota control docent.
+Es valorarà si la mateixa tasca es pot resoldre manualment o amb una automatització convencional, amb menys risc i sota control docent.

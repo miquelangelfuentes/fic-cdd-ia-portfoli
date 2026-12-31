@@ -39,3 +39,8 @@ Consulta el [directori de treball](4.14/README.md) i el [llibre d’estil 4.14](
 Abans d’afegir una icona, consulta l’[auditoria de Lucide](seguiment/ICONES-LUCIDE.md) i el registre de baixes. No utilitzis estrelles ni espurnes, incloses les variants de sparkles. L’única excepció és user-star, ja assignada a M9A D6. Comprova els traçats i els textos alternatius a Google Slides.
 
 El repositori és públic. Mantén fora del repositori les exportacions natives amb notes, URL temporals, permisos, dades personals i còpies de treball. Contrasta els canvis amb el directori dels fitxers vigents abans de publicar-los.
+
+
+## Vídeos d’idees clau
+
+Per a treball audiovisual amb Codex, aplica el [flux específic de vídeo](FLUX_TREBALL_VIDEOS.md). Conserva els materials originals, centra cada vídeo en les idees clau vigents i no iniciïs la producció en massa abans de l’aprovació humana de la veu i del pilot. No contractis serveis ni utilitzis Remotion. Registra les verificacions i els bloquejos reals.

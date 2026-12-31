@@ -215,3 +215,8 @@ La revisió manual del M10 és l'exemplar definitiu de la variant B. S'elimina e
 Geometria nativa mesurada en el llenç de referència de 1280 × 720 px: x de la icona 84,776; x de la capsa del nom 152,776; x de la capsa de descripció 509,776. Eix vertical de la primera fila 181,254 px, amb pas de 62 px; capses de text de 40 px d'alçada, amplades de 345,008 i 694,992 px i alineació vertical centrada. Els set filets comencen a x=84,776, tenen amplada de 1120 px i gruix nominal d'1 px. El títol i la numeració es mantenen. Fons #F3F3F3, icones de 34,56 px (25,92 pt) i tipografia Inter sense canvis. Revisió nativa `krBc-AAvfNOgOA`, amb els tres textos alternatius harmonitzats. No es modifica el contingut visible de l'exemplar manual. La mostra SVG, el pack i la representació HTML reprodueixen la revisió vigent; la variant A continua sent històrica.
 
 [Revisió Deslop UI i fonts SVG](seguiment/DESLOP-UI.md)
+
+
+## Vídeos educatius d’idees clau
+
+[Flux de producció audiovisual amb Codex](FLUX_TREBALL_VIDEOS.md). Protocol per a quinze vídeos de 100–120 segons, amb narració femenina en català, SVG i fotografies d’Unsplash sense cares. Fase inicial: prova de veu i pilot M1; els vídeos encara no s’han produït.

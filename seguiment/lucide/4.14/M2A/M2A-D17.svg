@@ -1,63 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="264" viewBox="0 0 520 264"><rect width="100%" height="100%" fill="white"/><svg x="18" y="21"
-  xmlns="http://www.w3.org/2000/svg"
-  width="36"
-  height="36"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="#3730A3"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M13 21h8" />
-  <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" />
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="252" viewBox="0 0 680 252" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M2A D17</title>
+<desc id="desc">Reformular un text (pencil-line). Explorar alternatives (shuffle). Verificar un fet (book-search).</desc>
+<rect width="680" height="252" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 21h8" />
+  <path d="m15 5 4 4" />
+  <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Reformular un text</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">pencil-line</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 14 4 4-4 4" />
+  <path d="m18 2 4 4-4 4" />
+  <path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22" />
+  <path d="M2 6h1.972a4 4 0 0 1 3.6 2.2" />
+  <path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Explorar alternatives</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">shuffle</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 22H5.5a1 1 0 0 1 0-5h4.501" />
+  <path d="m21 22-1.879-1.878" />
+  <path d="M3 19.5v-15A2.5 2.5 0 0 1 5.5 2H18a1 1 0 0 1 1 1v8" />
+  <circle cx="17" cy="18" r="3" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Verificar un fet</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">book-search</text>
 </svg>
-<text x="74" y="45" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Reescriptura</text><svg x="18" y="83"
-  xmlns="http://www.w3.org/2000/svg"
-  width="36"
-  height="36"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="#3730A3"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <circle cx="18" cy="18" r="3" />
-  <circle cx="6" cy="6" r="3" />
-  <path d="M13 6h3a2 2 0 0 1 2 2v7" />
-  <path d="M11 18H8a2 2 0 0 1-2-2V9" />
-</svg>
-<text x="74" y="107" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Comparació</text><svg x="18" y="145"
-  xmlns="http://www.w3.org/2000/svg"
-  width="36"
-  height="36"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="#3730A3"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M15 18h-5" />
-  <path d="M18 14h-8" />
-  <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" />
-  <rect width="8" height="4" x="10" y="6" rx="1" />
-</svg>
-<text x="74" y="169" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Dades recents</text><svg x="18" y="207"
-  xmlns="http://www.w3.org/2000/svg"
-  width="36"
-  height="36"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="#3730A3"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M4 9.8V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-3" />
-  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
-  <path d="M9 17v-2a2 2 0 0 0-4 0v2" />
-  <rect width="8" height="5" x="3" y="17" rx="1" />
-</svg>
-<text x="74" y="231" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Document</text></svg>

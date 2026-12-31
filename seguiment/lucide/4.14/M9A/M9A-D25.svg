@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="252" viewBox="0 0 680 252" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M9A D25</title>
+<desc id="desc">Resum sense el matís (file-minus). Canvi de sentit (link-2-off). Revisió (undo-dot).</desc>
+<rect width="680" height="252" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M9 15h6" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Resum sense el matís</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">file-minus</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7" />
+  <path d="M15 7h2a5 5 0 0 1 4 8" />
+  <line x1="8" x2="12" y1="12" y2="12" />
+  <line x1="2" x2="22" y1="2" y2="22" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Canvi de sentit</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">link-2-off</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 17a9 9 0 0 0-15-6.7L3 13" />
+  <path d="M3 7v6h6" />
+  <circle cx="12" cy="17" r="1" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Revisió</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">undo-dot</text>
+</svg>

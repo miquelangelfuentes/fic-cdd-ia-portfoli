@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="176" viewBox="0 0 680 176" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M2A D8</title>
+<desc id="desc">Definició breu (book-type). Explicació amb la fórmula química (test-tube).</desc>
+<rect width="680" height="176" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13h4" />
+  <path d="M12 6v7" />
+  <path d="M16 8V6H8v2" />
+  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Definició breu</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">book-type</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5c-1.4 0-2.5-1.1-2.5-2.5V2" />
+  <path d="M8.5 2h7" />
+  <path d="M14.5 16h-5" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Explicació amb la fórmula química</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">test-tube</text>
+</svg>

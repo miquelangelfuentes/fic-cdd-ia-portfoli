@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="252" viewBox="0 0 680 252" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M6 D13</title>
+<desc id="desc">Objectiu (message-square-more). Evidència disponible (file-scan). Validació docent (copy-check).</desc>
+<rect width="680" height="252" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+  <path d="M12 11h.01" />
+  <path d="M16 11h.01" />
+  <path d="M8 11h.01" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Objectiu</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">message-square-more</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10V8a2.4 2.4 0 0 0-.706-1.704l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h4.35" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M16 14a2 2 0 0 0-2 2" />
+  <path d="M16 22a2 2 0 0 1-2-2" />
+  <path d="M20 14a2 2 0 0 1 2 2" />
+  <path d="M20 22a2 2 0 0 0 2-2" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Evidència disponible</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">file-scan</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 15 2 2 4-4" />
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Validació docent</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">copy-check</text>
+</svg>

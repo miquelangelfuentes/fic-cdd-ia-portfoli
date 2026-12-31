@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="328" viewBox="0 0 680 328" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M3 D33</title>
+<desc id="desc">Il·lustració generada (image-plus). Fotografia real (aperture). Veu enregistrada (audio-waveform). Contingut realista (clapperboard).</desc>
+<rect width="680" height="328" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5h6" />
+  <path d="M19 2v6" />
+  <path d="M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+  <circle cx="9" cy="9" r="2" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Il·lustració generada</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">image-plus</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" />
+  <path d="m14.31 8 5.74 9.94" />
+  <path d="M9.69 8h11.48" />
+  <path d="m7.38 12 5.74-9.94" />
+  <path d="M9.69 16 3.95 6.06" />
+  <path d="M14.31 16H2.83" />
+  <path d="m16.62 12-5.74 9.94" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Fotografia real</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">aperture</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 13a2 2 0 0 0 2-2V7a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0V4a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0v-4a2 2 0 0 1 2-2" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Veu enregistrada</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">audio-waveform</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.296 3.464 3.02 3.956" />
+  <path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" />
+  <path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+  <path d="m6.18 5.276 3.1 3.899" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">Contingut realista</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">clapperboard</text>
+</svg>

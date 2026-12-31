@@ -1,16 +1,18 @@
 # Seguiment de la revisió gràfica per mòduls
 
-**M1 D37.** [Implicacions del codi obert](lucide/M1-D37.svg). El globus terraqüi identifica la societat i l’escola identifica l’educació. Els dos originals Lucide, de 36 × 36 px i color #3730A3, s’han convertit en grups editables. La fotografia, l’atribució i la icona funcional es conserven. La [D45](M1/M1-D45.svg) manté els quatre passos de text. Es compleixen els apartats 25 i 27.
+**Revisió de les icones de la versió 4.14.** L’[inventari vigent](ICONES-LUCIDE.md) recull 235 icones de contingut en 73 diapositives. El M9A manté `user-star` a la diapositiva 6 i utilitza `captions` a la 49. El M11 utilitza `file-plus` a la 22. L’[apartat 25 del llibre d’estil](../llibre_d_estil_formacio_modular_cdd_ia_v4_14.md#25-icones-de-contingut-i-numeració) recull el criteri de selecció.
+
+**Antecedent del M1.** [Implicacions del codi obert](lucide/M1-D37.svg). El globus terraqüi identifica la societat i l’escola identifica l’educació. Els dos originals Lucide, de 36 × 36 px i color #3730A3, s’han convertit en grups editables. La fotografia, l’atribució i la icona funcional es conserven. La [D45](M1/M1-D45.svg) manté els quatre passos de text. Es compleixen els apartats 25 i 27.
 
 [Pràctiques i revisió editorial](PRACTIQUES-I-REDACCIO.md). L’apartat 27 del llibre d’estil incorpora la pauta de quatre passos, els enllaços al nom del recurs i la redacció expositiva. [Galeria de les 47 pràctiques](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/practiques.html).
 
 [Auditoria final i propostes SVG](AUDITORIA-FINAL.md). S’han corregit 36 etiquetes, 13 descripcions alternatives i 9 icones en 24 diapositives de 10 presentacions.
 
-[Claredat de les consignes i dels gràfics](../llibre_d_estil_formacio_modular_cdd_ia_v4_13.md#26-claredat-de-les-consignes-i-dels-gràfics). L’apartat 26 incorpora deu criteris de l’auditoria Deslop UI amb exemples al [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#criteris).
+[Claredat de les consignes i dels gràfics](../llibre_d_estil_formacio_modular_cdd_ia_v4_14.md#26-claredat-de-les-consignes-i-dels-gràfics). L’apartat 26 incorpora deu criteris de l’auditoria Deslop UI amb exemples al [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#criteris).
 
 [Revisió Deslop UI](DESLOP-UI.md). 17 diapositives de contingut i 14 de recursos revisades. El portfoli incorpora les 14 mostres de recursos i els SVG dels canvis.
 
-**Actualització transversal.** [Icones Lucide i numeració](ICONES-LUCIDE.md). Hi ha 88 pictogrames de contingut diferents en 24 sèries de les 14 presentacions. 
+**Revisió anterior.** Aquella edició incloïa 88 pictogrames de contingut en 24 sèries de 14 presentacions. La numeració actual es pot consultar a l’[auditoria de Lucide](ICONES-LUCIDE.md). 
 
 **Capses de text revisades.** [Resultats i mapes SVG](AUDITORIA-CAPSES.md). S'han corregit els 123 avisos prioritaris i ajustat 1.590 capses en 534 diapositives. Els 14 PDF exportats i les 654 diapositives s'han tornat a comprovar. S'han sincronitzat 152 SVG de contingut. [Registre de dimensions](CAPSES-REVISADES.csv).
 

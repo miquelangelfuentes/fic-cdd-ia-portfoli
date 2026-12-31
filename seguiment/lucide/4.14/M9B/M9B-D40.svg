@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="328" viewBox="0 0 680 328" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M9B D40</title>
+<desc id="desc">Necessitat (locate-fixed). Abast (scan). Riscos (shield-ellipsis). Decisió (check-line).</desc>
+<rect width="680" height="328" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="2" x2="5" y1="12" y2="12" />
+  <line x1="19" x2="22" y1="12" y2="12" />
+  <line x1="12" x2="12" y1="2" y2="5" />
+  <line x1="12" x2="12" y1="19" y2="22" />
+  <circle cx="12" cy="12" r="7" />
+  <circle cx="12" cy="12" r="3" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Necessitat</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">locate-fixed</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2" />
+  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+  <path d="M7 21H5a2 2 0 0 1-2-2v-2" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Abast</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">scan</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="M8 12h.01" />
+  <path d="M12 12h.01" />
+  <path d="M16 12h.01" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Riscos</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">shield-ellipsis</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4L9 15" />
+  <path d="M21 19L3 19" />
+  <path d="M9 15L4 10" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">Decisió</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">check-line</text>
+</svg>

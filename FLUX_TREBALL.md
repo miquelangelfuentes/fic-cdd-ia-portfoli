@@ -1,6 +1,8 @@
-# Flux de treball per transformar les presentacions CDD-IA (v4.13)
+# Flux de treball per transformar les presentacions CDD-IA (v4.14)
 
-21 de desembre de 2026. Aplicable a les 14 presentacions dels 11 mòduls. Referència normativa: [llibre d'estil v4.13](llibre_d_estil_formacio_modular_cdd_ia_v4_13.md); paleta vigent: [matriu d'objectius v4.8](objectius-v4.8.json), amb els accents del M10 revisats. Treballar sobre una còpia i conservar l'original.
+El protocol del 31 de desembre de 2026 s’aplica a les 15 presentacions dels 11 mòduls. Seguiu el [llibre d’estil 4.14](llibre_d_estil_formacio_modular_cdd_ia_v4_14.md) i la [matriu d’objectius](objectius-v4.8.json). Treballeu sobre una còpia i conserveu l’original.
+
+Abans de triar les icones, consulteu l’[auditoria de Lucide](seguiment/ICONES-LUCIDE.md). Verifiqueu el nom i el traçat. L’[apartat 25](llibre_d_estil_formacio_modular_cdd_ia_v4_14.md#25-icones-de-contingut-i-numeració) prohibeix les estrelles i les espurnes amb l’única excepció de `user-star`.
 
 ## Lots per presentació
 
@@ -10,7 +12,7 @@
 | 1 | 2. Revisió editorial | Revisar amb Declauding quan correspongui i amb el TERMCAT; evitar «hipòtesi» en consignes genèriques, reformular amb verbs concrets i mantenir el significat. |
 | 1 | 3. Planificació visual | Assignar l'accent de cada objectiu i una composició a cada diapositiva. Mantenir l'índex de quatre blocs horitzontal; prioritzar quatre unitats de contingut en vertical quan sigui útil; valorar tres fases ascendents quan hi ha un procés. |
 | 1 | 4. Selecció de candidates a infografia | Inventariar les diapositives que guanyarien comprensió amb una infografia. Lliurar una taula amb número/ID, contingut, motiu, tipus d'infografia, proposta i prioritat. Distingir candidates, aprovades i descartades. No convertir automàticament totes les diapositives en infografies. |
-| 2 | 5. Transformació visual | Maquetar en Presentacions de Google segons v4.13, reforçant les etiquetes funcionals, amb portada de 33 pt i declaració fixa a la diapositiva 2, i crear els enllaços interns de l'índex horitzontal als separadors dels blocs. |
+| 2 | 5. Transformació visual | Maquetar en Presentacions de Google segons v4.14, reforçant les etiquetes funcionals, amb portada de 33 pt i declaració fixa a la diapositiva 2, i crear els enllaços interns de l'índex horitzontal als separadors dels blocs. |
 | 2 | 6. Recuperació de recursos | Incorporar fotografies, captures, atribucions, fonts, notes i hipervincles originals; conservar les proporcions i llicències. Aplicar cantonades lleument arrodonides i contorn gris #D4D4D4 d’1 px a les captures; revisar la visualització. |
 | 3 | 7. Infografies i organitzadors | Prototipar en SVG, validar les opcions en context i desenvolupar les infografies aprovades; no generar imatges amb IA sense petició expressa. Reconstruir els organitzadors amb formes, línies i textos natius, agrupats per unitat. Conservar les fonts i els equivalents textuals. |
 | 3 | 8. Ajust geomètric | Recalcular capses, espais, alineacions i ordre de lectura; comprovar que les composicions verticals i ascendents són llegibles i aprofiten el llenç. |
@@ -29,7 +31,7 @@ Prioritzar relacions, processos, cicles, jerarquies, comparatives o dades que re
 
 ## Tancament global (fora dels lots per presentació)
 
-Quan s'hagin transformat les 14 presentacions, fer una revisió transversal de coherència visual, terminològica, didàctica i d'accessibilitat. Aplicar llavors la rúbrica VCER a tot el lot, corregir les incidències i reavaluar. No fer auditoria ni assignar puntuacions VCER per mòdul durant els cinc lots; les comprovacions tècniques i d'accessibilitat continuen essent obligatòries. Una verificació estructural no substitueix la visual ni les proves reals amb tecnologia d'assistència.
+Quan s'hagin transformat les 15 presentacions, fer una revisió transversal de coherència visual, terminològica, didàctica i d'accessibilitat. Aplicar llavors la rúbrica VCER a tot el lot, corregir les incidències i reavaluar. No fer auditoria ni assignar puntuacions VCER per mòdul durant els cinc lots; les comprovacions tècniques i d'accessibilitat continuen essent obligatòries. Una verificació estructural no substitueix la visual ni les proves reals amb tecnologia d'assistència.
 
 ## Protecció de les diapositives comunes
 
@@ -65,7 +67,7 @@ Aplicació: llegenda del M10, vuit imatges redimensionades de 36 a 25,92 pt i ce
 
 ## 24. Diapositives comunes amb fons gris clar (v4.13, 21 de desembre de 2026)
 
-A les 14 presentacions dels 11 mòduls, les diapositives 2 i 5 són comunes i es copien íntegrament dels exemplars vigents del M10. Ambdues tenen fons uniforme `#F3F3F3` (RGB 243, 243, 243; opacitat 100 %). És una excepció explícita al fons blanc de les diapositives ordinàries, no un nou color d'accent. Es mantenen la resta de fons i la paleta per objectius.
+A les 15 presentacions dels 11 mòduls, les diapositives 2 i 5 són comunes i es copien íntegrament dels exemplars vigents del M10. Ambdues tenen fons uniforme `#F3F3F3` (RGB 243, 243, 243; opacitat 100 %). És una excepció explícita al fons blanc de les diapositives ordinàries, no un nou color d'accent. Es mantenen la resta de fons i la paleta per objectius.
 
 | Posició | Exemplar natiu de referència | Composició |
 |---|---|---|

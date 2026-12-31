@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="252" viewBox="0 0 680 252" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M2A D35</title>
+<desc id="desc">Avís de partida (mails). Versió abreujada (mail-minus). Indicació revisada (clock-check).</desc>
+<rect width="680" height="252" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 1-1.732" />
+  <path d="m22 5.5-6.419 4.179a2 2 0 0 1-2.162 0L7 5.5" />
+  <rect x="7" y="3" width="15" height="12" rx="2" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Avís de partida</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">mails</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 15V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8" />
+  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+  <path d="M16 19h6" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Versió abreujada</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">mail-minus</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v6l4 2" />
+  <path d="M22 12a10 10 0 1 0-11 9.95" />
+  <path d="m22 16-5.5 5.5L14 19" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Indicació revisada</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">clock-check</text>
+</svg>

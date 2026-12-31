@@ -1,15 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="202" viewBox="0 0 520 202"><rect width="100%" height="100%" fill="white"/><svg x="18" y="21"
-  xmlns="http://www.w3.org/2000/svg"
-  width="36"
-  height="36"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="#15803D"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M2 6h4" />
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="252" viewBox="0 0 680 252" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M10 D18</title>
+<desc id="desc">Aprenentatge (notebook-tabs). Certificació (ribbon). Acreditació de la CDD (badge).</desc>
+<rect width="680" height="252" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#15803D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h4" />
   <path d="M2 10h4" />
   <path d="M2 14h4" />
   <path d="M2 18h4" />
@@ -17,36 +10,19 @@
   <path d="M15 2v20" />
   <path d="M15 7h5" />
   <path d="M15 12h5" />
-  <path d="M15 17h5" />
-</svg>
-<text x="74" y="45" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Aprenentatge</text><svg x="18" y="83"
-  xmlns="http://www.w3.org/2000/svg"
-  width="36"
-  height="36"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="#15803D"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M12 11.22C11 9.997 10 9 10 8a2 2 0 0 1 4 0c0 1-.998 2.002-2.01 3.22" />
+  <path d="M15 17h5" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Aprenentatge</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">notebook-tabs</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#15803D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 11.22C11 9.997 10 9 10 8a2 2 0 0 1 4 0c0 1-.998 2.002-2.01 3.22" />
   <path d="m12 18 2.57-3.5" />
   <path d="M6.243 9.016a7 7 0 0 1 11.507-.009" />
   <path d="M9.35 14.53 12 11.22" />
-  <path d="M9.35 14.53C7.728 12.246 6 10.221 6 7a6 5 0 0 1 12 0c-.005 3.22-1.778 5.235-3.43 7.5l3.557 4.527a1 1 0 0 1-.203 1.43l-1.894 1.36a1 1 0 0 1-1.384-.215L12 18l-2.679 3.593a1 1 0 0 1-1.39.213l-1.865-1.353a1 1 0 0 1-.203-1.422z" />
+  <path d="M9.35 14.53C7.728 12.246 6 10.221 6 7a6 5 0 0 1 12 0c-.005 3.22-1.778 5.235-3.43 7.5l3.557 4.527a1 1 0 0 1-.203 1.43l-1.894 1.36a1 1 0 0 1-1.384-.215L12 18l-2.679 3.593a1 1 0 0 1-1.39.213l-1.865-1.353a1 1 0 0 1-.203-1.422z" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Certificació</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">ribbon</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#15803D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Acreditació de la CDD</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">badge</text>
 </svg>
-<text x="74" y="107" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Certificació</text><svg x="18" y="145"
-  xmlns="http://www.w3.org/2000/svg"
-  width="36"
-  height="36"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="#15803D"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" />
-</svg>
-<text x="74" y="169" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Acreditació de la CDD</text></svg>

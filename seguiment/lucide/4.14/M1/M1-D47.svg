@@ -1,56 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="264" viewBox="0 0 520 264"><rect width="100%" height="100%" fill="white"/><svg x="18" y="21"
-  xmlns="http://www.w3.org/2000/svg"
-  width="36"
-  height="36"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="#3730A3"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" />
-  <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" />
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="328" viewBox="0 0 680 328" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M1 D47</title>
+<desc id="desc">Nombre de paràmetres (binary). Espai per paràmetre segons la precisió (decimals-arrow-right). Memòria disponible (memory-stick). Capacitat de càlcul (gpu).</desc>
+<rect width="680" height="328" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="14" width="4" height="6" rx="2" />
+  <rect x="6" y="4" width="4" height="6" rx="2" />
+  <path d="M6 20h4" />
+  <path d="M14 10h4" />
+  <path d="M6 14h2v6" />
+  <path d="M14 4h2v6" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Nombre de paràmetres</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">binary</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18h10" />
+  <path d="m17 21 3-3-3-3" />
+  <path d="M3 11h.01" />
+  <rect x="15" y="3" width="5" height="8" rx="2.5" />
+  <rect x="6" y="3" width="5" height="8" rx="2.5" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Espai per paràmetre segons la precisió</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">decimals-arrow-right</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12v-2" />
+  <path d="M12 18v-2" />
+  <path d="M16 12v-2" />
+  <path d="M16 18v-2" />
+  <path d="M2 11h1.5" />
+  <path d="M20 18v-2" />
+  <path d="M20.5 11H22" />
+  <path d="M4 18v-2" />
+  <path d="M8 12v-2" />
+  <path d="M8 18v-2" />
+  <rect x="2" y="6" width="20" height="10" rx="2" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Memòria disponible</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">memory-stick</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3730A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 17h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H2" />
+  <path d="M2 21V3" />
+  <path d="M7 17v3a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1v-3" />
+  <circle cx="16" cy="11" r="2" />
+  <circle cx="8" cy="11" r="2" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">Capacitat de càlcul</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">gpu</text>
 </svg>
-<text x="74" y="45" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Accés als pesos</text><svg x="18" y="83"
-  xmlns="http://www.w3.org/2000/svg"
-  width="36"
-  height="36"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="#3730A3"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1" />
-  <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" />
-</svg>
-<text x="74" y="107" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Codi necessari</text><svg x="18" y="145"
-  xmlns="http://www.w3.org/2000/svg"
-  width="36"
-  height="36"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="#3730A3"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
-</svg>
-<text x="74" y="169" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Modificació</text><svg x="18" y="207"
-  xmlns="http://www.w3.org/2000/svg"
-  width="36"
-  height="36"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="#3730A3"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z" />
-  <path d="M20.054 15.987H3.946" />
-</svg>
-<text x="74" y="231" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#141414">Execució local</text></svg>

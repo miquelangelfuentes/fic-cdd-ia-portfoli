@@ -1,6 +1,6 @@
 # Pràctiques del mòdul i revisió editorial
 
-[Galeria del portfoli](../practiques.html) | [Llibre d’estil, apartat 27](../llibre_d_estil_formacio_modular_cdd_ia_v4_13.md#27-pràctiques-enllaços-i-redacció-expositiva)
+[Galeria del portfoli](../practiques.html) | [Llibre d’estil, apartat 27](../llibre_d_estil_formacio_modular_cdd_ia_v4_14.md#27-pràctiques-enllaços-i-redacció-expositiva)
 
 S’han revisat 47 pràctiques de 14 presentacions. Les 29 pràctiques recuperades parteixen de la seqüència de quatre passos de les versions anteriors. Les altres 18 s’han adaptat a partir de la versió vigent. Es mantenen les condicions actuals de la formació. Les 188 files són editables i el cos no conté gràfics.
 
@@ -27,7 +27,7 @@ S’han reformulat 98 fragments expositius i ajustat 50 textos enllaçats. La fr
 
 El control de les exportacions ha inclòs 2.462 capses en 168 diapositives. Els exemples històrics de composicions gràfiques dins de les pràctiques queden substituïts per les versions de quatre passos. Els gràfics del M8 D22, D38 i D43 són fora del bloc de pràctiques i es mantenen com a [comparació](M8/M8-D22.svg), [registre de proves](M8/M8-D38.svg) i [historials](M8/M8-D43.svg).
 
-**Apartat 25 resolt.** La [D37 del M1](lucide/M1-D37.svg) incorpora la sèrie de contingut sobre societat i educació. La D45 conserva els quatre passos sense gràfics. L’[inventari](ICONES-LUCIDE.md) recull 88 icones de contingut en 24 sèries de les 14 presentacions.
+**Antecedent de l’apartat 25.** La [D37 del M1](lucide/M1-D37.svg) incorpora la sèrie de contingut sobre societat i educació. La D45 conserva els quatre passos sense gràfics. La revisió d’aquella edició comptava 88 icones en 24 sèries. Consulteu l’[inventari de la versió 4.14](ICONES-LUCIDE.md) per localitzar les icones vigents.
 
 ## Canvis per diapositiva
 

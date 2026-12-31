@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="176" viewBox="0 0 680 176" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M9B D6</title>
+<desc id="desc">Rebre una proposta (arrow-down-to-line). Modificar les dades (table-cells-merge).</desc>
+<rect width="680" height="176" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#065F46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Rebre una proposta</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">arrow-down-to-line</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#065F46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-6" />
+  <path d="M12 9V3" />
+  <path d="M3 15h18" />
+  <path d="M3 9h18" />
+  <rect width="18" height="18" x="3" y="3" rx="2" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Modificar les dades</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">table-cells-merge</text>
+</svg>

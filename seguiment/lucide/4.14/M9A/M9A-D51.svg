@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="252" viewBox="0 0 680 252" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M9A D51</title>
+<desc id="desc">Qüestionari (form). Taula de respostes (file-spreadsheet). Notes de context (sticky-note).</desc>
+<rect width="680" height="252" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h6" />
+  <path d="M4 2h10" />
+  <rect x="4" y="18" width="16" height="4" rx="1" />
+  <rect x="4" y="6" width="16" height="4" rx="1" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Qüestionari</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">form</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M8 13h2" />
+  <path d="M14 13h2" />
+  <path d="M8 17h2" />
+  <path d="M14 17h2" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Taula de respostes</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">file-spreadsheet</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 9a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 15 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z" />
+  <path d="M15 3v5a1 1 0 0 0 1 1h5" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Notes de context</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">sticky-note</text>
+</svg>

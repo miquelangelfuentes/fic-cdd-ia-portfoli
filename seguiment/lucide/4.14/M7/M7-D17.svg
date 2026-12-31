@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="176" viewBox="0 0 680 176" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M7 D17</title>
+<desc id="desc">Pluja en mm (cloud-rain). Conclusió pròpia (user-pen).</desc>
+<rect width="680" height="176" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242" />
+  <path d="M16 14v6" />
+  <path d="M8 14v6" />
+  <path d="M12 16v6" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Pluja en mm</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">cloud-rain</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 15H7a4 4 0 0 0-4 4v2" />
+  <path d="M21.378 16.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" />
+  <circle cx="10" cy="7" r="4" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Conclusió pròpia</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">user-pen</text>
+</svg>

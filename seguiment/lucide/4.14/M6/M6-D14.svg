@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="404" viewBox="0 0 680 404" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M6 D14</title>
+<desc id="desc">1. Necessitat (search-alert). 2. Objectiu (locate). 3. Proposta (keyboard). 4. Revisió (file-search-2). 5. Evidència (chart-no-axes-column).</desc>
+<rect width="680" height="404" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" />
+  <path d="m21 21-4.3-4.3" />
+  <path d="M11 7v4" />
+  <path d="M11 15h.01" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">1. Necessitat</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">search-alert</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="2" x2="5" y1="12" y2="12" />
+  <line x1="19" x2="22" y1="12" y2="12" />
+  <line x1="12" x2="12" y1="2" y2="5" />
+  <line x1="12" x2="12" y1="19" y2="22" />
+  <circle cx="12" cy="12" r="7" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">2. Objectiu</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">locate</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8h.01" />
+  <path d="M12 12h.01" />
+  <path d="M14 8h.01" />
+  <path d="M16 12h.01" />
+  <path d="M18 8h.01" />
+  <path d="M6 8h.01" />
+  <path d="M7 16h10" />
+  <path d="M8 12h.01" />
+  <rect width="20" height="16" x="2" y="4" rx="2" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">3. Proposta</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">keyboard</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.1 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.589 3.588A2.4 2.4 0 0 1 20 8v3.25" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="m21 22-2.88-2.88" />
+  <circle cx="16" cy="17" r="3" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">4. Revisió</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">file-search-2</text>
+<path d="M22 316h636" stroke="#D4D4D4"/>
+<svg x="22" y="336" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21v-6" />
+  <path d="M12 21V3" />
+  <path d="M19 21V9" /></svg>
+<text x="79" y="350" font-size="19" font-weight="600">5. Evidència</text>
+<text x="79" y="374" font-family="monospace" font-size="15" fill="#435663">chart-no-axes-column</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="252" viewBox="0 0 680 252" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M9A D23</title>
+<desc id="desc">Fidelitat a la font (scroll). Cal corregir la traducció (replace-all). Es pot valorar l’adequació (square-user-round).</desc>
+<rect width="680" height="252" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17V5a2 2 0 0 0-2-2H4" />
+  <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Fidelitat a la font</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">scroll</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1" />
+  <path d="M14 4a1 1 0 0 1 1-1" />
+  <path d="M15 10a1 1 0 0 1-1-1" />
+  <path d="M19 14a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1" />
+  <path d="M21 4a1 1 0 0 0-1-1" />
+  <path d="M21 9a1 1 0 0 1-1 1" />
+  <path d="m3 7 3 3 3-3" />
+  <path d="M6 10V5a2 2 0 0 1 2-2h2" />
+  <rect x="3" y="14" width="7" height="7" rx="1" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Cal corregir la traducció</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">replace-all</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 21a6 6 0 0 0-12 0" />
+  <circle cx="12" cy="11" r="4" />
+  <rect width="18" height="18" x="3" y="3" rx="2" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Es pot valorar l’adequació</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">square-user-round</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="176" viewBox="0 0 680 176" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M11 D26</title>
+<desc id="desc">Reproduir una resposta (copy-plus). Justificar una resposta (message-square-diff).</desc>
+<rect width="680" height="176" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#48675F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="15" x2="15" y1="12" y2="18" />
+  <line x1="12" x2="18" y1="15" y2="15" />
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Reproduir una resposta</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">copy-plus</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#48675F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+  <path d="M10 15h4" />
+  <path d="M10 9h4" />
+  <path d="M12 7v4" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Justificar una resposta</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">message-square-diff</text>
+</svg>

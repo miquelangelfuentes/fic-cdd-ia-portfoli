@@ -4,15 +4,17 @@
 
 [Auditoria final i propostes SVG](seguiment/AUDITORIA-FINAL.md). S’han corregit 36 etiquetes, 13 descripcions alternatives i 9 icones en 24 diapositives de 10 presentacions.
 
-## Referència vigent v4.13
+## Referència vigent de la versió 4.14
 
-[Claredat de les consignes i dels gràfics](llibre_d_estil_formacio_modular_cdd_ia_v4_13.md#26-claredat-de-les-consignes-i-dels-gràfics). L’apartat 26 incorpora deu criteris de l’auditoria Deslop UI amb exemples al [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#criteris).
+El [llibre d’estil 4.14](llibre_d_estil_formacio_modular_cdd_ia_v4_14.md#25-icones-de-contingut-i-numeració) exclou les icones amb estrelles o espurnes. L’única excepció és `user-star`, que identifica la decisió docent al M9A. L’[auditoria de Lucide](seguiment/ICONES-LUCIDE.md) recull 235 icones de contingut en 73 diapositives de les 15 presentacions.
 
-[Icones Lucide i numeració](seguiment/ICONES-LUCIDE.md) | [Auditoria de capses de text](seguiment/AUDITORIA-CAPSES.md)
+[Claredat de les consignes i dels gràfics](llibre_d_estil_formacio_modular_cdd_ia_v4_14.md#26-claredat-de-les-consignes-i-dels-gràfics). L’apartat 26 incorpora deu criteris de l’auditoria Deslop UI amb exemples al [portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#criteris).
+
+[Inventari de Lucide en CSV](seguiment/ICONES-LUCIDE.csv) | [Auditoria de capses de text](seguiment/AUDITORIA-CAPSES.md)
 
 [Seguiment de la revisió per mòduls](seguiment/PROGRES-MODULS.md) | [Inventari de fotografies d’Unsplash](seguiment/UNSPLASH.csv)
 
-[Portfoli web](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/) | [Llibre d'estil v4.13](llibre_d_estil_formacio_modular_cdd_ia_v4_13.md) | [Matriu cromàtica v4.8](objectius-v4.8.json) | [M8 v2](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8) | [Flux de treball](FLUX_TREBALL.md)
+[Portfoli web](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/) | [Llibre d'estil v4.14](llibre_d_estil_formacio_modular_cdd_ia_v4_14.md) | [Matriu cromàtica v4.8](objectius-v4.8.json) | [M8 v2](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/#m8) | [Flux de treball](FLUX_TREBALL.md)
 
 10 mostres editorials del M8 v2; 168 mostres de mòdul i 37 de catàleg. Mostres simplificades, amb enllaç a Google Slides. El favicon és la icona original Presentation de Lucide (llicència a LUCIDE-LICENSE.txt).
 

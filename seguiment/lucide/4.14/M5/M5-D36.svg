@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="404" viewBox="0 0 680 404" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M5 D36</title>
+<desc id="desc">Autoria (signature). Permisos (key). Atribució (at-sign). Contribució de la IA (brain-cog). Accés i privacitat (shield-lock).</desc>
+<rect width="680" height="404" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#881337" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 17-2.156-1.868A.5.5 0 0 0 18 15.5v.5a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1c0-2.545-3.991-3.97-8.5-4a1 1 0 0 0 0 5c4.153 0 4.745-11.295 5.708-13.5a2.5 2.5 0 1 1 3.31 3.284" />
+  <path d="M3 21h18" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Autoria</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">signature</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#881337" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4" />
+  <path d="m21 2-9.6 9.6" />
+  <circle cx="7.5" cy="15.5" r="5.5" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Permisos</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">key</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#881337" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" />
+  <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Atribució</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">at-sign</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#881337" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.852 14.772-.383.923" />
+  <path d="m10.852 9.228-.383-.923" />
+  <path d="m13.148 14.772.382.924" />
+  <path d="m13.531 8.305-.383.923" />
+  <path d="m14.772 10.852.923-.383" />
+  <path d="m14.772 13.148.923.383" />
+  <path d="M17.598 6.5A3 3 0 1 0 12 5a3 3 0 0 0-5.63-1.446 3 3 0 0 0-.368 1.571 4 4 0 0 0-2.525 5.771" />
+  <path d="M17.998 5.125a4 4 0 0 1 2.525 5.771" />
+  <path d="M19.505 10.294a4 4 0 0 1-1.5 7.706" />
+  <path d="M4.032 17.483A4 4 0 0 0 11.464 20c.18-.311.892-.311 1.072 0a4 4 0 0 0 7.432-2.516" />
+  <path d="M4.5 10.291A4 4 0 0 0 6 18" />
+  <path d="M6.002 5.125a3 3 0 0 0 .4 1.375" />
+  <path d="m9.228 10.852-.923-.383" />
+  <path d="m9.228 13.148-.923.383" />
+  <circle cx="12" cy="12" r="3" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">Contribució de la IA</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">brain-cog</text>
+<path d="M22 316h636" stroke="#D4D4D4"/>
+<svg x="22" y="336" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#881337" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9.807V6a1 1 0 0 0-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 0 0-1.52 0C9.5 3.8 7 5 5 5a1 1 0 0 0-1 1v7c0 3.88 2.107 6.254 5 7.796" />
+  <path d="M19 17v-2a2 2 0 0 0-4 0v2" />
+  <rect x="13" y="17" width="8" height="5" rx="1" /></svg>
+<text x="79" y="350" font-size="19" font-weight="600">Accés i privacitat</text>
+<text x="79" y="374" font-family="monospace" font-size="15" fill="#435663">shield-lock</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="328" viewBox="0 0 680 328" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M3 D44</title>
+<desc id="desc">AEPD (novembre de 2026) (file-key). Gestió del centre (DOIGC) (university). Departament (2026) (book-bookmark). Reglament europeu d’IA (section).</desc>
+<rect width="680" height="328" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#075985" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M4 12v6" />
+  <path d="M4 14h2" />
+  <path d="M9.65 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v4" />
+  <circle cx="4" cy="20" r="2" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">AEPD (novembre de 2026)</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">file-key</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#075985" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+  <path d="M18 12h.01" />
+  <path d="M18 16h.01" />
+  <path d="M22 7a1 1 0 0 0-1-1h-2a2 2 0 0 1-1.143-.359L13.143 2.36a2 2 0 0 0-2.286-.001L6.143 5.64A2 2 0 0 1 5 6H3a1 1 0 0 0-1 1v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2z" />
+  <path d="M6 12h.01" />
+  <path d="M6 16h.01" />
+  <circle cx="12" cy="10" r="2" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Gestió del centre (DOIGC)</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">university</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#075985" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" />
+  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Departament (2026)</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">book-bookmark</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#075985" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5a4 3 0 0 0-8 0c0 4 8 3 8 7a4 3 0 0 1-8 0" />
+  <path d="M8 19a4 3 0 0 0 8 0c0-4-8-3-8-7a4 3 0 0 1 8 0" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">Reglament europeu d’IA</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">section</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="252" viewBox="0 0 680 252" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M3 D64</title>
+<desc id="desc">Finalitat (goal). Minimització (minimize-2). Revisió docent (user-search).</desc>
+<rect width="680" height="252" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13V2l8 4-8 4" />
+  <path d="M20.561 10.222a9 9 0 1 1-12.55-5.29" />
+  <path d="M8.002 9.997a5 5 0 1 0 8.9 2.02" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Finalitat</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">goal</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 10 7-7" />
+  <path d="M20 10h-6V4" />
+  <path d="m3 21 7-7" />
+  <path d="M4 14h6v6" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Minimització</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">minimize-2</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="7" r="4" />
+  <path d="M10.3 15H7a4 4 0 0 0-4 4v2" />
+  <circle cx="17" cy="17" r="3" />
+  <path d="m21 21-1.9-1.9" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Revisió docent</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">user-search</text>
+</svg>

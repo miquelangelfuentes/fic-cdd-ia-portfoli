@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="328" viewBox="0 0 680 328" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M3 D38</title>
+<desc id="desc">Autorització (user-lock). Anonimització (venetian-mask). Avaluació (clipboard-pen-line). Fonts (book-open-text).</desc>
+<rect width="680" height="328" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 16v-2a2 2 0 0 0-4 0v2" />
+  <path d="M9.5 15H7a4 4 0 0 0-4 4v2" />
+  <circle cx="10" cy="7" r="4" />
+  <rect x="13" y="16" width="8" height="5" rx=".899" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Autorització</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">user-lock</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11c-1.5 0-2.5.5-3 2" />
+  <path d="M4 6a2 2 0 0 0-2 2v4a5 5 0 0 0 5 5 8 8 0 0 1 5 2 8 8 0 0 1 5-2 5 5 0 0 0 5-5V8a2 2 0 0 0-2-2h-3a8 8 0 0 0-5 2 8 8 0 0 0-5-2z" />
+  <path d="M6 11c1.5 0 2.5.5 3 2" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Anonimització</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">venetian-mask</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" />
+  <path d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.5" />
+  <path d="M16 4h2a2 2 0 0 1 1.73 1" />
+  <path d="M8 18h1" />
+  <path d="M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Avaluació</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">clipboard-pen-line</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14" />
+  <path d="M16 12h2" />
+  <path d="M16 8h2" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+  <path d="M6 12h2" />
+  <path d="M6 8h2" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">Fonts</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">book-open-text</text>
+</svg>

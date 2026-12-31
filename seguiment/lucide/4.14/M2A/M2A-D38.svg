@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="328" viewBox="0 0 680 328" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M2A D38</title>
+<desc id="desc">El requisit és ambigu (message-square-warning). El context és confús (message-circle-plus). Aturar els intents (circle-stop). Revisar el resultat (monitor-check).</desc>
+<rect width="680" height="328" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+  <path d="M12 15h.01" />
+  <path d="M12 7v4" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">El requisit és ambigu</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">message-square-warning</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+  <path d="M8 12h8" />
+  <path d="M12 8v8" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">El context és confús</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">message-circle-plus</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" />
+  <rect x="9" y="9" width="6" height="6" rx="1" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Aturar els intents</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">circle-stop</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 10 2 2 4-4" />
+  <rect width="20" height="14" x="2" y="3" rx="2" />
+  <path d="M12 17v4" />
+  <path d="M8 21h8" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">Revisar el resultat</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">monitor-check</text>
+</svg>

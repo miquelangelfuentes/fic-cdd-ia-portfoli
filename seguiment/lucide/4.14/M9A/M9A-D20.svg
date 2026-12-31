@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="176" viewBox="0 0 680 176" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M9A D20</title>
+<desc id="desc">La font expressa una opció (check). La font expressa una obligació (circle-x).</desc>
+<rect width="680" height="176" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">La font expressa una opció</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">check</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" />
+  <path d="m15 9-6 6" />
+  <path d="m9 9 6 6" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">La font expressa una obligació</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">circle-x</text>
+</svg>

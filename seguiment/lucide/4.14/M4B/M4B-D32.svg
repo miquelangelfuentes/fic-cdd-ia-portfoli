@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="404" viewBox="0 0 680 404" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M4B D32</title>
+<desc id="desc">Afirmació (text-initial). Font original (map-pin-check). Data de captura (text-quote). Font independent (git-compare-arrows). Conclusió (circle-check-big).</desc>
+<rect width="680" height="404" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9D174D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5h6" />
+  <path d="M15 12h6" />
+  <path d="M3 19h18" />
+  <path d="m3 12 3.553-7.724a.5.5 0 0 1 .894 0L11 12" />
+  <path d="M3.92 10h6.16" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Afirmació</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">text-initial</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9D174D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.43 12.935c.357-.967.57-1.955.57-2.935a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 32.197 32.197 0 0 0 .813-.728" />
+  <circle cx="12" cy="10" r="3" />
+  <path d="m16 18 2 2 4-4" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Font original</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">map-pin-check</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9D174D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 5H3" />
+  <path d="M21 12H8" />
+  <path d="M21 19H8" />
+  <path d="M3 12v7" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Data de captura</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">text-quote</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9D174D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="3" />
+  <path d="M12 6h5a2 2 0 0 1 2 2v7" />
+  <path d="m15 9-3-3 3-3" />
+  <circle cx="19" cy="18" r="3" />
+  <path d="M12 18H7a2 2 0 0 1-2-2V9" />
+  <path d="m9 15 3 3-3 3" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">Font independent</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">git-compare-arrows</text>
+<path d="M22 316h636" stroke="#D4D4D4"/>
+<svg x="22" y="336" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9D174D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.801 10A10 10 0 1 1 17 3.335" />
+  <path d="m9 11 3 3L22 4" /></svg>
+<text x="79" y="350" font-size="19" font-weight="600">Conclusió</text>
+<text x="79" y="374" font-family="monospace" font-size="15" fill="#435663">circle-check-big</text>
+</svg>

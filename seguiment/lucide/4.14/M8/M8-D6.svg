@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="252" viewBox="0 0 680 252" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M8 D6</title>
+<desc id="desc">Raonament propi (user-round-cog). Amb suport de la IA (monitor-cloud). Sense assistència (user-round-search).</desc>
+<rect width="680" height="252" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.305 19.53.923-.382" />
+  <path d="m15.228 16.852-.923-.383" />
+  <path d="m16.852 15.228-.383-.923" />
+  <path d="m16.852 20.772-.383.924" />
+  <path d="m19.148 15.228.383-.923" />
+  <path d="m19.53 21.696-.382-.924" />
+  <path d="M2 21a8 8 0 0 1 10.434-7.62" />
+  <path d="m20.772 16.852.924-.383" />
+  <path d="m20.772 19.148.924.383" />
+  <circle cx="10" cy="8" r="5" />
+  <circle cx="18" cy="18" r="3" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Raonament propi</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">user-round-cog</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 13a3 3 0 1 1 2.83-4H14a2 2 0 0 1 0 4z" />
+  <path d="M12 17v4" />
+  <path d="M8 21h8" />
+  <rect x="2" y="3" width="20" height="14" rx="2" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Amb suport de la IA</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">monitor-cloud</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="8" r="5" />
+  <path d="M2 21a8 8 0 0 1 10.434-7.62" />
+  <circle cx="18" cy="18" r="3" />
+  <path d="m22 22-1.9-1.9" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Sense assistència</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">user-round-search</text>
+</svg>

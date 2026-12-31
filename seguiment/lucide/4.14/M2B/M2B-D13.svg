@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="252" viewBox="0 0 680 252" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M2B D13</title>
+<desc id="desc">Resultat esperat (notepad-text-dashed). Criteri de revisió (square-check-big). Diferència entre les respostes (squares-exclude).</desc>
+<rect width="680" height="252" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4" />
+  <path d="M12 2v4" />
+  <path d="M16 2v4" />
+  <path d="M16 4h2a2 2 0 0 1 2 2v2" />
+  <path d="M20 12v2" />
+  <path d="M20 18v2a2 2 0 0 1-2 2h-1" />
+  <path d="M13 22h-2" />
+  <path d="M7 22H6a2 2 0 0 1-2-2v-2" />
+  <path d="M4 14v-2" />
+  <path d="M4 8V6a2 2 0 0 1 2-2h2" />
+  <path d="M8 10h6" />
+  <path d="M8 14h8" />
+  <path d="M8 18h5" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Resultat esperat</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">notepad-text-dashed</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344" />
+  <path d="m9 11 3 3L22 4" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Criteri de revisió</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">square-check-big</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 12v2a2 2 0 0 1-2 2H9a1 1 0 0 0-1 1v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2h0" />
+  <path d="M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3a1 1 0 0 1-1 1h-5a2 2 0 0 0-2 2v2" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Diferència entre les respostes</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">squares-exclude</text>
+</svg>

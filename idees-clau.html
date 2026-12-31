@@ -442,7 +442,7 @@ const enc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 function matchWords(v,w){let x=normal(v);return w.every(t=>/^m\d+[abc]?$/.test(t)?x.split(/[^a-z0-9]+/).includes(t):x.includes(t))}
 function itemProof(t){
  let g=t.g.replace(/(^|, | i )([1-9]\. )/g,'$1§$2')
- return '<div class="proof"><h5><a href="./4.14/index.html#'+t.m+'" target="_blank" rel="noopener noreferrer">'+t.m+'</a><span class="tag '+t.tipus+'">'+pedName[t.tipus]+'</span></h5><p>'+enc(t.evidencia)+'</p>'+(t.limit?'<p class="limits">'+enc(t.limit)+'</p>':'')+'<div class="rowlinks">'+t.d.map(d=>'<a href="'+ref[t.m][d-1]+'">'+t.m+' D'+d+'</a>').join('')+'</div><p class="sources">Guia del '+t.m+', '+(g.startsWith('§')?'':'diapositives ')+enc(g)+'.</p>'+(t.f.length?'<p class="sources">Al ZIP del '+t.m+' hi ha '+t.f.map(enc).join(', ')+'.</p>':'')+'</div>'
+ return '<div class="proof"><h5><a href="./4.14/index.html#'+t.m+'" target="_blank" rel="noopener noreferrer">'+t.m+'</a><span class="tag '+t.tipus+'">'+pedName[t.tipus]+'</span></h5><p>'+enc(t.evidencia)+'</p>'+(t.limit?'<p class="limits">'+enc(t.limit)+'</p>':'')+'<div class="rowlinks">'+t.d.map(d=>'<a href="'+ref[t.m][d-1]+'" target="_blank" rel="noopener noreferrer">'+t.m+' D'+d+'</a>').join('')+'</div><p class="sources">Guia del '+t.m+', '+(g.startsWith('§')?'':'diapositives ')+enc(g)+'.</p>'+(t.f.length?'<p class="sources">Al ZIP del '+t.m+' hi ha '+t.f.map(enc).join(', ')+'.</p>':'')+'</div>'
 }
 function iShow(){
  const mod=$('imod').value,st=$('istatus').value,ped=$('iped').value,words=normal($('ifind').value.trim()).split(/\s+/),dim=$('idim').value,lev=$('ilevel').value;
@@ -460,10 +460,10 @@ function iShow(){
   const top=mod?'':r.note,terms=r.k+' '+r.t+' '+top+' '+de.map(x=>x.m).join(' ')+' '+ev.map(x=>[x.m,x.evidencia,x.limit,x.g,x.f.join(' '),x.d.map(v=>'D'+v).join(' ')].join(' ')).join(' ')
   let visible=(!mod||p!=='absent'||de.length||broad)&&(!st||(st==='repeat'?r.entries.length>1&&de.length:doc===st))&&(!ped||ped===p)&&(!lev||lev===r.level)&&(!dim||dim===r.dim)&&matchWords(terms,words)
   if(visible)count++
-  const tags=de.map(x=>x.d?'<a href="'+ref[x.m][x.d-1]+'">'+x.m+' D'+x.d+'</a>':'<a href="./4.14/index.html#'+x.m+'" target="_blank" rel="noopener noreferrer">'+x.m+' §3</a>').join('')
+  const tags=de.map(x=>x.d?'<a href="'+ref[x.m][x.d-1]+'" target="_blank" rel="noopener noreferrer">'+x.m+' D'+x.d+'</a>':'<a href="./4.14/index.html#'+x.m+'" target="_blank" rel="noopener noreferrer">'+x.m+' §3</a>').join('')
   let label=ev.filter(t=>t.tipus!=='absent').length
   const proof=ev.length?'<details class="evidence"'+(mod||words[0]||(!label&&ev.length)?' open':'')+'><summary>'+(label?'Evidències de '+label+(label===1?' mòdul':' mòduls'):'Per què queda fora del recompte?')+'</summary>'+ev.map(itemProof).join('')+'</details>':''
-  display.push('<article class="ccrow" data-status="'+doc+'" data-ped="'+p+'" data-n="'+de.length+'" id="ind-'+r.k+'"'+(visible?'':' hidden')+'><div><h4><a href="'+r.url+'">'+r.k+'</a></h4><p class="tag '+p+'">'+pedName[p]+'</p></div><div><p class="official">'+enc(r.t)+'</p>'+(top?'<p class="scope">'+enc(top)+'</p>':'')+(mod&&!ev.length?'<p class="scope">No s’ha trobat cap activitat específica al '+mod+'.</p>':'')+proof+'</div><div class="rightnote"><span>Vinculació documental</span><b>'+docName[doc]+'</b><span class="slinks">'+tags+'</span><span>Marc, p. '+r.n+'</span></div></article>')
+  display.push('<article class="ccrow" data-status="'+doc+'" data-ped="'+p+'" data-n="'+de.length+'" id="ind-'+r.k+'"'+(visible?'':' hidden')+'><div><h4><a href="'+r.url+'" target="_blank" rel="noopener noreferrer">'+r.k+'</a></h4><p class="tag '+p+'">'+pedName[p]+'</p></div><div><p class="official">'+enc(r.t)+'</p>'+(top?'<p class="scope">'+enc(top)+'</p>':'')+(mod&&!ev.length?'<p class="scope">No s’ha trobat cap activitat específica al '+mod+'.</p>':'')+proof+'</div><div class="rightnote"><span>Vinculació documental</span><b>'+docName[doc]+'</b><span class="slinks">'+tags+'</span><span>Marc, p. '+r.n+'</span></div></article>')
  }
  $('icontent').innerHTML=display.join('')
  $('auditGuide').hidden=!mod

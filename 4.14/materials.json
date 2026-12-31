@@ -32,7 +32,7 @@
   "M2B": {
     "nom": "M2B - Materials de la sessió 4.14.zip",
     "diapositives": "D12-D13 i D43-D44",
-    "ús": "02-Registre.pdf i quatre casos per assajar sense connexió.",
+    "ús": "El grup compara models amb els dos textos sobre arcs de 03-Banc.txt i anota les proves a 02-Registre.pdf. L’avís és una alternativa sense connexió.",
     "fitxers": [
       "Inici.txt",
       "02-Registre.pdf",
@@ -49,8 +49,8 @@
       "Pla-lector/04-Rubrica.pdf",
       "Pla-lector/05-Acta.pdf"
     ],
-    "bytes": 868826,
-    "sha256": "3e011a8c1fc0aed766e9081d4fa9c53021dee9e69cdaad0918b57d2e6def70ee"
+    "bytes": 869119,
+    "sha256": "6dca40b4fe0e4975c285dd3cc193f64b53ad8a3b75bc83c4416b5c403f20ceea"
   },
   "M2C": {
     "nom": "M2C - Materials de la sessió 4.14.zip",
@@ -97,7 +97,7 @@
   "M4B": {
     "nom": "M4B - Materials de la sessió 4.14.zip",
     "diapositives": "D27-D28",
-    "ús": "La làmina original i les dues sèries de reunions permeten analitzar els rols.",
+    "ús": "El grup revisa una escena del pòdcast. Banc.html permet ampliar la làmina de reunions. Les dues sèries de Series.html són opcionals.",
     "fitxers": [
       "Banc.html",
       "M4B-Imatges.png",
@@ -106,8 +106,8 @@
       "Series.html",
       "Inici.txt"
     ],
-    "bytes": 7061312,
-    "sha256": "a6143cc3d9c32931d58e2f1b1829ef9b3f7d568d2e242a1f92869f37c4e6259f"
+    "bytes": 7061414,
+    "sha256": "b2ccecf60760149c5442721333a0e707875880f500892281264f8eb4a86d377e"
   },
   "M5": {
     "nom": "M5 - Materials de la sessió 4.14.zip",
@@ -286,7 +286,7 @@
   "M10": {
     "nom": "M10 - Materials de la sessió 4.14.zip",
     "diapositives": "D13, D39 i D48-D49",
-    "ús": "La matriu i l’itinerari són opcionals. El dossier inclou exemples ficticis.",
+    "ús": "La matriu i l’itinerari són opcionals. El dossier inclou exemples ficticis. Per decidir què es pot aplicar a l’aula cal partir d’un estudi contrastat.",
     "fitxers": [
       "Inici.txt",
       "02-Dossier.pdf",
@@ -294,8 +294,8 @@
       "04-Matriu-i-mapa.pdf",
       "05-Indicacions.txt"
     ],
-    "bytes": 231360,
-    "sha256": "22a4d574ee8f9c136a0381c3811b286ca64253a45578cd1ce0169ce12781fae3"
+    "bytes": 231456,
+    "sha256": "f81ba70c4d428315180f486d86fc8cb00f391a1b214ddd5d4b76edb8b482652a"
   },
   "M11": {
     "nom": "M11 - Materials de la sessió 4.14.zip",

@@ -2,6 +2,8 @@
 
 ## Abast
 
+En la redacció pròpia, escriviu "utilitzar" o "fer servir" i manteniu aquest criteri en totes les formes verbals. Escriviu, per exemple, "utilitzeu" i "heu utilitzat". Conserveu el substantiu "ús", les citacions literals, els enunciats oficials i els glossaris.
+
 Aquesta addenda recull els acords editorials de la versió 4.14 per a les guies, les presentacions i l’inventari. Manteniu intactes els materials 4.13. En cada guia, partiu de la presentació vigent i contrasteu els objectius, els casos, el temps previst i els lliuraments amb el que farà el grup.
 
 ## La primera menció ha de donar prou context

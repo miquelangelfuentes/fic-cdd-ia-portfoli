@@ -9,6 +9,7 @@
       "1.A.1.1 Reconeix els conceptes fonamentals de la IA i la terminologia bàsica (algoritme, xarxa neuronal, model, entrenament, inferència, aprenentatge automàtic, etc.).",
       "1.A.1.2 Distingeix i explica diversos paradigmes de la IA (discriminativa vs. generativa, basada en regles vs. basada en dades, model obert vs. model tancat, model local vs. model en el núvol, etc.).",
       "1.A.1.3 Distingeix les eines d’IA d’altres tecnologies digitals, tant en la vida quotidiana com en l’àmbit educatiu.",
+      "1.A.1.4 Comprèn els beneficis, els usos potencials, les limitacions i els riscos de la IA, com ara els biaixos, les al·lucinacions o la manca de transparència.",
       "1.B.1.2 Distingeix els principals tipus i classificacions de sistemes d’IA segons la funcionalitat, el nivell d’autonomia o la capacitat d’aprenentatge."
     ],
     "blocs": {
@@ -354,7 +355,8 @@
     "indicadors": [
       "2.A.2.1 Manté una actitud crítica davant els resultats generats per la IA i en reconeix les limitacions i els possibles errors o biaixos.",
       "2.A.2.3 Coneix conceptes clau com la transparència i l’explicabilitat de la IA.",
-      "2.A.2.4 Contrasta la informació proporcionada per la IA amb altres fonts fiables i l’avalua a partir del seu criteri professional."
+      "2.A.2.4 Contrasta la informació proporcionada per la IA amb altres fonts fiables i l’avalua a partir del seu criteri professional.",
+      "2.A.3.3 Coneix què és la justícia algorítmica i aplica estratègies de correcció o cerca alternatives més ètiques quan els resultats de la IA vulneren drets fonamentals, la diversitat cultural i social o generen discriminacions segons criteris d’equitat i inclusió."
     ],
     "blocs": {
       "1. Errors i al·lucinacions de la IA": "#A21CAF",
@@ -755,6 +757,7 @@
       "4.A.1.1 Planifica el seu propi itinerari de formació en competència digital en IA.",
       "4.A.1.2 Participa en cursos, presencials o en línia, per desenvolupar les seves competències en IA.",
       "4.A.1.3 S’autoavalua en IA periòdicament amb instruments d’avaluació prèviament proporcionats.",
+      "4.A.1.4 Comprèn els riscos ètics i legals associats amb l’ús de la IA en la formació docent.",
       "4.A.1.5 Coneix i explora comunitats d’aprenentatge en què s’utilitzi la IA per a la formació contínua.",
       "4.A.2.2 Coneix i explora comunitats d’aprenentatge de docents que utilitzen la IA en la millora de la pràctica educativa i el desenvolupament professional."
     ],

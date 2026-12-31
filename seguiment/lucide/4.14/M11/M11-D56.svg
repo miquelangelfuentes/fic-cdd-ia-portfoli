@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="404" viewBox="0 0 680 404" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M11 D56</title>
+<desc id="desc">Eines (tool-case). Criteri docent (shield-half). Disseny (drafting-compass). Aprenentatge (book-plus). Transferència (share).</desc>
+<rect width="680" height="404" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 15h4" />
+  <path d="m14.817 10.995-.971-1.45 1.034-1.232a2 2 0 0 0-2.025-3.238l-1.82.364L9.91 3.885a2 2 0 0 0-3.625.748L6.141 6.55l-1.725.426a2 2 0 0 0-.19 3.756l.657.27" />
+  <path d="m18.822 10.995 2.26-5.38a1 1 0 0 0-.557-1.318L16.954 2.9a1 1 0 0 0-1.281.533l-.924 2.122" />
+  <path d="M4 12.006A1 1 0 0 1 4.994 11H19a1 1 0 0 1 1 1v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Eines</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">tool-case</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="M12 22V2" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Criteri docent</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">shield-half</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.99 6.74 1.93 3.44" />
+  <path d="M19.136 12a10 10 0 0 1-14.271 0" />
+  <path d="m21 21-2.16-3.84" />
+  <path d="m3 21 8.02-14.26" />
+  <circle cx="12" cy="5" r="2" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Disseny</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">drafting-compass</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v6" />
+  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
+  <path d="M9 10h6" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">Aprenentatge</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">book-plus</text>
+<path d="M22 316h636" stroke="#D4D4D4"/>
+<svg x="22" y="336" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13" />
+  <path d="m16 6-4-4-4 4" />
+  <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" /></svg>
+<text x="79" y="350" font-size="19" font-weight="600">Transferència</text>
+<text x="79" y="374" font-family="monospace" font-size="15" fill="#435663">share</text>
+</svg>

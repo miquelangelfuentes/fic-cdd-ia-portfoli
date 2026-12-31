@@ -2,6 +2,8 @@
 
 La [pauta de les guies](Llibre-estil-guies-4.14.md) fixa l’ordre dels apartats, el format i els criteris de redacció. El [patró dels 15 mòduls](Patro-guies-4.14.json) conserva els títols, els enunciats oficials de les orientacions i dels indicadors, i els colors de cada bloc. El títol del glossari permet localitzar-lo. Cada paràgraf posterior té una empremta SHA-256 per detectar canvis sense publicar les definicions.
 
+El camp `parcials` permet declarar els indicadors addicionals de nivell A al costat dels B i C. El validador comprova que figurin sota "Tractament parcial d’altres indicadors" i que cada enunciat coincideixi amb el patró.
+
 ## Format del document natiu
 
 Obteniu el JSON complet de Google Docs amb les pestanyes i els estils. Conserveu-lo en una carpeta privada. Des del directori que conté aquest fitxer, executeu el validador amb Node.js. No cal instal·lar cap paquet addicional.

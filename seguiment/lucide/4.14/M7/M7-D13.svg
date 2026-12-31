@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="176" viewBox="0 0 680 176" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M7 D13</title>
+<desc id="desc">L’informe psicopedagògic (folder-lock). L’adaptació de la taula (table-cells-split).</desc>
+<rect width="680" height="176" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B35B05" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="5" x="14" y="17" rx="1" />
+  <path d="M10 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v2.5" />
+  <path d="M20 17v-2a2 2 0 1 0-4 0v2" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">L’informe psicopedagògic</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">folder-lock</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B35B05" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V9" />
+  <path d="M3 15h18" />
+  <path d="M3 9h18" />
+  <rect width="18" height="18" x="3" y="3" rx="2" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">L’adaptació de la taula</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">table-cells-split</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="328" viewBox="0 0 680 328" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M3 D31</title>
+<desc id="desc">Finalitat (bow-arrow). Dades (database-search). Autonomia (monitor-cog). Revisió (refresh-ccw).</desc>
+<rect width="680" height="328" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3h4v4" />
+  <path d="M18.575 11.082a13 13 0 0 1 1.048 9.027 1.17 1.17 0 0 1-1.914.597L14 17" />
+  <path d="M7 10 3.29 6.29a1.17 1.17 0 0 1 .6-1.91 13 13 0 0 1 9.03 1.05" />
+  <path d="M7 14a1.7 1.7 0 0 0-1.207.5l-2.646 2.646A.5.5 0 0 0 3.5 18H5a1 1 0 0 1 1 1v1.5a.5.5 0 0 0 .854.354L9.5 18.207A1.7 1.7 0 0 0 10 17v-2a1 1 0 0 0-1-1z" />
+  <path d="M9.707 14.293 21 3" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Finalitat</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">bow-arrow</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.693V5" />
+  <path d="m22 22-1.875-1.875" />
+  <path d="M3 12a9 3 0 0 0 8.697 2.998" />
+  <path d="M3 5v14a9 3 0 0 0 9.28 2.999" />
+  <circle cx="18" cy="18" r="3" />
+  <ellipse cx="12" cy="5" rx="9" ry="3" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Dades</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">database-search</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v4" />
+  <path d="m14.305 7.53.923-.382" />
+  <path d="m15.228 4.852-.923-.383" />
+  <path d="m16.852 3.228-.383-.924" />
+  <path d="m16.852 8.772-.383.923" />
+  <path d="m19.148 3.228.383-.924" />
+  <path d="m19.53 9.696-.382-.924" />
+  <path d="m20.772 4.852.924-.383" />
+  <path d="m20.772 7.148.924.383" />
+  <path d="M22 13v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7" />
+  <path d="M8 21h8" />
+  <circle cx="18" cy="6" r="3" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Autonomia</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">monitor-cog</text>
+<path d="M22 240h636" stroke="#D4D4D4"/>
+<svg x="22" y="260" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" />
+  <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+  <path d="M16 16h5v5" /></svg>
+<text x="79" y="274" font-size="19" font-weight="600">Revisió</text>
+<text x="79" y="298" font-family="monospace" font-size="15" fill="#435663">refresh-ccw</text>
+</svg>

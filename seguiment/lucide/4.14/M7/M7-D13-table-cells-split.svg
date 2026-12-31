@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B35B05" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="tit desc">
+<title id="tit">L’adaptació de la taula</title>
+<desc id="desc">Lucide table-cells-split. La taula ha de facilitar la comparació de les dades de pluja.</desc>
+<path d="M12 15V9" />
+  <path d="M3 15h18" />
+  <path d="M3 9h18" />
+  <rect width="18" height="18" x="3" y="3" rx="2" />
+</svg>

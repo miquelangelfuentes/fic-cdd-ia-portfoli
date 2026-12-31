@@ -150,7 +150,7 @@ Aquesta matriu recull els 37 indicadors de l’etapa bàsica. La columna de refe
 | 4.A.2.1 | `#065F46` | 7,68:1 | `#6EE7B7` | 12,39:1 |
 | 4.A.2.2 | `#4D7C0F` | 4,99:1 | `#BEF264` | 14,45:1 |
 
-Al M1, el bloc de les eines digitals treballa l’indicador 1.A.1.3, el dels models tracta l’1.A.1.1 i el dels paradigmes aborda l’1.A.1.2. L’indicador 1.A.1.4 amplia la valoració de les funcions d’IA. A la versió 4.14 s’incorporen també els accents del 2.A.3.3 al M4B i del 4.A.1.4 al M10. Els accents de navegació de cada mòdul es mantenen d’acord amb les seccions 3.4 i 16.
+Al M1, el bloc de les eines digitals treballa l’indicador 1.A.1.3, el dels models tracta l’1.A.1.1 i el dels paradigmes aborda l’1.A.1.2. L’indicador 1.A.1.4 amplia la valoració de les funcions d’IA. Les guies recullen l’1.A.1.4 al M1, el 2.A.3.3 al M4B i el 4.A.1.4 al M10 com a indicadors addicionals. La paleta manté aquests tres colors de referència. Les presentacions mostren els 44 filets dels 34 indicadors principals. Consulteu l’[informe de contrast](4.14/contrast.html). Els accents de navegació de cada mòdul es mantenen d’acord amb les seccions 3.4 i 16.
 
 ### 3.3. Ús accessible dels colors
 
@@ -514,7 +514,7 @@ Cada bloc o subbloc de contingut acaba amb una única idea clau amb fotografia g
 
 ### 10.13. Com es mostren els indicadors a "Per saber-ne més"
 
-A la versió 4.14, cada fitxa inclou el codi, l’enunciat literal del marc i un enllaç. Distribuïu les fitxes horitzontalment. Al M1 i al M4B hi ha quatre columnes. Al M10 hi ha dues files de tres. Els altres mòduls tenen dues o tres columnes segons els indicadors que s’hi treballen. Manteniu l’ordre de lectura d’esquerra a dreta i, si hi ha dues files, de dalt a baix. Utilitzeu la variant clara de l’apartat 3.2 per als filets. Conserveu un sol enllaç per indicador i una etiqueta breu que identifiqui el recurs, com ara "Fitxa de la XTEC". Manteniu la destinació de la presentació i comproveu que el rang actiu correspon a l’etiqueta sencera.
+A la versió 4.14, cada fitxa inclou el codi, l’enunciat literal del marc i un enllaç. Distribuïu les fitxes horitzontalment. Al M1 i al M4B hi ha tres columnes. Al M10 hi ha cinc columnes en una fila. Els altres mòduls tenen dues o tres columnes. Manteniu l’ordre dels indicadors principals d’esquerra a dreta. Els indicadors addicionals es documenten a la guia, dins de "Tractament parcial d’altres indicadors". Utilitzeu la variant clara de l’apartat 3.2 per als filets. Conserveu un sol enllaç per indicador i una etiqueta breu que identifiqui el recurs, com ara "Fitxa de la XTEC". Manteniu la destinació de la presentació i comproveu que el rang actiu correspon a l’etiqueta sencera.
 
 Les mesures següents corresponen a l’exemple de tres columnes. Per a les altres distribucions, ajusteu l’amplada útil i els salts de línia a l’enunciat més llarg de cada fila.
 
@@ -1487,7 +1487,7 @@ El peu va sota la fotografia, en Inter Regular de 10,5 pt, amb el format *Nom de
 
 Cada idea clau ocupa entre una i tres frases. Varieu-ne l’extensió segons el contingut. Expliqueu què pot aportar la IA o què ha de comprovar la persona que l’utilitza. Conserveu qui pren la decisió, les condicions d’ús i el grau de certesa. La citació queda fora del recompte.
 
-Trieu el passatge que fonamenta millor la decisió del bloc. Al peu, enllaceu el nom del document, el codi entre claudàtors i la pàgina corresponent del PDF. Escriviu a continuació un fragment literal breu entre cometes dobles. Distingiu el contingut de la font de l’aplicació que en fa el mòdul. Manteniu per separat el crèdit de la fotografia.
+Trieu el passatge que fonamenta millor la decisió del bloc. Al peu, enllaceu el nom del document, el codi entre claudàtors i la pàgina corresponent del PDF. Manteniu tota la referència en una sola línia. Si hi ha dues orientacions, escriviu el nom del document una sola vegada i separeu amb una conjunció els dos codis amb les pàgines respectives. Enllaceu cada referència amb la seva pàgina. Reserveu els fragments literals per a l’auditoria del portfoli. Distingiu el contingut de la font de l’aplicació que en fa el mòdul. Manteniu per separat el crèdit de la fotografia.
 
 Agrupeu les idees que comparteixen una orientació a l’[auditoria del portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/idees-clau.html). Abans de reutilitzar un codi, expliqueu quina decisió diferent aporta la nova diapositiva. Si coincideix amb una idea anterior, reviseu el contingut del bloc. Deixeu fora les orientacions que no hi tenen relació directa. Comproveu la coherència amb el segment corresponent de la guia i actualitzeu el [registre de les idees clau](4.14/idees-clau.csv).
 

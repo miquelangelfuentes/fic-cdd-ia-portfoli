@@ -59,7 +59,9 @@ A "Per saber-ne més", comproveu que el codi, l’enunciat i l’enllaç a la fi
 
 ### Tractament parcial d’altres indicadors
 
-Reserveu aquesta subsecció del punt 3 de la guia per als indicadors B o C que tinguin una presència clara en l’activitat. Identifiqueu una decisió, una acció o un producte que permeti observar-ne un component. Expliqueu quina part falta i indiqueu si depèn de l’opció triada. Reproduïu l’enunciat complet i enllaceu el codi amb la pàgina del marc. Ometeu la subsecció quan la relació es limiti al tema o a una possibilitat futura.
+Incloeu aquí els indicadors addicionals que es treballen de manera significativa, encara que no formin part dels indicadors principals de "Per saber-ne més". Conserveu l’ordre dels principals de la presentació. Després, sota un sol subtítol, ordeneu els addicionals pel codi. La classificació dins de la guia és independent de l’abast de l’activitat. Al portfoli, documenteu quines accions o produccions permeten valorar cada indicador.
+
+A la versió 4.14, la guia del M1 inclou en aquesta subsecció l’1.A.1.4, la del M4B el 2.A.3.3 i la del M10 el 4.A.1.4. Conserveu els enunciats oficials, els enllaços a les fitxes de la XTEC i les justificacions. Per als indicadors B o C, enllaceu el codi amb la pàgina del marc i expliqueu quin component es treballarà, què queda fora de l’activitat i si depèn de l’opció triada. Ometeu la subsecció quan la relació es limiti al tema o a una possibilitat futura.
 
 Al M2C, la tercera pràctica inclou la creació d’un fitxer HTML i proves de funcionament. Això justifica el tractament parcial de l’indicador 1.C.2.4. Al M10, triar estudis per al quadern no permet afirmar que cada docent personalitza una eina d’IA.
 

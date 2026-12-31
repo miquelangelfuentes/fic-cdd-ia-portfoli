@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="252" viewBox="0 0 680 252" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M11 D43</title>
+<desc id="desc">Abast (user-round-key). Condicions (shield-cog). Seguiment (calendar-check-2).</desc>
+<rect width="680" height="252" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#881337" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 11v6" />
+  <path d="M19 13h2" />
+  <path d="M2 21a8 8 0 0 1 12.868-6.349" />
+  <circle cx="10" cy="8" r="5" />
+  <circle cx="19" cy="19" r="2" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Abast</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">user-round-key</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#881337" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.929 14.467-.383.924" />
+  <path d="M10.929 8.923 10.546 8" />
+  <path d="M13.225 8.923 13.608 8" />
+  <path d="m13.607 15.391-.382-.924" />
+  <path d="m14.849 10.547.923-.383" />
+  <path d="m14.849 12.843.923.383" />
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9.305 10.547-.923-.383" />
+  <path d="m9.305 12.843-.923.383" />
+  <circle cx="12.077" cy="11.695" r="3" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">Condicions</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">shield-cog</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#881337" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4" />
+  <path d="M16 2v4" />
+  <path d="M21 14V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8" />
+  <path d="M3 10h18" />
+  <path d="m16 20 2 2 4-4" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">Seguiment</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">calendar-check-2</text>
+</svg>

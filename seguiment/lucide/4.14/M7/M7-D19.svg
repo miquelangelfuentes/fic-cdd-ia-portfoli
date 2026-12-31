@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ca" width="680" height="252" viewBox="0 0 680 252" role="img" aria-labelledby="tit desc" font-family="Inter, Arial, sans-serif" fill="#171717">
+<title id="tit">Icones de M7 D19</title>
+<desc id="desc">Prova de la pista (scan-line). L’ajuda orienta (navigation-2). L’ajuda resol (message-circle-warning).</desc>
+<rect width="680" height="252" fill="white"/>
+<svg x="22" y="32" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2" />
+  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+  <path d="M7 12h10" /></svg>
+<text x="79" y="46" font-size="19" font-weight="600">Prova de la pista</text>
+<text x="79" y="70" font-family="monospace" font-size="15" fill="#435663">scan-line</text>
+<path d="M22 88h636" stroke="#D4D4D4"/>
+<svg x="22" y="108" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2" /></svg>
+<text x="79" y="122" font-size="19" font-weight="600">L’ajuda orienta</text>
+<text x="79" y="146" font-family="monospace" font-size="15" fill="#435663">navigation-2</text>
+<path d="M22 164h636" stroke="#D4D4D4"/>
+<svg x="22" y="184" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+  <path d="M12 8v4" />
+  <path d="M12 16h.01" /></svg>
+<text x="79" y="198" font-size="19" font-weight="600">L’ajuda resol</text>
+<text x="79" y="222" font-family="monospace" font-size="15" fill="#435663">message-circle-warning</text>
+</svg>

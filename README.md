@@ -11,6 +11,10 @@ L’[auditoria de les idees clau](https://miquelangelfuentes.github.io/fic-cdd-i
 - [Guies docents](4.14/guies/README.md). El llibre d’estil s’acompanya del patró de cada mòdul, els validadors i l’[inventari de termes](4.14/guies/termes.csv).
 - [Mapa de les diapositives](4.14/diapositives.csv). L’ID natiu permet seguir els canvis de numeració. El [manifest dels ZIP](4.14/materials.json) recull els 176 fitxers dels paquets.
 
+## Guions dels vídeos introductoris
+
+[Consulta els quinze guions del M1 al M11](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/guions.html) o descarrega els [fitxers Markdown individuals](4.14/guions/README.md). La durada real de la locució queda pendent de verificació.
+
 ## Revisions anteriors del disseny
 
 [Pràctiques i revisió editorial](seguiment/PRACTIQUES-I-REDACCIO.md). L’apartat 27 del llibre d’estil incorpora la pauta de quatre passos, els enllaços al nom del recurs i la redacció expositiva. [Galeria de les 47 pràctiques](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/practiques.html).

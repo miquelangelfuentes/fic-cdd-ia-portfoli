@@ -1443,7 +1443,15 @@ Abans d’incorporar-la, cal comprovar a la fitxa original l’autoria i la disp
 
 El peu va sota la fotografia, en Inter Regular de 10,5 pt, amb el format *Nom de l’autor o autora via Unsplash. Llicència Unsplash*. El nom i *via Unsplash* enllacen a la fitxa de la fotografia. *Llicència Unsplash* enllaça a la llicència. Cal descriure el contingut visible en el text alternatiu.
 
-### 28.2. Comprovació final
+### 28.2. Com es vincula la idea clau amb les Orientacions
+
+Cada idea clau ocupa entre una i tres frases. Varieu-ne l’extensió segons el contingut. Expliqueu què pot aportar la IA o què ha de comprovar la persona que l’utilitza. Conserveu qui pren la decisió, les condicions d’ús i el grau de certesa. La citació queda fora del recompte.
+
+Trieu el passatge que fonamenta millor la decisió del bloc. Al peu, enllaceu el nom del document, el codi entre claudàtors i la pàgina corresponent del PDF. Escriviu a continuació un fragment literal breu entre cometes dobles. Distingiu el contingut de la font de l’aplicació que en fa el mòdul. Manteniu per separat el crèdit de la fotografia.
+
+Agrupeu les idees que comparteixen una orientació a l’[auditoria del portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/idees-clau.html). Abans de reutilitzar un codi, expliqueu quina decisió diferent aporta la nova diapositiva. Si coincideix amb una idea anterior, reviseu el contingut del bloc. Deixeu fora les orientacions que no hi tenen relació directa. Comproveu la coherència amb el segment corresponent de la guia i actualitzeu el [registre de les idees clau](4.14/idees-clau.csv).
+
+### 28.3. Comprovació final
 
 La [galeria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges.html) separa les fotografies d’Unsplash de les captures i de les altres imatges. Comproveu també les referències retirades.
 

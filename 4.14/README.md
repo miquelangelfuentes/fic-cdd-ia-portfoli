@@ -2,6 +2,8 @@
 
 Obriu el [directori dels 15 mòduls](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/4.14/) per cercar un tema o un terme, consultar els segments de la guia i saltar a una diapositiva. Cada mòdul identifica la presentació editable, la guia i els materials que hi corresponen. A Drive, utilitzeu el compte que té accés a la carpeta CDD-IA 4.14. Els enllaços a les guies i als ZIP obren una cerca pel nom de fitxer. Els permisos els gestiona Drive.
 
+L’[auditoria de les idees clau](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/idees-clau.html) agrupa els 49 tancaments de bloc i les dues ampliacions segons les Orientacions. El [registre en CSV](idees-clau.csv) conserva els textos anteriors, el fragment literal de cada pàgina i la decisió que es treballa a cada diapositiva.
+
 ## Fitxers per mòdul
 
 | Mòdul | Presentació | Guia docent | Materials | Diapositives amb materials |

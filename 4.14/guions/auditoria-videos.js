@@ -38,16 +38,16 @@ form.addEventListener('reset', event => {
 });
 filter();
 
-// Mostrem el mateix enquadrament que al muntatge, també quan s’amplia.
+// Es mostra el mateix enquadrament que al muntatge, també quan s’amplia.
 for (const card of cards.filter(c => c.dataset.kind === 'Unsplash')) {
   const preview = card.querySelector('.preview');
-  preview.setAttribute('aria-label', 'Amplia el retall de ' + card.querySelector('img').alt);
+  preview.setAttribute('aria-label', 'Amplieu el retall de ' + card.querySelector('img').alt);
   preview.addEventListener('click', event => {
     event.preventDefault();
     const dialog = document.createElement('dialog');
     dialog.dataset.id = card.dataset.id;
     dialog.setAttribute('aria-label', card.querySelector('img').alt);
-    dialog.innerHTML = '<form method="dialog"><button>Tanca</button></form>';
+    dialog.innerHTML = '<form method="dialog"><button>Tanqueu</button></form>';
     dialog.append(card.querySelector('img').cloneNode());
     document.body.append(dialog);
     dialog.addEventListener('close', () => dialog.remove(), {once:true});
@@ -62,7 +62,7 @@ download.addEventListener('click', () => {
     rows.push([data.module, data.scene, data.time, data.kind, data.id,
       card.querySelector('.use').textContent, card.querySelector(icons ? 'code' : 'h2').textContent,
       card.querySelector('.bar span').textContent, card.querySelector('.bar a').href,
-      card.querySelector('img').getAttribute('src')]);
+      card.querySelector('.preview').getAttribute('href')]);
   }
   const csv = rows.map(row => row.map(cell => '"' + cell.replaceAll('"', '""') + '"').join(',')).join('\r\n');
   const link = document.createElement('a');

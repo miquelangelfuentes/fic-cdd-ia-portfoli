@@ -11,6 +11,10 @@ Apliqueu aquests criteris als **15 vídeos introductoris amb locució** de la ve
 
 ## 2. Escriviu per guiar l’observació
 
+Formuleu les explicacions amb construccions impersonals i adreceu les consignes als docents en **segona persona del plural**. Eviteu la primera persona del plural quan presenteu una tasca. Per indicar un criteri, escriviu "Cal comparar les respostes en les mateixes condicions". Si demaneu una acció, escriviu "Compareu les dues respostes".
+
+Apliqueu el mateix criteri als títols, les preguntes, els rètols, els menús del visor, el guió gràfic, els textos accessibles i les auditories. Quan importa qui actua, mantingueu el subjecte explícit. Per exemple, "L’alumne tria com continuar" identifica qui pren la decisió. Conserveu la formulació literal dels exemples d’indicacions adreçades a la IA, les citacions, la locució i els subtítols originals.
+
 Presenteu la situació abans de referir-vos-hi. El docent ha de poder seguir cada vídeo sense haver cursat cap altre mòdul. Mostreu les paraules, les dades o les relacions que li cal examinar. Els subtítols ja recullen la locució.
 
 - En una explicació, trieu un títol descriptiu breu. Conserveu les preguntes que demanen observar, comparar, decidir o justificar una resposta amb el que es veu.
@@ -48,7 +52,7 @@ Utilitzeu **Inter** en rodona (400) i negreta (700). Mantingueu la mateixa mida 
 
 Fixeu l’**interlineat en 1,15** dins d’una mateixa frase, encara que les línies apareguin en moments diferents. Reserveu l’espai addicional per separar idees. Abans de canviar la mida d’un text, reviseu els salts de línia i l’amplada del bloc.
 
-Al M2A, "Com es comprova el resultat?" fa **50 px**. Els enunciats "Reformulem un text." i "Cal informació actualitzada." fan **34 px** en negreta i comparteixen la línia de base. A sota, "Comprovem si es manté el sentit de l’original." i "Consultem fonts vigents." fan **32 px** en rodona. Si un enunciat necessita dues línies, mantingueu alineades les fletxes de les dues columnes.
+Al M2A, "Com es comprova el resultat?" fa **50 px**. Els enunciats "Cal reformular un text." i "Cal informació actualitzada." fan **34 px** en negreta i comparteixen la línia de base. A sota, "Comproveu si es manté el sentit de l’original." i "Consulteu fonts vigents." fan **32 px** en rodona. Si un enunciat necessita dues línies, mantingueu alineades les fletxes de les dues columnes.
 
 ## 5. Trieu el recurs visual segons allò que cal veure
 
@@ -72,9 +76,22 @@ Reviseu les fotografies, les icones, els gràfics SVG, els fons i les transicion
 - **Icones.** Feu servir Lucide amb els traçats originals i el significat que tenen a la versió 4.14. Mantingueu els crèdits i la llicència. Comproveu l’[inventari vigent i el registre de retirades](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html).
 - **Gràfics SVG.** Varieu la composició segons el contingut. Una bifurcació permet seguir dues respostes a una mateixa petició. Dues columnes relacionen cada tasca amb la comprovació que li correspon. Dos rellotges alineats fan visible el canvi d’hora. Mantingueu el dia i les hores escrits perquè el contrast també es pugui llegir.
 
-Comproveu el **gruix visible després d’escalar** les icones. Els traços principals de Lucide, els connectors, les fletxes, els contorns dels rellotges i les agulles fan **5,5 px**. Les marques horàries fan **3,5 px**. Arrodoniu els extrems i les unions. Si l’original de Lucide té una graella de 24 unitats i l’amplada final és de `w` píxels, assigneu al traç local `5,5 × 24 / w` abans d’escalar-lo.
+### 5.4. Mantingueu la mateixa mida i el mateix gruix a totes les escenes
 
-### 5.4. Registreu cada aparició i actualitzeu les auditories
+Feu servir **una caixa de 96 × 96 px per a totes les icones Lucide** a la graella de 1280 × 720. Conserveu la graella original de 24 × 24 unitats i els marges interns de cada dibuix. Si cal més espai, desplaceu la icona o ajusteu el bloc de text. Eviteu ampliar una icona aïllada per omplir un buit. Quan el traç té un gruix fix, una icona més gran sembla més fina.
+
+| Element | Graella de 1280 × 720 | Exportació de 1920 × 1080 |
+|---|---:|---:|
+| Caixa de la icona Lucide | 96 × 96 px | 144 × 144 px |
+| Traç de la icona | 5,5 px | 8,25 px |
+| Connectors, fletxes, contorns i agulles dels rellotges | 5,5 px | 8,25 px |
+| Marques horàries | 3,5 px | 5,25 px |
+
+Definiu el gruix una sola vegada al visor compartit. A la graella de 24 unitats de Lucide, `stroke-width="1.375"` dona 5,5 px quan s’amplia la icona a 96 px. Mantingueu els extrems i les unions arrodonits. Per animar una icona, varieu la posició o l’opacitat i conserveu-ne l’escala.
+
+Compareu les icones de totes les escenes i dels mòduls anteriors a la mateixa escala i a plena opacitat. Mesureu el gruix efectiu després de les transformacions SVG. Comproveu també la proporció entre el traç i la caixa a les miniatures de l’auditoria.
+
+### 5.5. Registreu cada aparició i actualitzeu les auditories
 
 1. Afegiu una fila al [registre compartit](https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/4.14/guions/recursos-videos.csv) per cada aparició contínua. Indiqueu el mòdul del vídeo, l’escena, l’instant en què el recurs comença a entrar i què ajuda a entendre. Al M2A, un docent demana a la IA que expliqui la fotosíntesi. A l’escena 3, la icona `test-tube` entra a `00:25.371` i acompanya la resposta que inclou una fórmula química.
 2. Per a les fotografies, feu servir l’ID original d’Unsplash. Per a les altres imatges, utilitzeu l’identificador del catàleg. Per a les icones, escriviu el nom canònic de Lucide. Conserveu la referència de la diapositiva d’origen encara que pertanyi a un altre mòdul.
@@ -154,8 +171,9 @@ Els temps, en segons, corresponen als màsters i als subtítols de la versió `v
 - [ ] Compareu cada aparició del muntatge amb les dues auditories. Comproveu que cap imatge ni icona es repeteixi dins del vídeo ni entre els mòduls revisats. Indiqueu quins mòduls queden pendents.
 - [ ] Reviseu els fons, els reflexos i les transicions. Comproveu que a les fotografies no s’hi vegi cap cara. Cap fotograma pot mostrar estrelles ni espurnes.
 - [ ] Verifiqueu que el registre i les dues pàgines d’auditoria reflecteixen el muntatge final i que el validador no hi detecta incidències.
+- [ ] Reviseu les formes verbals de cada escena i del visor. Utilitzeu la forma impersonal per explicar què cal fer i la segona persona del plural per donar consignes. Comproveu per separat els fragments literals.
 - [ ] Escolteu el vídeo a velocitat normal. Comproveu que es pot entendre el cas a la primera reproducció i que el moviment coincideix amb la locució.
-- [ ] Reviseu la portada, els estats intermedis i les sortides. Comproveu els salts de línia, l’espai inferior, els gruixos dels SVG i la separació entre el retolador i les fletxes.
+- [ ] Reviseu la portada, els estats intermedis i les sortides. Comproveu els salts de línia, l’espai inferior, la mida i el gruix de les icones i dels altres SVG i la separació entre el retolador i les fletxes.
 - [ ] Atureu el vídeo en una comparació i activeu i desactiveu els subtítols. Verifiqueu que el text conserva el format i que es veuen totes les dades.
 - [ ] Contrasteu els textos visibles i accessibles amb el guió, la presentació nativa i l’exportació vigent. Expliqueu a la transcripció descriptiva els canvis visuals que la veu no explicita.
 - [ ] Encarregueu una revisió independent. Registreu cada incidència una sola vegada amb el mòdul, l’escena o diapositiva, el fragment i el motiu.

@@ -47,6 +47,8 @@ Per als quinze vídeos dels guions de la versió 4.14, aplica el [llibre d’est
 
 Abans de preparar un vídeo, consulta el [registre dels recursos](4.14/guions/recursos-videos.csv). No repeteixis cap imatge ni cap icona Lucide dins del mateix vídeo ni entre mòduls. Mantén el logotip de tancament comú. No hi facis servir mai estrelles ni espurnes, tampoc `user-star` al M9A. Revisa visualment els retalls. Registra cada aparició i executa `python 4.14/guions/audita-videos.py` per validar i regenerar les dues pàgines. Comprova-les amb `python 4.14/guions/audita-videos.py --check`.
 
+En els vídeos, expliqueu els criteris amb formes impersonals i formuleu les consignes en segona persona del plural. Mantingueu les citacions, la locució i els subtítols originals. A la graella de 1280 × 720, feu servir una caixa de 96 × 96 px per a cada icona Lucide i un traç efectiu de 5,5 px. Comproveu la mida i el gruix entre escenes i mòduls, també a la galeria.
+
 ## Vídeos d’idees clau
 
 Per als vídeos silenciosos d’idees clau, aplica el [flux específic de vídeo](FLUX_TREBALL_VIDEOS.md). Conserva els materials originals, centra cada vídeo en les idees clau vigents i no iniciïs la producció en massa abans de l’aprovació humana del pilot. Els vídeos són silenciosos: no generis veu, música ni efectes sonors. No contractis serveis ni utilitzis Remotion. Registra les verificacions i els bloquejos reals.

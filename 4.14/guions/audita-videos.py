@@ -1,5 +1,6 @@
 """Valida cada aparició i publica les dues galeries estàtiques. Python 3.10+."""
 import argparse
+from base64 import b64encode
 import csv
 import re
 from html import escape
@@ -11,7 +12,7 @@ BASE = '4.14/guions'
 REGISTER = BASE + '/recursos-videos.csv'
 MODULES = 'M1 M2A M2B M2C M3 M4A M4B M5 M6 M7 M8 M9A M9B M10 M11'.split()
 # Només hi entren les maquetes contrastades amb els fotogrames i els crèdits.
-REVIEWED = {'M1', 'M2A'}
+REVIEWED = {'M1', 'M2A', 'M2B'}
 GITHUB = 'https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/'
 FORBIDDEN = re.compile(r'(?<![a-z])star(?!t)|sparkl|asterisk|estrella|espurna|[★☆✨⭐🌟✦✧💫]', re.I)
 
@@ -52,7 +53,7 @@ def inventory():
 
 
 def signature(path):
-    # Per als SVG, ignorem el color, la mida i les metadades del fitxer.
+    # Per als SVG, s’ignoren el color, la mida i les metadades del fitxer.
     if path.suffix != '.svg':
         return path.read_bytes()
     shapes = []
@@ -107,6 +108,23 @@ def validate(records):
     return sorted(records, key=lambda r: (MODULES.index(r['modul']), r['inici']))
 
 
+# Accent de l’escena del vídeo. Els traçats i l’enllaç provenen de la font 4.14.
+ACCENTS = {
+    'M2A': {3: '#2563EB', 5: '#3730A3', 6: '#0F766E'},
+    'M2B': {3: '#1D4ED8', 5: '#1D4ED8', 7: '#0F766E', 8: '#0F766E'},
+}
+
+
+def lucide_preview(record):
+    color = ACCENTS[record['modul']][int(record['escena'])]
+    original = (ROOT / record['src']).read_text(encoding='utf-8')
+    paths = original.split('</desc>')[1].split('</svg>')[0].strip()
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24" '
+           f'stroke="{color}" stroke-width="1.375" fill="none" stroke-linecap="round" '
+           f'stroke-linejoin="round">{paths}</svg>')
+    return color, 'data:image/svg+xml;base64,' + b64encode(svg.encode()).decode('ascii')
+
+
 def card(record):
     r = {k: escape(v) for k, v in record.items()}
     icon = r['tipus'] == 'lucide'
@@ -116,11 +134,11 @@ def card(record):
     source = 'Diapositiva de referència' if drawing else ('Fotografia original' if photo else 'Diapositiva original')
     description = r['funcio'] if icon else r['alt']
     label = r['id'] if icon else r['credit']
-    note = r['credit'] if icon else r['id']
-    link = 'Obre l’SVG' if icon or drawing else 'Obre la miniatura'
+    note, preview = lucide_preview(record) if icon else (r['id'], r['src'])
+    link = 'Obriu l’SVG original' if icon or drawing else 'Obriu la miniatura'
     time = r['inici'].replace('.', ',')
     return f'''<article data-module="{r['modul']}" data-id="{r['id']}" data-scene="{r['escena']}" data-time="{r['inici']}" data-kind="{name}">
-<a class="preview" href="{r['src']}" aria-label="{link} de {r['id']}"><img src="{r['src']}" alt="{description}"></a>
+<a class="preview" href="{r['src']}" aria-label="{link} de {r['id']}"><img src="{preview}" alt="{description}"></a>
 <div class="meta"><a href="./guions.html#{r['modul']}">{r['modul']} · Escena {r['escena']}</a><span>{time}</span></div>
 <h2>{label}</h2><p class="use">{r['funcio']}</p>
 <p class="identity">{name} · <code>{note}</code></p>
@@ -157,7 +175,7 @@ def page(records, icons):
 <script defer src="./{BASE}/auditoria-videos.js"></script>
 </head>
 <body class="{mode}">
-<a class="jump" href="#main">Ves al contingut</a>
+<a class="jump" href="#main">Aneu al contingut</a>
 <header><div class="wrap"><a class="brand" href="./index.html">Formació modular CDD-IA</a>
 <nav aria-label="Vídeos"><a href="./guions.html">Guions</a>{nav}</nav></div></header>
 <main id="main" class="wrap">
@@ -165,16 +183,16 @@ def page(records, icons):
 <h1>{title}</h1>
 <p id="lead">{rule}</p>
 <section class="coverage" aria-label="Abast de l’auditoria" data-reviewed="{','.join(sorted(REVIEWED))}">
-<p><strong>Hem revisat {len(REVIEWED)} de {len(MODULES)} mòduls</strong> ({reviewed}). Cap recurs repetit al registre.</p>
+<p><strong>S’han revisat {len(REVIEWED)} dels {len(MODULES)} mòduls</strong> ({reviewed}). Cap recurs repetit al registre.</p>
 {status}
 </section>
 <form class="filters" hidden>
 <label>Cerca<input type="search" id="q" placeholder="{query}" autocomplete="off"></label>
 <label>Mòdul<select id="module"><option value="">Tots els mòduls</option>{options}</select></label>
-<button class="reset" type="reset">Neteja els filtres</button>
+<button class="reset" type="reset">Netegeu els filtres</button>
 </form>
 <div class="count"><strong role="status" id="count">{len(selected)} recursos registrats</strong>
-<button hidden id="export" type="button">Descarrega la selecció en CSV</button></div>
+<button hidden id="export" type="button">Descarregueu la selecció en CSV</button></div>
 <div id="items">
 {cards}
 </div>
@@ -185,7 +203,7 @@ def page(records, icons):
 <a href="{GITHUB}{BASE}/Llibre-estil-videos-4.14.md">Llibre d’estil dels vídeos</a>
 <a href="./{REGISTER}" download>Registre complet en CSV</a>
 <a href="{license_url}">Llicència de {license_name}</a>
-<a href="./{'icones' if icons else 'imatges'}.html">Consulta la galeria de les presentacions</a>
+<a href="./{'icones' if icons else 'imatges'}.html">Consulteu la galeria de les presentacions</a>
 </div></footer>
 </body></html>
 '''

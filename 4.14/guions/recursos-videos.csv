@@ -3,8 +3,8 @@ M2A,2,00:09.390,unsplash,GdRFpVQqjHA,El docent prepara una explicació per al se
 M2A,3,00:22.758,lucide,book-type,La primera resposta dona una definició breu de la fotosíntesi.,sí
 M2A,3,00:25.371,lucide,test-tube,La segona resposta inclou una fórmula química.,sí
 M2A,4,00:31.531,unsplash,1ZJRMbQrj64,El docent concreta què ha de poder explicar l’alumnat.,sí
-M2A,5,00:50.850,lucide,pencil-line,En reformular un text comprovem si se’n manté el sentit.,sí
-M2A,5,00:51.380,lucide,book-search,Quan cal informació actualitzada consultem fonts vigents.,sí
+M2A,5,00:50.850,lucide,pencil-line,En reformular un text cal comprovar si se’n manté el sentit.,sí
+M2A,5,00:51.380,lucide,book-search,"Si la tasca requereix informació actualitzada, cal consultar fonts vigents.",sí
 M2A,6,01:05.380,lucide,mails,L’avís demana lliurar l’autorització divendres abans de les 17 h.,sí
 M2A,6,01:07.400,lucide,mail-minus,La versió breu demana lliurar l’autorització divendres abans de les 16 h.,sí
 M2A,6,01:11.400,lucide,clock-check,El docent demana que es conservin el dia i l’hora límit.,sí
@@ -15,3 +15,14 @@ M1,4,00:31.837,imatge,M1-V-cercle,El cercle permet observar el fons de la primer
 M1,4,00:31.837,imatge,M1-V-triangle,La forma canvia i el fons continua sent blanc.,sí
 M1,4,00:31.837,imatge,M1-V-rectangle,El rectangle completa el grup de tres formes amb el mateix fons.,sí
 M1,5,00:43.722,imatge,M1-V-llapis,El fons del llapis passa de blanc a gris. El dibuix es manté a la vista fins al final de l’escena 6 per comparar dues respostes.,sí
+M2B,2,00:09.350,unsplash,VSx2aKAj1HY,El docent concreta què vol aconseguir i de quines fonts disposa.,sí
+M2B,3,00:19.760,lucide,notepad-text-dashed,Els dos models reben el mateix encàrrec en les mateixes condicions.,sí
+M2B,3,00:25.485,lucide,square-check-big,El docent aplica els mateixos criteris a les dues respostes.,sí
+M2B,4,00:32.750,unsplash,MhqUBTxQ3Hw,Dues persones contrasten la resposta amb un document imprès.,sí
+M2B,5,00:45.685,lucide,chart-no-axes-column,Cal identificar què van mesurar els autors de l’estudi.,sí
+M2B,5,00:46.300,lucide,users,Cal identificar el grup que van estudiar els autors.,sí
+M2B,5,00:47.350,lucide,sticky-note,Cal comprovar en quines condicions es van recollir les dades.,sí
+M2B,6,00:51.620,unsplash,vT7r4YYbX0w,El docent comprova la versió del document i el fragment citat.,sí
+M2B,7,01:02.000,lucide,file-x-corner,Un document amb dades personals o confidencials queda fora de la consulta.,sí
+M2B,8,01:09.700,lucide,landmark,El centre ha de configurar el mode guiat per defecte si l’eina ho permet.,sí
+M2B,10,01:30.400,unsplash,zXmPL7WT150,La finalitat educativa orienta la tria de la funció.,sí

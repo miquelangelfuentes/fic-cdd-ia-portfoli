@@ -19,6 +19,7 @@ Presenteu la situació abans de referir-vos-hi. El docent ha de poder seguir cad
 
 - **Aneu al gra en els títols interiors.** Expresseu el missatge principal o l’acció amb un verb precís. Eviteu els títols interrogatius i les preguntes que el text respon de seguida. Comproveu que el títol s’entén quan es llegeix sol al menú i que el primer bloc de text hi afegeix informació.
 - Reserveu les preguntes per al cos de l’escena quan calgui observar, comparar, decidir o justificar la resposta amb les evidències disponibles. Conserveu íntegres les preguntes dels títols oficials de portada i dels originals que cal reproduir literalment.
+- **Escriviu frases completes als blocs que es llegeixen per separat.** Tanqueu la primera frase amb el signe de puntuació que pertoqui i comenceu la següent amb majúscula. Eviteu que un bloc acabi amb una coma i un altre reprengui la frase amb minúscula, especialment si hi intercaleu una icona o canvieu el color o el gruix de la lletra. Si una frase ocupa més d’una línia, mantingueu-la en un mateix bloc amb interlineat d’1,15. Conserveu íntegres les citacions, la locució i els subtítols originals.
 - **Eviteu les cometes.** Presenteu les consignes, els exemples i les intervencions en un bloc propi. Identifiqueu qui parla quan calgui. Prescindiu de les cometes angulars i dels signes dobles de menor o major que. Respecteu els signes que formin part d’un original que cal copiar. Al M6 la consigna *Decidiu com esbrinareu si cal obrir més hores* apareix sola i en negreta.
 - Eviteu les estructures nominals bimembres. Si cal deduir la relació entre dos grups nominals, expliciteu-la amb un verb.
 - Apliqueu la pauta *Amb veu pròpia* al text visible i a l’accessible. Preserveu els títols oficials dels mòduls a les portades, als textos accessibles i als textos de referència, les citacions literals, els exemples que cal copiar, l’autoria, les dades, les condicions i el grau de certesa. Quan recupereu un SVG, contrasteu els rètols amb la presentació vigent.
@@ -216,6 +217,7 @@ Els temps, en segons, corresponen als màsters i als subtítols de la versió `v
 
 ## 9. Verifiqueu el vídeo abans de donar-lo per bo
 
+- [ ] Llegiu cada bloc per separat i en ordre d’aparició. Comproveu la puntuació i la majúscula inicial en passar d’una frase a la següent.
 - [ ] A cada escena amb fotografia, comproveu que hi ha com a màxim una icona i que acompanya l’èmfasi del text. Si totes les preguntes tenen el mateix pes, prescindiu de les icones.
 - [ ] Reviseu les peces, les graduacions, els recomptes i les posicions finals de les il·lustracions SVG a la mida de projecció i de mòbil.
 - [ ] Identifiqueu almenys tres escenes diferents amb una acció SVG i comproveu quin canvi explica cadascuna. Reviseu l’estat inicial, el moviment i el resultat a velocitat normal i amb moviment reduït.

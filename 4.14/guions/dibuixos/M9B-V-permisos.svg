@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="50 177 556 468" font-family="Inter,Arial,sans-serif"><title id="tit">El docent limita l’accés a la lectura de les dues circulars.</title><g stroke="#1D4ED8" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="80" y="201" width="478" height="409" rx="24" fill="white"/><path d="M80 259H558 M109 371H529 M109 484H529" stroke-width="3.5"/>
+ <circle cx="113" cy="231" r="6"/><path d="M143 231H225M499 231H525" stroke-width="3.5"/>
+ <rect x="397" y="283" width="115" height="62" rx="31" fill="#C9DEFF"/>
+   <circle cx="482" cy="314" r="22" fill="white"/><path d="M473 314l7 7 12-15" opacity="1" stroke-width="4"/>
+   <path d="M475 307l14 14m-14 0 14-14" opacity="0" stroke-width="4"/>
+   <g stroke="none"><text x="119" y="325" font-size="32" font-weight="700" text-anchor="start" fill="#1D4ED8">Llegir</text></g><rect x="397" y="397" width="115" height="62" rx="31" fill="white"/>
+   <circle cx="427" cy="428" r="22" fill="white"/><path d="M418 428l7 7 12-15" opacity="0" stroke-width="4"/>
+   <path d="M420 421l14 14m-14 0 14-14" opacity="1" stroke-width="4"/>
+   <g stroke="none"><text x="119" y="439" font-size="32" font-weight="700" text-anchor="start" fill="#1D4ED8">Moure</text></g><rect x="397" y="511" width="115" height="62" rx="31" fill="white"/>
+   <circle cx="427" cy="542" r="22" fill="white"/><path d="M418 542l7 7 12-15" opacity="0" stroke-width="4"/>
+   <path d="M420 535l14 14m-14 0 14-14" opacity="1" stroke-width="4"/>
+   <g stroke="none"><text x="119" y="553" font-size="32" font-weight="700" text-anchor="start" fill="#1D4ED8">Compartir</text></g></g></svg>

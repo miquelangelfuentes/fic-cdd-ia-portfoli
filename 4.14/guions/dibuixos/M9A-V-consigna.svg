@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="45 355 925 233" font-family="Inter,Arial,sans-serif"><title id="tit">La forma verbal canvia i una obligació es converteix en una recomanació.</title><g fill="white" stroke="#1D4ED8" stroke-width="5.5" stroke-linejoin="round">
+ <rect x="83" y="392" width="466" height="154" rx="20" fill="#E8F0FF"/>
+ <rect x="95" y="410" width="442" height="116" rx="9" stroke-width="3.5"/>
+ <clipPath id="finestreta"><rect x="100" y="413" width="411" height="110"/></clipPath>
+ <g clip-path="url(#finestreta)" stroke="none"><g transform="translate(0 -122)"><text x="119" y="486" font-size="42" font-weight="700" text-anchor="start" fill="#1D4ED8">Heu de</text></g><g transform="translate(0 0)"><text x="119" y="486" font-size="42" font-weight="700" text-anchor="start" fill="#1D4ED8">Us recomanem</text></g></g>
+ <g transform="translate(486 468) rotate(180)"><circle r="26" fill="#E8F0FF"/><path d="M0 -15v17l11 6" fill="none" stroke-linecap="round" stroke-width="3.5"/></g></g><text x="588" y="486" font-size="42" font-weight="700" text-anchor="start" fill="#111111">llegir el conte.</text></svg>

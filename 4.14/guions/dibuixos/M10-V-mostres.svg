@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="50 163 553 517" font-family="Inter,Arial,sans-serif"><title id="tit">Al costat del diàleg revisat amb la pista apareix el nou diàleg sense ajuda.</title><g stroke="#15803D" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(89 290)">
+ <rect x="0" y="0" width="216" height="307" rx="9" fill="white"/>
+ <path d="M42 0V307M64 54H170M63 101H186M62 128H137M63 156H179M63 206H154M63 233H178M63 260H113" stroke-width="3.5"/>
+ <path d="M10 44H27M10 95H27M10 146H27M10 197H27M10 248H27"/>
+ <g stroke="none"><text x="108" y="363" font-size="32" font-weight="700" text-anchor="middle" fill="#15803D">Amb pista</text></g></g><g opacity="1" transform="translate(0 0)"><g transform="translate(358 290)">
+ <rect x="0" y="0" width="216" height="307" rx="9" fill="white"/>
+ <path d="M42 0V307M64 54H170M63 101H186M62 128H137M63 156H179M63 206H154M63 233H178M63 260H113" stroke-width="3.5"/>
+ <path d="M10 44H27M10 95H27M10 146H27M10 197H27M10 248H27"/>
+ <g stroke="none"><text x="108" y="363" font-size="32" font-weight="700" text-anchor="middle" fill="#15803D">Sense pista</text></g></g></g><g transform="translate(78 209)"><path d="M16 0H221Q237 0 237 16V67Q237 83 221 83H95L62 107V83H16Q0 83 0 67V16Q0 0 16 0Z" fill="#D9F9E2"/><g stroke="none"><text x="119" y="54" font-size="32" font-weight="700" text-anchor="middle" fill="#15803D">Qui parla?</text></g></g></g></svg>

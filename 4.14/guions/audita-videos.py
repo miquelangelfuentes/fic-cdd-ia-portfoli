@@ -12,7 +12,7 @@ BASE = '4.14/guions'
 REGISTER = BASE + '/recursos-videos.csv'
 MODULES = 'M1 M2A M2B M2C M3 M4A M4B M5 M6 M7 M8 M9A M9B M10 M11'.split()
 # Només hi entren les maquetes contrastades amb els fotogrames i els crèdits.
-REVIEWED = {'M1', 'M2A', 'M2B', 'M2C', 'M3', 'M4A', 'M4B', 'M5', 'M6', 'M7', 'M8'}
+REVIEWED = {'M1', 'M2A', 'M2B', 'M2C', 'M3', 'M4A', 'M4B', 'M5', 'M6', 'M7', 'M8', 'M9A', 'M9B', 'M10', 'M11'}
 GITHUB = 'https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/'
 FORBIDDEN = re.compile(r'(?<![a-z])star(?!t)|sparkl|asterisk|estrella|espurna|[★☆✨⭐🌟✦✧💫]', re.I)
 
@@ -132,7 +132,11 @@ def validate(records):
 
 # Accent de l’escena del vídeo. Els traçats i l’enllaç provenen de la font 4.14.
 ACCENTS = {
+    'M11': {2: '#6D28D9', 4: '#6D28D9', 5: '#48675F', 7: '#881337', 9: '#881337', 11: '#881337', 12: '#881337'},
+    'M10': {2: '#465C78', 4: '#465C78', 5: '#465C78', 6: '#15803D', 8: '#15803D', 10: '#0E7C80', 11: '#0E7C80', 12: '#0E7C80'},
+    'M9B': {2: '#065F46', 3: '#065F46', 5: '#065F46', 7: '#1D4ED8', 8: '#1D4ED8', 9: '#0E7490', 10: '#0E7490', 11: '#0E7490'},
     'M1': {7: '#3730A3', 8: '#3730A3'},
+    'M9A': {2: '#065F46', 4: '#065F46', 7: '#1D4ED8', 8: '#0E7490', 10: '#0E7490', 11: '#0E7490', 12: '#0E7490'},
     'M8': {2: '#DC2626', 3: '#DC2626', 5: '#DC2626', 7: '#991B1B', 9: '#991B1B', 10: '#B45309', 11: '#B45309'},
     'M7': {2: '#B35B05', 4: '#B35B05', 5: '#B35B05', 8: '#C2410C', 9: '#C2410C', 10: '#9F1239', 11: '#9F1239'},
     'M6': {2: '#B45309', 7: '#BE123C', 9: '#BE123C', 11: '#BE123C', 3: '#B45309', 6: '#9A3412', 10: '#BE123C'},

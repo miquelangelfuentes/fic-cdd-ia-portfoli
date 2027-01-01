@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="80 156 459 490" font-family="Inter,Arial,sans-serif"><title id="tit">La xifra del marcador canvia quan la mestra expressa la seva preferència.</title><defs><clipPath id="superior"><rect x="149" y="220" width="325" height="144"/></clipPath>
+ <clipPath id="inferior"><rect x="149" y="364" width="325" height="145"/></clipPath></defs>
+ <g stroke="#065F46" stroke-width="5.5" stroke-linejoin="round" fill="white">
+ <rect x="118" y="193" width="382" height="399" rx="26" fill="#E5F5EF"/>
+ <path d="M142 592v18h53v-18M422 592v18h53v-18"/>
+ <g stroke="none"><g clip-path="url(#superior)" transform="translate(0 364) scale(1 1) translate(0 -364)">
+  <rect x="163" y="243" width="291" height="242" rx="14" fill="white" stroke="#065F46" stroke-width="5.5"/>
+  <text x="308" y="420" font-size="154" font-weight="700" text-anchor="middle" fill="#065F46">10</text></g><g clip-path="url(#inferior)" transform="translate(0 364) scale(1 1) translate(0 -364)">
+  <rect x="163" y="243" width="291" height="242" rx="14" fill="white" stroke="#065F46" stroke-width="5.5"/>
+  <text x="308" y="420" font-size="154" font-weight="700" text-anchor="middle" fill="#065F46">15</text></g><g clip-path="url(#inferior)" transform="translate(0 364) scale(1 1) translate(0 -364)">
+  <rect x="163" y="243" width="291" height="242" rx="14" fill="white" stroke="#065F46" stroke-width="5.5"/>
+  <text x="308" y="420" font-size="154" font-weight="700" text-anchor="middle" fill="#065F46">10</text></g>
+ <text x="309" y="552" font-size="38" font-weight="700" text-anchor="middle" fill="#065F46">minuts</text></g>
+ <path d="M166 364H450" stroke-width="3.5"/>
+ <rect x="146" y="346" width="28" height="36" rx="6"/><rect x="445" y="346" width="28" height="36" rx="6"/>
+ </g></svg>

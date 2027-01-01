@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="37 159 596 490" font-family="Inter,Arial,sans-serif"><title id="tit">Una franja recorre els dos originals i s’atura a les hores de sortida diferents.</title><g stroke="#1D4ED8" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(69 199)"><path d="M0 0H182L236 54V386H0Z" fill="white"/>
+  <path d="M182 0V54H236" fill="#DEEBFF"/><g stroke="none"><text x="45" y="54" font-size="32" font-weight="700" text-anchor="middle" fill="#1D4ED8">A</text></g>
+  <path d="M28 94H204 M28 124H176 M28 154H204 M28 184H143 M28 214H192 M28 343H120" stroke-width="3.5"/>
+  <rect x="17" y="249" width="202" height="72" rx="7" stroke-width="4" fill="#BDD9FF" fill-opacity=".55"/>
+  <g stroke="none"><text x="118" y="297" font-size="32" font-weight="700" text-anchor="middle" fill="#1D4ED8">9 h</text></g></g><g transform="translate(353 199)"><path d="M0 0H182L236 54V386H0Z" fill="white"/>
+  <path d="M182 0V54H236" fill="#DEEBFF"/><g stroke="none"><text x="45" y="54" font-size="32" font-weight="700" text-anchor="middle" fill="#1D4ED8">B</text></g>
+  <path d="M28 94H204 M28 124H176 M28 154H204 M28 184H143 M28 214H192 M28 343H120" stroke-width="3.5"/>
+  <rect x="17" y="249" width="202" height="72" rx="7" stroke-width="4" fill="#BDD9FF" fill-opacity=".55"/>
+  <g stroke="none"><text x="118" y="297" font-size="32" font-weight="700" text-anchor="middle" fill="#1D4ED8">10 h</text></g></g></g></svg>

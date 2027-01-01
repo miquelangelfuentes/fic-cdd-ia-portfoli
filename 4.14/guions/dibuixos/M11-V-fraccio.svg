@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="39 158 584 508" font-family="Inter,Arial,sans-serif"><title id="tit">La tira de l’alumne té pintada la meitat i el model mostra tres quarts.</title><g stroke="#6D28D9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><g stroke="none"><text x="330" y="214" font-size="32" font-weight="700" text-anchor="middle" fill="#6D28D9">Al full de l’alumne</text></g><g transform="translate(78 247)">
+  <rect width="504" height="102" fill="white"/><rect width="252" height="102" fill="#DCC8FF" stroke="none"/>
+  <path d="M84 0v102"/><path d="M168 0v102"/><path d="M252 0v102"/><rect width="504" height="102"/>
+  </g><g opacity="1" transform="translate(0 0)"><path d="M78 371v15h252v-15 M330 371v15h252v-15" stroke-width="3.5"/><path d="M330 349V567" stroke-width="3.5" stroke-dasharray="9 10"/></g><g opacity="1" transform="translate(0 0)"><g transform="translate(78 467)">
+  <rect width="504" height="102" fill="white"/><rect width="378" height="102" fill="#DCC8FF" stroke="none"/>
+  <path d="M126 0v102"/><path d="M252 0v102"/><path d="M378 0v102"/><rect width="504" height="102"/>
+  </g><g stroke="none"><text x="330" y="633" font-size="32" font-weight="700" text-anchor="middle" fill="#6D28D9">Tres quarts de la tira</text></g></g></g></svg>

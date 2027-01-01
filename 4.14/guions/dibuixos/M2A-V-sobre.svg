@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="493 273 230 230" font-family="Inter,Arial,sans-serif"><title id="tit">El full amb la petició entra al sobre.</title><g transform="translate(608 379)" stroke="#2563EB" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
- <rect x="-77" y="0" width="154" height="99" rx="8" fill="#dbeafe"/>
- <path d="M-76 2 L0 -56 L76 2" fill="#dbeafe"/>
- <g transform="translate(0 -56.732915142508645)"><rect x="-60" y="0" width="120" height="84" rx="6" fill="white"/><path d="M-40 24 H40 M-40 45 H17" stroke="#111111"/></g>
- <path d="M-77 3 L0 60 L77 3 V90 Q77 99 68 99 H-68 Q-77 99 -77 90Z" fill="#eff6ff"/>
- 
- </g></svg>

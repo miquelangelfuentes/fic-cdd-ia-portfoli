@@ -19,7 +19,7 @@ Presenteu la situació abans de referir-vos-hi. El docent ha de poder seguir cad
 
 - En una explicació, trieu un títol descriptiu breu. Conserveu les preguntes que demanen observar, comparar, decidir o justificar una resposta amb el que es veu.
 - Eviteu les estructures nominals bimembres. Si cal deduir la relació entre dos grups nominals, expliciteu-la amb un verb o formuleu una pregunta que la imatge permeti respondre.
-- Apliqueu la pauta *Amb veu pròpia* al text visible i a l’accessible. Preserveu els títols originals dels mòduls en els textos de referència, les citacions literals, els exemples que cal copiar, l’autoria, les dades, les condicions i el grau de certesa. Quan recupereu un SVG, contrasteu els rètols amb la presentació vigent.
+- Apliqueu la pauta *Amb veu pròpia* al text visible i a l’accessible. Preserveu els títols oficials dels mòduls a les portades, als textos accessibles i als textos de referència, les citacions literals, els exemples que cal copiar, l’autoria, les dades, les condicions i el grau de certesa. Quan recupereu un SVG, contrasteu els rètols amb la presentació vigent.
 - Distingiu què s’ha observat de què es demana fer. Al M2A, un avís escurçat canvia les 17 h per les 16 h. La indicació revisada demana conservar el termini. Encara cal comprovar si la resposta següent el respecta.
 
 ## 3. Aprofiteu tot el llenç
@@ -38,9 +38,15 @@ Atureu el vídeo a mitja escena i alterneu els dos estats. Dins de la graella de
 
 ## 4. Mantingueu la jerarquia tipogràfica
 
-### Els títols ocupen una sola línia
+### Conserveu íntegre el títol oficial de cada mòdul
 
-**Tots els títols en pantalla han de cabre en una sola línia**, inclosos els de portada i els que comparteixen l’espai amb una fotografia o una icona. Mantingueu els 72 px de la portada i els 50 px dels títols d’escena. Si el títol no hi cap, escurceu-lo i passeu el context necessari al cos de l’escena. Conserveu al guió gràfic, la locució i els subtítols el títol original del mòdul. Respecteu també les citacions i els exemples literals.
+**Copieu literalment el títol de la primera diapositiva del mòdul.** Conserveu totes les paraules, les sigles, els accents i la puntuació, encara que la locució desenvolupi una sigla. No escurceu el títol, no el reformuleu ni en passeu una part al subtítol. A la portada, mantingueu els 72 px i distribuïu el títol en tantes línies com calgui. Només se’n pot ajustar el salt de línia.
+
+Al M1, la pregunta completa és «Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals?».
+
+### Limiteu a una línia els títols de les escenes interiors
+
+Els títols interiors han de cabre en una sola línia a 50 px, també quan comparteixen l’espai amb una fotografia o una icona. Si un títol d’escena és massa llarg, escurceu-lo i passeu el context necessari al cos de l’escena. Respecteu les citacions i els exemples literals.
 
 Al M2A, el títol "Què ha canviat a l’avís?" convida a comparar les dues versions. La frase "L’escola demana a la IA que escurci l’avís a les famílies." presenta l’encàrrec en el cos de l’escena.
 
@@ -120,7 +126,7 @@ Registreu cada il·lustració a l’auditoria d’imatges amb una miniatura repr
 
 ## 6. Feu entrar i sortir el text al ritme de la veu
 
-A la portada, poseu text blanc sobre fons `#111111`. Feu aparèixer els elements **un per un**. Comenceu pel nom de la formació, continueu amb el número del mòdul i acabeu amb el títol en una sola línia. Mantingueu cada element visible mentre entra el següent. Feu coincidir el punt mitjà de les entrades del número i del títol amb l’inici de cada menció. Al M2A, el número comença a aparèixer a 1,550 s i la veu l’anuncia a 2,000 s. El títol comença a aparèixer a 3,740 s i la veu el llegeix a partir de 4,290 s.
+A la portada, poseu text blanc sobre fons `#111111`. Feu aparèixer els elements **un per un**. Comenceu pel nom de la formació, continueu amb el número del mòdul i acabeu amb el títol oficial íntegre. Mantingueu cada element visible mentre entra el següent. Feu coincidir el punt mitjà de les entrades del número i del títol amb l’inici de cada menció. Al M2A, el número comença a aparèixer a 1,550 s i la veu l’anuncia a 2,000 s. El títol comença a aparèixer a 3,740 s i la veu el llegeix a partir de 4,290 s.
 
 | Què s’anima | Durada de referència | Com es mou |
 |---|---:|---|
@@ -195,7 +201,8 @@ Els temps, en segons, corresponen als màsters i als subtítols de la versió `v
 - [ ] Verifiqueu que el registre i les dues pàgines d’auditoria reflecteixen el muntatge final i que el validador no hi detecta incidències.
 - [ ] Reviseu les formes verbals de cada escena i del visor. Utilitzeu la forma impersonal per explicar què cal fer i la segona persona del plural per donar consignes. Comproveu per separat els fragments literals.
 - [ ] Escolteu el vídeo a velocitat normal. Comproveu que es pot entendre el cas a la primera reproducció i que el moviment coincideix amb la locució.
-- [ ] Comproveu que cada títol ocupa una sola línia i que cap paraula envaeix els marges ni la fotografia.
+- [ ] Compareu la portada del visor i la de l’MP4 amb el títol de la primera diapositiva del mòdul. En unir les línies, el text ha de coincidir literalment amb l’original.
+- [ ] Comproveu que cada títol interior ocupa una sola línia i que cap paraula envaeix els marges ni la fotografia.
 - [ ] Reviseu la portada, els estats intermedis i les sortides. Comproveu els salts de línia, l’espai inferior, la mida i el gruix de les icones i dels altres SVG i la separació entre el retolador i les fletxes.
 - [ ] Atureu el vídeo en una comparació i activeu i desactiveu els subtítols. Verifiqueu que el text conserva el format i que es veuen totes les dades.
 - [ ] Contrasteu els textos visibles i accessibles amb el guió, la presentació nativa i l’exportació vigent. Expliqueu a la transcripció descriptiva els canvis visuals que la veu no explicita.

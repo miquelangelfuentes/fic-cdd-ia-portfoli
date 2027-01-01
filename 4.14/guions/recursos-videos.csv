@@ -1,46 +1,66 @@
-modul,escena,inici,tipus,id,funcio,revisio_visual
-M2A,2,00:09.390,unsplash,GdRFpVQqjHA,El docent prepara una explicació per al seu grup.,sí
-M2A,3,00:22.758,lucide,book-type,La primera resposta dona una definició breu de la fotosíntesi.,sí
-M2A,3,00:25.371,lucide,test-tube,La segona resposta inclou una fórmula química.,sí
-M2A,4,00:31.531,unsplash,1ZJRMbQrj64,El docent concreta què ha de poder explicar l’alumnat.,sí
-M2A,5,00:50.850,lucide,pencil-line,En reformular un text cal comprovar si se’n manté el sentit.,sí
-M2A,5,00:51.380,lucide,book-search,"Si la tasca requereix informació actualitzada, cal consultar fonts vigents.",sí
-M2A,6,01:05.380,lucide,mails,L’avís demana lliurar l’autorització divendres abans de les 17 h.,sí
-M2A,6,01:05.460,imatge,M2A-V-rellotges,El segon rellotge retrocedeix una hora i mostra com la versió breu escurça el termini.,sí
-M2A,6,01:07.400,lucide,mail-minus,La versió breu demana lliurar l’autorització divendres abans de les 16 h.,sí
-M2A,6,01:11.400,lucide,clock-check,El docent demana que es conservin el dia i l’hora límit.,sí
-M2A,7,01:26.366,unsplash,weJ7qyjHYwk,El docent comprova si la resposta s’ajusta a l’encàrrec.,sí
-M1,3,00:24.167,imatge,M1-V-boligraf,El model rep una imatge etiquetada com a bolígraf.,sí
-M1,3,00:24.717,imatge,M1-V-retolador,El retolador ofereix un segon exemple amb una etiqueta diferent.,sí
-M1,4,00:31.837,imatge,M1-V-cercle,El fons del cercle passa de blanc a gris mentre la forma es manté.,sí
-M1,4,00:31.837,imatge,M1-V-triangle,El triangle conserva el fons blanc per facilitar la comparació.,sí
-M1,4,00:31.837,imatge,M1-V-rectangle,El fons del rectangle canvia alhora que el del cercle quan es destaca «es podria equivocar».,sí
-M1,5,00:43.722,imatge,M1-V-llapis,Un full gris llisca sota el llapis immòbil. Només canvia el fons de la prova. El llapis continua a la vista fins al final de l’escena 6.,sí
-M1,7,01:13.261,unsplash,eDLsRfSnrC0,L’aula situa l’activitat en què el docent fa la consulta i l’alumnat compara les prediccions.,sí
-M1,8,01:34.613,unsplash,Nfuyc3J6Dm0,Una mà marca dues caselles en una tauleta. La casella pendent recorda que cal comprovar el resultat abans de fer-lo servir.,sí
-M2B,2,00:09.350,unsplash,VSx2aKAj1HY,El docent concreta què vol aconseguir i de quines fonts disposa.,sí
-M2B,3,00:19.760,lucide,notepad-text-dashed,Els dos models reben el mateix encàrrec en les mateixes condicions.,sí
-M2B,3,00:25.485,lucide,square-check-big,El docent aplica els mateixos criteris a les dues respostes.,sí
-M2B,4,00:32.750,unsplash,MhqUBTxQ3Hw,Dues persones contrasten la resposta amb un document imprès.,sí
-M2B,5,00:45.685,lucide,chart-no-axes-column,Cal identificar què van mesurar els autors de l’estudi.,sí
-M2B,5,00:46.300,lucide,users,Cal identificar el grup que van estudiar els autors.,sí
-M2B,5,00:47.350,lucide,sticky-note,Cal comprovar en quines condicions es van recollir les dades.,sí
-M2B,6,00:51.620,unsplash,vT7r4YYbX0w,El docent comprova la versió del document i el fragment citat.,sí
-M2B,7,01:01.930,unsplash,cX8kNl8X0Ys,El cadenat sobre el teclat recorda que cal protegir les dades abans d’adjuntar un document.,sí
-M2B,7,01:02.000,lucide,file-x-corner,Un document amb dades personals o confidencials queda fora de la consulta.,sí
-M2B,8,01:09.060,imatge,M2B-V-portatil,El cursor activa el mode guiat a la pantalla del portàtil.,sí
-M2B,8,01:09.700,lucide,landmark,La icona identifica el centre que configura per defecte el mode d’aprenentatge guiat.,sí
-M2B,9,01:27.340,unsplash,c9NlNPByu_o,Una mà escriu en una llibreta mentre es demana justificar la resposta sense ajuda.,sí
-M2B,10,01:30.400,unsplash,zXmPL7WT150,La finalitat educativa orienta la tria de la funció.,sí
-M2C,2,00:08.780,unsplash,5UyLdjbHcLA,Els auriculars i el teclat acompanyen la tria entre parlar amb l’assistent i revisar el text dictat.,sí
-M2C,3,00:17.650,lucide,audio-waveform,El dictat converteix la veu en text editable.,sí
-M2C,3,00:20.930,lucide,speech,En una conversa per veu cada resposta orienta la pregunta següent.,sí
-M2C,4,00:30.870,lucide,square-pen,El docent restitueix la negació que ha desaparegut del dictat.,sí
-M2C,5,00:35.880,unsplash,kLZX63Ct6Ko,Les cadires buides no permeten saber si la classe ja s’ha acabat.,sí
-M2C,5,00:36.120,lucide,image,Cal contrastar la interpretació de l’assistent amb la fotografia original.,sí
-M2C,6,00:54.780,imatge,M2C-V-fulla,La fulla gira un quart de volta i conserva la mida i la forma.,sí
-M2C,6,00:56.420,imatge,M2C-V-pausa,El tram pla entre els dos grups d’ones representa una pausa.,sí
-M2C,7,01:04.380,unsplash,Yt-xvKkXtCc,El dibuix de l’alumnat orienta les decisions que el docent trasllada a l’eina.,sí
-M2C,7,01:05.110,lucide,file-code,La IA genera el codi del recurs a partir del disseny de l’alumnat.,sí
-M2C,8,01:15.160,imatge,M2C-V-tecles,La tecla Tab porta el focus al botó i la tecla Retorn obre la pista sense esborrar la tria.,sí
-M2C,9,01:22.880,unsplash,Fp7N0fyD7yg,Les fulles recorden la tasca de distingir un canvi d’orientació.,sí
+modul,escena,inici,tipus,id,funcio,revisio_visual,accio_svg
+M1,3,00:24.167,imatge,M1-V-boligraf,L’etiqueta «Bolígraf» es fixa a la primera imatge amb una xinxeta.,sí,sí
+M1,3,00:24.717,imatge,M1-V-retolador,L’etiqueta «Retolador» s’acosta a la segona imatge i s’hi fixa.,sí,sí
+M1,4,00:31.837,imatge,M1-V-cercle,Es desplega un fons gris darrere del cercle sense canviar-ne la forma.,sí,sí
+M1,4,00:31.837,imatge,M1-V-triangle,El triangle conserva el fons blanc per facilitar la comparació.,sí,no
+M1,4,00:31.837,imatge,M1-V-rectangle,El fons del rectangle canvia alhora que el del cercle quan es destaca «es podria equivocar».,sí,sí
+M1,5,00:43.722,imatge,M1-V-llapis,Un full gris llisca sota el llapis immòbil. Només canvia el fons de la prova. El llapis continua a la vista fins al final de l’escena 6.,sí,sí
+M1,7,01:13.261,unsplash,eDLsRfSnrC0,L’aula situa l’activitat en què el docent fa la consulta i l’alumnat compara les prediccions.,sí,no
+M1,8,01:34.613,unsplash,Nfuyc3J6Dm0,Una mà marca dues caselles en una tauleta. La casella pendent recorda que cal comprovar el resultat abans de fer-lo servir.,sí,no
+M2A,2,00:09.390,unsplash,GdRFpVQqjHA,El docent prepara una explicació per al seu grup.,sí,no
+M2A,2,00:13.160,imatge,M2A-V-sobre,La petició entra al sobre sense precisar el curs.,sí,sí
+M2A,3,00:22.758,lucide,book-type,La primera resposta dona una definició breu de la fotosíntesi.,sí,no
+M2A,3,00:24.610,imatge,M2A-V-formula,Una impressora treu una resposta que inclou la fórmula del diòxid de carboni.,sí,sí
+M2A,3,00:25.371,lucide,test-tube,La segona resposta inclou una fórmula química.,sí,no
+M2A,4,00:31.531,unsplash,1ZJRMbQrj64,El docent concreta què ha de poder explicar l’alumnat.,sí,no
+M2A,5,00:50.850,lucide,pencil-line,En reformular un text cal comprovar si se’n manté el sentit.,sí,no
+M2A,5,00:51.380,lucide,book-search,"Si la tasca requereix informació actualitzada, cal consultar fonts vigents.",sí,no
+M2A,6,01:05.380,lucide,mails,L’avís demana lliurar l’autorització divendres abans de les 17 h.,sí,no
+M2A,6,01:05.460,imatge,M2A-V-rellotges,El segon rellotge retrocedeix una hora i mostra com la versió breu escurça el termini.,sí,sí
+M2A,6,01:07.400,lucide,mail-minus,La versió breu demana lliurar l’autorització divendres abans de les 16 h.,sí,no
+M2A,6,01:11.400,lucide,clock-check,El docent demana que es conservin el dia i l’hora límit.,sí,no
+M2A,7,01:26.366,unsplash,weJ7qyjHYwk,El docent comprova si la resposta s’ajusta a l’encàrrec.,sí,no
+M2B,2,00:09.350,unsplash,VSx2aKAj1HY,El docent concreta què vol aconseguir i de quines fonts disposa.,sí,no
+M2B,3,00:19.760,lucide,notepad-text-dashed,Els dos models reben el mateix encàrrec en les mateixes condicions.,sí,no
+M2B,3,00:25.485,lucide,square-check-big,El docent aplica els mateixos criteris a les dues respostes.,sí,no
+M2B,3,00:25.580,imatge,M2B-V-respostes,La guia de lectura baixa per les dues respostes alhora per facilitar la comparació.,sí,sí
+M2B,4,00:32.750,unsplash,MhqUBTxQ3Hw,Dues persones contrasten la resposta amb un document imprès.,sí,no
+M2B,5,00:45.685,lucide,chart-no-axes-column,Cal identificar què van mesurar els autors de l’estudi.,sí,no
+M2B,5,00:46.300,lucide,users,Cal identificar el grup que van estudiar els autors.,sí,no
+M2B,5,00:47.350,lucide,sticky-note,Cal comprovar en quines condicions es van recollir les dades.,sí,no
+M2B,6,00:51.620,unsplash,vT7r4YYbX0w,El docent comprova la versió del document i el fragment citat.,sí,no
+M2B,7,01:01.930,unsplash,cX8kNl8X0Ys,El cadenat sobre el teclat recorda que cal protegir les dades abans d’adjuntar un document.,sí,no
+M2B,7,01:02.000,lucide,file-x-corner,Un document amb dades personals o confidencials queda fora de la consulta.,sí,no
+M2B,8,01:09.060,imatge,M2B-V-portatil,El cursor activa el mode guiat a la pantalla del portàtil.,sí,sí
+M2B,8,01:09.700,lucide,landmark,La icona identifica el centre que configura per defecte el mode d’aprenentatge guiat.,sí,no
+M2B,9,01:24.320,imatge,M2B-V-tren,El tren que s’atura a l’andana representa la hipòtesi de l’alumne.,sí,sí
+M2B,9,01:27.340,unsplash,c9NlNPByu_o,Una mà escriu en una llibreta mentre es demana justificar la resposta sense ajuda.,sí,no
+M2B,10,01:30.400,unsplash,zXmPL7WT150,La finalitat educativa orienta la tria de la funció.,sí,no
+M2C,2,00:08.780,unsplash,5UyLdjbHcLA,Els auriculars i el teclat acompanyen la tria entre parlar amb l’assistent i revisar el text dictat.,sí,no
+M2C,3,00:17.650,lucide,audio-waveform,El dictat converteix la veu en text editable.,sí,no
+M2C,3,00:20.930,lucide,speech,En una conversa per veu cada resposta orienta la pregunta següent.,sí,no
+M2C,4,00:27.290,imatge,M2C-V-lupa,La lupa localitza la negació que s’ha perdut en el dictat.,sí,sí
+M2C,4,00:30.870,lucide,square-pen,El docent restitueix la negació que ha desaparegut del dictat.,sí,no
+M2C,5,00:35.880,unsplash,kLZX63Ct6Ko,Les cadires buides no permeten saber si la classe ja s’ha acabat.,sí,no
+M2C,5,00:36.120,lucide,image,Cal contrastar la interpretació de l’assistent amb la fotografia original.,sí,no
+M2C,6,00:54.780,imatge,M2C-V-fulla,La fulla gira un quart de volta i conserva la mida i la forma.,sí,sí
+M2C,6,00:56.420,imatge,M2C-V-pausa,El tram pla entre els dos grups d’ones representa una pausa.,sí,sí
+M2C,7,01:04.380,unsplash,Yt-xvKkXtCc,El dibuix de l’alumnat orienta les decisions que el docent trasllada a l’eina.,sí,no
+M2C,7,01:05.110,lucide,file-code,La IA genera el codi del recurs a partir del disseny de l’alumnat.,sí,no
+M2C,8,01:15.540,imatge,M2C-V-tecles,La tecla Tab porta el focus al botó i la tecla Retorn obre la pista sense esborrar la tria.,sí,sí
+M2C,9,01:22.880,unsplash,Fp7N0fyD7yg,Les fulles recorden la tasca de distingir un canvi d’orientació.,sí,no
+M3,2,00:10.850,unsplash,KdCJ1nIkgOU,Un cadenat obert introdueix la pregunta sobre qui pot accedir a les dades.,sí,no
+M3,3,00:20.200,imatge,M3-V-fitxa,La goma esborra el nom de la fitxa però deixa visibles el grup i les absències.,sí,sí
+M3,4,00:25.700,unsplash,lMScFOdgRNg,El docent redacta una petició que només inclou la informació imprescindible.,sí,no
+M3,5,00:34.180,imatge,M3-V-arxiu,Un calaix s’obre i permet veure que es poden conservar converses anteriors.,sí,sí
+M3,6,00:44.900,lucide,bow-arrow,Cal concretar per a què es vol utilitzar la IA.,sí,no
+M3,6,00:48.250,lucide,shield-alert,Cal valorar les conseqüències que l’ús de la IA pot tenir per a l’alumnat.,sí,no
+M3,7,00:52.540,unsplash,3Hcz2zvPqBI,El centre comprova els requisits abans de fer servir el sistema.,sí,no
+M3,8,01:01.680,unsplash,Iz0Q3qtqvjU,La signatura il·lustra la recollida de l’autorització familiar.,sí,no
+M3,9,01:11.520,imatge,M3-V-acces,El lector comprova l’edat i la barrera es manté tancada.,sí,sí
+M3,9,01:11.900,lucide,id-card-lanyard,La credencial mostra l’edat de l’alumna de l’exemple.,sí,no
+M3,9,01:15.140,lucide,user-lock,L’accés queda bloquejat perquè l’alumna encara no té l’edat mínima.,sí,no
+M3,10,01:20.000,lucide,file-search-2,El docent contrasta la informació del material.,sí,no
+M3,10,01:24.100,lucide,type,El docent comprova si el recurs és accessible.,sí,no
+M3,10,01:27.150,lucide,goal,El docent comprova si el material ajuda a assolir l’objectiu d’aprenentatge.,sí,no
+M3,11,01:31.280,unsplash,bYyytCaEAOY,L’aula situa la responsabilitat de preservar els drets de l’alumnat al centre.,sí,no

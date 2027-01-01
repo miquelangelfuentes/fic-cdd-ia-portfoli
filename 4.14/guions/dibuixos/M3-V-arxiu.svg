@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="82 174 468 477" font-family="Inter,Arial,sans-serif"><title id="tit">El calaix obert mostra que l’historial es pot conservar.</title><g transform="translate(142 232)" stroke="#075985" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" fill="white">
+ <rect width="346" height="272" rx="12" fill="#ebf6fc"/>
+ <rect x="20" y="21" width="306" height="89" rx="7"/><path d="M134 56 V72 H212 V56" fill="none"/>
+ <rect x="20" y="132" width="306" height="119" rx="7" fill="#bfddec"/>
+ <path d="M20 136 l-19 94 h344 l-19 -94" fill="#dbeefa"/>
+ <path transform="translate(34 126)" d="M0 91 V9 Q0 0 9 0 H80 L96 14 H275 V91Z" fill="white"/><path transform="translate(29 154)" d="M0 91 V9 Q0 0 9 0 H80 L96 14 H285 V91Z" fill="#a9daff"/><path transform="translate(24 182)" d="M0 91 V9 Q0 0 9 0 H80 L96 14 H295 V91Z" fill="white"/>
+ <g transform="translate(0 94)"><rect x="0" y="132" width="346" height="138" rx="9" fill="#ebf6fc"/><path d="M134 182 V202 H212 V182" fill="none"/></g></g></svg>

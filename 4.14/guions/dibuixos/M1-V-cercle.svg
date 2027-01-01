@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" style="background:white" role="img" aria-labelledby="t" viewBox="102 216 307 192">
-<title id="t">Un cercle verd sobre fons blanc</title>
-<g data-asset="M1-V-cercle" transform="translate(256 311.5)" fill="#c5dedc" stroke="#0f766e" stroke-width="5.5" stroke-linejoin="round"><circle cx="0" cy="0" r="78"></circle></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="48 147 416 332" font-family="Inter,Arial,sans-serif"><title id="tit">Un fons gris es desplega darrere del cercle.</title><g transform="translate(82 0)"><rect y="185" width="348" height="124.5027053506309" fill="#e1e1e1"></rect><rect y="303.5027053506309" width="348" height="12" rx="6" fill="#bbb" stroke="#777" stroke-width="2"></rect></g><rect data-qa-check="" x="82" y="185" width="348" height="253" fill="none" stroke="#82b8b4" stroke-width="1.33"></rect><g data-asset="M1-V-cercle" data-qa-check="" transform="translate(256 311.5)" fill="#c5dedc" stroke="#0f766e" stroke-width="5.5" stroke-linejoin="round"><circle cx="0" cy="0" r="78"></circle></g></svg>

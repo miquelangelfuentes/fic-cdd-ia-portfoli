@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="928 129 289 194" font-family="Inter,Arial,sans-serif"><title id="tit">L’alumne s’imagina un tren que s’atura a l’andana.</title><g transform="translate(974 166)" fill="white" stroke="#0F766E" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M-14 123 H228"/>
+ <g transform="translate(0 0)">
+ <g transform="translate(53 104) rotate(-995)"><circle r="18" fill="#ccfbf1"/><path d="M-7 0 H7" stroke-width="3.5"/></g><g transform="translate(167 104) rotate(-995)"><circle r="18" fill="#ccfbf1"/><path d="M-7 0 H7" stroke-width="3.5"/></g>
+ <path d="M14 99 Q-5 99 4 78 L30 24 Q36 12 52 12 H192 Q207 12 207 27 V99Z"/>
+ <path d="M15 57 L30 24 Q36 12 52 12 H61 V57Z M85 33 H123 V57 H85Z M148 33 H186 V57 H148Z" fill="#ccfbf1"/>
+ <path d="M40 78 H207 M84 12 L104 -5 L129 12" fill="none"/></g></g></svg>

@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" style="background:white" role="img" aria-labelledby="t" viewBox="85 194 276 173">
-<title id="t">Un bolígraf amb clip i punta fina</title>
-<g data-asset="M1-V-boligraf" transform="translate(226 284.5) rotate(-24)" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="#ddeceb">
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="52 152 589 263" font-family="Inter,Arial,sans-serif"><title id="tit">L’etiqueta «Bolígraf» queda fixada a la primera imatge.</title><rect data-qa-check="" x="81" y="182" width="290" height="205" fill="none" stroke="#82b8b4" stroke-width="1.33"></rect><g data-asset="M1-V-boligraf" data-qa-check="" transform="translate(226 284.5) rotate(-24)" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="#ddeceb">
  <path d="M-116 -7H-99V7H-116Z" fill="#7db5b1"></path>
  <rect x="-99" y="-13" width="181" height="26" rx="6"></rect>
  <path d="M-99 -6V-19Q-99 -23 -94 -23H-39Q-31 -23 -31 -19V-17" fill="none"></path>
  <path d="M28 -13H81L104 -4V4L81 13H28Z" fill="#6fada8"></path>
  <path d="M104 0H114M43 -9V9M53 -9V9M63 -9V9M73 -9V9"></path>
- <path d="M-82 -5H12" stroke="white" stroke-width="3"></path></g>
-</svg>
+ <path d="M-82 -5H12" stroke="white" stroke-width="3"></path></g><g transform="translate(368 284.5) rotate(0)">
+   <path d="M-19 0 L17 -34 H230 Q238 -34 238 -26 V26 Q238 34 230 34 H17 Z" fill="#e1f5f2" stroke="#0f766e" stroke-width="3.5" stroke-linejoin="round"></path>
+   <circle r="7" fill="white" stroke="#0f766e" stroke-width="3.5"></circle>
+   <circle cy="0" opacity="1" r="10" fill="#0f766e"></circle>
+   <text data-qa-bg="#ffffff" x="129" y="12" font-family="Inter" font-size="34" font-weight="700" text-anchor="middle" fill="#111111">Bolígraf</text>
+  </g></svg>

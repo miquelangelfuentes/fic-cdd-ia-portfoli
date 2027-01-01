@@ -12,7 +12,7 @@ BASE = '4.14/guions'
 REGISTER = BASE + '/recursos-videos.csv'
 MODULES = 'M1 M2A M2B M2C M3 M4A M4B M5 M6 M7 M8 M9A M9B M10 M11'.split()
 # Només hi entren les maquetes contrastades amb els fotogrames i els crèdits.
-REVIEWED = {'M1', 'M2A', 'M2B', 'M2C'}
+REVIEWED = {'M1', 'M2A', 'M2B', 'M2C', 'M3'}
 GITHUB = 'https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/'
 FORBIDDEN = re.compile(r'(?<![a-z])star(?!t)|sparkl|asterisk|estrella|espurna|[★☆✨⭐🌟✦✧💫]', re.I)
 
@@ -103,6 +103,21 @@ def validate(records):
             errors.append(f'{where}. El mateix dibuix o fitxer ja apareix a {signatures[sig]}.')
         signatures[sig] = where
         r.update(src=src, alt=alt, credit=credit, url=url, source=f'{origin} D{slide}')
+    # El registre indica quins dibuixos expliquen una acció. Cada escena compta una vegada.
+    for mod in sorted(REVIEWED):
+        scenes = set()
+        for r in records:
+            if r['modul'] != mod:
+                continue
+            if r.get('accio_svg') == 'sí':
+                if r['tipus'] != 'imatge' or not r.get('src', '').endswith('.svg'):
+                    errors.append(f"{mod}. {r['id']} ha de ser una il·lustració SVG.")
+                else:
+                    scenes.add(r['escena'])
+            elif r.get('accio_svg') != 'no':
+                errors.append(f"{mod}. Indiqueu si {r['id']} mostra una acció SVG.")
+        if len(scenes) < 3:
+            errors.append(f'{mod}. Calen accions SVG en tres escenes diferents. Se n’han registrat {len(scenes)}.')
     if errors:
         raise ValueError('\n'.join(errors))
     return sorted(records, key=lambda r: (MODULES.index(r['modul']), r['inici']))
@@ -110,6 +125,7 @@ def validate(records):
 
 # Accent de l’escena del vídeo. Els traçats i l’enllaç provenen de la font 4.14.
 ACCENTS = {
+    'M3': {6: '#0E7490', 9: '#0E7490', 10: '#4338CA'},
     'M2A': {3: '#2563EB', 5: '#3730A3', 6: '#0F766E'},
     'M2C': {3: '#0369A1', 4: '#0369A1', 5: '#0369A1', 7: '#3730A3'},
     'M2B': {3: '#1D4ED8', 5: '#1D4ED8', 7: '#0F766E', 8: '#0F766E'},
@@ -137,12 +153,16 @@ def card(record):
     label = r['id'] if icon else r['credit']
     note, preview = lucide_preview(record) if icon else (r['id'], r['src'])
     link = 'Obriu l’SVG original' if icon or drawing else 'Obriu la miniatura'
+    if r['accio_svg'] == 'sí':
+        name_label = 'Animació SVG'
+    else:
+        name_label = name
     time = r['inici'].replace('.', ',')
     return f'''<article data-module="{r['modul']}" data-id="{r['id']}" data-scene="{r['escena']}" data-time="{r['inici']}" data-kind="{name}">
 <a class="preview" href="{r['src']}" aria-label="{link} de {r['id']}"><img src="{preview}" alt="{description}"></a>
 <div class="meta"><a href="./guions.html#{r['modul']}">{r['modul']} · Escena {r['escena']}</a><span>{time}</span></div>
 <h2>{label}</h2><p class="use">{r['funcio']}</p>
-<p class="identity">{name} · <code>{note}</code></p>
+<p class="identity">{name_label} · <code>{note}</code></p>
 <div class="bar"><a href="{r['url']}">{source}</a><span>{r['source']}</span></div>
 </article>'''
 

@@ -19,7 +19,7 @@ Presenteu la situació abans de referir-vos-hi. El docent ha de poder seguir cad
 
 - En una explicació, trieu un títol descriptiu breu. Conserveu les preguntes que demanen observar, comparar, decidir o justificar una resposta amb el que es veu.
 - Eviteu les estructures nominals bimembres. Si cal deduir la relació entre dos grups nominals, expliciteu-la amb un verb o formuleu una pregunta que la imatge permeti respondre.
-- Apliqueu la pauta *Amb veu pròpia* al text visible i a l’accessible. Preserveu els títols de portada, les citacions literals, els exemples que cal copiar, l’autoria, les dades, les condicions i el grau de certesa. Quan recupereu un SVG, contrasteu els rètols amb la presentació vigent.
+- Apliqueu la pauta *Amb veu pròpia* al text visible i a l’accessible. Preserveu els títols originals dels mòduls en els textos de referència, les citacions literals, els exemples que cal copiar, l’autoria, les dades, les condicions i el grau de certesa. Quan recupereu un SVG, contrasteu els rètols amb la presentació vigent.
 - Distingiu què s’ha observat de què es demana fer. Al M2A, un avís escurçat canvia les 17 h per les 16 h. La indicació revisada demana conservar el termini. Encara cal comprovar si la resposta següent el respecta.
 
 ## 3. Aprofiteu tot el llenç
@@ -37,6 +37,14 @@ Mantingueu l’SRT com a pista independent. Al visor, situeu els subtítols sota
 Atureu el vídeo a mitja escena i alterneu els dos estats. Dins de la graella de referència han de coincidir l’enquadrament, les posicions, les mides, els salts de línia i l’interlineat. Repetiu la prova al reproductor de destinació, que pot superposar els subtítols a la imatge.
 
 ## 4. Mantingueu la jerarquia tipogràfica
+
+### Els títols ocupen una sola línia
+
+**Tots els títols en pantalla han de cabre en una sola línia**, inclosos els de portada i els que comparteixen l’espai amb una fotografia o una icona. Mantingueu els 72 px de la portada i els 50 px dels títols d’escena. Si el títol no hi cap, escurceu-lo i passeu el context necessari al cos de l’escena. Conserveu al guió gràfic, la locució i els subtítols el títol original del mòdul. Respecteu també les citacions i els exemples literals.
+
+Al M2A, el títol "Què ha canviat a l’avís?" convida a comparar les dues versions. La frase "L’escola demana a la IA que escurci l’avís a les famílies." presenta l’encàrrec en el cos de l’escena.
+
+Mesureu l’amplada real amb Inter carregada. Comproveu els marges i la separació respecte a la imatge durant l’entrada, la lectura i la sortida. Eviteu comprimir les lletres, reduir el cos o tallar el text amb punts suspensius.
 
 Utilitzeu **Inter** en rodona (400) i negreta (700). Mantingueu la mateixa mida per a cada funció al llarg de la sèrie.
 
@@ -98,19 +106,21 @@ Compareu les icones de totes les escenes i dels mòduls anteriors a la mateixa e
 3. Compareu els fotogrames amb les miniatures i els crèdits. Marqueu `sí` al camp `revisio_visual` després de comprovar cada recurs. Un mòdul pendent de revisió pot contenir recursos que encara no figuren al registre.
 4. Seguiu les [instruccions per actualitzar les dues pàgines](https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/4.14/guions/README.md#auditoria-dels-recursos-dels-vídeos). El validador comprova els identificadors, els fitxers de les miniatures, els traçats SVG i els noms prohibits. La revisió visual permet detectar retalls diferents d’una mateixa foto i motius que el nom no descriu.
 
-### 5.6. Animeu una il·lustració per explicar un canvi
+### 5.6. Animeu il·lustracions en tres escenes diferents
 
-**Cada vídeo ha d’incloure com a mínim una il·lustració SVG animada amb una funció didàctica.** Mostreu un estat inicial, una acció perceptible dins del dibuix i el resultat que cal observar. Feu coincidir el canvi amb la locució. Deixeu temps per interpretar el resultat i expliqueu-lo també a la descripció accessible.
+**Cada vídeo ha d’incloure com a mínim tres accions d’animació SVG amb una funció didàctica, cadascuna en una escena diferent.** A cada escena, mostreu un estat inicial, una acció perceptible dins del dibuix i el resultat que cal observar. Feu coincidir el canvi amb la locució. Deixeu temps per interpretar el resultat i expliqueu-lo també a la descripció accessible.
 
 Al M2B, el cursor es desplaça fins a l’interruptor del portàtil i el botó canvia de posició quan s’activa el mode guiat. El clic és un exemple. Trieu el moviment que expliqui millor el contingut de cada vídeo. Al M2A, un rellotge conserva les 17 h mentre les agulles de l’altre retrocedeixen una hora. Al M2C, la fulla gira un quart de volta i conserva la mida i el contorn.
 
 Les entrades i sortides, les foses, els ressalts, el dibuix de connectors i el desplaçament decoratiu d’una icona no compleixen per si sols aquest mínim. Animeu les parts que intervenen en l’acció. Mantingueu les proporcions i el gruix del traç. Si el visor té activat el moviment reduït, presenteu els estats successius sense el desplaçament intermedi.
 
-Registreu la il·lustració a l’auditoria d’imatges amb una miniatura representativa, la referència, l’instant d’entrada i el canvi que explica. Una seqüència contínua compta com una aparició. Si integra una icona Lucide, registreu-la també a l’auditoria d’icones.
+Si una escena conté diversos moviments, compta una sola vegada per al mínim. Al M2C, la lupa que localitza la negació, el gir de la fulla i la prova amb el teclat ocupen les escenes 4, 6 i 8. Les ones de l’escena 6 complementen el gir. A les proves amb teclat, alineeu cada tecla amb el seu efecte i reserveu un únic contorn per indicar el focus.
+
+Registreu cada il·lustració a l’auditoria d’imatges amb una miniatura representativa, la referència, l’instant d’entrada i el canvi que explica. Una seqüència contínua compta com una aparició. Al registre compartit, escriviu `sí` a `accio_svg` quan la il·lustració mostri l’acció i el resultat. Per als altres recursos, escriviu `no`. El validador agrupa les accions per mòdul i escena. La revisió visual ha de confirmar que el canvi s’entén. Si integra una icona Lucide, registreu-la també a l’auditoria d’icones.
 
 ## 6. Feu entrar i sortir el text al ritme de la veu
 
-A la portada, poseu text blanc sobre fons `#111111`. Feu aparèixer els elements **un per un**. Comenceu pel nom de la formació, continueu amb el número del mòdul i acabeu amb el títol complet. Mantingueu cada element visible mentre entra el següent. Feu coincidir el punt mitjà de les entrades del número i del títol amb l’inici de cada menció. Al M2A, el número comença a aparèixer a 1,550 s i la veu l’anuncia a 2,000 s. El títol comença a aparèixer a 3,740 s i la veu el llegeix a partir de 4,290 s.
+A la portada, poseu text blanc sobre fons `#111111`. Feu aparèixer els elements **un per un**. Comenceu pel nom de la formació, continueu amb el número del mòdul i acabeu amb el títol en una sola línia. Mantingueu cada element visible mentre entra el següent. Feu coincidir el punt mitjà de les entrades del número i del títol amb l’inici de cada menció. Al M2A, el número comença a aparèixer a 1,550 s i la veu l’anuncia a 2,000 s. El títol comença a aparèixer a 3,740 s i la veu el llegeix a partir de 4,290 s.
 
 | Què s’anima | Durada de referència | Com es mou |
 |---|---:|---|
@@ -178,13 +188,14 @@ Els temps, en segons, corresponen als màsters i als subtítols de la versió `v
 
 ## 9. Verifiqueu el vídeo abans de donar-lo per bo
 
-- [ ] Identifiqueu almenys una il·lustració SVG animada i comproveu quin canvi explica. Reviseu l’estat inicial, el moviment i el resultat a velocitat normal i amb moviment reduït.
+- [ ] Identifiqueu almenys tres escenes diferents amb una acció SVG i comproveu quin canvi explica cadascuna. Reviseu l’estat inicial, el moviment i el resultat a velocitat normal i amb moviment reduït.
 
 - [ ] Compareu cada aparició del muntatge amb les dues auditories. Comproveu que cap imatge ni icona es repeteixi dins del vídeo ni entre els mòduls revisats. Indiqueu quins mòduls queden pendents.
 - [ ] Reviseu els fons, els reflexos i les transicions. Comproveu que a les fotografies no s’hi vegi cap cara. Cap fotograma pot mostrar estrelles ni espurnes.
 - [ ] Verifiqueu que el registre i les dues pàgines d’auditoria reflecteixen el muntatge final i que el validador no hi detecta incidències.
 - [ ] Reviseu les formes verbals de cada escena i del visor. Utilitzeu la forma impersonal per explicar què cal fer i la segona persona del plural per donar consignes. Comproveu per separat els fragments literals.
 - [ ] Escolteu el vídeo a velocitat normal. Comproveu que es pot entendre el cas a la primera reproducció i que el moviment coincideix amb la locució.
+- [ ] Comproveu que cada títol ocupa una sola línia i que cap paraula envaeix els marges ni la fotografia.
 - [ ] Reviseu la portada, els estats intermedis i les sortides. Comproveu els salts de línia, l’espai inferior, la mida i el gruix de les icones i dels altres SVG i la separació entre el retolador i les fletxes.
 - [ ] Atureu el vídeo en una comparació i activeu i desactiveu els subtítols. Verifiqueu que el text conserva el format i que es veuen totes les dades.
 - [ ] Contrasteu els textos visibles i accessibles amb el guió, la presentació nativa i l’exportació vigent. Expliqueu a la transcripció descriptiva els canvis visuals que la veu no explicita.

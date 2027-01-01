@@ -1,7 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="38 121 470 270" font-family="Inter,Arial,sans-serif"><title id="tit">Tab porta el focus al botó i Retorn obre la pista.</title><g data-drawing="tecles"><g transform="translate(81 0)" stroke-width="5.5" stroke="#3730A3">
-    <rect x="0" y="215" width="150" height="94" rx="16" fill="#c6c4ee"/>
-    <g transform="translate(0 0)"><rect y="203" width="150" height="90" rx="16" fill="white"/>
-    <g stroke="none"><text x="75" y="261" font-size="34" font-weight="700" text-anchor="middle" fill="#3730A3">Tab</text></g></g></g><g transform="translate(274 0)" stroke-width="5.5" stroke="#3730A3">
-    <rect x="0" y="215" width="191" height="94" rx="16" fill="#c6c4ee"/>
-    <g transform="translate(0 10)"><rect y="203" width="191" height="90" rx="16" fill="white"/>
-    <g stroke="none"><text x="95.5" y="261" font-size="34" font-weight="700" text-anchor="middle" fill="#3730A3">Retorn</text></g></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="20 300 290 332" font-family="Inter,Arial,sans-serif"><title id="tit">Tab porta el focus al botó i Retorn obre la pista.</title><g transform="translate(80 330)" data-drawing="tecles">
+  <rect y="8" width="172" height="76" rx="14" fill="#cbc9e5"/>
+  <g transform="translate(0 0)">
+   <rect width="172" height="76" rx="14" fill="#eeedfa"/>
+   <rect width="172" height="76" rx="14" fill="#d5d3fa" opacity="0"/>
+   <text x="86" y="50" font-size="34" font-weight="700" text-anchor="middle" fill="#3730A3">Tab</text>
+  </g></g><g transform="translate(80 510)" data-drawing="tecles">
+  <rect y="8" width="172" height="76" rx="14" fill="#cbc9e5"/>
+  <g transform="translate(0 7)">
+   <rect width="172" height="76" rx="14" fill="#eeedfa"/>
+   <rect width="172" height="76" rx="14" fill="#d5d3fa" opacity="1"/>
+   <text x="86" y="50" font-size="34" font-weight="700" text-anchor="middle" fill="#3730A3">Retorn</text>
+  </g></g></svg>

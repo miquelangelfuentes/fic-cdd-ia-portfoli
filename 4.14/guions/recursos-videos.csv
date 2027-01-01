@@ -134,17 +134,35 @@ M6,2,00:09.440,unsplash,J7vp4RK-FPY,Les notes de l’escriptori situen la prepar
 M6,2,00:14.030,lucide,message-square,El docent demana una activitat per aprendre a argumentar.,sí,no
 M6,3,00:19.430,lucide,locate,El docent concreta què ha d’aprendre l’alumnat.,sí,no
 M6,3,00:21.970,lucide,file-scan,El docent busca en la resposta una prova del raonament.,sí,no
-M6,4,00:25.730,imatge,M6-V-esbarjo,Dotze figures s’asseuen a terra perquè no queda lloc als bancs del pati.,sí,sí
+M6,4,00:25.730,imatge,M6-V-biblioteca,La persiana baixa quan tanca la biblioteca.,sí,sí
 M6,5,00:39.040,imatge,M6-V-adjunt,El document curricular entra a la carpeta de l’assistent i queda disponible per a la consulta.,sí,sí
 M6,6,00:46.800,lucide,book-key,Cal localitzar què estableix el currículum.,sí,no
 M6,6,00:49.940,lucide,message-square-more,L’assistent suggereix una activitat per treballar l’objectiu.,sí,no
 M6,7,00:57.090,unsplash,_hOBZR_vbDc,Una persona revisa la consigna i anota què podrà decidir l’alumnat.,sí,no
 M6,7,00:59.970,lucide,vote,Cal concretar qui decideix quines dades es recullen.,sí,no
-M6,8,01:03.510,imatge,M6-V-segell,Un segell imprimeix la conclusió a la fitxa abans que l’alumnat pugui formular-la.,sí,sí
+M6,8,01:03.510,imatge,M6-V-horari,La fitxa marca l’opció d’ampliar l’horari i bloqueja la tria.,sí,sí
 M6,9,01:10.990,unsplash,45u1mboQtQE,Una persona anota alternatives al costat del portàtil per reformular la consigna.,sí,no
-M6,9,01:13.940,lucide,text-quote,La consigna deixa que el grup triï com comprovarà si falten bancs.,sí,no
-M6,10,01:17.840,lucide,waypoints,El grup decideix com recollirà les dades del pati.,sí,no
+M6,9,01:13.940,lucide,text-quote,La consigna deixa que el grup triï com esbrinarà si cal ampliar l’horari.,sí,no
+M6,10,01:17.840,lucide,waypoints,El grup decideix com recollirà les dades sobre l’horari de la biblioteca.,sí,no
 M6,10,01:21.150,lucide,clipboard-type,Cada alumne tria una dada que li permeti defensar la seva opinió.,sí,no
 M6,10,01:24.560,lucide,message-square-check,Cada alumne explica per què la dada escollida és pertinent.,sí,no
-M6,11,01:28.690,unsplash,GIlKHdKpvGY,Els materials de l’activitat acompanyen la pregunta final sobre les decisions de l’alumnat.,sí,no
+M6,11,01:28.690,unsplash,3K6Qcxm6Jig,El passadís de la biblioteca situa la decisió sobre l’horari.,sí,no
 M6,11,01:31.630,lucide,message-circle-reply,L’alumnat explica els motius de la seva decisió.,sí,no
+M7,2,00:09.940,unsplash,AT77Q0Njnt0,Un gràfic imprès situa la dificultat de llegir les dades.,sí,no
+M7,2,00:15.350,lucide,zoom-in,Cal detectar què dificulta relacionar cada dia amb la quantitat de pluja.,sí,no
+M7,3,00:21.040,imatge,M7-V-files,La taula separa les files i amplia les xifres de pluja.,sí,sí
+M7,4,00:27.540,unsplash,ZBGANqQqHZQ,Una persona pren notes mentre valora el suport.,sí,no
+M7,4,00:30.210,lucide,circle-user,Els professionals responsables decideixen els suports.,sí,no
+M7,5,00:34.040,lucide,clipboard-pen-line,El professional pren la decisió abans de consultar la IA.,sí,no
+M7,5,00:36.740,lucide,folder-lock,Cal excloure les dades sensibles i les identificatives.,sí,no
+M7,5,00:38.910,lucide,text-select,La IA només pot revisar l’estil del text.,sí,no
+M7,6,00:47.070,imatge,M7-V-pluja,La pluja omple dos pluviòmetres fins als nivells de 6 i 12 mm.,sí,sí
+M7,7,00:53.910,imatge,M7-V-pista,La targeta amb la pista es retira i es manté la taula accessible.,sí,sí
+M7,8,01:06.840,lucide,square-user-round,El docent referent ha d’autoritzar l’ús de la IA.,sí,no
+M7,8,01:09.970,lucide,university,També cal l’autorització de l’equip directiu.,sí,no
+M7,9,01:13.260,unsplash,EWrKR7VAZm8,Les notes adhesives representen les pistes de la tasca.,sí,no
+M7,9,01:16.150,lucide,message-circle-warning,Cal avisar de seguida el docent referent si la pista compromet l’autonomia.,sí,no
+M7,10,01:21.070,lucide,table-2,Una versió presenta la pluja de cada dia en una taula.,sí,no
+M7,10,01:22.550,lucide,headset,Una segona versió permet escoltar les dades de pluja.,sí,no
+M7,11,01:32.650,unsplash,ezFAew1dUJg,L’aula situa l’observació del progrés de cada alumne.,sí,no
+M7,11,01:35.520,lucide,chart-no-axes-column-increasing,Cal comprovar que cada alumne participa i progressa.,sí,no

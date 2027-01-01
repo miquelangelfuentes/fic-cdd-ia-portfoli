@@ -11,14 +11,16 @@ Apliqueu aquests criteris als **15 vídeos introductoris amb locució** de la ve
 
 ## 2. Escriviu per guiar l’observació
 
-Formuleu les explicacions amb construccions impersonals i adreceu les consignes als docents en **segona persona del plural**. Eviteu la primera persona del plural quan presenteu una tasca. Per indicar un criteri, escriviu "Cal comparar les respostes en les mateixes condicions". Si demaneu una acció, escriviu "Compareu les dues respostes".
+Formuleu les explicacions amb construccions impersonals i adreceu les consignes als docents en **segona persona del plural**. Eviteu la primera persona del plural quan presenteu una tasca. Per indicar un criteri, escriviu *Cal comparar les respostes en les mateixes condicions*. Si demaneu una acció, escriviu *Compareu les dues respostes*.
 
-Apliqueu el mateix criteri als títols, les preguntes, els rètols, els menús del visor, el guió gràfic, els textos accessibles i les auditories. Quan importa qui actua, mantingueu el subjecte explícit. Per exemple, "L’alumne tria com continuar" identifica qui pren la decisió. Conserveu la formulació literal dels exemples d’indicacions adreçades a la IA, les citacions, la locució i els subtítols originals.
+Apliqueu el mateix criteri als títols, les preguntes, els rètols, els menús del visor, el guió gràfic, els textos accessibles i les auditories. Quan importa qui actua, mantingueu el subjecte explícit. Per exemple, *L’alumne tria com continuar* identifica qui pren la decisió. Conserveu la formulació literal dels exemples d’indicacions adreçades a la IA, les citacions, la locució i els subtítols originals.
 
 Presenteu la situació abans de referir-vos-hi. El docent ha de poder seguir cada vídeo sense haver cursat cap altre mòdul. Mostreu les paraules, les dades o les relacions que li cal examinar. Els subtítols ja recullen la locució.
 
-- En una explicació, trieu un títol descriptiu breu. Conserveu les preguntes que demanen observar, comparar, decidir o justificar una resposta amb el que es veu.
-- Eviteu les estructures nominals bimembres. Si cal deduir la relació entre dos grups nominals, expliciteu-la amb un verb o formuleu una pregunta que la imatge permeti respondre.
+- **Aneu al gra en els títols interiors.** Expresseu el missatge principal o l’acció amb un verb precís. Eviteu els títols interrogatius i les preguntes que el text respon de seguida. Comproveu que el títol s’entén quan es llegeix sol al menú i que el primer bloc de text hi afegeix informació.
+- Reserveu les preguntes per al cos de l’escena quan calgui observar, comparar, decidir o justificar la resposta amb les evidències disponibles. Conserveu íntegres les preguntes dels títols oficials de portada i dels originals que cal reproduir literalment.
+- **Eviteu les cometes.** Presenteu les consignes, els exemples i les intervencions en un bloc propi. Identifiqueu qui parla quan calgui. Prescindiu de les cometes angulars i dels signes dobles de menor o major que. Respecteu els signes que formin part d’un original que cal copiar. Al M6 la consigna *Decidiu com esbrinareu si cal obrir més hores* apareix sola i en negreta.
+- Eviteu les estructures nominals bimembres. Si cal deduir la relació entre dos grups nominals, expliciteu-la amb un verb.
 - Apliqueu la pauta *Amb veu pròpia* al text visible i a l’accessible. Preserveu els títols oficials dels mòduls a les portades, als textos accessibles i als textos de referència, les citacions literals, els exemples que cal copiar, l’autoria, les dades, les condicions i el grau de certesa. Quan recupereu un SVG, contrasteu els rètols amb la presentació vigent.
 - Distingiu què s’ha observat de què es demana fer. Al M2A, un avís escurçat canvia les 17 h per les 16 h. La indicació revisada demana conservar el termini. Encara cal comprovar si la resposta següent el respecta.
 
@@ -42,13 +44,13 @@ Atureu el vídeo a mitja escena i alterneu els dos estats. Dins de la graella de
 
 **Copieu literalment el títol de la primera diapositiva del mòdul.** Conserveu totes les paraules, les sigles, els accents i la puntuació, encara que la locució desenvolupi una sigla. No escurceu el títol, no el reformuleu ni en passeu una part al subtítol. A la portada, mantingueu els 72 px i distribuïu el títol en tantes línies com calgui. Només se’n pot ajustar el salt de línia.
 
-Al M1, la pregunta completa és «Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals?».
+Al M1, la pregunta completa és *Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals?*.
 
 ### Limiteu a una línia els títols de les escenes interiors
 
 Els títols interiors han de cabre en una sola línia a 50 px, també quan comparteixen l’espai amb una fotografia o una icona. Si un títol d’escena és massa llarg, escurceu-lo i passeu el context necessari al cos de l’escena. Respecteu les citacions i els exemples literals.
 
-Al M2A, el títol "Què ha canviat a l’avís?" convida a comparar les dues versions. La frase "L’escola demana a la IA que escurci l’avís a les famílies." presenta l’encàrrec en el cos de l’escena.
+Al M2A, el títol *Compareu els terminis dels dos avisos* indica què cal observar. La frase *L’escola demana a la IA que escurci l’avís a les famílies.* presenta l’encàrrec en el cos de l’escena.
 
 Mesureu l’amplada real amb Inter carregada. Comproveu els marges i la separació respecte a la imatge durant l’entrada, la lectura i la sortida. Eviteu comprimir les lletres, reduir el cos o tallar el text amb punts suspensius.
 
@@ -66,7 +68,7 @@ Utilitzeu **Inter** en rodona (400) i negreta (700). Mantingueu la mateixa mida 
 
 Fixeu l’**interlineat en 1,15** dins d’una mateixa frase, encara que les línies apareguin en moments diferents. Reserveu l’espai addicional per separar idees. Abans de canviar la mida d’un text, reviseu els salts de línia i l’amplada del bloc.
 
-Al M2A, "Com es comprova el resultat?" fa **50 px**. Els enunciats "Cal reformular un text." i "Cal informació actualitzada." fan **34 px** en negreta i comparteixen la línia de base. A sota, "Comproveu si es manté el sentit de l’original." i "Consulteu fonts vigents." fan **32 px** en rodona. Si un enunciat necessita dues línies, mantingueu alineades les fletxes de les dues columnes.
+Al M2A, *Comproveu el resultat* fa **50 px**. Els enunciats *Cal reformular un text.* i *Cal informació actualitzada.* fan **34 px** en negreta i comparteixen la línia de base. A sota, *Comproveu si es manté el sentit de l’original.* i *Consulteu fonts vigents.* fan **32 px** en rodona. Si un enunciat necessita dues línies, mantingueu alineades les fletxes de les dues columnes.
 
 ## 5. Trieu el recurs visual segons allò que cal veure
 
@@ -101,7 +103,7 @@ Feu servir **una caixa de 96 × 96 px per a totes les icones Lucide** a la grael
 | Connectors, fletxes, contorns i agulles dels rellotges | 5,5 px | 8,25 px |
 | Marques horàries | 3,5 px | 5,25 px |
 
-Definiu el gruix una sola vegada al visor compartit. A la graella de 24 unitats de Lucide, `stroke-width="1.375"` dona 5,5 px quan s’amplia la icona a 96 px. Mantingueu els extrems i les unions arrodonits. Per animar una icona, varieu la posició o l’opacitat i conserveu-ne l’escala.
+Definiu el gruix una sola vegada al visor compartit. A la graella de 24 unitats de Lucide, `stroke-width=*1.375*` dona 5,5 px quan s’amplia la icona a 96 px. Mantingueu els extrems i les unions arrodonits. Per animar una icona, varieu la posició o l’opacitat i conserveu-ne l’escala.
 
 Compareu les icones de totes les escenes i dels mòduls anteriors a la mateixa escala i a plena opacitat. Mesureu el gruix efectiu després de les transformacions SVG. Comproveu també la proporció entre el traç i la caixa a les miniatures de l’auditoria.
 
@@ -130,13 +132,14 @@ Decidiu quina indicació, conclusió o pregunta voleu que el públic retingui. S
 
 - Poseu la icona a l’esquerra del text que remarca, centrada respecte de l’alçada del bloc complet. Deixeu entre 22 i 32 px des de la caixa de la icona fins al text. Deixeu el títol lliure.
 - Feu que la icona entri i surti amb el text destacat. Conserveu la caixa de 96 × 96 px, el traç de 5,5 px i l’accent de l’objectiu corresponent. Si el bloc ocupa diverses línies, ajusteu els salts de línia i conserveu la mida del text.
-- A les escenes 7, 9 i 10 del M5, la icona acompanya respectivament «Identifiqueu qui ha creat», «Indiqueu l’autoria» i «Indiqueu en quines condicions». A l’escena 11, les tres preguntes tenen el mateix pes i la fotografia les acompanya sense icones.
-- En un diagrama sense fotografia, podeu associar una icona a cada pas o opció si facilita la comparació. Al M4B, «Conserveu», «Corregiu» i «Descarteu» tenen cadascun una icona i un ressalt sincronitzat amb el verb que se sent.
+- A les escenes 7, 9 i 10 del M5, la icona acompanya respectivament *Identifiqueu qui ha creat*, *Indiqueu l’autoria* i *Indiqueu en quines condicions*. A l’escena 11, les tres preguntes tenen el mateix pes i la fotografia les acompanya sense icones.
+- En un diagrama sense fotografia, podeu associar una icona a cada pas o opció si facilita la comparació. Al M4B, *Conserveu*, *Corregiu* i *Descarteu* tenen cadascun una icona i un ressalt sincronitzat amb el verb que se sent.
 
 ### 5.8. Dibuixeu els detalls que expliquen el canvi
 
 Preneu com a referència les escenes 4 i 5 del M4A. Abans de dibuixar, concreteu què ha de poder observar l’alumnat. Distingiu la forma de l’objecte, les peces que hi intervenen i la dada o el canvi que s’ha de llegir.
 
+- Feu servir **un sol color d’accent per objecte**, també durant el moviment i a la miniatura de l’auditoria. Al M3 la goma té el contorn i les estries del mateix color sobre blanc. Distingiu-ne les parts amb el traç i la forma. Eviteu les franges decoratives i els extrems de colors diferents. Reserveu els tons clars del mateix accent per a elements que donen informació, com el nivell del líquid.
 - A la balança, distingiu la base, el punt de suport, el braç, les suspensions, els plats i l’agulla. Quan s’inclini el braç, mantingueu els plats horitzontals. L’agulla ha d’acompanyar el gir.
 - Als recipients, feu visibles la vora, el fons, les graduacions i la superfície del líquid. Mantingueu la mateixa escala i feu coincidir els nivells amb les marques de 500 mL i 750 mL. Conserveu les quantitats escrites.
 - En altres dibuixos, trieu detalls equivalents segons la funció. En un rellotge, comproveu on apunten les agulles. En una fitxa, mostreu quin fragment canvia. En una representació de persones, comproveu que el recompte coincideix amb l’exemple.
@@ -159,15 +162,15 @@ A la portada, poseu text blanc sobre fons `#111111`. Feu aparèixer els elements
 
 Feu que el moviment comenci i acabi suaument. Si només canvia un text, feu una fosa. En una comparació, mantingueu la primera versió quieta i introduïu la segona des del costat que ocupa. En un diagrama, seguiu el sentit del connector. Eviteu repetir el mateix moviment de dalt a baix, els salts, els flaixos i els canvis bruscos d’escala.
 
-El temps de lectura té prioritat. Si una frase disposa de poc temps, escurceu proporcionalment les dues foses. Al M2A, "El termini s’escurça 1 h." ocupa 1,97 s i es pot llegir a plena opacitat durant 1,4 s. Si la locució avança mentre el text continua visible, destaqueu el fragment que s’està explicant. Al visor, respecteu la preferència de moviment reduït i conserveu l’ordre de lectura.
+El temps de lectura té prioritat. Si una frase disposa de poc temps, escurceu proporcionalment les dues foses. Al M2A, *El termini s’escurça 1 h.* ocupa 1,97 s i es pot llegir a plena opacitat durant 1,4 s. Si la locució avança mentre el text continua visible, destaqueu el fragment que s’està explicant. Al visor, respecteu la preferència de moviment reduït i conserveu l’ordre de lectura.
 
 ## 7. Ressalteu les paraules que la veu posa en relleu
 
-Feu una passada de **retolador fluorescent gruixut** d’esquerra a dreta, darrere de la part mitjana i baixa de les lletres. Ressalteu les paraules que pronuncia la veu o la dada que permet comprovar allò que explica, encara que la locució no la llegeixi literalment. El text ha de continuar quiet i llegible. Deixeu que el traç s’esvaeixi quan l’atenció passi a una altra idea.
+Feu una passada de **retolador fluorescent gruixut** d’esquerra a dreta, darrere de la part mitjana i baixa de les lletres. Ressalteu les paraules que pronuncia la veu o la dada que permet comprovar allò que explica, encara que la locució no la llegeixi literalment. El text ha de continuar quiet i llegible. **Cada ressaltat es manté visible fins que surt el text corresponent.** Quan la veu passa a un altre punt, afegiu-hi la marca nova i conserveu les anteriors. Si només canvia un bloc, retireu únicament les marques d’aquell bloc. Feu que la tinta i el text comparteixin el moviment i la fosa de sortida. Apliqueu-ho a les portades, els títols i el cos de tots els vídeos.
 
 - Mesureu l’amplada real de les paraules amb Inter carregada. Si el fragment ocupa dues línies, traceu una passada ajustada a cada línia. Mantingueu els subtítols lliures de ressaltats.
-- Al pilot, el traç fa un 47 % del cos de lletra i comença un 34,5 % del cos per damunt de la línia de base. La passada dura entre 0,66 i 1,39 s segons la frase. La fosa de sortida dura 0,32 s.
-- Preneu un to clar de l’accent de cada objectiu. Procureu mantenir un contrast de 4,5:1 durant la passada. Al M2A, mentre apareix el retolador, el text blau i el verd s’enfosqueixen gradualment fins a reduir un 28 % el valor de cada canal RGB. Després recuperen el color inicial. La posició i les paraules també han de permetre entendre la relació sense distingir els colors.
+- Al pilot, el traç fa un 47 % del cos de lletra i comença un 34,5 % del cos per damunt de la línia de base. La passada dura entre 0,66 i 1,39 s segons la frase. Eviteu programar una fosa independent per al traç.
+- Preneu un to clar de l’accent de cada objectiu. Procureu mantenir un contrast de 4,5:1 durant la passada. Al M2A, mentre apareix el retolador, el text blau i el verd s’enfosqueixen gradualment fins a reduir un 28 % el valor de cada canal RGB. Conserveu aquest contrast mentre es vegi el ressaltat. La posició i les paraules també han de permetre entendre la relació sense distingir els colors.
 - Si cal comparar dues dades, ressalteu-les alhora. Al M2A es remarquen les 17 h i les 16 h. Després, la veu torna a la condició que cal conservar.
 
 ### Com s’aplica el color al M2A
@@ -223,10 +226,12 @@ Els temps, en segons, corresponen als màsters i als subtítols de la versió `v
 - [ ] Reviseu les formes verbals de cada escena i del visor. Utilitzeu la forma impersonal per explicar què cal fer i la segona persona del plural per donar consignes. Comproveu per separat els fragments literals.
 - [ ] Escolteu el vídeo a velocitat normal. Comproveu que es pot entendre el cas a la primera reproducció i que el moviment coincideix amb la locució.
 - [ ] Compareu la portada del visor i la de l’MP4 amb el títol de la primera diapositiva del mòdul. En unir les línies, el text ha de coincidir literalment amb l’original.
+- [ ] Llegiu seguits els títols del menú. Cada títol interior ha d’expressar directament què passa o què cal fer. Traieu les cometes prescindibles i reviseu els textos accessibles.
+- [ ] Comproveu a l’animació i a la miniatura que cada objecte manté un sol color d’accent.
+- [ ] Atureu el vídeo després de la segona i la tercera passada del retolador. Totes les marques dels textos encara visibles s’han de conservar. Salteu al mateix instant des d’una altra escena i comproveu que es veu el mateix. Verifiqueu que cap marca queda sola quan el text surt.
 - [ ] Comproveu que cada títol interior ocupa una sola línia i que cap paraula envaeix els marges ni la fotografia.
 - [ ] Reviseu la portada, els estats intermedis i les sortides. Comproveu els salts de línia, l’espai inferior, la mida i el gruix de les icones i dels altres SVG i la separació entre el retolador i les fletxes.
 - [ ] Atureu el vídeo en una comparació i activeu i desactiveu els subtítols. Verifiqueu que el text conserva el format i que es veuen totes les dades.
 - [ ] Contrasteu els textos visibles i accessibles amb el guió, la presentació nativa i l’exportació vigent. Expliqueu a la transcripció descriptiva els canvis visuals que la veu no explicita.
 - [ ] Encarregueu una revisió independent. Registreu cada incidència una sola vegada amb el mòdul, l’escena o diapositiva, el fragment i el motiu.
 - [ ] Verifiqueu els crèdits i els drets de difusió. Reviseu l’exportació amb so i subtítols al mòbil, a pantalla completa i en projecció. Comproveu la fosa final i el darrer fotograma.
-

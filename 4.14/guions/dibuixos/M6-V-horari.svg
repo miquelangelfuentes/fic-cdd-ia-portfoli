@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="55 145 540 505" font-family="Inter,Arial,sans-serif"><title id="tit">La fitxa marca l’opció d’ampliar l’horari i bloqueja la tria.</title><g stroke="#BE123C" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" fill="white">
+ <rect x="95" y="199" width="459" height="418" rx="18"/>
+ <rect x="243" y="177" width="163" height="48" rx="13" fill="#FFE0E7"/>
+ <path d="M286 201h76 M132 324h385" fill="none" stroke-width="3.5"/>
+ <g stroke="none"><text x="134" y="291" font-size="38" font-weight="700" text-anchor="start" fill="#BE123C">Horari de tarda</text>
+ <text x="210" y="406" font-size="34" font-weight="700" text-anchor="start" fill="#111111">Ampliar-lo</text>
+ <text x="210" y="509" font-size="34" font-weight="400" text-anchor="start" fill="#111111">Mantenir-lo</text></g>
+ <circle cx="158" cy="394" r="23"/><circle cx="158" cy="497" r="23"/>
+ <circle cx="158" cy="394" r="14" fill="#BE123C" stroke="none"/>
+ <g opacity="1" transform="translate(0 0)">
+ <path d="M445 532v-21 a28 28 0 0 1 56 0v34" fill="none"/>
+ <rect x="429" y="526" width="89" height="67" rx="10" fill="#FFE0E7"/><path d="M474 553v17"/><circle cx="474" cy="551" r="6" fill="#BE123C"/>
+ </g></g></svg>

@@ -1,16 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="77 145 484 502" font-family="Inter,Arial,sans-serif"><title id="tit">Un detector no reconeix un text generat amb IA. És un fals negatiu.</title><g stroke="#991B1B" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" fill="white">
- <rect x="98" y="221" width="440" height="401" rx="26" fill="#FBE9E9"/>
- <rect x="124" y="245" width="388" height="208" rx="12"/>
- <path d="M158 166H411L476 231V441H158Z"/><path d="M411 166V231H476Z" fill="#FBE9E9"/>
- <g stroke="none"><text x="193" y="223" font-size="30" font-weight="700" text-anchor="start" fill="#991B1B">Creat amb IA</text></g>
- <g stroke-width="3.5" fill="none">
- <path d="M193 252h184m-184 29h245m-245 29h220m-220 29h245m-245 29h167m-167 29h201" stroke="#525961"/>
- <path d="M137 252v161M498 252v161M142 463h355"/><path d="M162 598v-12"/><path d="M175 598v-12"/><path d="M188 598v-12"/><path d="M201 598v-12"/><path d="M214 598v-12"/><path d="M227 598v-12"/>
- </g>
- <g transform="translate(0 196)"><rect x="119" y="231" width="398" height="30" rx="8" fill="#F4BEBE" fill-opacity=".72"/>
- <path d="M145 246H489" stroke-width="3.5"/></g>
- <rect x="132" y="484" width="371" height="80" rx="10"/>
- <circle cx="470" cy="593" r="8" fill="#991B1B"/>
- <g stroke="none"><g opacity="1" transform="translate(0 0)"><text x="318" y="536" font-size="32" font-weight="700" text-anchor="middle" fill="#991B1B">No s’hi detecta IA</text></g>
- <g opacity="0" transform="translate(0 0)"><circle cx="284" cy="525" r="7" fill="#991B1B" opacity="0.9969319522354724"/><circle cx="318" cy="525" r="7" fill="#991B1B" opacity="0.8560716306499063"/><circle cx="352" cy="525" r="7" fill="#991B1B" opacity="0.47978023277964565"/></g></g>
- </g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="77 145 484 502" font-family="Inter,Arial,sans-serif"><title id="tit">Un detector analitza un text generat amb IA i no en reconeix l’origen. El gràfic identifica aquest error com a fals negatiu.</title><g stroke="#991B1B" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" fill="white">
+ <path d="M140 176H425L496 247V498H140Z"/>
+ <path d="M425 176V247H496Z" fill="#FBE9E9"/>
+ <g stroke="none"><text x="318" y="299" font-size="32" font-weight="700" text-anchor="middle" fill="#991B1B">Text creat amb IA</text></g>
+ <path d="M182 347H452 M182 384H414 M182 421H447 M182 458H352" stroke="#525961" stroke-width="3.5"/>
+ <g opacity="0"><rect x="113" y="460" width="410" height="23" rx="11" fill="#f9cdcd" fill-opacity=".85" stroke-width="3.5"/></g>
+ <g stroke="none"><g opacity="1" transform="translate(0 0)"><text x="318" y="594" font-size="42" font-weight="700" text-anchor="middle" fill="#991B1B">Fals negatiu</text></g></g></g></svg>

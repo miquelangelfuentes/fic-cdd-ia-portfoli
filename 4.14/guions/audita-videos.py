@@ -56,9 +56,14 @@ def inventory():
         assets['lucide', r['Icona Lucide']] = (
             'seguiment/' + r['SVG'], r['Text alternatiu'], r['Color'],
             r['Diapositiva de Google'], r['Mòdul'], r['Diapositiva'])
+    assets['lucide', 'mail-warning'] = (
+        BASE+'/lucide/mail-warning.svg', 'El filtre avisa que el missatge pot ser correu brossa.',
+        '#0277B5', 'https://lucide.dev/icons/mail-warning', 'Lucide', '')
     for r in rows('seguiment/ICONES-LUCIDE-RETIRADES.csv'):
         assets.pop(('lucide', r['Icona Lucide']), None)
     for r in rows('4.14/imatges/retirades.csv'):
+        assets.pop(('unsplash', r['ID d’Unsplash']), None)
+    for r in rows(BASE + '/fotografies-retirades-videos.csv'):
         assets.pop(('unsplash', r['ID d’Unsplash']), None)
     return assets
 
@@ -180,6 +185,8 @@ def card(record):
     name = 'Lucide' if icon else ('Unsplash' if photo else 'Imatge')
     drawing = not icon and r['src'].endswith('.svg')
     source = 'Diapositiva de referència' if drawing else ('Fotografia original' if photo else 'Diapositiva original')
+    if icon and r['source']=='Lucide':
+        source = 'Icona original'
     description = r['funcio'] if icon else r['alt']
     label = r['id'] if icon else r['credit']
     note, preview = lucide_preview(record) if icon else (r['id'], r['src'])
@@ -246,7 +253,7 @@ def page(records, icons):
 {cards}
 </div>
 <p id="empty" hidden></p>
-<p id="note">El temps indica quan comença l’entrada del recurs. La referència inferior identifica la diapositiva d’origen. El logotip institucional es manté al final de tots els vídeos i queda fora del recompte.</p>
+<p id="note">El temps indica quan comença l’entrada del recurs. La referència inferior indica d’on prové cada recurs. El logotip institucional es manté al final de tots els vídeos i queda fora del recompte.</p>
 </main>
 <footer><div class="wrap">
 <a href="{GITHUB}{BASE}/Llibre-estil-videos-4.14.md">Llibre d’estil dels vídeos</a>

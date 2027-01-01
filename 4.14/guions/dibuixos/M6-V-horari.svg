@@ -2,7 +2,7 @@
  <rect x="82" y="190" width="484" height="443" rx="23" fill="#FFE9EF"/>
  <rect x="99" y="213" width="450" height="401" rx="6"/>
  <path d="M383 223v9q0 12-12 12h-94q-12 0-12-12v-9" fill="#FFE9EF" stroke-width="3.5"/>
- <g stroke-width="3.5"><path d="M132 354H518V551H132Z M132 449H518 M188 354V551"/>
+ <g stroke-width="3.5"><path d="M132 354H518V551H132Z M132 449H518"/>
  <rect x="135" y="357" width="380" height="89" fill="#FFE0E7" opacity="1" stroke="none"/>
  <path d="M134 580H235m17 0h46M447 277h67m-38 15h38" opacity=".65"/></g>
  <rect x="243" y="177" width="163" height="48" rx="13" fill="#FFE0E7"/>

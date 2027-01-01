@@ -15,6 +15,8 @@ L’[auditoria de les idees clau](https://miquelangelfuentes.github.io/fic-cdd-i
 
 [Consulta els quinze guions del M1 al M11](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/guions.html) o descarrega els [fitxers Markdown individuals](4.14/guions/README.md).
 
+Podeu [veure els 15 guions gràfics](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/storyboards.html) i reproduir cada escena per separat. La [carpeta de vídeos](4.14/videos/) conté els 15 MP4 en Full HD (1920 × 1080) amb la locució i els subtítols opcionals en català. El nom de cada fitxer correspon al codi del mòdul.
+
 ### Llibre d’estil dels vídeos introductoris
 
 El [llibre d’estil dels vídeos](4.14/guions/Llibre-estil-videos-4.14.md) recull els criteris de la maqueta del M2A per als 15 mòduls amb locució. Inclou les mides del text i dels traços, la tria de fotografies i gràfics, les transicions, el ressaltat, els subtítols i els temps de tancament de cada mòdul.

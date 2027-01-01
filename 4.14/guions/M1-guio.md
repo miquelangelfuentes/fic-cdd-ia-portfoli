@@ -10,4 +10,4 @@ A partir del funcionament dels models, s'explicarà la diferència entre els sis
 
 El mòdul també abordarà com es poden treballar aquests conceptes amb l'alumnat menor de catorze anys. Si s'utilitza una eina d'intel·ligència artificial de propòsit general, el docent farà les consultes. L'alumnat podrà comparar les prediccions del model i reflexionar sobre els resultats sense haver d'interactuar directament amb l'eina.
 
-Comprendre la intel·ligència artificial és el punt de partida per fer-ne un ús educatiu segur i responsable.
+Aquests coneixements són la base per fer un ús segur i responsable de la intel·ligència artificial en educació.

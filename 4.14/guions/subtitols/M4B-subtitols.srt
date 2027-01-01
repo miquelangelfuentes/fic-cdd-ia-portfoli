@@ -1,134 +1,141 @@
 1
-00:00:02,000 --> 00:00:03,550
+00:00:02,000 --> 00:00:03,510
 Mòdul 4B.
 
 2
-00:00:03,633 --> 00:00:05,339
+00:00:03,593 --> 00:00:05,299
 Com es verifica la informació
 
 3
-00:00:05,422 --> 00:00:09,540
+00:00:05,382 --> 00:00:09,500
 i es detecten biaixos en les respostes
 de la intel·ligència artificial?
 
 4
-00:00:10,614 --> 00:00:13,909
+00:00:10,622 --> 00:00:13,917
 En aquest mòdul,
 es treballarà com identificar els errors
 
 5
-00:00:13,992 --> 00:00:18,522
-i els possibles biaixos dels continguts
-generats amb intel·ligència artificial
+00:00:14,000 --> 00:00:16,797
+i els possibles biaixos
+dels continguts generats
 
 6
-00:00:18,605 --> 00:00:20,429
+00:00:16,880 --> 00:00:20,920
+amb intel·ligència artificial
 abans d'utilitzar-los a l'aula.
 
 7
-00:00:21,415 --> 00:00:23,357
-La qualitat formal d'una resposta
+00:00:21,512 --> 00:00:24,277
+La qualitat formal
+d'una resposta pot transmetre
 
 8
-00:00:23,440 --> 00:00:26,780
-pot transmetre
+00:00:24,360 --> 00:00:26,967
 una falsa sensació de veracitat.
 
 9
-00:00:27,322 --> 00:00:30,087
+00:00:27,050 --> 00:00:30,267
 Una referència bibliogràfica
 pot semblar precisa
 
 10
-00:00:30,170 --> 00:00:33,383
+00:00:30,350 --> 00:00:32,527
 i correspondre a una obra inexistent.
 
 11
-00:00:33,466 --> 00:00:35,467
+00:00:32,610 --> 00:00:35,487
 Cal comprovar en un catàleg fiable
 
 12
-00:00:35,550 --> 00:00:40,230
+00:00:35,570 --> 00:00:40,510
 si l'obra existeix i consultar-la
 per determinar si avala l'afirmació.
 
 13
-00:00:41,349 --> 00:00:43,467
+00:00:41,059 --> 00:00:43,177
 Les dades d'entrenament i el disseny
 
 14
-00:00:43,550 --> 00:00:46,870
+00:00:43,260 --> 00:00:46,440
 dels sistemes
 també poden condicionar els resultats.
 
 15
-00:00:47,450 --> 00:00:51,307
+00:00:47,070 --> 00:00:50,807
 Per detectar possibles biaixos
 en una mostra d'imatges o textos,
 
 16
-00:00:51,390 --> 00:00:55,890
+00:00:50,890 --> 00:00:55,410
 convé observar quines persones
 hi apareixen i quines en queden fora.
 
 17
-00:00:56,437 --> 00:00:59,967
+00:00:56,107 --> 00:00:59,637
 La distribució dels papers
 i les responsabilitats pot revelar
 
 18
-00:01:00,050 --> 00:01:04,967
+00:00:59,720 --> 00:01:04,360
 estereotips que passarien desapercebuts
 si només es comptessin les aparicions.
 
 19
-00:01:05,050 --> 00:01:08,490
+00:01:05,100 --> 00:01:09,075
 Les conclusions s'han de limitar
 a la mostra analitzada.
 
 20
-00:01:09,228 --> 00:01:12,817
+00:01:09,158 --> 00:01:12,747
 Pel que fa al contrast de la informació,
 diverses publicacions
 
 21
-00:01:12,900 --> 00:01:15,740
+00:01:12,830 --> 00:01:15,777
 poden reproduir una mateixa dada errònia.
 
 22
-00:01:15,823 --> 00:01:19,000
+00:01:15,860 --> 00:01:19,037
 Es treballarà
 com rastrejar l'origen de les afirmacions
 
 23
-00:01:19,083 --> 00:01:21,540
+00:01:19,120 --> 00:01:21,680
 i localitzar proves independents.
 
 24
-00:01:22,625 --> 00:01:26,037
+00:01:22,490 --> 00:01:24,027
 El docent podrà decidir,
-a partir d'aquestes comprovacions,
 
 25
-00:01:26,120 --> 00:01:30,962
+00:01:24,110 --> 00:01:27,934
+a partir d'aquestes comprovacions,
 quins continguts convé mantenir
-i quins cal corregir o descartar.
 
 26
-00:01:31,045 --> 00:01:33,987
-Fer visible el procés
-de revisió permetrà treballar
+00:01:28,017 --> 00:01:30,027
+i quins cal corregir o descartar.
 
 27
-00:01:34,070 --> 00:01:36,451
-aquestes estratègies amb l'alumnat.
+00:01:30,110 --> 00:01:32,917
+Fer visible el procés de revisió
 
 28
-00:01:36,534 --> 00:01:40,417
-Aprendre a contrastar les respostes
-de la intel·ligència artificial
+00:01:33,000 --> 00:01:36,118
+permetrà treballar
+aquestes estratègies amb l'alumnat.
 
 29
-00:01:40,500 --> 00:01:43,380
+00:01:36,201 --> 00:01:38,260
+Aprendre a contrastar les respostes
+
+30
+00:01:38,343 --> 00:01:40,814
+de la intel·ligència artificial
 contribueix
+
+31
+00:01:40,897 --> 00:01:42,956
 a desenvolupar el pensament crític.

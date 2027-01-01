@@ -49,6 +49,8 @@ Al M1, la pregunta completa és *Què és la intel·ligència artificial generat
 
 ### Limiteu a una línia els títols de les escenes interiors
 
+Obriu el desenvolupament amb la idea que explica la locució. Adreceu-vos al professorat en segona persona del plural o feu servir una formulació impersonal. Si cal explicitar qui pren una decisió, identifiqueu la persona o l’equip responsable. Eviteu encadenar històries fictícies. Reserveu l’exemple per mostrar una diferència que es pugui observar, com ara una correcció que es comprova en un gràfic. Feu servir el català també dins les il·lustracions i conserveu les citacions originals.
+
 Els títols interiors han de cabre en una sola línia a 50 px, també quan comparteixen l’espai amb una fotografia o una icona. Si un títol d’escena és massa llarg, escurceu-lo i passeu el context necessari al cos de l’escena. Respecteu les citacions i els exemples literals.
 
 Al M2A, el títol *Compareu els terminis dels dos avisos* indica què cal observar. La frase *L’escola demana a la IA que escurci l’avís a les famílies.* presenta l’encàrrec en el cos de l’escena.
@@ -111,7 +113,7 @@ Compareu les icones de totes les escenes i dels mòduls anteriors a la mateixa e
 ### 5.5. Registreu cada aparició i actualitzeu les auditories
 
 1. Afegiu una fila al [registre compartit](https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/4.14/guions/recursos-videos.csv) per cada aparició contínua. Indiqueu el mòdul del vídeo, l’escena, l’instant en què el recurs comença a entrar i què ajuda a entendre. Al M2A, un docent demana a la IA que expliqui la fotosíntesi. A l’escena 3, la icona `test-tube` entra a `00:25.371` i acompanya la resposta que inclou una fórmula química.
-2. Per a les fotografies, feu servir l’ID original d’Unsplash. Per a les altres imatges, utilitzeu l’identificador del catàleg. Per a les icones, escriviu el nom canònic de Lucide. Conserveu la referència de la diapositiva d’origen encara que pertanyi a un altre mòdul.
+2. Per a les fotografies, feu servir l’ID original d’Unsplash. Per a les altres imatges, utilitzeu l’identificador del catàleg. Per a les icones, escriviu el nom canònic de Lucide. Conserveu la referència de la diapositiva d’origen encara que pertanyi a un altre mòdul. Si trieu una fotografia directament per al vídeo, registreu-ne l’autoria, l’ID, l’enllaç, la llicència i el text alternatiu a `fotografies-videos.csv`.
 3. Compareu els fotogrames amb les miniatures i els crèdits. Marqueu `sí` al camp `revisio_visual` després de comprovar cada recurs. Un mòdul pendent de revisió pot contenir recursos que encara no figuren al registre.
 4. Seguiu les [instruccions per actualitzar les dues pàgines](https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/4.14/guions/README.md#auditoria-dels-recursos-dels-vídeos). El validador comprova els identificadors, els fitxers de les miniatures, els traçats SVG i els noms prohibits. La revisió visual permet detectar retalls diferents d’una mateixa foto i motius que el nom no descriu.
 
@@ -189,13 +191,13 @@ A les escenes interiors, feu servir fons blanc, text principal `#111111` i gris 
 
 ### Última escena didàctica de tots els vídeos
 
-Seguiu la composició original d’*Aclariu els permisos* del M8. Reserveu l’última escena amb veu per concretar què pot fer el docent amb allò que acaba d’observar. Recupereu un cas o una dada del vídeo i proposeu una acció que en resolgui el punt pendent. Adapteu el títol a cada mòdul.
+Seguiu la composició original d’*Aclariu els permisos* del M8. Tanqueu amb la idea central del mòdul i una acció que el docent pugui aplicar en una altra situació. Reserveu els casos per al desenvolupament. Ometeu els noms dels personatges, les xifres de l’exemple i les referències que obliguin a recordar una escena anterior. Adapteu el títol a cada mòdul.
 
-- Situeu a l’esquerra una fotografia vertical d’Unsplash que ajudi a entendre el cas. Ha de cobrir tota l’alçada i aproximadament el 38–41 % de l’amplada. No repetiu cap imatge.
+- Situeu a l’esquerra una fotografia vertical d’Unsplash que mostri l’acció o ajudi a entendre la decisió. Ha de cobrir tota l’alçada i aproximadament el 38–41 % de l’amplada. No repetiu cap imatge.
 - Sobre el fons blanc de la dreta, feu entrar per ordre el títol en una línia, una frase breu de context i una acció en negreta amb el color de l’últim objectiu. Situeu una sola icona Lucide al costat de l’acció. Mantingueu lliure el títol.
 - Al llenç de 1280 × 720, preneu com a referència 50 px per al títol, 38 px per al cos i 96 px per a la icona. Deixeu espai entre els dos blocs i mantingueu l’interlineat d’1,15 a l’interior de cada bloc.
 - Feu avançar els ressaltats amb la locució. En una seqüència de fases, seguiu el mateix ordre que les accions. Al M8, primer es ressalta *ordenar*, després *sense ajuda* i finalment *ortografia*.
-- Al M8, la fotografia dels dos camins recupera la decisió de l’alumne. El docent parteix dels 20 minuts del trajecte i demana que l’alumne justifiqui per què n’hi ha prou amb els 25 disponibles.
+- Llegiu el tancament per separat, també en la descripció accessible. Al M8, observeu què sap fer l’alumne sense ajuda i indiqueu-li què pot millorar i com fer-ho. Al M10, valoreu què ha canviat a l’aula després de la formació.
 
 ### Fosa final
 

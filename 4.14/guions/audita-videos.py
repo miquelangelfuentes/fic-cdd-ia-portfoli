@@ -31,6 +31,13 @@ def inventory():
         assets['unsplash', key] = (
             f'4.14/miniatures/unsplash/{key}.webp', r['Títol accessible de la fotografia'],
             r['Crèdit'], r['Fotografia'], r['Mòdul'], r['Diapositiva actual'])
+    for r in rows(BASE + '/fotografies-videos.csv'):
+        key = r['ID d’Unsplash']
+        if ('unsplash', key) in assets:
+            raise ValueError(f'La fotografia {key} ja figura al catàleg')
+        assets['unsplash', key] = (
+            BASE + '/fotos/' + key + '.webp', r['Títol accessible de la fotografia'],
+            r['Crèdit'], r['Fotografia'], 'Triada per al vídeo', '')
     for r in rows('4.14/imatges/recursos.csv'):
         assets['imatge', r['Identificador']] = (
             r['Miniatura'], r['Descripció'], r['Títol'], r['Diapositiva de Google'],
@@ -102,7 +109,7 @@ def validate(records):
         if sig in signatures:
             errors.append(f'{where}. El mateix dibuix o fitxer ja apareix a {signatures[sig]}.')
         signatures[sig] = where
-        r.update(src=src, alt=alt, credit=credit, url=url, source=f'{origin} D{slide}')
+        r.update(src=src, alt=alt, credit=credit, url=url, source=f'{origin} D{slide}' if slide else origin)
     # La fotografia només admet una icona per remarcar la idea principal.
     photos = {(r['modul'], r['escena']) for r in records if r['tipus'] == 'unsplash'}
     for module, scene in sorted(photos):

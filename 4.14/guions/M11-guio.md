@@ -8,6 +8,6 @@ La transparència també s'aplica a l'elaboració de materials i als treballs de
 
 En l'àmbit del centre, els acords han de delimitar els usos autoritzats i establir qui en farà el seguiment i quan es revisaran. Un xatbot d'informació del centre, per exemple, s'ha d'identificar com a sistema automatitzat i ha de proporcionar informació pública acotada i vigent. Les famílies han de disposar de canals oficials per confirmar les dades o sol·licitar orientació personal.
 
-També s'abordarà l'acompanyament de les famílies. El centre pot oferir-los pautes per contrastar amb els fills les respostes de la intel·ligència artificial i acordar quines eines es poden utilitzar a casa i en quines condicions.
+També s'abordarà l'acompanyament de les famílies. El centre pot oferir-los pautes per contrastar amb els fills i filles les respostes de la intel·ligència artificial i acordar quines eines es poden utilitzar a casa i en quines condicions.
 
 Els acords de centre han de facilitar que tota la comunitat educativa comparteixi criteris i assumeixi les responsabilitats que li corresponen.

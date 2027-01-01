@@ -108,27 +108,28 @@ Les famílies han de disposar
 de canals oficials
 
 24
-00:01:20,287 --> 00:01:23,640
+00:01:20,287 --> 00:01:23,967
 per confirmar les dades
 o sol·licitar orientació personal.
 
 25
-00:01:24,450 --> 00:01:27,274
+00:01:24,050 --> 00:01:26,875
 També s'abordarà
 l'acompanyament de les famílies.
 
 26
-00:01:27,357 --> 00:01:31,652
+00:01:26,958 --> 00:01:30,959
 El centre pot oferir-los pautes
-per contrastar amb els fills les respostes
+per contrastar amb els fills i filles
 
 27
-00:01:31,735 --> 00:01:35,971
+00:01:31,042 --> 00:01:33,631
+les respostes
 de la intel·ligència artificial
-i acordar quines eines es poden utilitzar
 
 28
-00:01:36,054 --> 00:01:37,903
+00:01:33,714 --> 00:01:37,903
+i acordar quines eines es poden utilitzar
 a casa i en quines condicions.
 
 29

@@ -1496,3 +1496,9 @@ Agrupeu les idees que comparteixen una orientació a l’[auditoria del portfoli
 La [galeria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges.html) separa les fotografies d’Unsplash de les captures i de les altres imatges. Comproveu també les referències retirades.
 
 La revisió parteix dels separadors de la presentació. Entre dos separadors consecutius hi ha d’haver exactament una idea clau i ha d’ocupar l’última posició. Cal comprovar-ne la fotografia, el retall i els dos enllaços. Després de moure o fusionar diapositives, cal revisar la numeració, les referències internes i els enllaços de l’[inventari de fotografies](seguiment/IMATGES-UNSPLASH.md).
+
+## 29. Llibre d’estil dels vídeos introductoris
+
+Per als 15 vídeos amb locució, apliqueu el [llibre d’estil dels vídeos](4.14/guions/Llibre-estil-videos-4.14.md). La maqueta del M2A, revisada per l’autor, mostra com es distribueix el contingut i com es guia la mirada mentre avança la locució. Cada mòdul conserva la durada del seu màster.
+
+Feu servir tota la imatge de 16:9. Al visor, els subtítols apareixen sota el llenç i es poden amagar sense alterar la composició. Quan acaba l’últim subtítol, el logotip del Departament d’Educació i Formació Professional apareix amb una fosa d’1,4 s i es manté centrat sobre blanc fins al final. El llibre específic recull els temps dels quinze mòduls.

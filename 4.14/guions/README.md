@@ -1,5 +1,7 @@
 # Guions dels vídeos introductoris de la FIC CDD-IA
 
+Per preparar el muntatge, consulteu el [llibre d’estil dels vídeos introductoris](Llibre-estil-videos-4.14.md). Hi trobareu els criteris comuns i els temps de tancament de cada mòdul.
+
 Quinze guions, del M1 al M11, incloses les subdivisions. Textos revisats editorialment el 31 de desembre de 2026, preparats per a la lectura. Cada locució incorpora pauses ampliades entre frases i paràgrafs (+0,30 s i +0,55 s amb fons de sala i encreuament de 20 ms), està anivellada a -16 LUFS i dura entre 1 min 26 s i 1 min 53 s (24 min 34 s en total). Els fitxers SRT segueixen les directrius de Netflix per al català (màxim 42 caràcters per línia, dues línies, fins a 17 caràcters per segon, durada entre 0,83 i 7,00 s i pauses encadenades) i estan sincronitzats amb el màster de vídeo amb 2,0 s d'intro musical. Aquests guions introductoris es mantenen separats del [protocol de producció de vídeos silenciosos](../../FLUX_TREBALL_VIDEOS.md).
 
 [Consulta els guions al portfoli](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/guions.html).

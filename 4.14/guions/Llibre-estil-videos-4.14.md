@@ -1,0 +1,136 @@
+# Llibre d’estil dels vídeos introductoris de la FIC CDD-IA
+
+Apliqueu aquests criteris als **15 vídeos introductoris amb locució** de la versió 4.14. La maqueta del M2A, revisada per l’autor, serveix de referència per a la composició i el moviment. Cada mòdul té el seu propi guió, els seus accents i la seva durada.
+
+## 1. Prepareu el guió gràfic a partir de la locució
+
+1. Reuniu el [guió del mòdul](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/guions.html), el [màster WAV i els subtítols SRT de la mateixa versió](https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/releases/tag/v1.0-audio-subtitols). Per a la maqueta podeu fer servir l’MP3 equivalent. Conserveu la mescla original i la durada íntegra del WAV.
+2. Escolteu la peça sencera. Si el guió, la veu i els subtítols difereixen, anoteu el fragment i el temps. Verifiqueu la discrepància abans de corregir res. Un avís automàtic de sincronització indica on convé escoltar.
+3. Per a cada escena, anoteu què ha de poder observar o decidir el docent, l’interval, els subtítols, les diapositives de referència i què apareix, què es manté i què desapareix. Si traslladeu el guió a [SVG Video Studio](https://github.com/miquelangelfuentes/SVG-Video-Studio), distingiu la numeració de l’SRT, que comença a 1, dels índexs de l’editor, que comencen a 0.
+4. Feu servir el temps de l’àudio per situar cada canvi. En reprendre la reproducció o saltar a un altre punt, s’ha de recuperar l’estat visual que correspon a aquell instant.
+
+## 2. Escriviu per guiar l’observació
+
+Presenteu la situació abans de referir-vos-hi. El docent ha de poder seguir cada vídeo sense haver cursat cap altre mòdul. Mostreu les paraules, les dades o les relacions que li cal examinar. Els subtítols ja recullen la locució.
+
+- En una explicació, trieu un títol descriptiu breu. Conserveu les preguntes que demanen observar, comparar, decidir o justificar una resposta amb el que es veu.
+- Eviteu les estructures nominals bimembres. Si cal deduir la relació entre dos grups nominals, expliciteu-la amb un verb o formuleu una pregunta que la imatge permeti respondre.
+- Apliqueu la pauta *Amb veu pròpia* al text visible i a l’accessible. Preserveu els títols de portada, les citacions literals, els exemples que cal copiar, l’autoria, les dades, les condicions i el grau de certesa. Quan recupereu un SVG, contrasteu els rètols amb la presentació vigent.
+- Distingiu què s’ha observat de què es demana fer. Al M2A, un avís escurçat canvia les 17 h per les 16 h. La indicació revisada demana conservar el termini. Encara cal comprovar si la resposta següent el respecta.
+
+## 3. Aprofiteu tot el llenç
+
+Treballeu en **16:9** sobre una graella de **1280 × 720 px**. Per exportar a 1920 × 1080 a 30 fotogrames per segon, multipliqueu per 1,5 totes les coordenades, les mides i els gruixos. Les mesures d’aquest llibre corresponen a la graella de referència.
+
+Distribuïu el contingut per tota l’alçada. Comproveu el pes visual de la part inferior tant durant el desplegament com al final de l’escena. Si queda massa espai buit a sota, reajusteu la posició dels blocs, l’amplada de les columnes, la mida del gràfic o el retall de la foto. Mantingueu l’escala tipogràfica i l’interlineat.
+
+**Eviteu sempre les barres d’accent**, també a les il·lustracions i al visor. Destaqueu amb la posició, el pes de la lletra o el color. Conserveu les línies i les fletxes que expliquen una relació.
+
+### Els subtítols es poden amagar sense alterar l’escena
+
+Mantingueu l’SRT com a pista independent. Al visor, situeu els subtítols sota el llenç, fora de la imatge. No hi reserveu cap franja dins dels 720 px. En activar-los o desactivar-los, mantingueu intacta la composició de l’escena. Si a pantalla completa cal fer lloc als subtítols, escaleu el llenç sencer de manera uniforme.
+
+Atureu el vídeo a mitja escena i alterneu els dos estats. Dins de la graella de referència han de coincidir l’enquadrament, les posicions, les mides, els salts de línia i l’interlineat. Repetiu la prova al reproductor de destinació, que pot superposar els subtítols a la imatge.
+
+## 4. Mantingueu la jerarquia tipogràfica
+
+Utilitzeu **Inter** en rodona (400) i negreta (700). Mantingueu la mateixa mida per a cada funció al llarg de la sèrie.
+
+| Què es llegeix | Mida | Pes |
+|---|---:|---|
+| Pregunta de portada | 72 px | 700 |
+| Títol d’escena o conclusió | 50 px | 700 |
+| Número del mòdul, pregunta de suport o tasca principal | 42 px | 700 |
+| Cos de text o exemple | 38 px | 400, amb èmfasi puntual en 700 |
+| Nom de la formació a la portada | 34 px | 400 |
+| Rètol secundari o enunciat de columna | 34 px | 700 |
+| Explicació sota una columna comparativa | 32 px | 400 |
+
+Fixeu l’**interlineat en 1,15** dins d’una mateixa frase, encara que les línies apareguin en moments diferents. Reserveu l’espai addicional per separar idees. Abans de canviar la mida d’un text, reviseu els salts de línia i l’amplada del bloc.
+
+Al M2A, "Com es comprova el resultat?" fa **50 px**. Els enunciats "Reformulem un text." i "Cal informació actualitzada." fan **34 px** en negreta i comparteixen la línia de base. A sota, "Comprovem si es manté el sentit de l’original." i "Consultem fonts vigents." fan **32 px** en rodona. Si un enunciat necessita dues línies, mantingueu alineades les fletxes de les dues columnes.
+
+## 5. Trieu el recurs visual segons allò que cal veure
+
+- **Fotografies.** Trieu fotografies gratuïtes d’Unsplash, sense cares visibles, que mostrin el context o l’acció de la qual es parla. Reviseu també el fons i els reflexos. Al M2A, una mà que marca caselles acompanya la comprovació final. Feu arribar la foto a la vora del llenç i preserveu les proporcions i el detall significatiu en retallar-la. Registreu l’autoria, l’enllaç, la [llicència](https://unsplash.com/license) i la descripció accessible.
+- **Icones.** Feu servir Lucide amb els traçats originals i el significat que tenen a la versió 4.14. Mantingueu els crèdits i la llicència. Eviteu les estrelles i les espurnes, amb una única excepció. `user-star` apareix una sola vegada a la diapositiva 6 del M9A per identificar la decisió docent. Comproveu l’[inventari vigent i el registre de retirades](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html).
+- **Gràfics SVG.** Varieu la composició segons el contingut. Una bifurcació permet seguir dues respostes a una mateixa petició. Dues columnes relacionen cada tasca amb la comprovació que li correspon. Dos rellotges alineats fan visible el canvi d’hora. Mantingueu el dia i les hores escrits perquè el contrast també es pugui llegir.
+
+Comproveu el **gruix visible després d’escalar** les icones. Els traços principals de Lucide, els connectors, les fletxes, els contorns dels rellotges i les agulles fan **5,5 px**. Les marques horàries fan **3,5 px**. Arrodoniu els extrems i les unions. Si l’original de Lucide té una graella de 24 unitats i l’amplada final és de `w` píxels, assigneu al traç local `5,5 × 24 / w` abans d’escalar-lo.
+
+## 6. Feu entrar i sortir el text al ritme de la veu
+
+A la portada, poseu text blanc sobre fons `#111111`. Feu aparèixer els elements **un per un**. Comenceu pel nom de la formació, continueu amb el número del mòdul i acabeu amb el títol complet. Mantingueu cada element visible mentre entra el següent. Feu coincidir el punt mitjà de les entrades del número i del títol amb l’inici de cada menció. Al M2A, el número comença a aparèixer a 1,550 s i la veu l’anuncia a 2,000 s. El títol comença a aparèixer a 3,740 s i la veu el llegeix a partir de 4,290 s.
+
+| Què s’anima | Durada de referència | Com es mou |
+|---|---:|---|
+| Nom de la formació | 1,05 s | Apareix gradualment. |
+| Número del mòdul | 0,90 s | El punt mitjà de la fosa coincideix amb l’inici de la menció. |
+| Títol de portada | 1,10 s | Apareix sencer amb un desplaçament vertical suau de 16 px. |
+| Text d’escena | 0,50–0,60 s | Entra amb una fosa o un desplaçament curt. |
+| Text que es retira | 0,40 s | S’esvaeix o surt en la direcció que correspon. |
+| Fotografia | 0,68 s | Es revela des de la vora o es fon amb el fons. |
+| Connector o fletxa | 0,65–0,70 s | Es dibuixa des de l’origen fins a la conseqüència. |
+
+Feu que el moviment comenci i acabi suaument. Si només canvia un text, feu una fosa. En una comparació, mantingueu la primera versió quieta i introduïu la segona des del costat que ocupa. En un diagrama, seguiu el sentit del connector. Eviteu repetir el mateix moviment de dalt a baix, els salts, els flaixos i els canvis bruscos d’escala.
+
+El temps de lectura té prioritat. Si una frase disposa de poc temps, escurceu proporcionalment les dues foses. Al M2A, "El termini s’escurça 1 h." ocupa 1,97 s i es pot llegir a plena opacitat durant 1,4 s. Si la locució avança mentre el text continua visible, destaqueu el fragment que s’està explicant. Al visor, respecteu la preferència de moviment reduït i conserveu l’ordre de lectura.
+
+## 7. Ressalteu les paraules que la veu posa en relleu
+
+Feu una passada de **retolador fluorescent gruixut** d’esquerra a dreta, darrere de la part mitjana i baixa de les lletres. Ressalteu les paraules que pronuncia la veu o la dada que permet comprovar allò que explica, encara que la locució no la llegeixi literalment. El text ha de continuar quiet i llegible. Deixeu que el traç s’esvaeixi quan l’atenció passi a una altra idea.
+
+- Mesureu l’amplada real de les paraules amb Inter carregada. Si el fragment ocupa dues línies, traceu una passada ajustada a cada línia. Mantingueu els subtítols lliures de ressaltats.
+- Al pilot, el traç fa un 47 % del cos de lletra i comença un 34,5 % del cos per damunt de la línia de base. La passada dura entre 0,66 i 1,39 s segons la frase. La fosa de sortida dura 0,32 s.
+- Preneu un to clar de l’accent de cada objectiu. Procureu mantenir un contrast de 4,5:1 durant la passada. Al M2A, mentre apareix el retolador, el text blau i el verd s’enfosqueixen gradualment fins a reduir un 28 % el valor de cada canal RGB. Després recuperen el color inicial. La posició i les paraules també han de permetre entendre la relació sense distingir els colors.
+- Si cal comparar dues dades, ressalteu-les alhora. Al M2A es remarquen les 17 h i les 16 h. Després, la veu torna a la condició que cal conservar.
+
+### Com s’aplica el color al M2A
+
+| Què explica l’escena | Accent | Retolador |
+|---|---|---|
+| El docent formula l’encàrrec. | `#2563EB` | `#A9DAFF` |
+| El docent tria com comprovar el resultat. | `#3730A3` | `#CDC5FF` |
+| El docent revisa la resposta. | `#0F766E` | `#99EED7` |
+| A la portada es destaca una expressió del títol. | `#FFFFFF` sobre `#111111` | `#586577` |
+
+A les escenes interiors, feu servir fons blanc, text principal `#111111` i gris auxiliar `#525252`. Per als altres mòduls, consulteu els accents dels objectius corresponents al llibre d’estil 4.14.
+
+## 8. Acabeu amb el logotip sobre blanc
+
+Quan acabi l’últim subtítol, deixeu el fons blanc i feu aparèixer **només el logotip original del Departament d’Educació i Formació Professional** amb una **fosa d’entrada d’1,4 s**. Mantingueu-lo centrat, immòbil i plenament visible fins al darrer fotograma. Ometeu qualsevol repetició del nom de la formació, el mòdul, el títol o la conclusió.
+
+Utilitzeu el PNG horitzontal aportat per l’autor, `educacio_h3.png`, de 497 × 100 px. Conserveu-lo íntegre, sense redibuixar-lo, retallar-lo ni deformar-lo. A la graella de 1280 × 720, la cantonada superior esquerra queda a x = 391,5 i y = 310.
+
+Calculeu l’inici de la fosa a partir de l’últim subtítol de cada mòdul. **Al M2A**, la fosa comença a 93,418 s i acaba a 94,818 s. El màster acaba a 96,460 s. El logotip queda plenament visible durant 1,642 s.
+
+### Quan ha d’aparèixer el logotip a cada mòdul?
+
+Els temps, en segons, corresponen als màsters i als subtítols de la versió `v1.0-audio-subtitols`. Si canvia el WAV o l’SRT, torneu a calcular els temps del mòdul afectat.
+
+| Mòdul | Inici de la fosa | Fi de la fosa | Fi del màster | Temps a plena opacitat |
+|---|---:|---:|---:|---:|
+| M1 | 101,050 | 102,450 | 103,710 | 1,260 |
+| M2A | 93,418 | 94,818 | 96,460 | 1,642 |
+| M2B | 95,228 | 96,628 | 98,190 | 1,562 |
+| M2C | 87,825 | 89,225 | 90,540 | 1,315 |
+| M3 | 96,934 | 98,334 | 99,320 | 0,986 |
+| M4A | 114,790 | 116,190 | 117,610 | 1,420 |
+| M4B | 103,380 | 104,780 | 106,110 | 1,330 |
+| M5 | 102,730 | 104,130 | 105,480 | 1,350 |
+| M6 | 94,629 | 96,029 | 97,130 | 1,101 |
+| M7 | 99,659 | 101,059 | 102,410 | 1,351 |
+| M8 | 99,630 | 101,030 | 102,420 | 1,390 |
+| M9A | 102,111 | 103,511 | 105,070 | 1,559 |
+| M9B | 103,560 | 104,960 | 106,380 | 1,420 |
+| M10 | 105,929 | 107,329 | 108,870 | 1,541 |
+| M11 | 106,410 | 107,810 | 109,290 | 1,480 |
+
+## 9. Verifiqueu el vídeo abans de donar-lo per bo
+
+- [ ] Escolteu el vídeo a velocitat normal. Comproveu que es pot entendre el cas a la primera reproducció i que el moviment coincideix amb la locució.
+- [ ] Reviseu la portada, els estats intermedis i les sortides. Comproveu els salts de línia, l’espai inferior, els gruixos dels SVG i la separació entre el retolador i les fletxes.
+- [ ] Atureu el vídeo en una comparació i activeu i desactiveu els subtítols. Verifiqueu que el text conserva el format i que es veuen totes les dades.
+- [ ] Contrasteu els textos visibles i accessibles amb el guió, la presentació nativa i l’exportació vigent. Expliqueu a la transcripció descriptiva els canvis visuals que la veu no explicita.
+- [ ] Encarregueu una revisió independent. Registreu cada incidència una sola vegada amb el mòdul, l’escena o diapositiva, el fragment i el motiu.
+- [ ] Verifiqueu els crèdits i els drets de difusió. Reviseu l’exportació amb so i subtítols al mòbil, a pantalla completa i en projecció. Comproveu la fosa final i el darrer fotograma.

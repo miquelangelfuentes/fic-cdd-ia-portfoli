@@ -41,6 +41,10 @@ Abans d’afegir una icona, consulta l’[auditoria de Lucide](seguiment/ICONES-
 El repositori és públic. Mantén fora del repositori les exportacions natives amb notes, URL temporals, permisos, dades personals i còpies de treball. Contrasta els canvis amb el directori dels fitxers vigents abans de publicar-los.
 
 
+## Vídeos introductoris amb locució
+
+Per als quinze vídeos dels guions de la versió 4.14, aplica el [llibre d’estil dels vídeos](4.14/guions/Llibre-estil-videos-4.14.md). El M2A és la referència revisada per l’autor. Conserva el màster i els subtítols del mòdul corresponent.
+
 ## Vídeos d’idees clau
 
-Per a treball audiovisual amb Codex, aplica el [flux específic de vídeo](FLUX_TREBALL_VIDEOS.md). Conserva els materials originals, centra cada vídeo en les idees clau vigents i no iniciïs la producció en massa abans de l’aprovació humana del pilot. Els vídeos són silenciosos: no generis veu, música ni efectes sonors. No contractis serveis ni utilitzis Remotion. Registra les verificacions i els bloquejos reals.
+Per als vídeos silenciosos d’idees clau, aplica el [flux específic de vídeo](FLUX_TREBALL_VIDEOS.md). Conserva els materials originals, centra cada vídeo en les idees clau vigents i no iniciïs la producció en massa abans de l’aprovació humana del pilot. Els vídeos són silenciosos: no generis veu, música ni efectes sonors. No contractis serveis ni utilitzis Remotion. Registra les verificacions i els bloquejos reals.

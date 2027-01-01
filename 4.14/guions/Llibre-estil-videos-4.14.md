@@ -52,17 +52,34 @@ Al M2A, "Com es comprova el resultat?" fa **50 px**. Els enunciats "Reformulem u
 
 ## 5. Trieu el recurs visual segons allò que cal veure
 
-Consulteu l’[auditoria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges-videos.html) i l’[auditoria d’icones Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones-videos.html) abans de triar recursos. **Cada imatge i cada icona només poden aparèixer una vegada en tota la sèrie**, tant dins d’un vídeo com entre mòduls. Canviar el nom, el color, la mida o el retall manté la identitat del recurs. Una aparició contínua compta com un sol ús. El logotip institucional del tancament és comú als 15 vídeos.
+### 5.1. Comproveu si el recurs ja s’ha utilitzat
 
-**No utilitzeu mai estrelles ni espurnes en els vídeos.** La prohibició inclou `star`, `stars`, `sparkle`, `sparkles`, `user-star` i qualsevol variant, encara que tingui un altre nom. Reviseu també els fons, els retalls, les il·lustracions i les transicions. La regla s’aplica a tots els mòduls, inclòs el M9A.
+**Cada imatge i cada icona Lucide es poden utilitzar una sola vegada en el conjunt dels 15 vídeos.** Abans de triar-les, consulteu l’[auditoria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges-videos.html) i l’[auditoria d’icones Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones-videos.html) amb el filtre de tots els mòduls. Si el recurs ja consta en una altra aparició, trieu-ne un altre. Quan reviseu un muntatge, actualitzeu la fila de l’aparició que esteu revisant.
 
-Anoteu cada aparició al [registre compartit](https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/4.14/guions/recursos-videos.csv) amb el mòdul, l’escena, l’inici, l’identificador i la funció. Contrasteu les entrades amb el muntatge. La comprovació automàtica detecta identificadors repetits, miniatures idèntiques, traçats SVG coincidents i noms prohibits. Reviseu visualment els retalls, les variants i els símbols que el nom no descriu.
+- Si una imatge o una icona es manté visible mentre canvia el text, compta com un sol ús. Si desapareix i torna a entrar, es repeteix, encara que sigui dins de la mateixa escena.
+- Si retalleu la foto, canvieu el color o la mida de la icona o canvieu el nom del fitxer, el recurs continua sent el mateix.
+- El logotip institucional de l’apartat 8 apareix al final de tots els vídeos i queda fora del recompte.
+
+### 5.2. Reviseu tot el que apareix en pantalla
+
+**No utilitzeu mai estrelles ni espurnes.** La prohibició inclou `star`, `stars`, `sparkle`, `sparkles`, `user-star` i qualsevol variant, tingui el nom que tingui. També s’aplica al vídeo del M9A.
+
+Reviseu les fotografies, les icones, els gràfics SVG, els fons i les transicions. Comproveu tot el recorregut d’entrada i de sortida. Al M2A, per exemple, l’enquadrament de l’aula deixa fora de camp les dues estrelles de paper de la paret. La miniatura de l’auditoria i la vista ampliada mostren aquest mateix retall.
+
+### 5.3. Trieu les fotografies, les icones i els gràfics
 
 - **Fotografies.** Trieu fotografies gratuïtes d’Unsplash, sense cares visibles, que mostrin el context o l’acció de la qual es parla. Reviseu també el fons i els reflexos. Al M2A, una mà que marca caselles acompanya la comprovació final. Feu arribar la foto a la vora del llenç i preserveu les proporcions i el detall significatiu en retallar-la. Registreu l’autoria, l’enllaç, la [llicència](https://unsplash.com/license) i la descripció accessible.
 - **Icones.** Feu servir Lucide amb els traçats originals i el significat que tenen a la versió 4.14. Mantingueu els crèdits i la llicència. Comproveu l’[inventari vigent i el registre de retirades](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html).
 - **Gràfics SVG.** Varieu la composició segons el contingut. Una bifurcació permet seguir dues respostes a una mateixa petició. Dues columnes relacionen cada tasca amb la comprovació que li correspon. Dos rellotges alineats fan visible el canvi d’hora. Mantingueu el dia i les hores escrits perquè el contrast també es pugui llegir.
 
 Comproveu el **gruix visible després d’escalar** les icones. Els traços principals de Lucide, els connectors, les fletxes, els contorns dels rellotges i les agulles fan **5,5 px**. Les marques horàries fan **3,5 px**. Arrodoniu els extrems i les unions. Si l’original de Lucide té una graella de 24 unitats i l’amplada final és de `w` píxels, assigneu al traç local `5,5 × 24 / w` abans d’escalar-lo.
+
+### 5.4. Registreu cada aparició i actualitzeu les auditories
+
+1. Afegiu una fila al [registre compartit](https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/4.14/guions/recursos-videos.csv) per cada aparició contínua. Indiqueu el mòdul del vídeo, l’escena, l’instant en què el recurs comença a entrar i què ajuda a entendre. Al M2A, un docent demana a la IA que expliqui la fotosíntesi. A l’escena 3, la icona `test-tube` entra a `00:25.371` i acompanya la resposta que inclou una fórmula química.
+2. Per a les fotografies, feu servir l’ID original d’Unsplash. Per a les altres imatges, utilitzeu l’identificador del catàleg. Per a les icones, escriviu el nom canònic de Lucide. Conserveu la referència de la diapositiva d’origen encara que pertanyi a un altre mòdul.
+3. Compareu els fotogrames amb les miniatures i els crèdits. Marqueu `sí` al camp `revisio_visual` després de comprovar cada recurs. Un mòdul pendent de revisió pot contenir recursos que encara no figuren al registre.
+4. Seguiu les [instruccions per actualitzar les dues pàgines](https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/4.14/guions/README.md#auditoria-dels-recursos-dels-vídeos). El validador comprova els identificadors, els fitxers de les miniatures, els traçats SVG i els noms prohibits. La revisió visual permet detectar retalls diferents d’una mateixa foto i motius que el nom no descriu.
 
 ## 6. Feu entrar i sortir el text al ritme de la veu
 
@@ -134,7 +151,9 @@ Els temps, en segons, corresponen als màsters i als subtítols de la versió `v
 
 ## 9. Verifiqueu el vídeo abans de donar-lo per bo
 
-- [ ] Compareu el muntatge amb les dues auditories. Comproveu que no es repeteixi cap imatge ni cap icona i que no hi apareguin estrelles ni espurnes.
+- [ ] Compareu cada aparició del muntatge amb les dues auditories. Comproveu que cap imatge ni icona es repeteixi dins del vídeo ni entre els mòduls revisats. Indiqueu quins mòduls queden pendents.
+- [ ] Reviseu els fons, els reflexos i les transicions. Comproveu que a les fotografies no s’hi vegi cap cara. Cap fotograma pot mostrar estrelles ni espurnes.
+- [ ] Verifiqueu que el registre i les dues pàgines d’auditoria reflecteixen el muntatge final i que el validador no hi detecta incidències.
 - [ ] Escolteu el vídeo a velocitat normal. Comproveu que es pot entendre el cas a la primera reproducció i que el moviment coincideix amb la locució.
 - [ ] Reviseu la portada, els estats intermedis i les sortides. Comproveu els salts de línia, l’espai inferior, els gruixos dels SVG i la separació entre el retolador i les fletxes.
 - [ ] Atureu el vídeo en una comparació i activeu i desactiveu els subtítols. Verifiqueu que el text conserva el format i que es veuen totes les dades.

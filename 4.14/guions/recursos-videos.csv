@@ -76,8 +76,11 @@ M4A,6,01:00.800,lucide,ruler-dimension-line,Cal comprovar què s’ha mesurat.,s
 M4A,6,01:02.250,lucide,telescope,El centre valora si els resultats són aplicables al seu context.,sí,no
 M4A,7,01:05.680,imatge,M4A-V-temps,L’agulla retrocedeix en descomptar de l’estalvi inicial el temps de revisió.,sí,sí
 M4A,8,01:15.210,unsplash,jIBMSMs4_kA,Una mà mecànica permet distingir la imitació d’un gest de la vivència humana.,sí,no
-M4A,9,01:29.620,unsplash,cx13wNqcqZ0,Un racó de lectura situa la conversa de tutoria en un espai tranquil.,sí,no
+M4A,8,01:15.380,lucide,message-square-reply,El xatbot reprèn les paraules de qui li escriu.,sí,no
+M4A,9,01:29.620,unsplash,cx13wNqcqZ0,Un racó de lectura situa la conversa amb una persona de confiança en un espai tranquil.,sí,no
+M4A,9,01:29.800,lucide,user-round,Una persona de confiança pot escoltar l’alumnat si se sent malament.,sí,no
 M4A,10,01:46.550,unsplash,1c-YonlQjUE,Una persona tria una nota entre diferents propostes.,sí,no
+M4A,10,01:46.720,lucide,shield-user,Cal preservar el criteri docent i l’autonomia de l’alumnat.,sí,no
 M4B,2,00:10.050,unsplash,07d1RdYYRjM,El manual de recerca acompanya la revisió dels continguts.,sí,no
 M4B,3,00:21.420,imatge,M4B-V-prestatge,Els llibres se separen i queda per comprovar si l’obra citada existeix.,sí,sí
 M4B,4,00:33.460,lucide,message-square-dot,Cal identificar l’obra que cita la IA.,sí,no
@@ -93,3 +96,19 @@ M4B,10,01:25.010,lucide,file-sliders,Cal corregir els errors que es poden docume
 M4B,10,01:27.410,lucide,file-warning,Cal descartar les afirmacions refutades.,sí,no
 M4B,11,01:31.000,unsplash,isRBqJiIEhY,Dues persones consulten un mapa i contrasten les indicacions.,sí,no
 M4B,12,01:36.490,unsplash,h718zf5h7mk,La biblioteca recorda que cal localitzar les fonts per contrastar les respostes.,sí,no
+M5,2,00:13.500,unsplash,iZe21DzHnUg,Els ventiladors mostren com es refreden els equips d’un centre de dades.,sí,no
+M5,2,00:14.400,lucide,leaf,Cal valorar quins recursos consumeix la IA.,sí,no
+M5,2,00:17.400,lucide,hand-heart,Cal preveure qui podrà participar en l’activitat.,sí,no
+M5,3,00:23.950,imatge,M5-V-refrigeracio,El ventilador gira i l’aigua circula pel circuit que refreda els servidors.,sí,sí
+M5,4,00:30.200,imatge,M5-V-relleu,La fitxa conserva el perfil de la muntanya i incorpora una pregunta sobre el pendent.,sí,sí
+M5,5,00:43.600,imatge,M5-V-descarrega,Un cadenat amb el símbol de l’euro es tanca sobre la descàrrega del treball.,sí,sí
+M5,6,00:54.850,lucide,key,El centre comprova qui té accés a l’eina.,sí,no
+M5,6,00:57.460,lucide,user-search,Cal saber qui revisa les dades del servei.,sí,no
+M5,6,01:00.000,lucide,handshake,El centre valora fins a quin punt depèn del proveïdor.,sí,no
+M5,7,01:03.360,unsplash,fhHPAWYsBqU,Les prestatgeries de la biblioteca introdueixen la qüestió dels drets sobre les obres.,sí,no
+M5,8,01:11.300,lucide,file-input,Cal comprovar si es pot enviar l’obra a una eina d’IA.,sí,no
+M5,8,01:14.450,lucide,pen,Cal saber si es pot transformar l’obra.,sí,no
+M5,8,01:16.400,lucide,share-2,Cal comprovar si es pot difondre l’adaptació.,sí,no
+M5,9,01:19.840,unsplash,72NpWZJOskU,La lupa sobre el llibre acompanya la revisió dels permisos i l’autoria.,sí,no
+M5,10,01:25.560,unsplash,h6pUcouJ9BA,La carpeta oberta mostra els fulls d’un material que es vol compartir.,sí,no
+M5,11,01:35.240,unsplash,MChSQHxGZrQ,Una persona revisa el material al portàtil abans de compartir-lo.,sí,no

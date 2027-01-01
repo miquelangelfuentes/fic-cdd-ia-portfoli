@@ -1,5 +1,6 @@
 """Valida cada aparició i publica les dues galeries estàtiques. Python 3.10+."""
 import argparse
+import sys
 from base64 import b64encode
 import csv
 import re
@@ -8,6 +9,9 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / '4.14'))
+from navegacio import navigation
+
 BASE = '4.14/guions'
 REGISTER = BASE + '/recursos-videos.csv'
 MODULES = 'M1 M2A M2B M2C M3 M4A M4B M5 M6 M7 M8 M9A M9B M10 M11'.split()
@@ -208,9 +212,7 @@ def page(records, icons):
     pending = ', '.join(m for m in MODULES if m not in REVIEWED)
     status = f'<p>Encara cal revisar els muntatges de {pending}.</p>' if pending else ''
     cards = '\n'.join(card(r) for r in selected)
-    nav = ''.join(f'<a href="./{path}"' + (' aria-current="page"' if icon == icons else '') + f'>{name}</a>'
-                  for path, name, icon in [('imatges-videos.html', 'Imatges dels vídeos', False),
-                                           ('icones-videos.html', 'Icones dels vídeos', True)])
+    nav = navigation('icones-videos.html' if icons else 'imatges-videos.html')
     return f'''<!doctype html>
 <html lang="ca">
 <head>
@@ -224,8 +226,7 @@ def page(records, icons):
 </head>
 <body class="{mode}">
 <a class="jump" href="#main">Aneu al contingut</a>
-<header><div class="wrap"><a class="brand" href="./index.html">Formació modular CDD-IA</a>
-<nav aria-label="Vídeos"><a href="./guions.html">Guions</a>{nav}</nav></div></header>
+{nav}
 <main id="main" class="wrap">
 <p class="ref">Auditoria dels vídeos introductoris · 4.14</p>
 <h1>{title}</h1>

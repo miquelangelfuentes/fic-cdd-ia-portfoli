@@ -1,0 +1,52 @@
+html {scroll-padding-top:80px}
+body>.skip, body>a.jump {z-index:10}
+#fic-nav {
+  position:sticky;top:0;z-index:3;display:block; margin:0; padding:0; background:#111; color:#fff;
+  font:400 1rem/1.45 Inter,Arial,sans-serif; text-align:left;
+}
+#fic-nav .fic-row {
+  --side:clamp(1rem,4vw,4rem);
+  position:relative; margin:auto; max-width:1440px; padding:0 var(--side);
+  display:grid; grid-template-columns:auto 1fr; align-items:center;
+}
+#fic-nav a, #fic-nav summary {
+  display:flex; align-items:center; min-height:44px; margin:0; padding:.35rem 0;
+  color:#eee; font-size:.94rem; font-weight:400; text-decoration:none;
+  text-underline-offset:.32em; cursor:pointer; letter-spacing:normal;
+}
+#fic-nav a:hover, #fic-nav summary:hover, #fic-nav a[aria-current] {
+  color:white; text-decoration:underline;
+}
+#fic-nav a[aria-current] {font-weight:700}
+#fic-nav :focus-visible {outline:3px solid #8ad9ff;outline-offset:2px}
+#fic-nav .fic-brand {min-height:68px;font-size:1.12rem;font-weight:700;letter-spacing:-.02em;color:white}
+#fic-nav .fic-quick {display:flex;justify-content:flex-end;gap:clamp(.85rem,1.8vw,2rem);margin-right:7.8rem}
+#fic-nav details {grid-column:1/-1;border:0;margin:0;padding:0;background:none;color:inherit}
+#fic-nav summary {
+  list-style:none;position:absolute;top:12px;right:var(--side);gap:.8rem;
+  padding:0 .92rem;border:1px solid #888;font-weight:700;color:white;
+}
+#fic-nav summary::-webkit-details-marker {display:none}
+#fic-nav summary::after {
+  content:"";width:.44rem;height:.44rem;border:solid currentColor;
+  border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);
+}
+#fic-nav details[open] summary::after {transform:translateY(2px) rotate(225deg)}
+#fic-nav .fic-map {display:grid;grid-template-columns:repeat(4,1fr);max-height:calc(100dvh - 78px);overflow-y:auto;overscroll-behavior:contain;gap:1.3rem;border-top:1px solid #444;padding:1.3rem 0}
+#fic-nav .fic-map strong {display:block;font-size:1rem;margin-bottom:.3rem;color:#fff}
+#fic-nav .fic-map a {min-height:38px;width:fit-content;outline-offset:-2px}
+#fic-end {display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;
+  margin:auto;max-width:1440px;padding:1.25rem clamp(1rem,4vw,4rem);font:600 .94rem/1.5 Inter,Arial,sans-serif}
+#fic-end a {color:#111;text-underline-offset:.2em}
+@media (max-width:68rem) {
+  #fic-nav .fic-quick {display:none}
+  #fic-nav .fic-brand {margin-right:6.5rem}
+  #fic-nav .fic-map {grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:36rem) {
+  #fic-nav .fic-brand {font-size:1rem}
+  #fic-nav .fic-map {grid-template-columns:1fr;gap:1rem}
+  #fic-nav .fic-map a {min-height:44px}
+  #fic-nav .fic-map>div+div {border-top:1px solid #444;padding-top:1rem}
+}
+@media print {#fic-nav,#fic-end {display:none!important}}

@@ -81,8 +81,10 @@ function render(){
  $("items").classList.toggle("historical",selected.id==="retirades");
  $("items").replaceChildren(...shown.map(item));
  const u=new URL(location.href);u.search="";u.searchParams.set("tipus",selected.id);
+ if(params.has("origen"))u.searchParams.set("origen",params.get("origen"));
  if(q)u.searchParams.set("q",$("q").value);if(m)u.searchParams.set("m",m);if(order!=="d")u.searchParams.set("ordre",order);
  try{history.replaceState(null,"",u)}catch{}
+ document.dispatchEvent(new Event("fic-filter"));
 }
 for(const t of tabs){
  const b=node("button",t.name);b.append(node("span"));b.onclick=()=>{selected=t;render()};$("cats").append(b)

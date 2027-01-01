@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="background:white" role="img" aria-labelledby="t" viewBox="536 194 690 431">
+<title id="t">Un llapis inclinat amb la punta a la dreta i una goma a l’altre extrem</title>
+<g data-asset="M1-V-llapis" transform="translate(880 410) scale(1.18) rotate(-24)" stroke="#0f766e" stroke-width="3.39" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M-203 -34H149L246 0 149 34H-203Z" fill="#e5f0ef"></path>
+ <path d="M210 -12L246 0 210 12Q204 0 210 -12" fill="#0f766e"></path>
+ <path fill="#a6ccc9" d="M-195 -34H149Q129 -21 149 -12V12Q129 21 149 34H-195Z"></path>
+ <path fill="#44948e" d="M-195 -12H149Q134 0 149 12H-195Z"></path>
+ <path fill="#0f766e" d="M-195 12H149Q129 21 149 34H-195Z"></path>
+ <rect x="-244" y="-34" width="72" height="68" rx="14" fill="#c1dbd9"></rect>
+ <rect x="-206" y="-34" width="45" height="68" fill="#e9f3f2"></rect>
+ <path d="M-197 -32V32M-170 -32V32" stroke-width="2.542"></path>
+ <path d="M-150 -24H126" stroke="white" opacity=".8"></path></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="background:white" role="img" aria-labelledby="t" viewBox="85 194 276 173">
+<title id="t">Un bolígraf amb clip i punta fina</title>
+<g data-asset="M1-V-boligraf" transform="translate(226 284.5) rotate(-24)" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="#ddeceb">
+ <path d="M-116 -7H-99V7H-116Z" fill="#7db5b1"></path>
+ <rect x="-99" y="-13" width="181" height="26" rx="6"></rect>
+ <path d="M-99 -6V-19Q-99 -23 -94 -23H-39Q-31 -23 -31 -19V-17" fill="none"></path>
+ <path d="M28 -13H81L104 -4V4L81 13H28Z" fill="#6fada8"></path>
+ <path d="M104 0H114M43 -9V9M53 -9V9M63 -9V9M73 -9V9"></path>
+ <path d="M-82 -5H12" stroke="white" stroke-width="3"></path></g>
+</svg>

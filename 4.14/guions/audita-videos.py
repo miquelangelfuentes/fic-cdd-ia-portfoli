@@ -11,7 +11,7 @@ BASE = '4.14/guions'
 REGISTER = BASE + '/recursos-videos.csv'
 MODULES = 'M1 M2A M2B M2C M3 M4A M4B M5 M6 M7 M8 M9A M9B M10 M11'.split()
 # Només hi entren les maquetes contrastades amb els fotogrames i els crèdits.
-REVIEWED = {'M2A'}
+REVIEWED = {'M1', 'M2A'}
 GITHUB = 'https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/'
 FORBIDDEN = re.compile(r'(?<![a-z])star(?!t)|sparkl|asterisk|estrella|espurna|[★☆✨⭐🌟✦✧💫]', re.I)
 
@@ -34,6 +34,12 @@ def inventory():
         assets['imatge', r['Identificador']] = (
             r['Miniatura'], r['Descripció'], r['Títol'], r['Diapositiva de Google'],
             r['Mòdul'], r['Diapositiva'])
+    for r in rows(BASE + '/dibuixos-videos.csv'):
+        key = ('imatge', r['id'])
+        if key in assets:
+            raise ValueError(f"Identificador de dibuix repetit: {r['id']}")
+        assets[key] = (r['svg'], r['descripcio'], r['credit'], r['referencia'],
+                       r['modul'], r['diapositiva'])
     for r in rows('seguiment/ICONES-LUCIDE.csv'):
         assets['lucide', r['Icona Lucide']] = (
             'seguiment/' + r['SVG'], r['Text alternatiu'], r['Color'],
@@ -106,11 +112,12 @@ def card(record):
     icon = r['tipus'] == 'lucide'
     photo = r['tipus'] == 'unsplash'
     name = 'Lucide' if icon else ('Unsplash' if photo else 'Imatge')
-    source = 'Fotografia original' if photo else 'Diapositiva original'
+    drawing = not icon and r['src'].endswith('.svg')
+    source = 'Diapositiva de referència' if drawing else ('Fotografia original' if photo else 'Diapositiva original')
     description = r['funcio'] if icon else r['alt']
     label = r['id'] if icon else r['credit']
     note = r['credit'] if icon else r['id']
-    link = 'Obre l’SVG' if icon else 'Obre la miniatura'
+    link = 'Obre l’SVG' if icon or drawing else 'Obre la miniatura'
     time = r['inici'].replace('.', ',')
     return f'''<article data-module="{r['modul']}" data-id="{r['id']}" data-scene="{r['escena']}" data-time="{r['inici']}" data-kind="{name}">
 <a class="preview" href="{r['src']}" aria-label="{link} de {r['id']}"><img src="{r['src']}" alt="{description}"></a>

@@ -160,7 +160,7 @@ M7,5,00:34.040,lucide,clipboard-pen-line,El professional pren la decisió abans 
 M7,5,00:36.740,lucide,folder-lock,Cal excloure les dades sensibles i les identificatives.,sí,no
 M7,5,00:38.910,lucide,text-select,La IA només pot revisar l’estil del text.,sí,no
 M7,6,00:47.070,imatge,M7-V-imant,L’imant atreu el clip d’acer mentre el botó de fusta es queda al mateix lloc.,sí,sí
-M7,7,00:53.910,imatge,M7-V-suport,La targeta amb les pistes es retira i les instruccions en àudio continuen disponibles.,sí,sí
+M7,7,00:53.910,imatge,M7-V-suport,La targeta que ajuda a observar el moviment es retira i les instruccions en àudio continuen disponibles.,sí,sí
 M7,8,01:06.840,lucide,square-user-round,El docent referent ha d’autoritzar l’ús de la IA.,sí,no
 M7,8,01:08.230,lucide,university,També cal l’autorització de l’equip directiu.,sí,no
 M7,9,01:13.260,unsplash,EWrKR7VAZm8,Les notes recullen els suports que el docent ha de revisar.,sí,no
@@ -178,7 +178,7 @@ M8,4,00:27.390,imatge,M8-V-itinerari,Un punt recorre el camí B del mapa fins a 
 M8,5,00:33.080,lucide,monitor-cloud,La IA pot suggerir diversos instruments d’avaluació.,sí,no
 M8,5,00:35.650,lucide,badge-alert,Avaluar els resultats de l’aprenentatge amb IA es considera un ús d’alt risc.,sí,no
 M8,5,00:39.610,lucide,user-round-search,El docent valora les evidències i justifica les qualificacions.,sí,no
-M8,6,00:44.560,imatge,M8-V-detector,Un detector analitza un text generat amb IA i no en reconeix l’origen. El gràfic identifica aquest error com a fals negatiu.,sí,sí
+M8,6,00:44.560,imatge,M8-V-detector,El full amb un text creat amb IA passa pel detector. L’aparell no hi detecta IA i el gràfic mostra que és un fals negatiu.,sí,sí
 M8,7,00:55.300,unsplash,snNHKZ-mGfE,Les carpetes contenen les tasques que cal protegir.,sí,no
 M8,7,00:58.670,lucide,shield-lock,Enviar tasques a un detector pot comprometre la privacitat de l’alumnat.,sí,no
 M8,8,01:03.370,imatge,M8-V-esborrany,El llapis afegeix la durada del trajecte a la segona versió.,sí,sí
@@ -198,7 +198,7 @@ M9A,4,00:28.160,unsplash,aJXIEhxzvew,Una persona pren nota dels arguments de la 
 M9A,4,00:30.740,lucide,inspect,Cal comprovar si la IA justifica el canvi de recomanació.,sí,no
 M9A,5,00:35.810,imatge,M9A-V-espera,Les dues escales mostren quant espera una alumna que acaba de llegir al cap de 8 minuts.,sí,sí
 M9A,6,00:45.470,imatge,M9A-V-consigna,La forma verbal canvia i una obligació es converteix en una recomanació.,sí,sí
-M9A,7,00:54.890,lucide,scroll,La consigna original demana llegir el conte.,sí,no
+M9A,7,00:54.890,lucide,scroll,L’enunciat original demana llegir el conte.,sí,no
 M9A,7,00:57.640,lucide,file-plus,La IA afegeix la petició de fer un resum del conte.,sí,no
 M9A,8,01:03.630,unsplash,qLf_ML_Rfq8,Un full de càlcul il·lustra com es recullen les respostes.,sí,no
 M9A,8,01:07.480,lucide,file-spreadsheet,La IA rep el recompte de les respostes sense dades personals.,sí,no

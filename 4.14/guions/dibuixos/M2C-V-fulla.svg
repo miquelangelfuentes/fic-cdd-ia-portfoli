@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="110 180 422 384" font-family="Inter,Arial,sans-serif"><title id="tit">La fulla gira un quart de volta cap a la dreta.</title><g data-drawing="fulla" transform="translate(321 387)" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M0 -152 A152 152 0 0 1 152 0" stroke="#9490bd" stroke-width="3.5" fill="none" stroke-dasharray="4 11"/>
+ <circle cy="-152" r="6" fill="#3730A3"/>
+ <circle transform="rotate(45.00000000000046)" cy="-152" r="8" fill="#3730A3"/>
+ <g transform="rotate(45.00000000000046) scale(1.86)" stroke="#3730A3" stroke-width="2.956989247311828">
+ <path d="M0 50 C-41 31 -43 -19 0 -62 C43 -19 41 31 0 50 Z" fill="#e8e7fa"/>
+ <path d="M0 68 V-45 M0 3 L-20 -17 M0 3 L20 -17 M0 28 L-20 11 M0 28 L20 11" fill="none"/></g>
+ </g></svg>

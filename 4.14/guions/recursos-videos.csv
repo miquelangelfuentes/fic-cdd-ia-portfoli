@@ -6,6 +6,7 @@ M2A,4,00:31.531,unsplash,1ZJRMbQrj64,El docent concreta què ha de poder explica
 M2A,5,00:50.850,lucide,pencil-line,En reformular un text cal comprovar si se’n manté el sentit.,sí
 M2A,5,00:51.380,lucide,book-search,"Si la tasca requereix informació actualitzada, cal consultar fonts vigents.",sí
 M2A,6,01:05.380,lucide,mails,L’avís demana lliurar l’autorització divendres abans de les 17 h.,sí
+M2A,6,01:05.460,imatge,M2A-V-rellotges,El segon rellotge retrocedeix una hora i mostra com la versió breu escurça el termini.,sí
 M2A,6,01:07.400,lucide,mail-minus,La versió breu demana lliurar l’autorització divendres abans de les 16 h.,sí
 M2A,6,01:11.400,lucide,clock-check,El docent demana que es conservin el dia i l’hora límit.,sí
 M2A,7,01:26.366,unsplash,weJ7qyjHYwk,El docent comprova si la resposta s’ajusta a l’encàrrec.,sí
@@ -27,6 +28,19 @@ M2B,5,00:47.350,lucide,sticky-note,Cal comprovar en quines condicions es van rec
 M2B,6,00:51.620,unsplash,vT7r4YYbX0w,El docent comprova la versió del document i el fragment citat.,sí
 M2B,7,01:01.930,unsplash,cX8kNl8X0Ys,El cadenat sobre el teclat recorda que cal protegir les dades abans d’adjuntar un document.,sí
 M2B,7,01:02.000,lucide,file-x-corner,Un document amb dades personals o confidencials queda fora de la consulta.,sí
+M2B,8,01:09.060,imatge,M2B-V-portatil,El cursor activa el mode guiat a la pantalla del portàtil.,sí
 M2B,8,01:09.700,lucide,landmark,La icona identifica el centre que configura per defecte el mode d’aprenentatge guiat.,sí
 M2B,9,01:27.340,unsplash,c9NlNPByu_o,Una mà escriu en una llibreta mentre es demana justificar la resposta sense ajuda.,sí
 M2B,10,01:30.400,unsplash,zXmPL7WT150,La finalitat educativa orienta la tria de la funció.,sí
+M2C,2,00:08.780,unsplash,5UyLdjbHcLA,Els auriculars i el teclat acompanyen la tria entre parlar amb l’assistent i revisar el text dictat.,sí
+M2C,3,00:17.650,lucide,audio-waveform,El dictat converteix la veu en text editable.,sí
+M2C,3,00:20.930,lucide,speech,En una conversa per veu cada resposta orienta la pregunta següent.,sí
+M2C,4,00:30.870,lucide,square-pen,El docent restitueix la negació que ha desaparegut del dictat.,sí
+M2C,5,00:35.880,unsplash,kLZX63Ct6Ko,Les cadires buides no permeten saber si la classe ja s’ha acabat.,sí
+M2C,5,00:36.120,lucide,image,Cal contrastar la interpretació de l’assistent amb la fotografia original.,sí
+M2C,6,00:54.780,imatge,M2C-V-fulla,La fulla gira un quart de volta i conserva la mida i la forma.,sí
+M2C,6,00:56.420,imatge,M2C-V-pausa,El tram pla entre els dos grups d’ones representa una pausa.,sí
+M2C,7,01:04.380,unsplash,Yt-xvKkXtCc,El dibuix de l’alumnat orienta les decisions que el docent trasllada a l’eina.,sí
+M2C,7,01:05.110,lucide,file-code,La IA genera el codi del recurs a partir del disseny de l’alumnat.,sí
+M2C,8,01:15.160,imatge,M2C-V-tecles,La tecla Tab porta el focus al botó i la tecla Retorn obre la pista sense esborrar la tria.,sí
+M2C,9,01:22.880,unsplash,Fp7N0fyD7yg,Les fulles recorden la tasca de distingir un canvi d’orientació.,sí

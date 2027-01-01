@@ -12,7 +12,7 @@ BASE = '4.14/guions'
 REGISTER = BASE + '/recursos-videos.csv'
 MODULES = 'M1 M2A M2B M2C M3 M4A M4B M5 M6 M7 M8 M9A M9B M10 M11'.split()
 # Només hi entren les maquetes contrastades amb els fotogrames i els crèdits.
-REVIEWED = {'M1', 'M2A', 'M2B'}
+REVIEWED = {'M1', 'M2A', 'M2B', 'M2C'}
 GITHUB = 'https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/'
 FORBIDDEN = re.compile(r'(?<![a-z])star(?!t)|sparkl|asterisk|estrella|espurna|[★☆✨⭐🌟✦✧💫]', re.I)
 
@@ -111,6 +111,7 @@ def validate(records):
 # Accent de l’escena del vídeo. Els traçats i l’enllaç provenen de la font 4.14.
 ACCENTS = {
     'M2A': {3: '#2563EB', 5: '#3730A3', 6: '#0F766E'},
+    'M2C': {3: '#0369A1', 4: '#0369A1', 5: '#0369A1', 7: '#3730A3'},
     'M2B': {3: '#1D4ED8', 5: '#1D4ED8', 7: '#0F766E', 8: '#0F766E'},
 }
 

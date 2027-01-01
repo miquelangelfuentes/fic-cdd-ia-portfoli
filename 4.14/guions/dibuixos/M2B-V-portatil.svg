@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="38 163 580 460" font-family="Inter,Arial,sans-serif"><title id="tit">El cursor activa el mode guiat a la pantalla del portàtil.</title><g stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <g stroke="#111111">
+   <rect x="110" y="210" width="436" height="332" rx="22" fill="#fff"/>
+   <rect x="130" y="230" width="396" height="292" rx="8" fill="#ecf8f6"/>
+   <path d="M76 542 H580 Q580 579 540 579 H116 Q76 579 76 542 Z" fill="#e1e6e5"/>
+   <path d="M270 542 Q270 556 284 556 H372 Q386 556 386 542 Z" fill="#fff"/>
+  </g>
+  <g opacity="1" transform="translate(0 0)">
+  <rect x="248" y="406" width="160" height="74" rx="37" fill="#e1e6e5" stroke="#525252"/>
+  <rect x="248" y="406" width="160" height="74" rx="37" fill="#0F766E" stroke="#0F766E" opacity="1"/>
+  <circle cx="371" cy="443" r="26" fill="#fff" stroke="#0F766E"/></g><g opacity="1" transform="translate(364 432)"><path d="M0 0 L14 70 L29 53 L46 82 L62 73 L45 44 L68 39 Z" fill="#fff" stroke="#111111"/></g>
+ </g><g data-lucide="landmark" transform="translate(280 275) scale(4)" stroke="#0F766E" stroke-width="1.375" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M10 18v-7" />
+  <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" />
+  <path d="M14 18v-7" />
+  <path d="M18 18v-7" />
+  <path d="M3 22h18" />
+  <path d="M6 18v-7" /></g></svg>

@@ -39,8 +39,8 @@ M2B,10,01:30.400,unsplash,zXmPL7WT150,La finalitat educativa orienta la tria de 
 M2C,2,00:08.780,unsplash,5UyLdjbHcLA,Els auriculars i el teclat acompanyen la tria entre parlar amb l’assistent i revisar el text dictat.,sí,no
 M2C,3,00:17.650,lucide,audio-waveform,El dictat converteix la veu en text editable.,sí,no
 M2C,3,00:20.930,lucide,speech,En una conversa per veu cada resposta orienta la pregunta següent.,sí,no
-M2C,4,00:27.290,imatge,M2C-V-lupa,La lupa localitza la negació que s’ha perdut en el dictat.,sí,sí
-M2C,4,00:30.870,lucide,square-pen,El docent restitueix la negació que ha desaparegut del dictat.,sí,no
+M2C,4,00:27.290,imatge,M2C-V-lupa,La lupa localitza en el dictat la negació que falta a la transcripció.,sí,sí
+M2C,4,00:30.870,lucide,square-pen,El docent restitueix la negació que falta a la transcripció.,sí,no
 M2C,5,00:35.880,unsplash,kLZX63Ct6Ko,Les cadires buides no permeten saber si la classe ja s’ha acabat.,sí,no
 M2C,5,00:36.120,lucide,image,Cal contrastar la interpretació de l’assistent amb la fotografia original.,sí,no
 M2C,6,00:54.780,imatge,M2C-V-fulla,La fulla gira un quart de volta i conserva la mida i la forma.,sí,sí
@@ -48,7 +48,7 @@ M2C,6,00:56.420,imatge,M2C-V-pausa,El tram pla entre els dos grups d’ones repr
 M2C,7,01:04.380,unsplash,Yt-xvKkXtCc,El dibuix de l’alumnat orienta les decisions que el docent trasllada a l’eina.,sí,no
 M2C,7,01:05.110,lucide,file-code,La IA genera el codi del recurs a partir del disseny de l’alumnat.,sí,no
 M2C,8,01:15.540,imatge,M2C-V-tecles,La tecla Tab porta el focus al botó i la tecla Retorn obre la pista sense esborrar la tria.,sí,sí
-M2C,9,01:22.880,unsplash,Fp7N0fyD7yg,Les fulles recorden la tasca de distingir un canvi d’orientació.,sí,no
+M2C,9,01:22.880,unsplash,4MoIpDcSlr4,Una persona fa servir una línia braille per llegir el text amb el tacte.,sí,no
 M3,2,00:10.850,unsplash,KdCJ1nIkgOU,Un cadenat obert introdueix la pregunta sobre qui pot accedir a les dades.,sí,no
 M3,3,00:20.200,imatge,M3-V-fitxa,La goma esborra el nom de la fitxa però deixa visibles el grup i les absències.,sí,sí
 M3,4,00:25.700,unsplash,lMScFOdgRNg,El docent redacta una petició que només inclou la informació imprescindible.,sí,no

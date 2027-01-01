@@ -107,21 +107,21 @@ de la intel·ligència artificial agentiva
 en entorns educatius.
 
 24
-00:01:20,293 --> 00:01:24,117
+00:01:20,710 --> 00:01:24,310
 Per estudiar aquests riscos,
-només es faran proves amb Antigravity
+només es faran proves amb l'agent
 
 25
-00:01:24,200 --> 00:01:27,612
+00:01:24,393 --> 00:01:27,809
 si estan expressament autoritzades
 i es disposa d'un entorn
 
 26
-00:01:27,695 --> 00:01:29,990
+00:01:27,892 --> 00:01:30,195
 tècnicament aïllat amb dades fictícies.
 
 27
-00:01:30,073 --> 00:01:35,221
+00:01:30,695 --> 00:01:35,221
 En cas contrari, s'analitzaran
 els casos sense executar-los.
 

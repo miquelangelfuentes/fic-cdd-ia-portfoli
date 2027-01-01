@@ -10,6 +10,6 @@ La descripció que fa un agent de les seves operacions no acredita que les hagi 
 
 Un agent pot encadenar accions a partir d'una decisió errònia, fins i tot amb permisos restringits. Per això, es desaconsella l'ús de la intel·ligència artificial agentiva en entorns educatius.
 
-Per estudiar aquests riscos, només es faran proves amb Antigravity si estan expressament autoritzades i es disposa d'un entorn tècnicament aïllat amb dades fictícies. En cas contrari, s'analitzaran els casos sense executar-los.
+Per estudiar aquests riscos, només es faran proves amb l'agent si estan expressament autoritzades i es disposa d'un entorn tècnicament aïllat amb dades fictícies. En cas contrari, s'analitzaran els casos sense executar-los.
 
 Es valorarà si la mateixa tasca es pot resoldre manualment o amb una automatització convencional, amb menys risc i sota control docent.

@@ -15,7 +15,7 @@ L’[auditoria de les idees clau](https://miquelangelfuentes.github.io/fic-cdd-i
 
 [Consulta els quinze guions del M1 al M11](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/guions.html) o descarrega els [fitxers Markdown individuals](4.14/guions/README.md).
 
-Podeu [veure els 15 guions gràfics](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/storyboards.html) i reproduir cada escena per separat. La [carpeta de vídeos](4.14/videos/) conté els 15 MP4 en Full HD (1920 × 1080) amb la locució i els subtítols opcionals en català. El nom de cada fitxer correspon al codi del mòdul.
+Podeu [veure els 15 guions gràfics](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/storyboards.html) i reproduir cada escena per separat. La [carpeta de vídeos](4.14/videos/) conté els 15 MP4 en Full HD (1920 × 1080) amb la locució i els subtítols opcionals en català. Cada fitxer porta el codi i el títol del mòdul.
 
 ### Llibre d’estil dels vídeos introductoris
 

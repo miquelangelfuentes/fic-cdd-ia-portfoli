@@ -17,7 +17,7 @@ L’[auditoria de les idees clau](https://miquelangelfuentes.github.io/fic-cdd-i
 
 Podeu [veure els 15 guions gràfics](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/storyboards.html) i reproduir cada escena per separat. La [carpeta de vídeos](4.14/videos/) conté els 15 MP4 en Full HD (1920 × 1080) amb la locució i els subtítols opcionals en català. Cada fitxer porta el codi i el títol del mòdul.
 
-[Descarregueu les 15 portades en un ZIP](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/4.14/videos/miniatures-videos.zip) o [trieu una imatge de la carpeta de miniatures](4.14/videos/miniatures/). Cada PNG té una resolució de 1920 × 1080 píxels i porta el mateix nom que el vídeo corresponent.
+[Descarregueu les 15 portades en un ZIP](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/4.14/videos/miniatures-videos.zip?v=netes) o [trieu una imatge de la carpeta de miniatures](4.14/videos/miniatures/). Les portades no tenen subratllats. Cada PNG té una resolució de 1920 × 1080 píxels i porta el mateix nom que el vídeo corresponent.
 
 ### Llibre d’estil dels vídeos introductoris
 

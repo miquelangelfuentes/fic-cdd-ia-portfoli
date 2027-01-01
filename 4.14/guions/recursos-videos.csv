@@ -225,27 +225,27 @@ M9B,10,01:20.250,unsplash,SrpHUjjKbX8,El comandament d’aturada recorda quan ca
 M9B,10,01:30.120,lucide,octagon-pause,Cal aturar la prova si manca alguna de les condicions.,sí,no
 M9B,11,01:35.260,unsplash,fXlL5I0IvK0,Una persona marca a mà una casella de la llista mentre revisa les tasques.,sí,no
 M9B,11,01:39.490,lucide,check-line,El docent revisa el resultat i decideix si l’aplica.,sí,no
-M10,2,00:10.190,unsplash,HNjWq8WPyoY,Les anotacions ajuden a identificar què costa fer a l’aula.,sí,no
-M10,2,00:16.770,lucide,notebook-tabs,Cal concretar què es vol aprendre a fer amb la IA.,sí,no
-M10,3,00:21.520,imatge,M10-V-revisio,Una lupa recorre la tasca i amplia el fragment que cal revisar.,sí,sí
+M10,2,00:10.190,unsplash,HNjWq8WPyoY,Les anotacions ajuden a formular preguntes sobre la IA i l’aprenentatge.,sí,no
+M10,2,00:16.770,lucide,notebook-tabs,Cada docent tria quin aspecte de la IA vol explorar.,sí,no
+M10,3,00:21.520,imatge,M10-V-origen,La publicació original es desplega i revela que la imatge s’ha generat amb IA.,sí,sí
 M10,4,00:27.910,unsplash,5A-c-nsycb4,El material d’escriptura acompanya la tria de la prioritat del claustre.,sí,no
-M10,4,00:31.680,lucide,group,El claustre identifica una dificultat compartida.,sí,no
-M10,5,00:35.490,lucide,folder-sync,Cal repetir la diagnosi en condicions comparables.,sí,no
-M10,6,00:41.190,lucide,library-big,La IA suggereix recursos per preparar la formació.,sí,no
-M10,6,00:44.210,lucide,user-round-cog,Trieu la formació segons el que voleu aprendre.,sí,no
+M10,4,00:31.680,lucide,group,El claustre pot prioritzar una necessitat de formació compartida.,sí,no
+M10,5,00:35.490,lucide,folder-sync,Es comparen els criteris per valorar una font abans i després de la formació.,sí,no
+M10,6,00:41.190,lucide,library-big,Un claustre pedagògic permet posar en comú els criteris de l’equip.,sí,no
+M10,6,00:43.960,lucide,user-round-cog,El centre pot demanar assessorament per aprofundir en una necessitat de formació.,sí,no
 M10,7,00:48.010,imatge,M10-V-mostres,Dues mostres de treball es col·loquen de costat per contrastar el mateix aspecte.,sí,sí
 M10,8,00:57.580,unsplash,DSuDNY41ev8,La lupa damunt del text il·lustra la consulta de l’estudi original.,sí,no
-M10,8,01:05.050,lucide,microscope,Cal revisar què s’ha investigat a l’estudi original.,sí,no
-M10,9,01:09.140,imatge,M10-V-grups,Els pupitres se separen per mostrar com pot variar l’organització del treball.,sí,sí
-M10,10,01:15.350,unsplash,AT77Q0Njnt0,Les anotacions del gràfic acompanyen el seguiment entre centres.,sí,no
-M10,10,01:20.520,lucide,chart-network,El centre de recursos pedagògics facilita el contacte entre els equips.,sí,no
+M10,8,01:05.050,lucide,microscope,Cal llegir l’estudi original i contrastar-hi el resum de la IA.,sí,no
+M10,9,01:09.140,imatge,M10-V-sessions,El calendari mostra les vuit sessions de l’estudi i les dues que es poden fer al centre.,sí,sí
+M10,10,01:15.350,unsplash,AT77Q0Njnt0,Els resultats anotats ajuden els docents a comparar experiències.,sí,no
+M10,10,01:20.520,lucide,chart-network,Els docents poden intercanviar experiències a Nus i demanar suport als centres de recursos pedagògics.,sí,no
 M10,11,01:31.590,lucide,message-square-lock,Els equips comproven la privacitat i els permisos abans de compartir els textos.,sí,no
 M10,11,01:34.800,lucide,file-chart-line,Els docents indiquen si les mostres provenen d’una activitat real.,sí,no
 M10,12,01:39.020,unsplash,CGaQ5V1ynX0,Un quadern permet registrar els canvis que s’observen a l’aula.,sí,no
 M10,12,01:42.000,lucide,monitor-check,L’equip comprova què ha canviat a l’aula després de la formació.,sí,no
 M11,2,00:14.360,unsplash,HJckKnwCXxQ,Dues persones revisen un document per acordar criteris comuns.,sí,no
 M11,2,00:21.060,lucide,book-alert,Tothom ha de conèixer els acords del centre sobre la IA.,sí,no
-M11,3,00:26.170,imatge,M11-V-decisio,La fletxa connecta la proposta de la IA amb la persona que assumeix la decisió.,sí,sí
+M11,3,00:26.170,imatge,M11-V-decisio,La fletxa uneix la proposta de la IA amb els docents que prenen la decisió.,sí,sí
 M11,4,00:35.210,lucide,user,Les persones afectades han de conèixer la finalitat de la decisió.,sí,no
 M11,4,00:37.650,lucide,rotate-ccw,Cal explicar com demanar que es revisi la decisió.,sí,no
 M11,5,00:42.070,unsplash,hBdaqrr5Z3k,El quadern acompanya la declaració de l’ús de la IA.,sí,no
@@ -256,8 +256,8 @@ M11,7,01:03.420,lucide,calendar-check-2,El centre decideix qui supervisa les res
 M11,8,01:07.730,imatge,M11-V-conversa,El xatbot s’identifica com a sistema automatitzat abans de respondre.,sí,sí
 M11,9,01:17.460,unsplash,qPQX5q6Su5w,Un espai de treball acompanya la consulta de la família al centre.,sí,no
 M11,9,01:20.050,lucide,mail-plus,La família pot adreçar una consulta al correu oficial del centre.,sí,no
-M11,10,01:26.140,imatge,M11-V-contrast,S’obre un llibre i es destaca el passatge que permet contrastar la resposta de la IA.,sí,sí
-M11,11,01:31.690,unsplash,zniM2Qqaxv4,Les mans d’un infant al portàtil situen l’ús de la tecnologia a casa.,sí,no
+M11,10,01:26.140,imatge,M11-V-contrast,Al quart punt el gràfic de la IA mostra una pujada i el de la font original una baixada. El cursor encercla els dos valors.,sí,sí
+M11,11,01:31.690,unsplash,_erPaBsqFV0,Una persona adulta i un infant assenyalen la pantalla d’una tauleta a casa.,sí,no
 M11,11,01:34.880,lucide,house-heart,A casa cal acordar quines eines es fan servir i amb quin suport.,sí,no
 M11,12,01:37.950,unsplash,B-vXpPrLRl4,Una agenda amb un bolígraf acompanya el repartiment de responsabilitats.,sí,no
 M11,12,01:41.940,lucide,share,El centre distribueix les responsabilitats i acorda qui revisarà els resultats.,sí,no

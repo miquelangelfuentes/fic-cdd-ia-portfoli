@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="53 145 552 490" font-family="Inter,Arial,sans-serif"><title id="tit">La publicació original es desplega i revela que la imatge s’ha generat amb IA.</title><g stroke="#465C78" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><defs><clipPath id="foto-origen"><rect x="101" y="194" width="454" height="260" rx="8"/></clipPath></defs><g transform="translate(0 0)">
+  <rect x="82" y="175" width="492" height="430" rx="18" fill="white"/>
+  <g clip-path="url(#foto-origen)">
+   <rect x="101" y="194" width="454" height="260" fill="#F0F6FF" stroke="none"/>
+   <circle cx="448" cy="254" r="31" fill="#fff" stroke-width="4"/>
+   <path d="M104 330L201 250 274 314 352 227 493 352 562 303V437H103Z" fill="#D9E7F5"/>
+   <path d="M160 285L201 250 240 284 219 281 203 295 182 278Z M305 280L352 227 403 272 378 270 363 286 339 270 324 286Z" fill="white" stroke-width="3.5"/>
+   <path d="M93 387Q212 308 318 354T566 323V457H93Z" fill="#B9D2EA"/>
+   <path d="M350 348Q198 387 360 419Q431 431 330 459H163Q349 426 274 411Q157 377 350 348Z" fill="white" stroke-width="3.5"/>
+   <g stroke-width="4" fill="white"><path d="M158 429V379M133 399L158 333 183 399Z M214 403V370M195 380L214 321 233 380Z M473 437V390M445 413L473 339 501 413Z"/></g>
+  </g>
+  <rect x="101" y="194" width="454" height="260" rx="8" stroke-width="4"/>
+  <g opacity="1" transform="translate(0 0)"><path d="M103 479H553" stroke-width="3"/><circle cx="151" cy="539" r="29" fill="#E6F0FC"/><path d="M151 533V555 M151 522V523" stroke-width="6"/><g stroke="none"><text x="362" y="550" font-size="32" font-weight="700" text-anchor="middle" fill="#465C78">S’ha generat amb IA.</text></g></g>
+ </g></g></svg>

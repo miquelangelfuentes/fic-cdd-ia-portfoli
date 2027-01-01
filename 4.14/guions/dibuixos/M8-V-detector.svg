@@ -1,11 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="77 145 484 502" font-family="Inter,Arial,sans-serif"><title id="tit">Un lector examina un text de l’alumne i l’atribueix erròniament a la IA.</title><g stroke="#991B1B" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" fill="white">
- <rect x="106" y="224" width="424" height="390" rx="26" fill="#FBE9E9"/>
- <path d="M159 173 H415 L476 234 V476 H159Z"/>
- <path d="M415 173V234H476" fill="#FBE9E9"/>
- <g stroke="#111111" stroke-width="3.5"><path d="M204 244H350 M204 290H430 M204 333H387 M204 376H430 M204 419H336"/></g>
- <g transform="translate(0 244)"><rect x="126" y="212" width="383" height="35" rx="10" fill="#F4BEBE" fill-opacity=".72"/>
- <path d="M146 229H488" stroke-width="3.5"/></g>
- <rect x="139" y="501" width="357" height="84" rx="10"/>
- <g stroke="none"><g opacity="1" transform="translate(0 0)"><text x="318" y="556" font-size="32" font-weight="700" text-anchor="middle" fill="#991B1B">Atribució errònia</text></g>
- <g opacity="0" transform="translate(0 0)"><circle cx="284" cy="545" r="7" fill="#991B1B" opacity="0.9969319522354724"/><circle cx="318" cy="545" r="7" fill="#991B1B" opacity="0.8560716306499063"/><circle cx="352" cy="545" r="7" fill="#991B1B" opacity="0.47978023277964565"/></g></g>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="77 145 484 502" font-family="Inter,Arial,sans-serif"><title id="tit">Un detector no reconeix un text generat amb IA. És un fals negatiu.</title><g stroke="#991B1B" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" fill="white">
+ <rect x="98" y="221" width="440" height="401" rx="26" fill="#FBE9E9"/>
+ <rect x="124" y="245" width="388" height="208" rx="12"/>
+ <path d="M158 166H411L476 231V441H158Z"/><path d="M411 166V231H476Z" fill="#FBE9E9"/>
+ <g stroke="none"><text x="193" y="223" font-size="30" font-weight="700" text-anchor="start" fill="#991B1B">Creat amb IA</text></g>
+ <g stroke-width="3.5" fill="none">
+ <path d="M193 252h184m-184 29h245m-245 29h220m-220 29h245m-245 29h167m-167 29h201" stroke="#525961"/>
+ <path d="M137 252v161M498 252v161M142 463h355"/><path d="M162 598v-12"/><path d="M175 598v-12"/><path d="M188 598v-12"/><path d="M201 598v-12"/><path d="M214 598v-12"/><path d="M227 598v-12"/>
+ </g>
+ <g transform="translate(0 196)"><rect x="119" y="231" width="398" height="30" rx="8" fill="#F4BEBE" fill-opacity=".72"/>
+ <path d="M145 246H489" stroke-width="3.5"/></g>
+ <rect x="132" y="484" width="371" height="80" rx="10"/>
+ <circle cx="470" cy="593" r="8" fill="#991B1B"/>
+ <g stroke="none"><g opacity="1" transform="translate(0 0)"><text x="318" y="536" font-size="32" font-weight="700" text-anchor="middle" fill="#991B1B">No s’hi detecta IA</text></g>
+ <g opacity="0" transform="translate(0 0)"><circle cx="284" cy="525" r="7" fill="#991B1B" opacity="0.9969319522354724"/><circle cx="318" cy="525" r="7" fill="#991B1B" opacity="0.8560716306499063"/><circle cx="352" cy="525" r="7" fill="#991B1B" opacity="0.47978023277964565"/></g></g>
  </g></svg>

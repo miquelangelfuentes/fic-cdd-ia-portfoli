@@ -1,9 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="68 137 520 520" font-family="Inter,Arial,sans-serif"><title id="tit">La goma esborra el nom de la fitxa.</title><g transform="translate(113 196)" stroke="#075985" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+ <path d="M20 421v17h428V94l-18-18v345Z" fill="#e1eff8" stroke-width="3.5"/>
  <path d="M0 0 H357 L430 73 V421 H0Z"/><path d="M357 0 V73 H430" fill="#dbeefa"/>
  <clipPath id="eraser"><rect x="127.49900535300873" y="14" width="300" height="118"/></clipPath>
  <path clip-path="url(#eraser)" d="M55 99 Q110 0 78 87 C68 123 119 35 113 77 S176 35 149 80 Q132 111 201 75 Q220 62 193 94 C173 117 244 81 252 83 Q284 80 301 90" fill="none" stroke="#111111"/>
  <path d="M43 136 H387 M43 250 H387" stroke="#99bdcd" stroke-width="3.5"/>
- <g stroke="none"><text x="43" y="212" font-size="38" font-weight="700" text-anchor="start" fill="#075985">És de 3r B.</text><text x="43" y="321" font-size="38" font-weight="700" text-anchor="start" fill="#075985">Ha faltat tots</text><text x="43" y="364.7" font-size="38" font-weight="700" text-anchor="start" fill="#075985">els dimarts.</text></g>
+ <g stroke-width="3.5" fill="none">
+ <path d="M43 40h114m15 0h48 M43 113h269" stroke="#99bdcd"/>
+ <circle cx="76" cy="177" r="13"/><path d="M51 219v-8q0-12 25-12t25 12v8M101 168a12 12 0 0 1 0 23m5 7q12 2 12 13v8"/>
+ <rect x="48" y="302" width="65" height="58" rx="8"/><path d="M48 320h65M64 294v14m32-14v14 M62 332h4m12 0h4m12 0h4m-36 14h4m12 0h4"/>
+ </g>
+ <g stroke="none"><text x="142" y="207" font-size="38" font-weight="700" text-anchor="start" fill="#075985">És de 3r B.</text><text x="142" y="314" font-size="38" font-weight="700" text-anchor="start" fill="#075985">Ha faltat tots</text><text x="142" y="357.7" font-size="38" font-weight="700" text-anchor="start" fill="#075985">els dimarts.</text></g>
  <g transform="translate(127.49900535300873 86.24461374655957) rotate(-52)" opacity="1">
  <rect x="-18" y="-30" width="120" height="60" rx="12" fill="white" stroke="#075985" stroke-width="5.5"/><path d="M63 -15v30 M77 -15v30" stroke="#075985" stroke-linecap="round" stroke-width="3.5"/></g>
  </g></svg>

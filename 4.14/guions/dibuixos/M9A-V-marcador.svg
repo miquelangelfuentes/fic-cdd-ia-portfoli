@@ -1,7 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="80 156 459 490" font-family="Inter,Arial,sans-serif"><title id="tit">La xifra del marcador canvia quan el docent expressa la seva preferència.</title><defs><clipPath id="superior"><rect x="149" y="220" width="325" height="144"/></clipPath>
  <clipPath id="inferior"><rect x="149" y="364" width="325" height="145"/></clipPath></defs>
  <g stroke="#065F46" stroke-width="5.5" stroke-linejoin="round" fill="white">
+ <rect x="250" y="167" width="118" height="44" rx="9"/>
+ <path d="M398 193v-17h43v17"/>
  <rect x="118" y="193" width="382" height="399" rx="26" fill="#E5F5EF"/>
+ <g stroke-width="3.5" fill="none" stroke-linecap="round">
+ <rect x="141" y="222" width="335" height="284" rx="21"/>
+ <path d="M159 212h63m14 0h22M148 530v24m12-24v24m12-24v24M442 530v24m12-24v24m12-24v24"/>
+ <circle cx="308" cy="210" r="5" fill="#065F46"/>
+ </g>
  <path d="M142 592v18h53v-18M422 592v18h53v-18"/>
  <g stroke="none"><g clip-path="url(#superior)" transform="translate(0 364) scale(1 1) translate(0 -364)">
   <rect x="163" y="243" width="291" height="242" rx="14" fill="white" stroke="#065F46" stroke-width="5.5"/>

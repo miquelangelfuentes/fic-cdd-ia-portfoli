@@ -46,3 +46,14 @@ Setze peces instrumentals originals de Silent Partner (`320 kbps` MP3). La pàgi
 | Weekend In The City | Silent Partner | M2A | [Escolta Weekend In The City](bgm/silent-partner-weekend-in-the-city.mp3) | 2 min 43 s | -8,5 | 6,23 MB |
 | Wise | Silent Partner | M3 | [Escolta Wise](bgm/silent-partner-wise.mp3) | 2 min 30 s | -10,0 | 5,72 MB |
 | Yard Sale | Silent Partner | M9A | [Escolta Yard Sale](bgm/silent-partner-yard-sale.mp3) | 2 min 24 s | -9,7 | 5,50 MB |
+
+## Auditoria dels recursos dels vídeos
+
+Consulteu l’[auditoria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges-videos.html) i l’[auditoria d’icones Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones-videos.html) abans de triar recursos per als vídeos. Cada imatge i cada icona només es poden utilitzar una vegada en tota la sèrie. Els vídeos no admeten estrelles ni espurnes en cap mòdul.
+
+1. Compareu els fotogrames amb els crèdits. Comproveu els fons, els retalls i les transicions. El logotip comú del tancament queda fora del recompte.
+2. Afegiu al [registre compartit](recursos-videos.csv) una fila per aparició contínua. Indiqueu el mòdul de destinació, l’escena i l’instant d’entrada en format `mm:ss.mmm`. Per a les fotografies feu servir `unsplash` i l’ID original. Per a les altres imatges feu servir `imatge` i l’identificador del catàleg. Per a les icones feu servir `lucide` i el nom canònic. Descriviu què explica el recurs i marqueu `sí` quan hàgiu revisat la imatge. Si el recurs és nou, incorporeu-lo abans a l’inventari corresponent amb els crèdits i la miniatura o l’SVG.
+3. Reproduïu l’enquadrament del vídeo a la galeria amb les regles de [composició de les miniatures](auditoria-videos.css). Comproveu que el retall tampoc mostri cares, estrelles ni espurnes en ampliar-lo. Afegiu el codi del mòdul a `REVIEWED` d’[audita-videos.py](audita-videos.py) quan hàgiu contrastat tots els recursos del muntatge.
+4. Des de l’arrel del repositori, executeu `python 4.14/guions/audita-videos.py` amb Python 3.10 o posterior. El programa valida tot el registre abans de regenerar les dues pàgines. Amb `--check` comprova que estiguin al dia sense escriure fitxers. Publiqueu el registre i les dues pàgines junts.
+
+El programa compara identificadors, fitxers de miniatura i traçats SVG, i rebutja els noms prohibits. Dos retalls de la mateixa imatge poden tenir fitxers diferents. Cal contrastar visualment les variants i els motius que el nom no descriu.

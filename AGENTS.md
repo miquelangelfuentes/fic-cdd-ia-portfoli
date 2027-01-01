@@ -45,6 +45,8 @@ El repositori és públic. Mantén fora del repositori les exportacions natives 
 
 Per als quinze vídeos dels guions de la versió 4.14, aplica el [llibre d’estil dels vídeos](4.14/guions/Llibre-estil-videos-4.14.md). El M2A és la referència revisada per l’autor. Conserva el màster i els subtítols del mòdul corresponent.
 
+Abans de preparar un vídeo, consulta el [registre dels recursos](4.14/guions/recursos-videos.csv). No repeteixis cap imatge ni cap icona Lucide dins del mateix vídeo ni entre mòduls. Mantén el logotip de tancament comú. No hi facis servir mai estrelles ni espurnes, tampoc `user-star` al M9A. Revisa visualment els retalls. Registra cada aparició i executa `python 4.14/guions/audita-videos.py` per validar i regenerar les dues pàgines. Comprova-les amb `python 4.14/guions/audita-videos.py --check`.
+
 ## Vídeos d’idees clau
 
 Per als vídeos silenciosos d’idees clau, aplica el [flux específic de vídeo](FLUX_TREBALL_VIDEOS.md). Conserva els materials originals, centra cada vídeo en les idees clau vigents i no iniciïs la producció en massa abans de l’aprovació humana del pilot. Els vídeos són silenciosos: no generis veu, música ni efectes sonors. No contractis serveis ni utilitzis Remotion. Registra les verificacions i els bloquejos reals.

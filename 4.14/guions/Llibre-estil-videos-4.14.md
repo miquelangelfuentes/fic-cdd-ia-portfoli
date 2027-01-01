@@ -52,8 +52,14 @@ Al M2A, "Com es comprova el resultat?" fa **50 px**. Els enunciats "Reformulem u
 
 ## 5. Trieu el recurs visual segons allò que cal veure
 
+Consulteu l’[auditoria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges-videos.html) i l’[auditoria d’icones Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones-videos.html) abans de triar recursos. **Cada imatge i cada icona només poden aparèixer una vegada en tota la sèrie**, tant dins d’un vídeo com entre mòduls. Canviar el nom, el color, la mida o el retall manté la identitat del recurs. Una aparició contínua compta com un sol ús. El logotip institucional del tancament és comú als 15 vídeos.
+
+**No utilitzeu mai estrelles ni espurnes en els vídeos.** La prohibició inclou `star`, `stars`, `sparkle`, `sparkles`, `user-star` i qualsevol variant, encara que tingui un altre nom. Reviseu també els fons, els retalls, les il·lustracions i les transicions. La regla s’aplica a tots els mòduls, inclòs el M9A.
+
+Anoteu cada aparició al [registre compartit](https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/4.14/guions/recursos-videos.csv) amb el mòdul, l’escena, l’inici, l’identificador i la funció. Contrasteu les entrades amb el muntatge. La comprovació automàtica detecta identificadors repetits, miniatures idèntiques, traçats SVG coincidents i noms prohibits. Reviseu visualment els retalls, les variants i els símbols que el nom no descriu.
+
 - **Fotografies.** Trieu fotografies gratuïtes d’Unsplash, sense cares visibles, que mostrin el context o l’acció de la qual es parla. Reviseu també el fons i els reflexos. Al M2A, una mà que marca caselles acompanya la comprovació final. Feu arribar la foto a la vora del llenç i preserveu les proporcions i el detall significatiu en retallar-la. Registreu l’autoria, l’enllaç, la [llicència](https://unsplash.com/license) i la descripció accessible.
-- **Icones.** Feu servir Lucide amb els traçats originals i el significat que tenen a la versió 4.14. Mantingueu els crèdits i la llicència. Eviteu les estrelles i les espurnes, amb una única excepció. `user-star` apareix una sola vegada a la diapositiva 6 del M9A per identificar la decisió docent. Comproveu l’[inventari vigent i el registre de retirades](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html).
+- **Icones.** Feu servir Lucide amb els traçats originals i el significat que tenen a la versió 4.14. Mantingueu els crèdits i la llicència. Comproveu l’[inventari vigent i el registre de retirades](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html).
 - **Gràfics SVG.** Varieu la composició segons el contingut. Una bifurcació permet seguir dues respostes a una mateixa petició. Dues columnes relacionen cada tasca amb la comprovació que li correspon. Dos rellotges alineats fan visible el canvi d’hora. Mantingueu el dia i les hores escrits perquè el contrast també es pugui llegir.
 
 Comproveu el **gruix visible després d’escalar** les icones. Els traços principals de Lucide, els connectors, les fletxes, els contorns dels rellotges i les agulles fan **5,5 px**. Les marques horàries fan **3,5 px**. Arrodoniu els extrems i les unions. Si l’original de Lucide té una graella de 24 unitats i l’amplada final és de `w` píxels, assigneu al traç local `5,5 × 24 / w` abans d’escalar-lo.
@@ -128,6 +134,7 @@ Els temps, en segons, corresponen als màsters i als subtítols de la versió `v
 
 ## 9. Verifiqueu el vídeo abans de donar-lo per bo
 
+- [ ] Compareu el muntatge amb les dues auditories. Comproveu que no es repeteixi cap imatge ni cap icona i que no hi apareguin estrelles ni espurnes.
 - [ ] Escolteu el vídeo a velocitat normal. Comproveu que es pot entendre el cas a la primera reproducció i que el moviment coincideix amb la locució.
 - [ ] Reviseu la portada, els estats intermedis i les sortides. Comproveu els salts de línia, l’espai inferior, els gruixos dels SVG i la separació entre el retolador i les fletxes.
 - [ ] Atureu el vídeo en una comparació i activeu i desactiveu els subtítols. Verifiqueu que el text conserva el format i que es veuen totes les dades.

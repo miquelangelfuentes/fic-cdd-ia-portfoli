@@ -1,0 +1,207 @@
+"""Valida cada aparició i publica les dues galeries estàtiques. Python 3.10+."""
+import argparse
+import csv
+import re
+from html import escape
+from pathlib import Path
+from xml.etree import ElementTree
+
+ROOT = Path(__file__).resolve().parents[2]
+BASE = '4.14/guions'
+REGISTER = BASE + '/recursos-videos.csv'
+MODULES = 'M1 M2A M2B M2C M3 M4A M4B M5 M6 M7 M8 M9A M9B M10 M11'.split()
+# Només hi entren les maquetes contrastades amb els fotogrames i els crèdits.
+REVIEWED = {'M2A'}
+GITHUB = 'https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/'
+FORBIDDEN = re.compile(r'(?<![a-z])star(?!t)|sparkl|asterisk|estrella|espurna|[★☆✨⭐🌟✦✧💫]', re.I)
+
+
+def rows(path):
+    with (ROOT / path).open(encoding='utf-8-sig', newline='') as f:
+        return list(csv.DictReader(f))
+
+
+def inventory():
+    assets = {}
+    for r in rows('4.14/imatges/fotografies.csv'):
+        if r['Estat'] != 'Vigent':
+            continue
+        key = r['ID d’Unsplash']
+        assets['unsplash', key] = (
+            f'4.14/miniatures/unsplash/{key}.webp', r['Títol accessible de la fotografia'],
+            r['Crèdit'], r['Fotografia'], r['Mòdul'], r['Diapositiva actual'])
+    for r in rows('4.14/imatges/recursos.csv'):
+        assets['imatge', r['Identificador']] = (
+            r['Miniatura'], r['Descripció'], r['Títol'], r['Diapositiva de Google'],
+            r['Mòdul'], r['Diapositiva'])
+    for r in rows('seguiment/ICONES-LUCIDE.csv'):
+        assets['lucide', r['Icona Lucide']] = (
+            'seguiment/' + r['SVG'], r['Text alternatiu'], r['Color'],
+            r['Diapositiva de Google'], r['Mòdul'], r['Diapositiva'])
+    for r in rows('seguiment/ICONES-LUCIDE-RETIRADES.csv'):
+        assets.pop(('lucide', r['Icona Lucide']), None)
+    for r in rows('4.14/imatges/retirades.csv'):
+        assets.pop(('unsplash', r['ID d’Unsplash']), None)
+    return assets
+
+
+def signature(path):
+    # Per als SVG, ignorem el color, la mida i les metadades del fitxer.
+    if path.suffix != '.svg':
+        return path.read_bytes()
+    shapes = []
+    for element in ElementTree.parse(path).iter():
+        tag = element.tag.rsplit('}', 1)[-1]
+        if tag in ('svg', 'title', 'desc', 'g'):
+            continue
+        attrs = tuple(sorted((k, ' '.join(v.split())) for k, v in element.attrib.items()
+                             if k not in ('id', 'class', 'fill', 'stroke', 'stroke-width')))
+        shapes.append((tag, attrs))
+    if not shapes:
+        raise ValueError(f'No hi ha traçats a {path.name}')
+    return tuple(sorted(shapes))
+
+
+def validate(records):
+    sources = inventory()
+    seen, signatures, errors = {}, {}, []
+    for n, r in enumerate(records, 2):
+        mod, scene, start = r['modul'], r['escena'], r['inici']
+        kind, key = r['tipus'], r['id']
+        where = f"Fila {n} · {mod}, escena {scene} ({key})"
+        if mod not in MODULES or not re.fullmatch('[1-9][0-9]*', scene) or not re.fullmatch(r'\d{2}:[0-5]\d\.\d{3}', start):
+            errors.append(f'{where}. Reviseu el mòdul, l’escena i el temps.')
+        if r.get('revisio_visual') != 'sí' or not r['funcio'].strip() or None in r:
+            errors.append(f'{where}. Cal revisar la imatge i descriure què explica.')
+        if (kind == 'lucide' and FORBIDDEN.search(key)) or re.search(r'(?i)\b(?:estrell\w*|espurn\w*|sparkles?|stars?)\b|[★☆✨⭐🌟✦✧💫]', r['funcio']):
+            errors.append(f'{where}. Es prohibeixen les estrelles i les espurnes sense excepcions.')
+            continue
+        if (kind, key) in seen:
+            errors.append(f'{where}. El recurs ja apareix a {seen[kind, key]}.')
+            continue
+        seen[kind, key] = where
+        if (kind, key) not in sources:
+            errors.append(f'{where}. El recurs no figura a l’inventari vigent o s’ha retirat.')
+            continue
+        src, alt, credit, url, origin, slide = sources[kind, key]
+        path = ROOT / src
+        if not path.is_file() or ROOT not in path.resolve().parents:
+            errors.append(f'{where}. Falta el fitxer {src}.')
+            continue
+        if kind == 'lucide' and FORBIDDEN.search(path.stem):
+            errors.append(f'{where}. El fitxer conté un nom prohibit.')
+            continue
+        sig = signature(path)
+        if sig in signatures:
+            errors.append(f'{where}. El mateix dibuix o fitxer ja apareix a {signatures[sig]}.')
+        signatures[sig] = where
+        r.update(src=src, alt=alt, credit=credit, url=url, source=f'{origin} D{slide}')
+    if errors:
+        raise ValueError('\n'.join(errors))
+    return sorted(records, key=lambda r: (MODULES.index(r['modul']), r['inici']))
+
+
+def card(record):
+    r = {k: escape(v) for k, v in record.items()}
+    icon = r['tipus'] == 'lucide'
+    photo = r['tipus'] == 'unsplash'
+    name = 'Lucide' if icon else ('Unsplash' if photo else 'Imatge')
+    source = 'Fotografia original' if photo else 'Diapositiva original'
+    description = r['funcio'] if icon else r['alt']
+    label = r['id'] if icon else r['credit']
+    note = r['credit'] if icon else r['id']
+    link = 'Obre l’SVG' if icon else 'Obre la miniatura'
+    time = r['inici'].replace('.', ',')
+    return f'''<article data-module="{r['modul']}" data-id="{r['id']}" data-scene="{r['escena']}" data-time="{r['inici']}" data-kind="{name}">
+<a class="preview" href="{r['src']}" aria-label="{link} de {r['id']}"><img src="{r['src']}" alt="{description}"></a>
+<div class="meta"><a href="./guions.html#{r['modul']}">{r['modul']} · Escena {r['escena']}</a><span>{time}</span></div>
+<h2>{label}</h2><p class="use">{r['funcio']}</p>
+<p class="identity">{name} · <code>{note}</code></p>
+<div class="bar"><a href="{r['url']}">{source}</a><span>{r['source']}</span></div>
+</article>'''
+
+
+def page(records, icons):
+    selected = [r for r in records if (r['tipus'] == 'lucide') == icons]
+    title = 'Icones Lucide dels vídeos' if icons else 'Imatges dels vídeos'
+    mode = 'icons' if icons else 'photos'
+    rule = ('Cada icona es pot fer servir una sola vegada en tota la sèrie. Queden prohibides les estrelles i les espurnes, inclosa la icona <code>user-star</code>.' if icons else
+            'Cada imatge es pot fer servir una sola vegada en tota la sèrie, encara que en canviï el retall. Les fotografies han de ser gratuïtes, d’Unsplash i sense cares visibles.')
+    query = 'Nom Lucide, escena o funció' if icons else 'Autoria, ID d’Unsplash o escena'
+    license_url = './seguiment/lucide/LICENSE.txt' if icons else 'https://unsplash.com/license'
+    license_name = 'Lucide' if icons else 'Unsplash'
+    options = ''.join(f'<option>{m}</option>' for m in MODULES)
+    reviewed = ', '.join(m for m in MODULES if m in REVIEWED)
+    pending = ', '.join(m for m in MODULES if m not in REVIEWED)
+    status = f'<p>Encara cal revisar els muntatges de {pending}.</p>' if pending else ''
+    cards = '\n'.join(card(r) for r in selected)
+    nav = ''.join(f'<a href="./{path}"' + (' aria-current="page"' if icon == icons else '') + f'>{name}</a>'
+                  for path, name, icon in [('imatges-videos.html', 'Imatges dels vídeos', False),
+                                           ('icones-videos.html', 'Icones dels vídeos', True)])
+    return f'''<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} | Formació modular CDD-IA</title>
+<link rel="icon" href="./favicon.svg">
+<link rel="stylesheet" href="./4.14/galeria.css">
+<link rel="stylesheet" href="./{BASE}/auditoria-videos.css">
+<script defer src="./{BASE}/auditoria-videos.js"></script>
+</head>
+<body class="{mode}">
+<a class="jump" href="#main">Ves al contingut</a>
+<header><div class="wrap"><a class="brand" href="./index.html">Formació modular CDD-IA</a>
+<nav aria-label="Vídeos"><a href="./guions.html">Guions</a>{nav}</nav></div></header>
+<main id="main" class="wrap">
+<p class="ref">Auditoria dels vídeos introductoris · 4.14</p>
+<h1>{title}</h1>
+<p id="lead">{rule}</p>
+<section class="coverage" aria-label="Abast de l’auditoria" data-reviewed="{','.join(sorted(REVIEWED))}">
+<p><strong>Hem revisat {len(REVIEWED)} de {len(MODULES)} mòduls</strong> ({reviewed}). Cap recurs repetit al registre.</p>
+{status}
+</section>
+<form class="filters" hidden>
+<label>Cerca<input type="search" id="q" placeholder="{query}" autocomplete="off"></label>
+<label>Mòdul<select id="module"><option value="">Tots els mòduls</option>{options}</select></label>
+<button class="reset" type="reset">Neteja els filtres</button>
+</form>
+<div class="count"><strong role="status" id="count">{len(selected)} recursos registrats</strong>
+<button hidden id="export" type="button">Descarrega la selecció en CSV</button></div>
+<div id="items">
+{cards}
+</div>
+<p id="empty" hidden></p>
+<p id="note">El temps indica quan comença l’entrada del recurs. La referència inferior identifica la diapositiva d’origen. El logotip institucional es manté al final de tots els vídeos i queda fora del recompte.</p>
+</main>
+<footer><div class="wrap">
+<a href="{GITHUB}{BASE}/Llibre-estil-videos-4.14.md">Llibre d’estil dels vídeos</a>
+<a href="./{REGISTER}" download>Registre complet en CSV</a>
+<a href="{license_url}">Llicència de {license_name}</a>
+<a href="./{'icones' if icons else 'imatges'}.html">Consulta la galeria de les presentacions</a>
+</div></footer>
+</body></html>
+'''
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true', help='Comprova les pàgines sense escriure-les')
+    args = parser.parse_args()
+    records = validate(rows(REGISTER))
+    for icons, name in enumerate(('imatges-videos.html', 'icones-videos.html')):
+        path = ROOT / name
+        html = page(records, bool(icons))
+        if args.check:
+            if not path.exists() or path.read_text(encoding='utf8') != html:
+                raise SystemExit(f'Cal regenerar {name}.')
+        else:
+            path.write_text(html, encoding='utf8', newline='\n')
+        print(name, html.count('<article '), 'recursos')
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except ValueError as exc:
+        raise SystemExit(str(exc))

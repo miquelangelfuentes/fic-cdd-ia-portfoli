@@ -19,6 +19,10 @@ L’[auditoria de les idees clau](https://miquelangelfuentes.github.io/fic-cdd-i
 
 El [llibre d’estil dels vídeos](4.14/guions/Llibre-estil-videos-4.14.md) recull els criteris de la maqueta del M2A per als 15 mòduls amb locució. Inclou les mides del text i dels traços, la tria de fotografies i gràfics, les transicions, el ressaltat, els subtítols i els temps de tancament de cada mòdul.
 
+### Comproveu quins recursos ja s’han utilitzat
+
+Consulteu l’[auditoria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges-videos.html) i l’[auditoria d’icones Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones-videos.html) abans de triar recursos per als vídeos. Cada imatge i cada icona només es poden utilitzar una vegada en tota la sèrie. Els vídeos no admeten estrelles ni espurnes en cap mòdul. [Com s’actualitza el registre](4.14/guions/README.md#auditoria-dels-recursos-dels-vídeos).
+
 ## Revisions anteriors del disseny
 
 [Pràctiques i revisió editorial](seguiment/PRACTIQUES-I-REDACCIO.md). L’apartat 27 del llibre d’estil incorpora la pauta de quatre passos, els enllaços al nom del recurs i la redacció expositiva. [Galeria de les 47 pràctiques](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/practiques.html).

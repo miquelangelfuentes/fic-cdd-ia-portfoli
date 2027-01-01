@@ -1,4 +1,4 @@
-Mòdul u. Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals?
+Mòdul 1. Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals?
 
 En aquest mòdul, es partirà de les eines digitals d'ús habitual als centres educatius per identificar quines funcions incorporen intel·ligència artificial i què les diferencia de les que segueixen regles programades.
 
@@ -8,6 +8,6 @@ Obtenir bons resultats amb les dades d'entrenament, però, no garanteix que el m
 
 A partir del funcionament dels models, s'explicarà la diferència entre els sistemes que classifiquen informació i els que generen continguts. Conèixer com s'obtenen els resultats permet valorar què cal verificar abans d'utilitzar-los.
 
-El mòdul també abordarà com es poden treballar aquests conceptes amb l'alumnat menor de catorze anys. Si s'utilitza una eina d'intel·ligència artificial de propòsit general, el docent farà les consultes. L'alumnat podrà comparar les prediccions del model i reflexionar sobre els resultats sense haver d'interactuar directament amb l'eina.
+El mòdul també abordarà com es poden treballar aquests conceptes amb l'alumnat menor de 14 anys. Si s'utilitza una eina d'intel·ligència artificial de propòsit general, el docent farà les consultes. L'alumnat podrà comparar les prediccions del model i reflexionar sobre els resultats sense haver d'interactuar directament amb l'eina.
 
 Aquests coneixements són la base per fer un ús segur i responsable de la intel·ligència artificial en educació.

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="55 135 600 515" font-family="Inter,Arial,sans-serif"><title id="tit">L’imant atreu el clip d’acer mentre el botó de fusta es queda al mateix lloc.</title><g stroke="#C2410C" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <g opacity="1" transform="translate(35 0)"><g transform="translate(86 0)">
+ <path d="M232 227H154a150 150 0 0 0 0 300H232V449H154a72 72 0 0 1 0-144H232Z" fill="#FFE1D0"/>
+ <path d="M175 227H232V305H175Z M175 449H232V527H175Z" fill="white"/>
+ <path d="M145 254a124 124 0 0 0-110 123" stroke="white" fill="none"/>
+ <g stroke="none"><text x="203" y="277" font-size="32" font-weight="700" text-anchor="middle" fill="#C2410C">N</text><text x="203" y="500" font-size="32" font-weight="700" text-anchor="middle" fill="#C2410C">S</text></g>
+ </g></g><g opacity="1" transform="translate(35 0)"><g transform="translate(370.201341303397 266) rotate(-5.526753171016184 69 0)">
+ <path d="M35 29H113a29 29 0 0 0 0-58H21a21 21 0 0 0 0 42H111a12 12 0 0 0 0-24H40" fill="none" stroke="#111111"/></g></g><g transform="translate(495 490)" stroke="#111111" fill="white">
+ <circle r="50"/><circle r="39" stroke-width="3.5"/>
+ <circle cx="-11" cy="-11" r="5" stroke-width="3.5"/><circle cx="-11" cy="11" r="5" stroke-width="3.5"/><circle cx="11" cy="-11" r="5" stroke-width="3.5"/><circle cx="11" cy="11" r="5" stroke-width="3.5"/>
+ </g>
+ <g stroke="none"><text x="485" y="189" font-size="32" font-weight="700" text-anchor="middle" fill="#111111">Clip d’acer</text><text x="473" y="608" font-size="32" font-weight="700" text-anchor="middle" fill="#111111">Botó de fusta</text></g>
+ </g></svg>

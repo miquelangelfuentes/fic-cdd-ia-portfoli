@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="45 142 575 520" font-family="Inter,Arial,sans-serif"><title id="tit">Un punt recorre el camí B del mapa fins a la destinació.</title><g stroke="#DC2626" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" fill="white">
+ <path d="M75 212 L247 174 L418 211 L593 174 V595 L418 630 L247 593 L75 630Z"/>
+ <path d="M247 174L418 211V630L247 593Z" fill="#FFF2F2" stroke="none"/>
+ <path d="M247 180V224 M247 286V588 M418 216V522 M418 586V623" stroke-width="3.5" opacity=".36"/>
+ <g fill="none" stroke="#111111"><path d="M132 399 Q109 310 201 317 T305 263 Q341 227 378 295 T492 325 Q549 321 543 399" stroke-dasharray="10 12"/>
+ <path d="M132 399 C187 534 452 511 543 399" stroke-dasharray="10 12"/></g>
+ <path data-connector="true" d="M132 399 C187 534 452 511 543 399" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0.29154518950437247" fill="none" stroke="#DC2626" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M543 397V292L582 307L543 324" fill="#FFD4D4"/>
+ <circle cx="132" cy="399" r="13"/><circle cx="543" cy="399" r="13"/>
+ <circle cx="428.5547733316631" cy="472.5546738114389" r="15" fill="#DC2626" stroke="white" stroke-width="3.5"/>
+ <g stroke="none"><text x="106" y="263" font-size="38" font-weight="700" text-anchor="start" fill="#111111">A</text><text x="165" y="263" font-size="34" font-weight="400" text-anchor="start" fill="#111111">30 min</text>
+ <text x="298" y="567" font-size="38" font-weight="700" text-anchor="start" fill="#DC2626">B</text><text x="355" y="567" font-size="34" font-weight="400" text-anchor="start" fill="#111111">20 min</text></g></g></svg>

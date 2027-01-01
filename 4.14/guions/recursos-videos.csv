@@ -148,21 +148,41 @@ M6,10,01:21.150,lucide,clipboard-type,Cada alumne tria una dada que li permeti d
 M6,10,01:24.560,lucide,message-square-check,Cada alumne explica per què la dada escollida és pertinent.,sí,no
 M6,11,01:28.690,unsplash,3K6Qcxm6Jig,El passadís de la biblioteca situa la decisió sobre l’horari.,sí,no
 M6,11,01:31.630,lucide,message-circle-reply,L’alumnat explica els motius de la seva decisió.,sí,no
-M7,2,00:09.940,unsplash,AT77Q0Njnt0,Un gràfic imprès situa la dificultat de llegir les dades.,sí,no
-M7,2,00:15.350,lucide,zoom-in,Cal detectar què dificulta relacionar cada dia amb la quantitat de pluja.,sí,no
-M7,3,00:21.040,imatge,M7-V-files,La taula separa les files i amplia les xifres de pluja.,sí,sí
+M7,2,00:09.940,unsplash,a1MHEv62kdo,Un alumne consulta les instruccions en un portàtil.,sí,no
+M7,2,00:15.350,lucide,zoom-in,Cal identificar què dificulta seguir la consigna escrita.,sí,no
+M7,3,00:21.040,imatge,M7-V-lectura,Un altaveu al costat del text indica que la consigna també es pot escoltar.,sí,sí
 M7,4,00:27.540,unsplash,ZBGANqQqHZQ,Una persona pren notes mentre valora el suport.,sí,no
 M7,4,00:30.210,lucide,circle-user,Els professionals responsables decideixen els suports.,sí,no
 M7,5,00:34.040,lucide,clipboard-pen-line,El professional pren la decisió abans de consultar la IA.,sí,no
 M7,5,00:36.740,lucide,folder-lock,Cal excloure les dades sensibles i les identificatives.,sí,no
 M7,5,00:38.910,lucide,text-select,La IA només pot revisar l’estil del text.,sí,no
-M7,6,00:47.070,imatge,M7-V-pluja,La pluja omple dos pluviòmetres fins als nivells de 6 i 12 mm.,sí,sí
-M7,7,00:53.910,imatge,M7-V-pista,La targeta amb la pista es retira i es manté la taula accessible.,sí,sí
+M7,6,00:47.070,imatge,M7-V-imant,L’imant atreu el clip d’acer mentre el botó de fusta es queda al mateix lloc.,sí,sí
+M7,7,00:53.910,imatge,M7-V-suport,La targeta de la pista es retira i la consigna en àudio es manté disponible.,sí,sí
 M7,8,01:06.840,lucide,square-user-round,El docent referent ha d’autoritzar l’ús de la IA.,sí,no
 M7,8,01:09.970,lucide,university,També cal l’autorització de l’equip directiu.,sí,no
 M7,9,01:13.260,unsplash,EWrKR7VAZm8,Les notes adhesives representen les pistes de la tasca.,sí,no
-M7,9,01:16.150,lucide,message-circle-warning,Cal avisar de seguida el docent referent si la pista compromet l’autonomia.,sí,no
-M7,10,01:21.070,lucide,table-2,Una versió presenta la pluja de cada dia en una taula.,sí,no
-M7,10,01:22.550,lucide,headset,Una segona versió permet escoltar les dades de pluja.,sí,no
+M7,9,01:16.150,lucide,message-circle-warning,El docent referent ha de rebre de seguida l’avís si la pista pot limitar l’autonomia.,sí,no
+M7,10,01:21.070,lucide,notebook-text,Una versió permet llegir les instruccions de l’experiment.,sí,no
+M7,10,01:22.550,lucide,headset,Una altra versió permet escoltar les mateixes instruccions.,sí,no
 M7,11,01:32.650,unsplash,ezFAew1dUJg,L’aula situa l’observació del progrés de cada alumne.,sí,no
-M7,11,01:35.520,lucide,chart-no-axes-column-increasing,Cal comprovar que cada alumne participa i progressa.,sí,no
+M7,11,01:35.520,lucide,file-chart-column-increasing,El registre permet comprovar si cada alumne participa i progressa.,sí,no
+M8,2,00:08.570,unsplash,u0vgcIOQG08,La bifurcació del camí al bosc presenta la tria de l’alumne.,sí,no
+M8,2,00:12.580,lucide,flag-triangle-right,El docent observa com justifica l’alumne el camí que tria.,sí,no
+M8,3,00:19.920,lucide,signpost-big,L’alumne tria un dels dos camins.,sí,no
+M8,3,00:21.640,lucide,clipboard-clock,L’alumne indica quant dura el trajecte.,sí,no
+M8,3,00:23.540,lucide,git-compare-arrows,L’alumne relaciona la durada amb el temps disponible.,sí,no
+M8,4,00:27.390,imatge,M8-V-itinerari,Un punt recorre el camí B del mapa fins a la destinació.,sí,sí
+M8,5,00:33.080,lucide,monitor-cloud,La IA pot suggerir una rúbrica al docent.,sí,no
+M8,5,00:35.650,lucide,badge-alert,Avaluar els resultats de l’aprenentatge amb IA es considera un ús d’alt risc.,sí,no
+M8,5,00:39.610,lucide,user-round-search,El docent valora les evidències i justifica la qualificació.,sí,no
+M8,6,00:44.560,imatge,M8-V-detector,Un lector examina un text de l’alumne i l’atribueix erròniament a la IA.,sí,sí
+M8,7,00:55.300,unsplash,snNHKZ-mGfE,Les carpetes contenen els treballs que cal protegir.,sí,no
+M8,7,00:58.670,lucide,shield-lock,Enviar treballs a un detector pot comprometre la privacitat de l’alumnat.,sí,no
+M8,8,01:03.370,imatge,M8-V-esborrany,El llapis afegeix la durada del trajecte a la segona versió.,sí,sí
+M8,9,01:10.340,unsplash,5JETkmRSH1I,El material de dibuix situa la nova tria amb un pressupost limitat.,sí,no
+M8,9,01:14.090,lucide,drafting-compass,La tasca nova permet observar com es justifica la tria sense ajuda.,sí,no
+M8,10,01:20.140,lucide,list,En aquest exemple la IA pot ajudar a ordenar les dades.,sí,no
+M8,10,01:22.040,lucide,feather,L’alumne redacta la justificació sense ajuda.,sí,no
+M8,10,01:24.190,lucide,text-initial,En la revisió es permet demanar ajuda amb l’ortografia.,sí,no
+M8,11,01:28.520,unsplash,B-vXpPrLRl4,Les anotacions acompanyen el registre de l’ajuda rebuda.,sí,no
+M8,11,01:31.120,lucide,message-square-share,L’alumne explica quina ajuda ha rebut i què ha decidit.,sí,no

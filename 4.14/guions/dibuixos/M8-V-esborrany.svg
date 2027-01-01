@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="53 136 565 565" font-family="Inter,Arial,sans-serif"><title id="tit">El llapis afegeix la durada del trajecte a la segona versió.</title><g transform="translate(81 166)" stroke="#991B1B" stroke-width="5.5" fill="white" stroke-linejoin="round">
+ <rect width="480" height="199" rx="12"/><path d="M0 75H480" stroke-width="3.5"/>
+ <g stroke="none"><text x="29" y="51" font-size="34" font-weight="700" text-anchor="start" fill="#991B1B">Primer esborrany</text><text x="29" y="128" font-size="34" font-weight="400" text-anchor="start" fill="#111111">Trio el camí B.</text></g>
+ </g><g opacity="1" transform="translate(0 0)"><g transform="translate(81 423)" stroke="#991B1B" stroke-width="5.5" fill="white" stroke-linejoin="round">
+ <rect width="480" height="199" rx="12"/><path d="M0 75H480" stroke-width="3.5"/>
+ <g stroke="none"><text x="29" y="51" font-size="34" font-weight="700" text-anchor="start" fill="#991B1B">Segon esborrany</text><text x="29" y="128" font-size="34" font-weight="400" text-anchor="start" fill="#111111">Trio el camí B.</text><clipPath id="escrit99374"><rect x="26" y="142" width="224.60342450559668" height="49"/></clipPath><g clip-path="url(#escrit99374)"><text x="29" y="174" font-size="34" font-weight="400" text-anchor="start" fill="#111111">Trigo 20 min.</text></g></g>
+ </g></g><g opacity="1" transform="translate(0 0)"><g transform="translate(336.60342450559665 591.4341206302577) rotate(16)" stroke="#991B1B" stroke-linejoin="round" stroke-width="5.5" fill="white">
+ <path d="M0 0 L41 -17 H225 Q238 -17 238 -5 V5 Q238 17 225 17H41Z"/>
+ <path d="M41 -17H204V17H41Z" fill="#FBE9E9"/><path d="M41 0H204M217 -17V17" stroke-width="3.5"/><path d="M0 0L15 -6V6Z" fill="#991B1B"/></g></g></svg>

@@ -124,6 +124,25 @@ Si una escena conté diversos moviments, compta una sola vegada per al mínim. A
 
 Registreu cada il·lustració a l’auditoria d’imatges amb una miniatura representativa, la referència, l’instant d’entrada i el canvi que explica. Una seqüència contínua compta com una aparició. Al registre compartit, escriviu `sí` a `accio_svg` quan la il·lustració mostri l’acció i el resultat. Per als altres recursos, escriviu `no`. El validador agrupa les accions per mòdul i escena. La revisió visual ha de confirmar que el canvi s’entén. Si integra una icona Lucide, registreu-la també a l’auditoria d’icones.
 
+### 5.7. Reserveu una sola icona per a l’èmfasi en escenes amb fotografia
+
+Decidiu quina indicació, conclusió o pregunta voleu que el públic retingui. Si hi ha una fotografia, **feu servir com a màxim una icona Lucide en tota l’escena**. Reserveu-la per a aquest únic èmfasi. Si dues o tres preguntes tenen el mateix pes, deixeu-les sense icones. Mantingueu aquesta pauta quan les frases entrin successivament.
+
+- Poseu la icona a l’esquerra del text que remarca, centrada respecte de l’alçada del bloc complet. Deixeu entre 22 i 32 px des de la caixa de la icona fins al text. Deixeu el títol lliure.
+- Feu que la icona entri i surti amb el text destacat. Conserveu la caixa de 96 × 96 px, el traç de 5,5 px i l’accent de l’objectiu corresponent. Si el bloc ocupa diverses línies, ajusteu els salts de línia i conserveu la mida del text.
+- A les escenes 7, 9 i 10 del M5, la icona acompanya respectivament «Identifiqueu qui ha creat», «Indiqueu l’autoria» i «Indiqueu en quines condicions». A l’escena 11, les tres preguntes tenen el mateix pes i la fotografia les acompanya sense icones.
+- En un diagrama sense fotografia, podeu associar una icona a cada pas o opció si facilita la comparació. Al M4B, «Conserveu», «Corregiu» i «Descarteu» tenen cadascun una icona i un ressalt sincronitzat amb el verb que se sent.
+
+### 5.8. Dibuixeu els detalls que expliquen el canvi
+
+Preneu com a referència les escenes 4 i 5 del M4A. Abans de dibuixar, concreteu què ha de poder observar l’alumnat. Distingiu la forma de l’objecte, les peces que hi intervenen i la dada o el canvi que s’ha de llegir.
+
+- A la balança, distingiu la base, el punt de suport, el braç, les suspensions, els plats i l’agulla. Quan s’inclini el braç, mantingueu els plats horitzontals. L’agulla ha d’acompanyar el gir.
+- Als recipients, feu visibles la vora, el fons, les graduacions i la superfície del líquid. Mantingueu la mateixa escala i feu coincidir els nivells amb les marques de 500 mL i 750 mL. Conserveu les quantitats escrites.
+- En altres dibuixos, trieu detalls equivalents segons la funció. En un rellotge, comproveu on apunten les agulles. En una fitxa, mostreu quin fragment canvia. En una representació de persones, comproveu que el recompte coincideix amb l’exemple.
+- Feu servir 5,5 px per als contorns principals i 3,5 px per a les subdivisions. Els detalls han de deixar lliures el text, les dades i el recorregut de les peces. Conserveu la simplicitat de les formes geomètriques quan la tasca consisteixi a reconèixer-les.
+- Reviseu l’estat inicial, un fotograma intermedi i el resultat en projecció i amb el visor a 390 px d’amplada. Si cal ampliar el dibuix per entendre’l, traieu els detalls prescindibles i redistribuïu l’espai. Comproveu també el resultat amb moviment reduït.
+
 ## 6. Feu entrar i sortir el text al ritme de la veu
 
 A la portada, poseu text blanc sobre fons `#111111`. Feu aparèixer els elements **un per un**. Comenceu pel nom de la formació, continueu amb el número del mòdul i acabeu amb el títol oficial íntegre. Mantingueu cada element visible mentre entra el següent. Feu coincidir el punt mitjà de les entrades del número i del títol amb l’inici de cada menció. Al M2A, el número comença a aparèixer a 1,550 s i la veu l’anuncia a 2,000 s. El títol comença a aparèixer a 3,740 s i la veu el llegeix a partir de 4,290 s.
@@ -182,7 +201,7 @@ Els temps, en segons, corresponen als màsters i als subtítols de la versió `v
 | M2C | 87,825 | 89,225 | 90,540 | 1,315 |
 | M3 | 96,934 | 98,334 | 99,320 | 0,986 |
 | M4A | 114,790 | 116,190 | 117,610 | 1,420 |
-| M4B | 103,380 | 104,780 | 106,110 | 1,330 |
+| M4B | 102,956 | 104,356 | 105,430 | 1,074 |
 | M5 | 102,730 | 104,130 | 105,480 | 1,350 |
 | M6 | 94,629 | 96,029 | 97,130 | 1,101 |
 | M7 | 99,659 | 101,059 | 102,410 | 1,351 |
@@ -194,6 +213,8 @@ Els temps, en segons, corresponen als màsters i als subtítols de la versió `v
 
 ## 9. Verifiqueu el vídeo abans de donar-lo per bo
 
+- [ ] A cada escena amb fotografia, comproveu que hi ha com a màxim una icona i que acompanya l’èmfasi del text. Si totes les preguntes tenen el mateix pes, prescindiu de les icones.
+- [ ] Reviseu les peces, les graduacions, els recomptes i les posicions finals de les il·lustracions SVG a la mida de projecció i de mòbil.
 - [ ] Identifiqueu almenys tres escenes diferents amb una acció SVG i comproveu quin canvi explica cadascuna. Reviseu l’estat inicial, el moviment i el resultat a velocitat normal i amb moviment reduït.
 
 - [ ] Compareu cada aparició del muntatge amb les dues auditories. Comproveu que cap imatge ni icona es repeteixi dins del vídeo ni entre els mòduls revisats. Indiqueu quins mòduls queden pendents.
@@ -208,3 +229,4 @@ Els temps, en segons, corresponen als màsters i als subtítols de la versió `v
 - [ ] Contrasteu els textos visibles i accessibles amb el guió, la presentació nativa i l’exportació vigent. Expliqueu a la transcripció descriptiva els canvis visuals que la veu no explicita.
 - [ ] Encarregueu una revisió independent. Registreu cada incidència una sola vegada amb el mòdul, l’escena o diapositiva, el fragment i el motiu.
 - [ ] Verifiqueu els crèdits i els drets de difusió. Reviseu l’exportació amb so i subtítols al mòbil, a pantalla completa i en projecció. Comproveu la fosa final i el darrer fotograma.
+

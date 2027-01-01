@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="45 195 572 425" font-family="Inter,Arial,sans-serif"><title id="tit">El document curricular entra a la carpeta de l’assistent i queda disponible per a la consulta.</title><g stroke="#9A3412" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M88 551 V299 Q88 284 104 284 H203 L247 326 H519 Q535 326 535 342 V551Z" fill="#FFD6BB"/>
+ <g transform="translate(252 282) rotate(0 117 115)">
+ <path d="M0 0 H179 L237 58 V248 H0Z" fill="white"/>
+ <path d="M179 0 V58 H237" fill="#FFD4B7"/>
+ <g stroke="none"><text x="31" y="83" font-size="34" font-weight="700" text-anchor="start" fill="#9A3412">PDF</text></g>
+ <path d="M33 115 H198 M33 148 H168 M33 181 H190"/>
+ </g>
+ <path d="M89 551 L122 401 Q125 387 141 387 H562 Q582 387 577 407 L544 558 Q540 578 522 578 H110 Q84 578 89 551Z" fill="#FFF2E9"/>
+ <path d="M187 475 H329 M182 508 H289" stroke-width="3.5"/>
+ <circle cx="447" cy="484" r="46" fill="white"/>
+ <path data-connector="true" d="M424 484 l16 17 30 -36" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" fill="none" stroke="#9A3412" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+ </g></svg>

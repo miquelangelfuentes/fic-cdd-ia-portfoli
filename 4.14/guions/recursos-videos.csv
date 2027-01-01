@@ -6,8 +6,11 @@ M1,4,00:31.837,imatge,M1-V-triangle,El triangle conserva el fons blanc per facil
 M1,4,00:31.837,imatge,M1-V-rectangle,El fons del rectangle canvia alhora que el del cercle quan es destaca «es podria equivocar».,sí,sí
 M1,5,00:43.722,imatge,M1-V-llapis,Un full gris llisca sota el llapis immòbil. Només canvia el fons de la prova. El llapis continua a la vista fins al final de l’escena 6.,sí,sí
 M1,7,01:13.261,unsplash,eDLsRfSnrC0,L’aula situa l’activitat en què el docent fa la consulta i l’alumnat compara les prediccions.,sí,no
+M1,7,01:23.332,lucide,lectern,El docent fa la consulta a l’eina.,sí,no
 M1,8,01:34.613,unsplash,Nfuyc3J6Dm0,Una mà marca dues caselles en una tauleta. La casella pendent recorda que cal comprovar el resultat abans de fer-lo servir.,sí,no
+M1,8,01:34.613,lucide,shield,Revisar el resultat ajuda a utilitzar la IA de manera segura.,sí,no
 M2A,2,00:09.390,unsplash,GdRFpVQqjHA,El docent prepara una explicació per al seu grup.,sí,no
+M2A,2,00:16.290,lucide,message-circle-plus,Cal aclarir a quin curs s’adreça l’explicació.,sí,no
 M2A,3,00:22.758,lucide,book-type,La primera resposta dona una definició breu de la fotosíntesi.,sí,no
 M2A,3,00:24.610,imatge,M2A-V-formula,Una impressora treu una resposta que inclou la fórmula del diòxid de carboni.,sí,sí
 M2A,3,00:25.371,lucide,test-tube,La segona resposta inclou una fórmula química.,sí,no
@@ -20,38 +23,45 @@ M2A,6,01:05.460,imatge,M2A-V-rellotges,El segon rellotge retrocedeix una hora i 
 M2A,6,01:07.400,lucide,mail-minus,La versió breu demana lliurar l’autorització divendres abans de les 16 h.,sí,no
 M2A,6,01:11.400,lucide,clock-check,El docent demana que es conservin el dia i l’hora límit.,sí,no
 M2A,7,01:26.366,unsplash,weJ7qyjHYwk,El docent comprova si la resposta s’ajusta a l’encàrrec.,sí,no
+M2A,7,01:29.020,lucide,mail-check,El docent comprova el termini abans d’enviar l’avís.,sí,no
 M2B,2,00:09.350,unsplash,VSx2aKAj1HY,El docent concreta què vol aconseguir i de quines fonts disposa.,sí,no
 M2B,3,00:19.760,lucide,notepad-text-dashed,Els dos models reben el mateix encàrrec en les mateixes condicions.,sí,no
 M2B,3,00:25.485,lucide,square-check-big,El docent aplica els mateixos criteris a les dues respostes.,sí,no
 M2B,3,00:25.580,imatge,M2B-V-respostes,La guia de lectura baixa per les dues respostes alhora per facilitar la comparació.,sí,sí
 M2B,4,00:32.750,unsplash,MhqUBTxQ3Hw,Dues persones contrasten la resposta amb un document imprès.,sí,no
+M2B,4,00:42.560,lucide,message-square-warning,La IA pot atribuir a l’estudi una conclusió diferent.,sí,no
 M2B,5,00:45.685,lucide,chart-no-axes-column,Cal identificar què van mesurar els autors de l’estudi.,sí,no
 M2B,5,00:46.300,lucide,users,Cal identificar el grup que van estudiar els autors.,sí,no
 M2B,5,00:47.350,lucide,sticky-note,Cal comprovar en quines condicions es van recollir les dades.,sí,no
 M2B,6,00:51.620,unsplash,vT7r4YYbX0w,El docent comprova la versió del document i el fragment citat.,sí,no
+M2B,6,00:53.360,lucide,file-clock,Cal comprovar quina versió ha consultat l’assistent.,sí,no
 M2B,7,01:01.930,unsplash,cX8kNl8X0Ys,El cadenat sobre el teclat recorda que cal protegir les dades abans d’adjuntar un document.,sí,no
-M2B,7,01:02.000,lucide,file-x-corner,Un document amb dades personals o confidencials queda fora de la consulta.,sí,no
+M2B,7,01:04.570,lucide,file-x-corner,Un document amb dades personals o confidencials queda fora de la consulta.,sí,no
 M2B,8,01:09.060,imatge,M2B-V-portatil,El cursor activa el mode guiat a la pantalla del portàtil.,sí,sí
 M2B,8,01:09.700,lucide,landmark,La icona identifica el centre que configura per defecte el mode d’aprenentatge guiat.,sí,no
 M2B,9,01:24.320,imatge,M2B-V-tren,El tren que s’atura a l’andana representa la hipòtesi de l’alumne.,sí,sí
 M2B,9,01:27.340,unsplash,c9NlNPByu_o,Una mà escriu en una llibreta mentre es demana justificar la resposta sense ajuda.,sí,no
+M2B,9,01:27.520,lucide,user-pen,Cada alumne justifica la resposta sense ajuda.,sí,no
 M2B,10,01:30.400,unsplash,zXmPL7WT150,La finalitat educativa orienta la tria de la funció.,sí,no
+M2B,10,01:31.210,lucide,settings-2,Cal triar la funció segons la finalitat educativa.,sí,no
 M2C,2,00:08.780,unsplash,5UyLdjbHcLA,Els auriculars i el teclat acompanyen la tria entre parlar amb l’assistent i revisar el text dictat.,sí,no
 M2C,3,00:17.650,lucide,audio-waveform,El dictat converteix la veu en text editable.,sí,no
 M2C,3,00:20.930,lucide,speech,En una conversa per veu cada resposta orienta la pregunta següent.,sí,no
 M2C,4,00:27.290,imatge,M2C-V-lupa,La lupa localitza en el dictat la negació que falta a la transcripció.,sí,sí
 M2C,4,00:30.870,lucide,square-pen,El docent restitueix la negació que falta a la transcripció.,sí,no
 M2C,5,00:35.880,unsplash,kLZX63Ct6Ko,Les cadires buides no permeten saber si la classe ja s’ha acabat.,sí,no
-M2C,5,00:36.120,lucide,image,Cal contrastar la interpretació de l’assistent amb la fotografia original.,sí,no
+M2C,5,00:47.250,lucide,image,Cal contrastar la interpretació de l’assistent amb la fotografia original.,sí,no
 M2C,6,00:54.780,imatge,M2C-V-fulla,La fulla gira un quart de volta i conserva la mida i la forma.,sí,sí
 M2C,6,00:56.420,imatge,M2C-V-pausa,El tram pla entre els dos grups d’ones representa una pausa.,sí,sí
 M2C,7,01:04.380,unsplash,Yt-xvKkXtCc,El dibuix de l’alumnat orienta les decisions que el docent trasllada a l’eina.,sí,no
 M2C,7,01:05.110,lucide,file-code,La IA genera el codi del recurs a partir del disseny de l’alumnat.,sí,no
 M2C,8,01:15.540,imatge,M2C-V-tecles,La tecla Tab porta el focus al botó i la tecla Retorn obre la pista sense esborrar la tria.,sí,sí
 M2C,9,01:22.880,unsplash,4MoIpDcSlr4,Una persona fa servir una línia braille per llegir el text amb el tacte.,sí,no
+M2C,9,01:23.310,lucide,mouse-pointer,La tasca guia la tria del format accessible.,sí,no
 M3,2,00:10.850,unsplash,KdCJ1nIkgOU,Un cadenat obert introdueix la pregunta sobre qui pot accedir a les dades.,sí,no
 M3,3,00:20.200,imatge,M3-V-fitxa,La goma esborra el nom de la fitxa però deixa visibles el grup i les absències.,sí,sí
 M3,4,00:25.700,unsplash,lMScFOdgRNg,El docent redacta una petició que només inclou la informació imprescindible.,sí,no
+M3,4,00:31.030,lucide,eraser,Cal ometre les dades personals de la consulta.,sí,no
 M3,5,00:34.180,imatge,M3-V-arxiu,Un calaix s’obre i permet veure que es poden conservar converses anteriors.,sí,sí
 M3,6,00:44.900,lucide,bow-arrow,Cal concretar per a què es vol utilitzar la IA.,sí,no
 M3,6,00:48.250,lucide,shield-alert,Cal valorar les conseqüències que l’ús de la IA pot tenir per a l’alumnat.,sí,no
@@ -66,9 +76,11 @@ M3,10,01:21.250,lucide,file-search-2,El docent contrasta les xifres de la infogr
 M3,10,01:24.100,lucide,type,Cal poder distingir les xifres sense dependre del color.,sí,no
 M3,10,01:27.150,lucide,goal,El docent comprova si la tasca exigeix comparar les dues xifres.,sí,no
 M3,11,01:31.280,unsplash,bYyytCaEAOY,L’aula situa la responsabilitat de preservar els drets de l’alumnat al centre.,sí,no
+M3,11,01:31.800,lucide,shield-half,L’ús de la IA ha de preservar els drets de l’alumnat.,sí,no
 M4A,2,00:12.650,lucide,send-horizontal,La IA rep l’encàrrec de simplificar una consigna.,sí,no
 M4A,2,00:17.900,lucide,user-check,El docent decideix quin raonament ha de fer l’alumnat.,sí,no
 M4A,3,00:23.880,unsplash,RW5KA6pvSXs,Unes mans escriuen al portàtil per preparar les preguntes de classe.,sí,no
+M4A,3,00:28.690,lucide,refresh-cw-off,Delegar sempre la formulació de preguntes pot reduir la pràctica docent.,sí,no
 M4A,4,00:34.120,imatge,M4A-V-balanca,La balança s’inclina cap a la consigna que permet observar el raonament.,sí,sí
 M4A,5,00:42.370,imatge,M4A-V-recipients,Els recipients s’omplen fins als 500 mL i els 750 mL perquè l’alumnat compari les quantitats.,sí,sí
 M4A,6,00:59.170,lucide,file-user,Cal identificar qui ha recollit les dades.,sí,no
@@ -76,29 +88,32 @@ M4A,6,01:00.800,lucide,ruler-dimension-line,Cal comprovar què s’ha mesurat.,s
 M4A,6,01:02.250,lucide,telescope,El centre valora si els resultats són aplicables al seu context.,sí,no
 M4A,7,01:05.680,imatge,M4A-V-temps,L’agulla retrocedeix en descomptar de l’estalvi inicial el temps de revisió.,sí,sí
 M4A,8,01:15.210,unsplash,jIBMSMs4_kA,Una mà mecànica permet distingir la imitació d’un gest de la vivència humana.,sí,no
-M4A,8,01:15.380,lucide,message-square-reply,El xatbot reprèn les paraules de qui li escriu.,sí,no
+M4A,8,01:21.250,lucide,message-square-reply,La resposta del xatbot pot fer que se li atribueixin qualitats humanes.,sí,no
 M4A,9,01:29.620,unsplash,cx13wNqcqZ0,Un racó de lectura situa la conversa amb una persona de confiança en un espai tranquil.,sí,no
-M4A,9,01:29.800,lucide,user-round,Una persona de confiança pot escoltar l’alumnat si se sent malament.,sí,no
+M4A,9,01:34.870,lucide,user-round,Una persona de confiança pot escoltar l’alumnat si se sent malament.,sí,no
 M4A,10,01:46.550,unsplash,1c-YonlQjUE,Una persona tria una nota entre diferents propostes.,sí,no
-M4A,10,01:46.720,lucide,shield-user,Cal preservar el criteri docent i l’autonomia de l’alumnat.,sí,no
+M4A,10,01:50.060,lucide,shield-user,Cal preservar el criteri docent i l’autonomia de l’alumnat.,sí,no
 M4B,2,00:10.050,unsplash,07d1RdYYRjM,El manual de recerca acompanya la revisió dels continguts.,sí,no
+M4B,2,00:10.860,lucide,search-alert,Cal detectar els errors i els possibles biaixos de la resposta.,sí,no
 M4B,3,00:21.420,imatge,M4B-V-prestatge,Els llibres se separen i queda per comprovar si l’obra citada existeix.,sí,sí
-M4B,4,00:33.460,lucide,message-square-dot,Cal identificar l’obra que cita la IA.,sí,no
+M4B,4,00:32.840,lucide,message-square-dot,Cal identificar l’obra que cita la IA.,sí,no
 M4B,4,00:35.530,lucide,book-marked,El passatge original permet contrastar l’afirmació.,sí,no
 M4B,5,00:40.790,unsplash,fQOyF0D0cDU,Les notes agrupades il·lustren com es poden seleccionar i classificar les dades.,sí,no
-M4B,6,00:47.130,unsplash,GGl9drzlVw4,Els auriculars introdueixen el cas del pòdcast escolar.,sí,no
-M4B,7,00:56.180,imatge,M4B-V-microfon,El micròfon canvia de lloc per mostrar qui el té al davant en cada dibuix.,sí,sí
+M4B,5,00:43.550,lucide,monitor-cog,El disseny del sistema pot influir en el resultat.,sí,no
+M4B,6,00:46.760,unsplash,GGl9drzlVw4,Els auriculars introdueixen el cas del pòdcast escolar.,sí,no
+M4B,6,00:50.560,lucide,images,La Júlia i en Pau apareixen en els quatre dibuixos del pòdcast.,sí,no
+M4B,7,00:55.780,imatge,M4B-V-microfon,El micròfon canvia de lloc per mostrar qui el té al davant en cada dibuix.,sí,sí
 M4B,8,01:09.250,lucide,file-up,El web de l’escola publica la xifra de sis bancs.,sí,no
 M4B,8,01:10.370,lucide,clipboard-copy,El butlletí del barri repeteix la dada del mateix inventari.,sí,no
 M4B,9,01:16.000,imatge,M4B-V-pati,El recompte recorre els cinc bancs del plànol i permet contrastar el resultat amb l’inventari.,sí,sí
 M4B,10,01:22.640,lucide,circle-check-big,El docent conserva les afirmacions que tenen suport.,sí,no
-M4B,10,01:25.010,lucide,file-sliders,Cal corregir els errors que es poden documentar.,sí,no
-M4B,10,01:27.410,lucide,file-warning,Cal descartar les afirmacions refutades.,sí,no
-M4B,11,01:31.000,unsplash,isRBqJiIEhY,Dues persones consulten un mapa i contrasten les indicacions.,sí,no
-M4B,12,01:36.490,unsplash,h718zf5h7mk,La biblioteca recorda que cal localitzar les fonts per contrastar les respostes.,sí,no
+M4B,10,01:24.680,lucide,file-sliders,Cal corregir els errors que es poden documentar.,sí,no
+M4B,10,01:26.720,lucide,file-warning,Cal descartar les afirmacions refutades.,sí,no
+M4B,11,01:30.070,unsplash,isRBqJiIEhY,Dues persones consulten un mapa i contrasten les indicacions.,sí,no
+M4B,11,01:30.440,lucide,copy-check,L’alumnat compara el plànol i l’inventari.,sí,no
+M4B,12,01:36.160,unsplash,h718zf5h7mk,La biblioteca recorda que cal localitzar les fonts per contrastar les respostes.,sí,no
+M4B,12,01:39.040,lucide,link-2,Cal comprovar si les proves provenen de fonts independents.,sí,no
 M5,2,00:13.500,unsplash,iZe21DzHnUg,Els ventiladors mostren com es refreden els equips d’un centre de dades.,sí,no
-M5,2,00:14.400,lucide,leaf,Cal valorar quins recursos consumeix la IA.,sí,no
-M5,2,00:17.400,lucide,hand-heart,Cal preveure qui podrà participar en l’activitat.,sí,no
 M5,3,00:23.950,imatge,M5-V-refrigeracio,El ventilador gira i l’aigua circula pel circuit que refreda els servidors.,sí,sí
 M5,4,00:30.200,imatge,M5-V-relleu,La fitxa conserva el perfil de la muntanya i incorpora una pregunta sobre el pendent.,sí,sí
 M5,5,00:43.600,imatge,M5-V-descarrega,Un cadenat amb el símbol de l’euro es tanca sobre la descàrrega del treball.,sí,sí
@@ -106,9 +121,30 @@ M5,6,00:54.850,lucide,key,El centre comprova qui té accés a l’eina.,sí,no
 M5,6,00:57.460,lucide,user-search,Cal saber qui revisa les dades del servei.,sí,no
 M5,6,01:00.000,lucide,handshake,El centre valora fins a quin punt depèn del proveïdor.,sí,no
 M5,7,01:03.360,unsplash,fhHPAWYsBqU,Les prestatgeries de la biblioteca introdueixen la qüestió dels drets sobre les obres.,sí,no
+M5,7,01:06.510,lucide,book-user,Cal identificar qui ha creat cada part del recurs.,sí,no
 M5,8,01:11.300,lucide,file-input,Cal comprovar si es pot enviar l’obra a una eina d’IA.,sí,no
 M5,8,01:14.450,lucide,pen,Cal saber si es pot transformar l’obra.,sí,no
 M5,8,01:16.400,lucide,share-2,Cal comprovar si es pot difondre l’adaptació.,sí,no
 M5,9,01:19.840,unsplash,72NpWZJOskU,La lupa sobre el llibre acompanya la revisió dels permisos i l’autoria.,sí,no
+M5,9,01:22.540,lucide,copyright,Els crèdits han de permetre identificar l’autoria i consultar la font i la llicència.,sí,no
 M5,10,01:25.560,unsplash,h6pUcouJ9BA,La carpeta oberta mostra els fulls d’un material que es vol compartir.,sí,no
+M5,10,01:30.830,lucide,file-key,Cal indicar en quines condicions es pot reutilitzar el material.,sí,no
 M5,11,01:35.240,unsplash,MChSQHxGZrQ,Una persona revisa el material al portàtil abans de compartir-lo.,sí,no
+M6,2,00:09.440,unsplash,J7vp4RK-FPY,Les notes de l’escriptori situen la preparació d’una activitat per al grup.,sí,no
+M6,2,00:14.030,lucide,message-square,El docent demana una activitat per aprendre a argumentar.,sí,no
+M6,3,00:19.430,lucide,locate,El docent concreta què ha d’aprendre l’alumnat.,sí,no
+M6,3,00:21.970,lucide,file-scan,El docent busca en la resposta una prova del raonament.,sí,no
+M6,4,00:25.730,imatge,M6-V-esbarjo,Dotze figures s’asseuen a terra perquè no queda lloc als bancs del pati.,sí,sí
+M6,5,00:39.040,imatge,M6-V-adjunt,El document curricular entra a la carpeta de l’assistent i queda disponible per a la consulta.,sí,sí
+M6,6,00:46.800,lucide,book-key,Cal localitzar què estableix el currículum.,sí,no
+M6,6,00:49.940,lucide,message-square-more,L’assistent suggereix una activitat per treballar l’objectiu.,sí,no
+M6,7,00:57.090,unsplash,_hOBZR_vbDc,Una persona revisa la consigna i anota què podrà decidir l’alumnat.,sí,no
+M6,7,00:59.970,lucide,vote,Cal concretar qui decideix quines dades es recullen.,sí,no
+M6,8,01:03.510,imatge,M6-V-segell,Un segell imprimeix la conclusió a la fitxa abans que l’alumnat pugui formular-la.,sí,sí
+M6,9,01:10.990,unsplash,45u1mboQtQE,Una persona anota alternatives al costat del portàtil per reformular la consigna.,sí,no
+M6,9,01:13.940,lucide,text-quote,La consigna deixa que el grup triï com comprovarà si falten bancs.,sí,no
+M6,10,01:17.840,lucide,waypoints,El grup decideix com recollirà les dades del pati.,sí,no
+M6,10,01:21.150,lucide,clipboard-type,Cada alumne tria una dada que li permeti defensar la seva opinió.,sí,no
+M6,10,01:24.560,lucide,message-square-check,Cada alumne explica per què la dada escollida és pertinent.,sí,no
+M6,11,01:28.690,unsplash,GIlKHdKpvGY,Els materials de l’activitat acompanyen la pregunta final sobre les decisions de l’alumnat.,sí,no
+M6,11,01:31.630,lucide,message-circle-reply,L’alumnat explica els motius de la seva decisió.,sí,no

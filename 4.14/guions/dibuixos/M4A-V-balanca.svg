@@ -1,10 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="148 221 985 448" font-family="Inter,Arial,sans-serif"><title id="tit">La balança s’inclina cap a la consigna que demana justificar la conclusió.</title><g stroke="#6D28D9" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" fill="white">
- <path d="M632 598 V323 Q640 295 648 323 V598" fill="#e6ddfa"/>
- <path d="M545 615 Q566 581 640 581 Q714 581 735 615Z" fill="#e6ddfa"/>
- <line x1="327.7819130987912" y1="368.7715957529667" x2="952.2180869012088" y2="285.2284042470333" stroke="#6D28D9" stroke-width="5.5"/><circle cx="640" cy="327" r="13"/><g transform="translate(327.7819130987912 368.7715957529667)">
- <path d="M-131 170 L0 0 L131 170" fill="none"/>
- <path d="M-140 170 H140 Q105 224 0 224 Q-105 224 -140 170Z" fill="#ded2fc"/>
- <circle r="8" fill="white"/></g><g transform="translate(952.2180869012088 285.2284042470333)">
- <path d="M-131 170 L0 0 L131 170" fill="none"/>
- <path d="M-140 170 H140 Q105 224 0 224 Q-105 224 -140 170Z" fill="#f3eeff"/>
- <circle r="8" fill="white"/></g></g></svg>
+  <path d="M627 567 L631 362 H649 L653 567Z" fill="#EDE6FF"/>
+  <rect x="617" y="544" width="46" height="19" rx="6"/>
+  <path d="M542 602 Q563 563 609 563 H671 Q717 563 738 602Z" fill="#DFD1FC"/>
+  <rect x="529" y="600" width="222" height="18" rx="8"/>
+  <path d="M575 284 Q640 220 705 284" fill="none"/>
+  <line x1="603.3947848861498" y1="298.72565723026037" x2="594.0982223175529" y2="285.7036019236598" stroke="#6D28D9" stroke-width="3.5"/><line x1="608.6104038988055" y1="287.43249040752954" x2="604.5745986857949" y2="279.3880963170691" stroke="#6D28D9" stroke-width="3.5"/><line x1="620.7813059040631" y1="290.00298509720005" x2="615.900367720968" y2="274.76564797902864" stroke="#6D28D9" stroke-width="3.5"/><line x1="629.19339304962" y1="280.8391928458032" x2="627.8039721559996" y2="271.94708906883506" stroke="#6D28D9" stroke-width="3.5"/><line x1="640" y1="287" x2="640" y2="271" stroke="#6D28D9" stroke-width="3.5"/><line x1="650.80660695038" y1="280.8391928458032" x2="652.1960278440004" y2="271.94708906883506" stroke="#6D28D9" stroke-width="3.5"/><line x1="659.2186940959369" y1="290.00298509720005" x2="664.099632279032" y2="274.76564797902864" stroke="#6D28D9" stroke-width="3.5"/><line x1="671.3895961011945" y1="287.43249040752954" x2="675.4254013142051" y2="279.3880963170691" stroke="#6D28D9" stroke-width="3.5"/><line x1="676.6052151138502" y1="298.72565723026037" x2="685.9017776824471" y2="285.7036019236598" stroke="#6D28D9" stroke-width="3.5"/>
+  <g transform="rotate(-7.62033867523995 640 350)">
+   <path d="M325 350 Q325 342 342 342 L601 336 Q640 302 679 336 L938 342 Q955 342 955 350 Q955 358 938 358 L663 364 H617 L342 358 Q325 358 325 350Z" fill="#E7DAFF"/>
+   <path d="M631 331 L640 276 L649 331Z" fill="#6D28D9"/>
+  </g>
+  <circle cx="640" cy="350" r="23"/><circle cx="640" cy="350" r="7" fill="#6D28D9"/>
+  <g transform="translate(327.7819130987912 391.7715957529667)">
+  <path d="M-126 147 L0 19 L126 147 M0 19 V147" fill="none"/>
+  <circle cy="10" r="10"/><circle r="6" fill="#6D28D9"/>
+  <path d="M-135 151 Q-108 195 0 195 Q108 195 135 151Z" fill="#CAB2FC"/>
+  <path d="M-133 144 H133 Q144 144 140 156 H-140 Q-144 144 -133 144Z"/>
+  <path d="M-88 168 Q-59 179 -23 179" stroke="white" fill="none"/>
+ </g><g transform="translate(952.2180869012088 308.2284042470333)">
+  <path d="M-126 147 L0 19 L126 147 M0 19 V147" fill="none"/>
+  <circle cy="10" r="10"/><circle r="6" fill="#6D28D9"/>
+  <path d="M-135 151 Q-108 195 0 195 Q108 195 135 151Z" fill="#ECE5FF"/>
+  <path d="M-133 144 H133 Q144 144 140 156 H-140 Q-144 144 -133 144Z"/>
+  <path d="M-88 168 Q-59 179 -23 179" stroke="white" fill="none"/>
+ </g></g></svg>

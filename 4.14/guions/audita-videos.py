@@ -12,7 +12,7 @@ BASE = '4.14/guions'
 REGISTER = BASE + '/recursos-videos.csv'
 MODULES = 'M1 M2A M2B M2C M3 M4A M4B M5 M6 M7 M8 M9A M9B M10 M11'.split()
 # Només hi entren les maquetes contrastades amb els fotogrames i els crèdits.
-REVIEWED = {'M1', 'M2A', 'M2B', 'M2C', 'M3', 'M4A', 'M4B', 'M5'}
+REVIEWED = {'M1', 'M2A', 'M2B', 'M2C', 'M3', 'M4A', 'M4B', 'M5', 'M6'}
 GITHUB = 'https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/'
 FORBIDDEN = re.compile(r'(?<![a-z])star(?!t)|sparkl|asterisk|estrella|espurna|[★☆✨⭐🌟✦✧💫]', re.I)
 
@@ -103,6 +103,13 @@ def validate(records):
             errors.append(f'{where}. El mateix dibuix o fitxer ja apareix a {signatures[sig]}.')
         signatures[sig] = where
         r.update(src=src, alt=alt, credit=credit, url=url, source=f'{origin} D{slide}')
+    # La fotografia només admet una icona per remarcar la idea principal.
+    photos = {(r['modul'], r['escena']) for r in records if r['tipus'] == 'unsplash'}
+    for module, scene in sorted(photos):
+        icons = [r['id'] for r in records if r['tipus'] == 'lucide'
+                 and (r['modul'], r['escena']) == (module, scene)]
+        if len(icons) > 1:
+            errors.append(f"{module}, escena {scene}. Amb fotografia només hi pot haver una icona Lucide.")
     # El registre indica quins dibuixos expliquen una acció. Cada escena compta una vegada.
     for mod in sorted(REVIEWED):
         scenes = set()
@@ -125,13 +132,15 @@ def validate(records):
 
 # Accent de l’escena del vídeo. Els traçats i l’enllaç provenen de la font 4.14.
 ACCENTS = {
-    'M5': {2: {'leaf': '#C026D3', 'hand-heart': '#6D28D9'}, 6: '#6D28D9', 8: '#881337'},
-    'M4A': {2: '#6D28D9', 6: '#A21CAF', 8: '#BE185D', 9: '#BE185D', 10: '#BE185D'},
-    'M4B': {4: '#A21CAF', 8: '#9D174D', 10: '#9D174D'},
-    'M3': {6: '#0E7490', 7: '#0E7490', 8: '#0E7490', 9: '#0E7490', 10: '#4338CA'},
-    'M2A': {3: '#2563EB', 5: '#3730A3', 6: '#0F766E'},
-    'M2C': {3: '#0369A1', 4: '#0369A1', 5: '#0369A1', 7: '#3730A3'},
-    'M2B': {3: '#1D4ED8', 5: '#1D4ED8', 7: '#0F766E', 8: '#0F766E'},
+    'M1': {7: '#3730A3', 8: '#3730A3'},
+    'M6': {2: '#B45309', 7: '#BE123C', 9: '#BE123C', 11: '#BE123C', 3: '#B45309', 6: '#9A3412', 10: '#BE123C'},
+    'M5': {6: '#6D28D9', 7: '#881337', 8: '#881337', 9: '#881337', 10: '#881337'},
+    'M4A': {3: '#6D28D9', 2: '#6D28D9', 6: '#A21CAF', 8: '#BE185D', 9: '#BE185D', 10: '#BE185D'},
+    'M4B': {2: '#A21CAF', 6: '#581C87', 11: '#9D174D', 12: '#9D174D', 4: '#A21CAF', 5: '#581C87', 8: '#9D174D', 10: '#9D174D'},
+    'M3': {4: '#075985', 11: '#4338CA', 6: '#0E7490', 7: '#0E7490', 8: '#0E7490', 9: '#0E7490', 10: '#4338CA'},
+    'M2A': {2: '#2563EB', 7: '#0F766E', 3: '#2563EB', 5: '#3730A3', 6: '#0F766E'},
+    'M2C': {9: '#3730A3', 3: '#0369A1', 4: '#0369A1', 5: '#0369A1', 7: '#3730A3'},
+    'M2B': {4: '#1D4ED8', 6: '#0F766E', 9: '#0F766E', 10: '#0F766E', 3: '#1D4ED8', 5: '#1D4ED8', 7: '#0F766E', 8: '#0F766E'},
 }
 
 

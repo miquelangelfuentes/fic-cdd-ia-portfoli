@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="75 133 520 545" font-family="Inter,Arial,sans-serif"><title id="tit">Un segell imprimeix la conclusió a la fitxa abans que l’alumnat pugui formular-la.</title><g stroke="#111111" stroke-width="5.5" stroke-linejoin="round">
+ <path d="M119 318 H475 L548 391 V628 H119Z" fill="white"/>
+ <path d="M475 318 V391 H548Z" fill="#FFE4EA"/>
+ <line x1="161" y1="366" x2="369" y2="366" stroke="#111111" stroke-width="3.5"/><line x1="161" y1="403" x2="317" y2="403" stroke="#111111" stroke-width="3.5"/>
+ </g><g opacity="1" transform="translate(0 0)"><text x="333" y="505" font-size="34" font-weight="700" text-anchor="middle" fill="#BE123C">Cal posar més</text><text x="333" y="544.1" font-size="34" font-weight="700" text-anchor="middle" fill="#BE123C">bancs al pati.</text></g><g opacity="1" transform="translate(0 0)"><g stroke="#BE123C" stroke-width="5.5" stroke-linejoin="round" fill="#FFE0E7">
+ <path d="M296 305 Q321 275 292 222 C254 143 412 143 374 222 Q345 275 370 305Z"/>
+ <path d="M177 347 V322 Q177 302 197 302 H469 Q489 302 489 322 V347Z" fill="white"/>
+ <rect x="188" y="347" width="290" height="16" rx="3" fill="#BE123C"/>
+ <path d="M313 197 Q320 185 338 185" stroke="white" fill="none" stroke-linecap="round"/>
+ </g></g></svg>

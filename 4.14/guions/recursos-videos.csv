@@ -56,11 +56,40 @@ M3,5,00:34.180,imatge,M3-V-arxiu,Un calaix s’obre i permet veure que es poden 
 M3,6,00:44.900,lucide,bow-arrow,Cal concretar per a què es vol utilitzar la IA.,sí,no
 M3,6,00:48.250,lucide,shield-alert,Cal valorar les conseqüències que l’ús de la IA pot tenir per a l’alumnat.,sí,no
 M3,7,00:52.540,unsplash,3Hcz2zvPqBI,El centre comprova els requisits abans de fer servir el sistema.,sí,no
+M3,7,00:52.750,lucide,ban,El centre ha de descartar els usos prohibits.,sí,no
 M3,8,01:01.680,unsplash,Iz0Q3qtqvjU,La signatura il·lustra la recollida de l’autorització familiar.,sí,no
+M3,8,01:08.250,lucide,signature,Alguns serveis exigeixen l’autorització familiar.,sí,no
 M3,9,01:11.520,imatge,M3-V-acces,El lector comprova l’edat i la barrera es manté tancada.,sí,sí
 M3,9,01:11.900,lucide,id-card-lanyard,La credencial mostra l’edat de l’alumna de l’exemple.,sí,no
 M3,9,01:15.140,lucide,user-lock,L’accés queda bloquejat perquè l’alumna encara no té l’edat mínima.,sí,no
-M3,10,01:20.000,lucide,file-search-2,El docent contrasta la informació del material.,sí,no
-M3,10,01:24.100,lucide,type,El docent comprova si el recurs és accessible.,sí,no
-M3,10,01:27.150,lucide,goal,El docent comprova si el material ajuda a assolir l’objectiu d’aprenentatge.,sí,no
+M3,10,01:21.250,lucide,file-search-2,El docent contrasta les xifres de la infografia amb la font.,sí,no
+M3,10,01:24.100,lucide,type,Cal poder distingir les xifres sense dependre del color.,sí,no
+M3,10,01:27.150,lucide,goal,El docent comprova si la tasca exigeix comparar les dues xifres.,sí,no
 M3,11,01:31.280,unsplash,bYyytCaEAOY,L’aula situa la responsabilitat de preservar els drets de l’alumnat al centre.,sí,no
+M4A,2,00:12.650,lucide,send-horizontal,La IA rep l’encàrrec de simplificar una consigna.,sí,no
+M4A,2,00:17.900,lucide,user-check,El docent decideix quin raonament ha de fer l’alumnat.,sí,no
+M4A,3,00:23.880,unsplash,RW5KA6pvSXs,Unes mans escriuen al portàtil per preparar les preguntes de classe.,sí,no
+M4A,4,00:34.120,imatge,M4A-V-balanca,La balança s’inclina cap a la consigna que permet observar el raonament.,sí,sí
+M4A,5,00:42.370,imatge,M4A-V-recipients,Els recipients s’omplen fins als 500 mL i els 750 mL perquè l’alumnat compari les quantitats.,sí,sí
+M4A,6,00:59.170,lucide,file-user,Cal identificar qui ha recollit les dades.,sí,no
+M4A,6,01:00.800,lucide,ruler-dimension-line,Cal comprovar què s’ha mesurat.,sí,no
+M4A,6,01:02.250,lucide,telescope,El centre valora si els resultats són aplicables al seu context.,sí,no
+M4A,7,01:05.680,imatge,M4A-V-temps,L’agulla retrocedeix en descomptar de l’estalvi inicial el temps de revisió.,sí,sí
+M4A,8,01:15.210,unsplash,jIBMSMs4_kA,Una mà mecànica permet distingir la imitació d’un gest de la vivència humana.,sí,no
+M4A,9,01:29.620,unsplash,cx13wNqcqZ0,Un racó de lectura situa la conversa de tutoria en un espai tranquil.,sí,no
+M4A,10,01:46.550,unsplash,1c-YonlQjUE,Una persona tria una nota entre diferents propostes.,sí,no
+M4B,2,00:10.050,unsplash,07d1RdYYRjM,El manual de recerca acompanya la revisió dels continguts.,sí,no
+M4B,3,00:21.420,imatge,M4B-V-prestatge,Els llibres se separen i queda per comprovar si l’obra citada existeix.,sí,sí
+M4B,4,00:33.460,lucide,message-square-dot,Cal identificar l’obra que cita la IA.,sí,no
+M4B,4,00:35.530,lucide,book-marked,El passatge original permet contrastar l’afirmació.,sí,no
+M4B,5,00:40.790,unsplash,fQOyF0D0cDU,Les notes agrupades il·lustren com es poden seleccionar i classificar les dades.,sí,no
+M4B,6,00:47.130,unsplash,GGl9drzlVw4,Els auriculars introdueixen el cas del pòdcast escolar.,sí,no
+M4B,7,00:56.180,imatge,M4B-V-microfon,El micròfon canvia de lloc per mostrar qui el té al davant en cada dibuix.,sí,sí
+M4B,8,01:09.250,lucide,file-up,El web de l’escola publica la xifra de sis bancs.,sí,no
+M4B,8,01:10.370,lucide,clipboard-copy,El butlletí del barri repeteix la dada del mateix inventari.,sí,no
+M4B,9,01:16.000,imatge,M4B-V-pati,El recompte recorre els cinc bancs del plànol i permet contrastar el resultat amb l’inventari.,sí,sí
+M4B,10,01:22.640,lucide,circle-check-big,El docent conserva les afirmacions que tenen suport.,sí,no
+M4B,10,01:25.010,lucide,file-sliders,Cal corregir els errors que es poden documentar.,sí,no
+M4B,10,01:27.410,lucide,file-warning,Cal descartar les afirmacions refutades.,sí,no
+M4B,11,01:31.000,unsplash,isRBqJiIEhY,Dues persones consulten un mapa i contrasten les indicacions.,sí,no
+M4B,12,01:36.490,unsplash,h718zf5h7mk,La biblioteca recorda que cal localitzar les fonts per contrastar les respostes.,sí,no

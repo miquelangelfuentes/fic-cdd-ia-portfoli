@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="148 221 985 448" font-family="Inter,Arial,sans-serif"><title id="tit">La balança s’inclina cap a la consigna que demana justificar la conclusió.</title><g stroke="#6D28D9" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" fill="white">
+ <path d="M632 598 V323 Q640 295 648 323 V598" fill="#e6ddfa"/>
+ <path d="M545 615 Q566 581 640 581 Q714 581 735 615Z" fill="#e6ddfa"/>
+ <line x1="327.7819130987912" y1="368.7715957529667" x2="952.2180869012088" y2="285.2284042470333" stroke="#6D28D9" stroke-width="5.5"/><circle cx="640" cy="327" r="13"/><g transform="translate(327.7819130987912 368.7715957529667)">
+ <path d="M-131 170 L0 0 L131 170" fill="none"/>
+ <path d="M-140 170 H140 Q105 224 0 224 Q-105 224 -140 170Z" fill="#ded2fc"/>
+ <circle r="8" fill="white"/></g><g transform="translate(952.2180869012088 285.2284042470333)">
+ <path d="M-131 170 L0 0 L131 170" fill="none"/>
+ <path d="M-140 170 H140 Q105 224 0 224 Q-105 224 -140 170Z" fill="#f3eeff"/>
+ <circle r="8" fill="white"/></g></g></svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="20 158 706 517" font-family="Inter,Arial,sans-serif"><title id="tit">La classe dibuixa cinc bancs al plànol del pati.</title><g transform="translate(68 203)" stroke="#111111" stroke-width="5.5" fill="none" stroke-linejoin="round">
+ <path d="M403 355 H0 V0 H612 V355 H505 M403 345 V365 M505 345 V365" stroke="#525252" stroke-width="3.5"/>
+ <g stroke="#989699" stroke-width="3.5"><rect x="110" y="98" width="392" height="160" fill="#faf8f9"/><circle cx="306" cy="178" r="32"/><path d="M306 98V258 M110 138 H150 V218 H110 M502 138 H462 V218 H502"/></g>
+ <g transform="translate(173 56) rotate(0)">
+  <circle r="50" stroke="#9D174D" fill="#fce2ed" opacity="0"/>
+  <path d="M-27 -20 V20 M27 -20 V20"/><path d="M-42 -10 H42 M-42 0 H42 M-42 10 H42" stroke="#9D174D"/></g><g transform="translate(437 56) rotate(0)">
+  <circle r="50" stroke="#9D174D" fill="#fce2ed" opacity="0"/>
+  <path d="M-27 -20 V20 M27 -20 V20"/><path d="M-42 -10 H42 M-42 0 H42 M-42 10 H42" stroke="#9D174D"/></g><g transform="translate(556 178) rotate(90)">
+  <circle r="50" stroke="#9D174D" fill="#fce2ed" opacity="0"/>
+  <path d="M-27 -20 V20 M27 -20 V20"/><path d="M-42 -10 H42 M-42 0 H42 M-42 10 H42" stroke="#9D174D"/></g><g transform="translate(273 300) rotate(0)">
+  <circle r="50" stroke="#9D174D" fill="#fce2ed" opacity="0"/>
+  <path d="M-27 -20 V20 M27 -20 V20"/><path d="M-42 -10 H42 M-42 0 H42 M-42 10 H42" stroke="#9D174D"/></g><g transform="translate(55 178) rotate(90)">
+  <circle r="50" stroke="#9D174D" fill="#fce2ed" opacity="0"/>
+  <path d="M-27 -20 V20 M27 -20 V20"/><path d="M-42 -10 H42 M-42 0 H42 M-42 10 H42" stroke="#9D174D"/></g>
+ <g stroke="none"><text x="305" y="420" font-size="42" font-weight="700" text-anchor="middle" fill="#9D174D">5 bancs</text></g></g></svg>

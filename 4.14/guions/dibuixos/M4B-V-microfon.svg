@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="125 194 1030 370" font-family="Inter,Arial,sans-serif"><title id="tit">En Pau té el micròfon al davant en tres dels quatre dibuixos.</title><g stroke-linecap="round" stroke-linejoin="round">
+ <line x1="167" y1="452" x2="1113" y2="452" stroke="#111111" stroke-width="5.5"/><g transform="translate(370 292)" fill="white" stroke="#111111" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+   <circle r="51"/><path d="M-70 -4 A70 70 0 0 1 70 -4" fill="none"/>
+   <rect x="-81" y="-10" width="23" height="48" rx="8" fill="#e6daf7"/><rect x="58" y="-10" width="23" height="48" rx="8" fill="#e6daf7"/>
+   
+   <path d="M-105 159 V142 Q-105 80 -42 80 H-26 Q0 112 26 80 H42 Q105 80 105 142 V159"/>
+   </g><g transform="translate(910 292)" fill="white" stroke="#111111" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+   <circle r="51"/><path d="M-70 -4 A70 70 0 0 1 70 -4" fill="none"/>
+   <rect x="-81" y="-10" width="23" height="48" rx="8" fill="#e6daf7"/><rect x="58" y="-10" width="23" height="48" rx="8" fill="#e6daf7"/>
+   <circle cx="-24" cy="-2" r="15"/><circle cx="24" cy="-2" r="15"/><path d="M-9 -2 H9"/>
+   <path d="M-105 159 V142 Q-105 80 -42 80 H-26 Q0 112 26 80 H42 Q105 80 105 142 V159"/>
+   </g>
+ <g transform="translate(910 382)" stroke="#581C87" stroke-width="5.5" fill="white">
+ <rect x="-23" y="-38" width="46" height="69" rx="19" fill="#e4ccff"/>
+ <path d="M-35 3 V9 A35 35 0 0 0 35 9 V3 M0 44 V68 M-32 68 H32" fill="none"/>
+ <path d="M-9 -19 H9 M-9 -7 H9" stroke-width="3.5"/></g>
+ <text x="370" y="512" font-size="34" font-weight="700" text-anchor="middle" fill="#111111">Júlia</text><text x="910" y="512" font-size="34" font-weight="700" text-anchor="middle" fill="#111111">Pau</text>
+ <g transform="translate(544 275)"><circle r="23" fill="#e4ccff" stroke="#581C87" stroke-width="3.5"/><text x="0" y="10" font-size="28" font-weight="700" text-anchor="middle" fill="#581C87">P</text></g><g transform="translate(608 275)"><circle r="23" fill="#e4ccff" stroke="#581C87" stroke-width="3.5"/><text x="0" y="10" font-size="28" font-weight="700" text-anchor="middle" fill="#581C87">P</text></g><g transform="translate(672 275)"><circle r="23" fill="#e4ccff" stroke="#581C87" stroke-width="3.5"/><text x="0" y="10" font-size="28" font-weight="700" text-anchor="middle" fill="#581C87">J</text></g><g transform="translate(736 275)"><circle r="23" fill="#e4ccff" stroke="#581C87" stroke-width="3.5"/><text x="0" y="10" font-size="28" font-weight="700" text-anchor="middle" fill="#581C87">P</text></g></g></svg>

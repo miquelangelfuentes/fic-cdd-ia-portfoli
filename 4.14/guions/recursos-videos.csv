@@ -11,10 +11,12 @@ M2A,6,01:11.400,lucide,clock-check,El docent demana que es conservin el dia i l�
 M2A,7,01:26.366,unsplash,weJ7qyjHYwk,El docent comprova si la resposta s’ajusta a l’encàrrec.,sí
 M1,3,00:24.167,imatge,M1-V-boligraf,El model rep una imatge etiquetada com a bolígraf.,sí
 M1,3,00:24.717,imatge,M1-V-retolador,El retolador ofereix un segon exemple amb una etiqueta diferent.,sí
-M1,4,00:31.837,imatge,M1-V-cercle,El cercle permet observar el fons de la primera imatge.,sí
-M1,4,00:31.837,imatge,M1-V-triangle,La forma canvia i el fons continua sent blanc.,sí
-M1,4,00:31.837,imatge,M1-V-rectangle,El rectangle completa el grup de tres formes amb el mateix fons.,sí
+M1,4,00:31.837,imatge,M1-V-cercle,El fons del cercle passa de blanc a gris mentre la forma es manté.,sí
+M1,4,00:31.837,imatge,M1-V-triangle,El triangle conserva el fons blanc per facilitar la comparació.,sí
+M1,4,00:31.837,imatge,M1-V-rectangle,El fons del rectangle canvia alhora que el del cercle quan es destaca «es podria equivocar».,sí
 M1,5,00:43.722,imatge,M1-V-llapis,El fons del llapis passa de blanc a gris. El dibuix es manté a la vista fins al final de l’escena 6 per comparar dues respostes.,sí
+M1,7,01:13.261,unsplash,eDLsRfSnrC0,L’aula situa l’activitat en què el docent fa la consulta i l’alumnat compara les prediccions.,sí
+M1,8,01:34.613,unsplash,72NpWZJOskU,La lupa sobre el llibre recorda que cal comprovar el resultat abans de fer-lo servir.,sí
 M2B,2,00:09.350,unsplash,VSx2aKAj1HY,El docent concreta què vol aconseguir i de quines fonts disposa.,sí
 M2B,3,00:19.760,lucide,notepad-text-dashed,Els dos models reben el mateix encàrrec en les mateixes condicions.,sí
 M2B,3,00:25.485,lucide,square-check-big,El docent aplica els mateixos criteris a les dues respostes.,sí

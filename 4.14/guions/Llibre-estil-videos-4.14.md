@@ -133,7 +133,7 @@ Decidiu quina indicació, conclusió o pregunta voleu que el públic retingui. S
 
 - Poseu la icona a l’esquerra del text que remarca, centrada respecte de l’alçada del bloc complet. Deixeu entre 22 i 32 px des de la caixa de la icona fins al text. Deixeu el títol lliure.
 - Feu que la icona entri i surti amb el text destacat. Conserveu la caixa de 96 × 96 px, el traç de 5,5 px i l’accent de l’objectiu corresponent. Si el bloc ocupa diverses línies, ajusteu els salts de línia i conserveu la mida del text.
-- A les escenes 7, 9 i 10 del M5, la icona acompanya respectivament *Identifiqueu qui ha creat*, *Indiqueu l’autoria* i *Indiqueu en quines condicions*. A l’escena 11, les tres preguntes tenen el mateix pes i la fotografia les acompanya sense icones.
+- A les escenes 7, 9 i 10 del M5, la icona acompanya respectivament *Identifiqueu qui ha creat*, *Indiqueu l’autoria* i *Indiqueu en quines condicions*. A l’escena 11, la icona acompanya la comprovació dels drets d’autoria abans de compartir l’activitat.
 - En un diagrama sense fotografia, podeu associar una icona a cada pas o opció si facilita la comparació. Al M4B, *Conserveu*, *Corregiu* i *Descarteu* tenen cadascun una icona i un ressalt sincronitzat amb el verb que se sent.
 
 ### 5.8. Dibuixeu els detalls que expliquen el canvi
@@ -185,7 +185,19 @@ Feu una passada de **retolador fluorescent gruixut** d’esquerra a dreta, darre
 
 A les escenes interiors, feu servir fons blanc, text principal `#111111` i gris auxiliar `#525252`. Per als altres mòduls, consulteu els accents dels objectius corresponents al llibre d’estil 4.14.
 
-## 8. Acabeu amb el logotip sobre blanc
+## 8. Tanqueu la lliçó amb una acció i feu aparèixer el logotip sobre blanc
+
+### Última escena didàctica de tots els vídeos
+
+Seguiu la composició original d’*Aclariu els permisos* del M8. Reserveu l’última escena amb veu per concretar què pot fer el docent amb allò que acaba d’observar. Recupereu un cas o una dada del vídeo i proposeu una acció que en resolgui el punt pendent. Adapteu el títol a cada mòdul.
+
+- Situeu a l’esquerra una fotografia vertical d’Unsplash que ajudi a entendre el cas. Ha de cobrir tota l’alçada i aproximadament el 38–41 % de l’amplada. No repetiu cap imatge.
+- Sobre el fons blanc de la dreta, feu entrar per ordre el títol en una línia, una frase breu de context i una acció en negreta amb el color de l’últim objectiu. Situeu una sola icona Lucide al costat de l’acció. Mantingueu lliure el títol.
+- Al llenç de 1280 × 720, preneu com a referència 50 px per al títol, 38 px per al cos i 96 px per a la icona. Deixeu espai entre els dos blocs i mantingueu l’interlineat d’1,15 a l’interior de cada bloc.
+- Feu avançar els ressaltats amb la locució. En una seqüència de fases, seguiu el mateix ordre que les accions. Al M8, primer es ressalta *ordenar*, després *sense ajuda* i finalment *ortografia*.
+- Al M8, la fotografia dels dos camins recupera la decisió de l’alumne. El docent parteix dels 20 minuts del trajecte i demana que l’alumne justifiqui per què n’hi ha prou amb els 25 disponibles.
+
+### Fosa final
 
 Quan acabi l’últim subtítol, deixeu el fons blanc i feu aparèixer **només el logotip original del Departament d’Educació i Formació Professional** amb una **fosa d’entrada d’1,4 s**. Mantingueu-lo centrat, immòbil i plenament visible fins al darrer fotograma. Ometeu qualsevol repetició del nom de la formació, el mòdul, el títol o la conclusió.
 
@@ -236,4 +248,5 @@ Els temps, en segons, corresponen als màsters i als subtítols de la versió `v
 - [ ] Atureu el vídeo en una comparació i activeu i desactiveu els subtítols. Verifiqueu que el text conserva el format i que es veuen totes les dades.
 - [ ] Contrasteu els textos visibles i accessibles amb el guió, la presentació nativa i l’exportació vigent. Expliqueu a la transcripció descriptiva els canvis visuals que la veu no explicita.
 - [ ] Encarregueu una revisió independent. Registreu cada incidència una sola vegada amb el mòdul, l’escena o diapositiva, el fragment i el motiu.
+- [ ] Comproveu que la darrera escena amb veu combina una fotografia a l’esquerra amb un títol, context i una sola acció destacada amb icona a la dreta. Tot ha de desaparèixer abans que entri el logotip.
 - [ ] Verifiqueu els crèdits i els drets de difusió. Reviseu l’exportació amb so i subtítols al mòbil, a pantalla completa i en projecció. Comproveu la fosa final i el darrer fotograma.

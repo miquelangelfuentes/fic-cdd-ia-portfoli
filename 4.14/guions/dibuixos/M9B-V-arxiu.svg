@@ -1,3 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="45 150 570 518" font-family="Inter,Arial,sans-serif"><title id="tit">La circular B surt de la carpeta i la circular A hi queda.</title><g stroke="#065F46" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M79 590V302Q79 282 97 282H202L248 326H417V602Z" fill="#E9FAF3"/><g transform="translate(120 337)"><path d="M0 0H107L146 39V208H0Z" fill="white"/><path d="M107 0V39H146" fill="#D6F4E7"/>
-  <g stroke="none"><text x="39" y="51" font-size="32" font-weight="700" text-anchor="middle" fill="#065F46">A</text></g><path d="M24 79H119M24 106H102M24 133H120M24 160H81" stroke-width="3.5"/></g><g transform="translate(445 178)"><path d="M0 0H107L146 39V208H0Z" fill="white"/><path d="M107 0V39H146" fill="#D6F4E7"/>
-  <g stroke="none"><text x="39" y="51" font-size="32" font-weight="700" text-anchor="middle" fill="#065F46">B</text></g><path d="M24 79H119M24 106H102M24 133H120M24 160H81" stroke-width="3.5"/></g><path d="M87 422H468L434 604Q431 617 417 617H109Q95 617 93 599Z" fill="#D6F4E7"/><rect x="161" y="478" width="216" height="73" rx="8" fill="white" stroke-width="3.5"/><g stroke="none"><text x="269" y="527" font-size="32" font-weight="700" text-anchor="middle" fill="#065F46">Sortides</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="ca" aria-labelledby="tit" viewBox="45 150 570 518" font-family="Inter,Arial,sans-serif"><title id="tit">L’agent retira la circular B de l’índex de sortides i el recompte passa de dos documents a un.</title><g stroke="#065F46" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="72" y="188" width="509" height="322" rx="18" fill="white"/>
+ <path d="M72 267V206Q72 188 90 188H563Q581 188 581 206V267Z" fill="#D6F4E7"/>
+ <path d="M102 212H136M102 227H136M102 242H136" stroke-width="4"/>
+ <g stroke="none"><text x="342" y="240" font-size="32" font-weight="700" text-anchor="middle" fill="#065F46">Índex de sortides</text></g>
+ <g transform="translate(107 299)">
+  <rect x="0" y="0" width="439" height="90" rx="9" stroke-width="3.5" fill="#CBF5E0" fill-opacity="0"/>
+  <rect x="18" y="21" width="47" height="47" rx="7" stroke-width="4" fill="white"/>
+  
+  <g stroke="none"><text x="204" y="56" font-size="32" font-weight="400" text-anchor="middle" fill="#065F46">Circular A</text></g>
+  <path d="M383 33H416M383 45H416M383 57H416" stroke-width="3.5"/></g>
+ <g opacity="0" transform="translate(26 0)"><g transform="translate(107 414)">
+  <rect x="0" y="0" width="439" height="90" rx="9" stroke-width="3.5" fill="#CBF5E0" fill-opacity="1"/>
+  <rect x="18" y="21" width="47" height="47" rx="7" stroke-width="4" fill="white"/>
+  <g opacity="1" transform="translate(0 0)"><path data-connector="true" d="M29 43l9 10 17-21" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" fill="none" stroke="#065F46" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g stroke="none"><text x="204" y="56" font-size="32" font-weight="400" text-anchor="middle" fill="#065F46">Circular B</text></g>
+  <path d="M383 33H416M383 45H416M383 57H416" stroke-width="3.5"/></g><g opacity="1" transform="translate(0 0)"><path data-connector="true" d="M216 460H411" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" fill="none" stroke="#065F46" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+ <path d="M72 427H581" stroke-width="3.5"/>
+ <g opacity="0" transform="translate(0 0)"><g stroke="none"><text x="327" y="481" font-size="32" font-weight="700" text-anchor="middle" fill="#065F46">2 documents</text></g></g>
+ <g opacity="1" transform="translate(0 0)"><g stroke="none"><text x="327" y="481" font-size="32" font-weight="700" text-anchor="middle" fill="#065F46">1 document</text></g></g>
+ </g></svg>

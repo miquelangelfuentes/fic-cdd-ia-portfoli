@@ -8,7 +8,7 @@ M1,5,00:43.722,imatge,M1-V-llapis,Un full gris llisca sota el llapis immòbil. N
 M1,7,01:13.261,unsplash,eDLsRfSnrC0,L’aula situa l’activitat en què el docent fa la consulta i l’alumnat compara les prediccions.,sí,no
 M1,7,01:23.332,lucide,lectern,El docent fa la consulta a l’eina.,sí,no
 M1,8,01:34.613,unsplash,Nfuyc3J6Dm0,Una mà marca dues caselles en una tauleta. La casella pendent recorda que cal comprovar el resultat abans de fer-lo servir.,sí,no
-M1,8,01:34.613,lucide,shield,Revisar el resultat ajuda a utilitzar la IA de manera segura.,sí,no
+M1,8,01:36.343,lucide,shield,Revisar el resultat ajuda a utilitzar la IA de manera segura.,sí,no
 M2A,2,00:09.390,unsplash,GdRFpVQqjHA,El docent prepara una explicació per al seu grup.,sí,no
 M2A,2,00:16.290,lucide,message-circle-plus,Cal aclarir a quin curs s’adreça l’explicació.,sí,no
 M2A,3,00:22.758,lucide,book-type,La primera resposta dona una definició breu de la fotosíntesi.,sí,no
@@ -43,7 +43,7 @@ M2B,9,01:24.320,imatge,M2B-V-tren,El tren que s’atura a l’andana representa 
 M2B,9,01:27.340,unsplash,c9NlNPByu_o,Una mà escriu en una llibreta mentre es demana justificar la resposta sense ajuda.,sí,no
 M2B,9,01:27.520,lucide,user-pen,Cada alumne justifica la resposta sense ajuda.,sí,no
 M2B,10,01:30.400,unsplash,zXmPL7WT150,La finalitat educativa orienta la tria de la funció.,sí,no
-M2B,10,01:31.210,lucide,settings-2,Cal triar la funció segons la finalitat educativa.,sí,no
+M2B,10,01:32.280,lucide,settings-2,Cal triar la funció segons la finalitat educativa.,sí,no
 M2C,2,00:08.780,unsplash,5UyLdjbHcLA,Els auriculars i el teclat acompanyen la tria entre parlar amb l’assistent i revisar el text dictat.,sí,no
 M2C,3,00:17.650,lucide,audio-waveform,El dictat converteix la veu en text editable.,sí,no
 M2C,3,00:20.930,lucide,speech,En una conversa per veu cada resposta orienta la pregunta següent.,sí,no
@@ -57,7 +57,7 @@ M2C,7,01:04.380,unsplash,Yt-xvKkXtCc,El dibuix de l’alumnat orienta les decisi
 M2C,7,01:05.110,lucide,file-code,La IA genera el codi del recurs a partir del disseny de l’alumnat.,sí,no
 M2C,8,01:15.540,imatge,M2C-V-tecles,La tecla Tab porta el focus al botó i la tecla Retorn obre la pista sense esborrar la tria.,sí,sí
 M2C,9,01:22.880,unsplash,4MoIpDcSlr4,Una persona fa servir una línia braille per llegir el text amb el tacte.,sí,no
-M2C,9,01:23.310,lucide,mouse-pointer,La tasca guia la tria del format accessible.,sí,no
+M2C,9,01:24.950,lucide,keyboard,La tasca guia la tria del format accessible.,sí,no
 M3,2,00:10.850,unsplash,KdCJ1nIkgOU,Un cadenat obert introdueix la pregunta sobre qui pot accedir a les dades.,sí,no
 M3,3,00:20.200,imatge,M3-V-fitxa,La goma esborra el nom de la fitxa però deixa visibles el grup i les absències.,sí,sí
 M3,4,00:25.700,unsplash,lMScFOdgRNg,El docent redacta una petició que només inclou la informació imprescindible.,sí,no
@@ -76,7 +76,7 @@ M3,10,01:21.250,lucide,file-search-2,El docent contrasta les xifres de la infogr
 M3,10,01:24.100,lucide,type,Cal poder distingir les xifres sense dependre del color.,sí,no
 M3,10,01:27.150,lucide,goal,El docent comprova si la tasca exigeix comparar les dues xifres.,sí,no
 M3,11,01:31.280,unsplash,bYyytCaEAOY,L’aula situa la responsabilitat de preservar els drets de l’alumnat al centre.,sí,no
-M3,11,01:31.800,lucide,shield-half,L’ús de la IA ha de preservar els drets de l’alumnat.,sí,no
+M3,11,01:33.630,lucide,shield-half,L’ús de la IA ha de preservar els drets de l’alumnat.,sí,no
 M4A,2,00:12.650,lucide,send-horizontal,La IA rep l’encàrrec de simplificar una consigna.,sí,no
 M4A,2,00:17.900,lucide,user-check,El docent decideix quin raonament ha de fer l’alumnat.,sí,no
 M4A,3,00:23.880,unsplash,RW5KA6pvSXs,Unes mans escriuen al portàtil per preparar les preguntes de classe.,sí,no
@@ -130,6 +130,7 @@ M5,9,01:22.540,lucide,copyright,Els crèdits han de permetre identificar l’aut
 M5,10,01:25.560,unsplash,h6pUcouJ9BA,La carpeta oberta mostra els fulls d’un material que es vol compartir.,sí,no
 M5,10,01:30.830,lucide,file-key,Cal indicar en quines condicions es pot reutilitzar el material.,sí,no
 M5,11,01:35.240,unsplash,MChSQHxGZrQ,Una persona revisa el material al portàtil abans de compartir-lo.,sí,no
+M5,11,01:39.440,lucide,file-badge,Abans de compartir l’activitat cal respectar els drets d’autoria.,sí,no
 M6,2,00:09.440,unsplash,J7vp4RK-FPY,Les notes de l’escriptori situen la preparació d’una activitat per al grup.,sí,no
 M6,2,00:14.030,lucide,message-square,El docent demana una activitat per aprendre a argumentar.,sí,no
 M6,3,00:19.430,lucide,locate,El docent concreta què ha d’aprendre l’alumnat.,sí,no
@@ -179,13 +180,15 @@ M8,6,00:44.560,imatge,M8-V-detector,Un lector examina un text de l’alumne i l�
 M8,7,00:55.300,unsplash,snNHKZ-mGfE,Les carpetes contenen els treballs que cal protegir.,sí,no
 M8,7,00:58.670,lucide,shield-lock,Enviar treballs a un detector pot comprometre la privacitat de l’alumnat.,sí,no
 M8,8,01:03.370,imatge,M8-V-esborrany,El llapis afegeix la durada del trajecte a la segona versió.,sí,sí
-M8,9,01:10.340,unsplash,5JETkmRSH1I,El material de dibuix situa la nova tria amb un pressupost limitat.,sí,no
-M8,9,01:14.090,lucide,drafting-compass,La tasca nova permet observar com es justifica la tria sense ajuda.,sí,no
+M8,9,01:10.340,unsplash,zDy4AsnXCU4,Les peces serveixen per decidir quin pont es pot construir amb el material disponible.,sí,no
+M8,9,01:14.090,lucide,blocks,La tasca nova permet observar com es justifica la tria sense ajuda.,sí,no
 M8,10,01:20.140,lucide,list,En aquest exemple la IA pot ajudar a ordenar les dades.,sí,no
 M8,10,01:22.040,lucide,feather,L’alumne redacta la justificació sense ajuda.,sí,no
 M8,10,01:24.190,lucide,text-initial,En la revisió es permet demanar ajuda amb l’ortografia.,sí,no
-M8,11,01:28.520,unsplash,B-vXpPrLRl4,Les anotacions acompanyen el registre de l’ajuda rebuda.,sí,no
-M8,11,01:31.120,lucide,message-square-share,L’alumne explica quina ajuda ha rebut i què ha decidit.,sí,no
+M8,11,01:29.980,lucide,message-square-share,L’alumne declara com l’ha ajudat la IA.,sí,no
+M8,11,01:31.630,lucide,notepad-text,L’alumne identifica la decisió que ha pres.,sí,no
+M8,12,01:34.230,unsplash,fmyZcoCaSac,El senyal amb dues direccions recupera la tria del camí al refugi.,sí,no
+M8,12,01:36.280,lucide,map-pin-check,Cal justificar si es pot arribar al refugi en el temps disponible.,sí,no
 M9A,2,00:11.680,unsplash,ZtI4l8EvyUw,La biblioteca situa el cas fictici de la lectura a l’aula.,sí,no
 M9A,2,00:16.910,lucide,book-bookmark,La mestra valora quant temps cal per llegir un conte.,sí,no
 M9A,3,00:21.720,imatge,M9A-V-marcador,La xifra del marcador canvia quan la mestra expressa la seva preferència.,sí,sí
@@ -202,26 +205,26 @@ M9A,10,01:21.290,lucide,database-search,L’equip contrasta les xifres de l’in
 M9A,10,01:24.670,lucide,message-square-diff,Els comentaris recullen necessitats diferents sobre el temps de lectura.,sí,no
 M9A,11,01:28.470,unsplash,Aiu_QeLt23s,L’agenda acompanya la planificació de la segona consulta.,sí,no
 M9A,11,01:31.030,lucide,calendar-sync,Cal repetir la pregunta en condicions comparables.,sí,no
-M9A,12,01:35.020,lucide,chart-area,Compareu la proporció de respostes que indiquen que ha faltat temps.,sí,no
+M9A,12,01:34.670,unsplash,FVwy7PBiSUo,Els gràfics acompanyen la comparació dels resultats de la consulta.,sí,no
 M9A,12,01:37.860,lucide,message-circle-dashed,Reviseu també els comentaris sobre el temps d’espera.,sí,no
 M9B,2,00:09.890,unsplash,GQOylIn892U,El portàtil situa la revisió dels fitxers d’una sortida.,sí,no
 M9B,2,00:15.740,lucide,table-cells-merge,El docent vol identificar possibles duplicats abans d’arxivar les circulars.,sí,no
 M9B,3,00:19.770,unsplash,dzo0DSwKHxQ,El quadern acompanya la revisió de la proposta.,sí,no
 M9B,3,00:22.380,lucide,message-circle-check,El docent decideix si accepta el suggeriment de l’assistent.,sí,no
-M9B,4,00:25.870,imatge,M9B-V-arxiu,La circular B surt de la carpeta i la circular A hi queda.,sí,sí
-M9B,5,00:30.630,unsplash,FCMR8z-lFX8,El codi representa una regla definida prèviament.,sí,no
+M9B,4,00:25.870,imatge,M9B-V-arxiu,L’agent retira la circular B de l’índex de sortides i el recompte passa de dos documents a un.,sí,sí
+M9B,5,00:30.630,unsplash,9GYOPnHryD0,Les peces d’escacs exemplifiquen com una regla delimita les accions possibles.,sí,no
 M9B,5,00:32.940,lucide,columns-3-cog,Una regla fixa determina quan es marca una coincidència.,sí,no
 M9B,6,00:38.240,imatge,M9B-V-permisos,El docent limita l’accés a la lectura de les dues circulars.,sí,sí
 M9B,7,00:48.610,unsplash,k27hkqXuveo,Els servidors il·lustren on es poden tractar les dades dels fitxers.,sí,no
 M9B,7,00:51.120,lucide,folder-x,Les dades personals queden fora de les eines d’IA de propòsit general.,sí,no
 M9B,8,00:56.200,imatge,M9B-V-horaris,Una franja recorre els dos originals i s’atura a les hores de sortida diferents.,sí,sí
 M9B,8,00:58.970,lucide,table-rows-split,Cal contrastar els dos documents amb el resultat de l’agent.,sí,no
-M9B,9,01:08.180,lucide,arrow-down-to-line,L’agent actualitza l’índex a partir dels fitxers que hi queden.,sí,no
-M9B,9,01:10.740,lucide,shield-off,Els permisos limitats no impedeixen que l’agent s’equivoqui.,sí,no
+M9B,9,01:08.180,lucide,arrow-down-to-line,L’agent retira la circular B.,sí,no
+M9B,9,01:10.740,lucide,shield-off,L’error es propaga quan l’agent actualitza l’índex.,sí,no
 M9B,10,01:20.250,unsplash,SrpHUjjKbX8,El comandament d’aturada recorda quan cal prescindir de la prova.,sí,no
 M9B,10,01:30.120,lucide,octagon-pause,Cal aturar la prova si manca alguna de les condicions.,sí,no
-M9B,11,01:35.730,lucide,scan,El docent pot comparar els dos textos manualment.,sí,no
-M9B,11,01:38.180,lucide,check-line,Una regla pot assenyalar coincidències perquè el docent les revisi.,sí,no
+M9B,11,01:35.260,unsplash,YK1AJT_5e5Q,La revisió conjunta d’un document il·lustra el control que conserva l’equip docent.,sí,no
+M9B,11,01:39.490,lucide,check-line,Una regla pot assenyalar coincidències perquè el docent les revisi.,sí,no
 M10,2,00:10.190,unsplash,HNjWq8WPyoY,Les anotacions acompanyen la revisió del diàleg.,sí,no
 M10,2,00:16.770,lucide,notebook-tabs,La mestra recull la primera versió del diàleg.,sí,no
 M10,3,00:21.520,imatge,M10-V-dialeg,La cua de la bafarada assenyala l’Ona quan l’alumne precisa qui parla.,sí,sí
@@ -256,5 +259,5 @@ M11,9,01:20.050,lucide,mail-plus,La família pot adreçar una consulta al correu
 M11,10,01:26.140,imatge,M11-V-pingui,El pingüí es capbussa i neda sota l’aigua mentre es contrasta l’afirmació de la IA.,sí,sí
 M11,11,01:31.690,unsplash,xjw9yKRJ5QY,La lupa damunt del llibre representa la comprovació d’una resposta en família.,sí,no
 M11,11,01:34.880,lucide,house-heart,A casa cal acordar quines eines es fan servir i amb quin suport.,sí,no
-M11,12,01:39.710,lucide,file-check-corner,El centre deixa constància de qui ha de revisar cada resultat.,sí,no
-M11,12,01:42.110,lucide,share,El centre explica a les famílies com poden demanar una revisió.,sí,no
+M11,12,01:37.950,unsplash,B-vXpPrLRl4,El quadern recull els acords del centre sobre la revisió de les dades.,sí,no
+M11,12,01:41.940,lucide,share,El centre explica a les famílies com poden demanar una revisió.,sí,no

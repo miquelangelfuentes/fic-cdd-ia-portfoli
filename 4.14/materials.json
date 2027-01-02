@@ -1,7 +1,7 @@
 {
   "M1": {
     "nom": "M1 - Materials de la sessió 4.14.zip",
-    "diapositives": "D23-D28",
+    "diapositives": "D24-D29",
     "ús": "Sis fotografies per entrenar i provar el classificador.",
     "fitxers": [
       "01-Entrenament/Boligraf/01.jpeg",
@@ -13,12 +13,12 @@
       "Inici.txt",
       "03-Contrast/Referencia.txt"
     ],
-    "bytes": 164404,
-    "sha256": "5e0a50a4a59f7dfe0bfcb4f8199543b876c48f3bd64991aa33c86bed835916c7"
+    "bytes": 164499,
+    "sha256": "0b029a09fbfdfe2074928f62e02f160ca2757dd5b3fdc80d36773f7597e760a9"
   },
   "M2A": {
     "nom": "M2A - Materials de la sessió 4.14.zip",
-    "diapositives": "D28-D40 i D43",
+    "diapositives": "D28-D39 i D42",
     "ús": "M2A-Registre.pdf permet comparar les indicacions.",
     "fitxers": [
       "Inici.txt",
@@ -26,8 +26,8 @@
       "M2A-Indicacions.txt",
       "M2A-Ombres.pdf"
     ],
-    "bytes": 150175,
-    "sha256": "fbb6d6ccd5975d630ba6e5b860c85ac07a122778cf66beb1a0d0e2cefef89c7a"
+    "bytes": 150183,
+    "sha256": "67e50dc11732e20ad105b853c2938b99d213376f5a8a2dd0da1269f68c147d56"
   },
   "M2B": {
     "nom": "M2B - Materials de la sessió 4.14.zip",
@@ -54,7 +54,7 @@
   },
   "M2C": {
     "nom": "M2C - Materials de la sessió 4.14.zip",
-    "diapositives": "D36 i D39-D44",
+    "diapositives": "D37 i D40-D47",
     "ús": "Cicle-aigua.html, Volums.html i quatre captures de contrast.",
     "fitxers": [
       "Aigua-ca.png",
@@ -65,8 +65,8 @@
       "Volums.html",
       "Inici.txt"
     ],
-    "bytes": 179394,
-    "sha256": "c6931c3fb8ca7779ddc584933f1b0c166a8c03020adb23903c9993acc557b6b8"
+    "bytes": 179402,
+    "sha256": "ada56cb8fed9160791aaf3b7e10cde4ac6413262fe11639e388d7e7317a1728d"
   },
   "M3": {
     "nom": "M3 - Materials de la sessió 4.14.zip",
@@ -96,7 +96,7 @@
   },
   "M4B": {
     "nom": "M4B - Materials de la sessió 4.14.zip",
-    "diapositives": "D27-D28",
+    "diapositives": "D27-D29",
     "ús": "El grup revisa una escena del pòdcast. Banc.html permet ampliar la làmina de reunions. Les dues sèries de Series.html són opcionals.",
     "fitxers": [
       "Banc.html",
@@ -106,8 +106,8 @@
       "Series.html",
       "Inici.txt"
     ],
-    "bytes": 7061414,
-    "sha256": "b2ccecf60760149c5442721333a0e707875880f500892281264f8eb4a86d377e"
+    "bytes": 7061431,
+    "sha256": "9a595be014b9d23999291099a30fe07dd792419ef43d5a803f50fac9d38db920"
   },
   "M5": {
     "nom": "M5 - Materials de la sessió 4.14.zip",
@@ -127,14 +127,14 @@
   },
   "M6": {
     "nom": "M6 - Materials de la sessió 4.14.zip",
-    "diapositives": "D6 i D37",
+    "diapositives": "D6 i D36",
     "ús": "Votacio.html recull l’autoavaluació de quatre capacitats.",
     "fitxers": [
       "Votacio.html",
       "Inici.txt"
     ],
-    "bytes": 5726,
-    "sha256": "3578a9be32bfa1763dc4d11baac12954d2f844b4a47550578cdff76a0181be34"
+    "bytes": 5722,
+    "sha256": "57dcdc125a2b0cc04f48c5713d02e5ce7cc94e592892c96c92ec34b111e45479"
   },
   "M7": {
     "nom": "M7 - Materials de la sessió 4.14.zip",
@@ -176,8 +176,8 @@
   },
   "M9B": {
     "nom": "M9B - Materials de la sessió 4.14.zip",
-    "diapositives": "D28, D36 i D46-D53",
-    "ús": "Comenceu-aqui.html permet accedir al recompte, al registre i als vuit casos.",
+    "diapositives": "D25-D30, D33-D37, D44-D45 i D47-D54",
+    "ús": "Comenceu-aqui.html permet revisar els recomptes, triar un cas i obrir el registre de les dues pràctiques.",
     "fitxers": [
       "Comenceu-aqui.html",
       "Registre-emplenable.pdf",
@@ -280,8 +280,8 @@
       "03-Casos/H/Revisat.html",
       "Inici.txt"
     ],
-    "bytes": 4756499,
-    "sha256": "bcdd5ca161fc1a868c8b02c52f7a94a0c00340a1d7f979e22c6251cab0d551ef"
+    "bytes": 4756923,
+    "sha256": "64d1e7a1078f6168b38283619fee5d95691c5e6fdaa59df4bb96af2bf72fbe79"
   },
   "M10": {
     "nom": "M10 - Materials de la sessió 4.14.zip",

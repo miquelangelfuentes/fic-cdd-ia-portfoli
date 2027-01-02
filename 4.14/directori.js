@@ -73,7 +73,7 @@ function showDirectory(initial, query, modules) {
       link('Guió i locució','./guions.html#'+m),link('Guió gràfic','./storyboards.html#'+m),
       link('Vídeo','./videos.html#'+m),link('Imatges','./imatges.html?m='+m),link('Icones Lucide','./icones.html?m='+m));
     get('series').replaceChildren(...x.icones.map(i=>link('D'+i,
-      'https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/seguiment/lucide/4.14/'+m+'/'+m+'-D'+i+'.svg')));
+      'https://github.com/miquelangelfuentes/fic-cdd-ia-portfoli/blob/main/seguiment/lucide/4.14/'+m+'/'+m+'-D'+(x.series?.[i]??i)+'.svg')));
   }
   search.oninput = () => {
     draw();

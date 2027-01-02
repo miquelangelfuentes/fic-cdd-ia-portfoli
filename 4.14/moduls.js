@@ -2,7 +2,7 @@ const modulsFIC = {
   "data": {
     "M1": {
       "titol": "Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals?",
-      "diapositives": 50,
+      "diapositives": 51,
       "presentacio": "https://docs.google.com/presentation/d/1lnxRvnzeEwPdQEXFLVh_j-yFpFXw_FH5RnpHhvdoEzQ/edit",
       "guia": "M1 - Guia docent 4.14 - Què és la intel·ligència artificial generativa i com es diferencia de les eines digitals convencionals?",
       "zip": "M1 - Materials de la sessió 4.14.zip",
@@ -23,44 +23,44 @@ const modulsFIC = {
         ],
         [
           18,
-          29,
-          "2. Models d’IA",
-          "D18-D29",
-          "#0F766E"
-        ],
-        [
           30,
-          33,
           "2. Models d’IA",
-          "D30-D33",
+          "D18-D30",
           "#0F766E"
         ],
         [
+          31,
           34,
-          37,
-          "3. Paradigmes de la IA",
-          "D34-D37",
-          "#3730A3"
+          "2. Models d’IA",
+          "D31-D34",
+          "#0F766E"
         ],
         [
+          35,
           38,
-          41,
           "3. Paradigmes de la IA",
-          "D38-D41",
+          "D35-D38",
           "#3730A3"
         ],
         [
+          39,
           42,
-          44,
+          "3. Paradigmes de la IA",
+          "D39-D42",
+          "#3730A3"
+        ],
+        [
+          43,
+          45,
           "4. Pràctiques del mòdul",
-          "D42-D44",
+          "D43-D45",
           "#222222"
         ],
         [
-          45,
-          45,
+          46,
+          46,
           "Tancament",
-          "D45",
+          "D46",
           "#222222"
         ]
       ],
@@ -85,6 +85,7 @@ const modulsFIC = {
         "p17",
         "p18",
         "p19",
+        "fic30_M1_20",
         "p20",
         "p21",
         "p22",
@@ -117,15 +118,15 @@ const modulsFIC = {
         "p41"
       ],
       "material": [
-        "D23-D28",
+        "D24-D29",
         "Sis fotografies per entrenar i provar el classificador."
       ],
       "n": 8,
       "icones": [
-        26,
-        47,
+        27,
         48,
-        49
+        49,
+        50
       ],
       "termes": [
         "intel·ligència artificial",
@@ -138,11 +139,17 @@ const modulsFIC = {
         "xarxa neuronal artificial",
         "aprenentatge profund",
         "model de llenguatge"
-      ]
+      ],
+      "series": {
+        "27": 26,
+        "48": 47,
+        "49": 48,
+        "50": 49
+      }
     },
     "M2A": {
       "titol": "Com es formulen indicacions útils per a les tasques docents?",
-      "diapositives": 46,
+      "diapositives": 45,
       "presentacio": "https://docs.google.com/presentation/d/1c4YvZZvzLbhYJ2hB1_FygebQZ97tI_5uL1aF8RYl0Z0/edit",
       "guia": "M2A - Guia docent 4.14 - Com es formulen indicacions útils per a les tasques docents?",
       "zip": "M2A - Materials de la sessió 4.14.zip",
@@ -184,23 +191,23 @@ const modulsFIC = {
         ],
         [
           31,
-          41,
+          40,
           "3. Disseny d’indicacions",
-          "D31-D41",
+          "D31-D40",
           "#2563EB"
         ],
         [
-          42,
-          44,
+          41,
+          43,
           "4. Pràctiques del mòdul",
-          "D42-D44",
+          "D41-D43",
           "#222222"
         ],
         [
+          44,
           45,
-          46,
           "Tancament",
-          "D45-D46",
+          "D44-D45",
           "#222222"
         ]
       ],
@@ -238,7 +245,6 @@ const modulsFIC = {
         "p28",
         "p29",
         "p30",
-        "p31",
         "p32",
         "p33",
         "p34",
@@ -253,7 +259,7 @@ const modulsFIC = {
         "p41"
       ],
       "material": [
-        "D28-D40 i D43",
+        "D28-D39 i D42",
         "M2A-Registre.pdf permet comparar les indicacions."
       ],
       "n": 4,
@@ -261,8 +267,8 @@ const modulsFIC = {
         8,
         14,
         17,
-        35,
-        38
+        34,
+        37
       ],
       "termes": [
         "indicació",
@@ -275,7 +281,14 @@ const modulsFIC = {
         "formulació d’indicacions per cadena de pensament",
         "segment textual",
         "segmentador"
-      ]
+      ],
+      "series": {
+        "8": 8,
+        "14": 14,
+        "17": 17,
+        "34": 35,
+        "37": 38
+      }
     },
     "M2B": {
       "titol": "Com es trien les funcions d’IA més adequades per a una tasca docent?",
@@ -409,11 +422,16 @@ const modulsFIC = {
         "immersió vectorial",
         "aprenentatge conjunt",
         "aprendibilitat"
-      ]
+      ],
+      "series": {
+        "8": 8,
+        "13": 13,
+        "24": 24
+      }
     },
     "M2C": {
       "titol": "Quins formats permeten interactuar amb la IA?",
-      "diapositives": 53,
+      "diapositives": 55,
       "presentacio": "https://docs.google.com/presentation/d/1hs4QZuJ_JM3_ob7Vz2FDTH7JNzPWDLCR-Yur8Yy8bFE/edit",
       "guia": "M2C - Guia docent 4.14 - Quins formats permeten interactuar amb la IA?",
       "zip": "M2C - Materials de la sessió 4.14.zip",
@@ -434,44 +452,44 @@ const modulsFIC = {
         ],
         [
           16,
-          22,
+          23,
           "2. Imatge com a entrada",
-          "D16-D22",
+          "D16-D23",
           "#0369A1"
         ],
         [
-          23,
-          33,
-          "3. Resultats visuals i sonors",
-          "D23-D33",
-          "#3730A3"
-        ],
-        [
+          24,
           34,
-          39,
-          "4. Recursos web interactius",
-          "D34-D39",
+          "3. Resultats visuals i sonors",
+          "D24-D34",
           "#3730A3"
         ],
         [
-          40,
-          46,
+          35,
+          41,
           "4. Recursos web interactius",
-          "D40-D46",
+          "D35-D41",
           "#3730A3"
         ],
         [
-          47,
-          50,
+          42,
+          48,
+          "4. Recursos web interactius",
+          "D42-D48",
+          "#3730A3"
+        ],
+        [
+          49,
+          52,
           "5. Pràctiques del mòdul",
-          "D47-D50",
+          "D49-D52",
           "#222222"
         ],
         [
-          51,
-          51,
+          53,
+          53,
           "Tancament",
-          "D51",
+          "D53",
           "#222222"
         ]
       ],
@@ -494,6 +512,7 @@ const modulsFIC = {
         "p13",
         "p14",
         "p15",
+        "fic30_M2C_18",
         "p16",
         "p17",
         "mcnew_17a",
@@ -515,6 +534,7 @@ const modulsFIC = {
         "p29",
         "mcnew_29a",
         "p30",
+        "fic30_M2C_39",
         "p31",
         "mcnew_31a",
         "mcnew_31b",
@@ -531,12 +551,12 @@ const modulsFIC = {
         "nova_Ori26_M2C"
       ],
       "material": [
-        "D36 i D39-D44",
+        "D37 i D40-D47",
         "Cicle-aigua.html, Volums.html i quatre captures de contrast."
       ],
       "n": 7,
       "icones": [
-        41
+        43
       ],
       "termes": [
         "reconeixement de la parla",
@@ -549,7 +569,10 @@ const modulsFIC = {
         "detecció d’objectes",
         "segmentació d’imatges",
         "model de difusió"
-      ]
+      ],
+      "series": {
+        "43": 41
+      }
     },
     "M3": {
       "titol": "Quines garanties de seguretat i privacitat calen abans d’utilitzar una eina d’IA al centre?",
@@ -711,7 +734,19 @@ const modulsFIC = {
         "computació multipart segura",
         "privacitat diferencial",
         "aprenentatge federat"
-      ]
+      ],
+      "series": {
+        "7": 7,
+        "12": 12,
+        "25": 25,
+        "26": 26,
+        "31": 31,
+        "35": 35,
+        "40": 40,
+        "46": 46,
+        "54": 54,
+        "66": 66
+      }
     },
     "M4A": {
       "titol": "Com es pot reduir la càrrega de treball amb IA sense delegar el criteri pedagògic?",
@@ -736,23 +771,23 @@ const modulsFIC = {
         ],
         [
           14,
-          19,
+          20,
           "1. La delegació cognitiva",
-          "D14-D19",
+          "D14-D20",
           "#6D28D9"
         ],
         [
-          20,
-          23,
+          21,
+          24,
           "2. Els interessos comercials",
-          "D20-D23",
+          "D21-D24",
           "#A21CAF"
         ],
         [
-          24,
+          25,
           26,
           "3. L’antropomorfització",
-          "D24-D26",
+          "D25-D26",
           "#BE185D"
         ],
         [
@@ -796,6 +831,7 @@ const modulsFIC = {
         "m4new_114",
         "m4new_115",
         "p10",
+        "fic30_M4A_18",
         "p15",
         "p16",
         "p22",
@@ -803,7 +839,6 @@ const modulsFIC = {
         "clau414_M4A_22",
         "p25",
         "p26",
-        "p27",
         "p35",
         "p33",
         "p34",
@@ -821,7 +856,7 @@ const modulsFIC = {
       "icones": [
         12,
         16,
-        21
+        22
       ],
       "termes": [
         "amplificació per IA",
@@ -834,11 +869,16 @@ const modulsFIC = {
         "espai d’estats",
         "aprenentatge per reforçament",
         "aprenentatge per reforçament amb retroacció humana"
-      ]
+      ],
+      "series": {
+        "12": 12,
+        "16": 16,
+        "22": 21
+      }
     },
     "M4B": {
       "titol": "Com es verifica la informació i es detecten biaixos en les respostes de la IA?",
-      "diapositives": 43,
+      "diapositives": 44,
       "presentacio": "https://docs.google.com/presentation/d/1UiexCmraN1Uv-UjbKFgPe6O5amdZZto9m2WgCzcLt9g/edit",
       "guia": "M4B - Guia docent 4.14 - Com es verifica la informació i es detecten biaixos en les respostes de la IA?",
       "zip": "M4B - Materials de la sessió 4.14.zip",
@@ -873,30 +913,30 @@ const modulsFIC = {
         ],
         [
           27,
-          29,
+          30,
           "2. Biaixos de la IA",
-          "D27-D29",
+          "D27-D30",
           "#581C87"
         ],
         [
-          30,
-          35,
+          31,
+          36,
           "3. Verificació de les respostes",
-          "D30-D35",
+          "D31-D36",
           "#9D174D"
         ],
         [
-          36,
-          38,
+          37,
+          39,
           "4. Pràctiques del mòdul",
-          "D36-D38",
+          "D37-D39",
           "#222222"
         ],
         [
-          39,
-          39,
+          40,
+          40,
           "Tancament",
-          "D39",
+          "D40",
           "#222222"
         ]
       ],
@@ -929,6 +969,7 @@ const modulsFIC = {
         "p31",
         "p25",
         "p26",
+        "fic30_M4B_28",
         "p27",
         "p28",
         "p29",
@@ -946,15 +987,15 @@ const modulsFIC = {
         "nova_Ori26_M4B"
       ],
       "material": [
-        "D27-D28",
+        "D27-D29",
         "El grup revisa una escena del pòdcast. Banc.html permet ampliar la làmina de reunions. Les dues sèries de Series.html són opcionals."
       ],
       "n": 6,
       "icones": [
         18,
-        32,
-        40,
-        43
+        33,
+        41,
+        44
       ],
       "termes": [
         "al·lucinació",
@@ -967,7 +1008,13 @@ const modulsFIC = {
         "decalatge de dades",
         "enverinament de dades",
         "equip vermell"
-      ]
+      ],
+      "series": {
+        "18": 18,
+        "33": 32,
+        "41": 40,
+        "44": 43
+      }
     },
     "M5": {
       "titol": "Com es poden crear i compartir materials amb IA de manera ètica, sostenible i respectuosa amb els drets d’autoria?",
@@ -1103,11 +1150,17 @@ const modulsFIC = {
         "compressió de models",
         "quantització de models",
         "destil·lació de coneixements"
-      ]
+      ],
+      "series": {
+        "7": 7,
+        "17": 17,
+        "18": 18,
+        "36": 36
+      }
     },
     "M6": {
       "titol": "Com es poden cocrear amb IA recursos adequats als objectius d’aprenentatge?",
-      "diapositives": 45,
+      "diapositives": 44,
       "presentacio": "https://docs.google.com/presentation/d/196L6JMRtP0uANf9BjyVE9zRaoZcoqyDjs2DzAhDv9D4/edit",
       "guia": "M6 - Guia docent 4.14 - Com es poden cocrear amb IA recursos adequats als objectius d’aprenentatge?",
       "zip": "M6 - Materials de la sessió 4.14.zip",
@@ -1142,30 +1195,30 @@ const modulsFIC = {
         ],
         [
           26,
+          32,
+          "3. Cocreació i decisions pedagògiques",
+          "D26-D32",
+          "#BE123C"
+        ],
+        [
           33,
+          37,
           "3. Cocreació i decisions pedagògiques",
-          "D26-D33",
+          "D33-D37",
           "#BE123C"
         ],
         [
-          34,
           38,
-          "3. Cocreació i decisions pedagògiques",
-          "D34-D38",
-          "#BE123C"
-        ],
-        [
-          39,
-          41,
+          40,
           "4. Pràctiques del mòdul",
-          "D39-D41",
+          "D38-D40",
           "#222222"
         ],
         [
-          42,
-          42,
+          41,
+          41,
           "Tancament",
-          "D42",
+          "D41",
           "#222222"
         ]
       ],
@@ -1199,7 +1252,6 @@ const modulsFIC = {
         "p28",
         "p29",
         "p13",
-        "p32",
         "p33",
         "p34",
         "p36",
@@ -1217,17 +1269,17 @@ const modulsFIC = {
         "nova_Ori26_M6"
       ],
       "material": [
-        "D6 i D37",
+        "D6 i D36",
         "Votacio.html recull l’autoavaluació de quatre capacitats."
       ],
       "n": 2,
       "icones": [
         13,
         14,
+        30,
         31,
-        32,
-        35,
-        37
+        34,
+        36
       ],
       "termes": [
         "assistent d’intel·ligència artificial",
@@ -1240,7 +1292,15 @@ const modulsFIC = {
         "generació augmentada per recuperació",
         "aprenentatge per transferència",
         "aprenentatge autosupervisat"
-      ]
+      ],
+      "series": {
+        "13": 13,
+        "14": 14,
+        "30": 31,
+        "31": 32,
+        "34": 35,
+        "36": 37
+      }
     },
     "M7": {
       "titol": "Com es pot personalitzar l’aprenentatge i crear recursos accessibles amb IA?",
@@ -1373,11 +1433,19 @@ const modulsFIC = {
         "aprenentatge per demostració",
         "reducció de soroll",
         "segmentació"
-      ]
+      ],
+      "series": {
+        "6": 6,
+        "13": 13,
+        "17": 17,
+        "19": 19,
+        "26": 26,
+        "38": 38
+      }
     },
     "M8": {
       "titol": "Com es poden dissenyar instruments d'avaluació amb suport d'IA?",
-      "diapositives": 64,
+      "diapositives": 65,
       "presentacio": "https://docs.google.com/presentation/d/13brG-zx1qiLz-GpyUF6eHQfSPAv99KMkgSEI17diIZQ/edit",
       "guia": "M8 - Guia docent 4.14 - Com es poden dissenyar instruments d'avaluació amb suport d'IA?",
       "zip": "M8 - Materials de la sessió 4.14.zip",
@@ -1412,30 +1480,30 @@ const modulsFIC = {
         ],
         [
           27,
-          30,
+          31,
           "2. Evidències d’aprenentatge i autoria",
-          "D27-D30",
+          "D27-D31",
           "#991B1B"
         ],
         [
-          31,
-          39,
+          32,
+          40,
           "3. Usos permesos de la IA",
-          "D31-D39",
+          "D32-D40",
           "#B45309"
         ],
         [
-          40,
-          42,
+          41,
+          43,
           "4. Pràctiques del mòdul",
-          "D40-D42",
+          "D41-D43",
           "#222222"
         ],
         [
-          43,
-          43,
+          44,
+          44,
           "Tancament",
-          "D43",
+          "D44",
           "#222222"
         ]
       ],
@@ -1467,6 +1535,7 @@ const modulsFIC = {
         "m8rev_private",
         "m8rev_detect",
         "p43",
+        "fic30_M8_27",
         "p45",
         "p23",
         "p46",
@@ -1515,7 +1584,7 @@ const modulsFIC = {
         10,
         17,
         25,
-        46
+        47
       ],
       "termes": [
         "patró",
@@ -1528,7 +1597,14 @@ const modulsFIC = {
         "sistema expert transparent",
         "verificació de models",
         "optimització"
-      ]
+      ],
+      "series": {
+        "6": 6,
+        "10": 10,
+        "17": 17,
+        "25": 25,
+        "47": 46
+      }
     },
     "M9A": {
       "titol": "Com es pot utilitzar la IA per gestionar la informació docent sense perdre criteri professional?",
@@ -1681,11 +1757,24 @@ const modulsFIC = {
         "dades enllaçades",
         "magatzem de dades",
         "dades obertes"
-      ]
+      ],
+      "series": {
+        "6": 6,
+        "20": 20,
+        "23": 23,
+        "25": 25,
+        "31": 31,
+        "39": 39,
+        "40": 40,
+        "47": 47,
+        "49": 49,
+        "50": 50,
+        "51": 51
+      }
     },
     "M9B": {
       "titol": "Com es valoren els riscos i els límits dels agents d’IA en la gestió docent?",
-      "diapositives": 53,
+      "diapositives": 54,
       "presentacio": "https://docs.google.com/presentation/d/1cXTMUvGUrR5aGwSrvdUlAJKc0k0JUIhgQaWSzV1SRtM/edit",
       "guia": "M9B - Guia docent 4.14 - Com es valoren els riscos i els límits dels agents d’IA en la gestió docent?",
       "zip": "M9B - Materials de la sessió 4.14.zip",
@@ -1713,37 +1802,37 @@ const modulsFIC = {
         ],
         [
           24,
-          29,
+          30,
           "2. Funcionament dels agents",
-          "D24-D29",
+          "D24-D30",
           "#1D4ED8"
         ],
         [
-          30,
-          35,
-          "3. Control de les operacions",
-          "D30-D35",
-          "#0E7490"
-        ],
-        [
+          31,
           36,
-          41,
           "3. Control de les operacions",
-          "D36-D41",
+          "D31-D36",
           "#0E7490"
         ],
         [
+          37,
           42,
-          44,
+          "3. Control de les operacions",
+          "D37-D42",
+          "#0E7490"
+        ],
+        [
+          43,
+          45,
           "4. Pràctiques del mòdul",
-          "D42-D44",
+          "D43-D45",
           "#222222"
         ],
         [
-          45,
-          45,
+          46,
+          46,
           "Tancament",
-          "D45",
+          "D46",
           "#222222"
         ]
       ],
@@ -1776,6 +1865,7 @@ const modulsFIC = {
         "p24",
         "p25",
         "p26",
+        "fic30_M9B_28",
         "p27",
         "p28",
         "p29",
@@ -1803,16 +1893,16 @@ const modulsFIC = {
         "p43"
       ],
       "material": [
-        "D28, D36 i D46-D53",
-        "Comenceu-aqui.html permet accedir al recompte, al registre i als vuit casos."
+        "D25-D30, D33-D37, D44-D45 i D47-D54",
+        "Comenceu-aqui.html permet revisar els recomptes, triar un cas i obrir el registre de les dues pràctiques."
       ],
       "n": 100,
       "icones": [
         6,
         13,
         25,
-        37,
-        40
+        38,
+        41
       ],
       "termes": [
         "agent",
@@ -1825,7 +1915,14 @@ const modulsFIC = {
         "sistema multiagent",
         "orquestració",
         "orquestrador"
-      ]
+      ],
+      "series": {
+        "6": 6,
+        "13": 13,
+        "25": 25,
+        "38": 37,
+        "41": 40
+      }
     },
     "M10": {
       "titol": "Com pot la IA contribuir al desenvolupament continu de la competència digital docent?",
@@ -1974,7 +2071,16 @@ const modulsFIC = {
         "marató de dades",
         "especialista en ciència de dades",
         "enginyer d’indicacions o enginyera d’indicacions"
-      ]
+      ],
+      "series": {
+        "7": 7,
+        "18": 18,
+        "27": 27,
+        "29": 29,
+        "30": 30,
+        "34": 34,
+        "45": 45
+      }
     },
     "M11": {
       "titol": "Com es poden establir criteris d'ús de la IA al centre educatiu per garantir la transparència i la responsabilitat de docents i alumnat?",
@@ -1992,23 +2098,23 @@ const modulsFIC = {
         ],
         [
           8,
-          18,
+          19,
           "1. Ètica i responsabilitat humana",
-          "D8-D18",
+          "D8-D19",
           "#6D28D9"
         ],
         [
-          19,
-          28,
+          20,
+          29,
           "2. Transparència en l’ús de la IA",
-          "D19-D28",
+          "D20-D29",
           "#48675F"
         ],
         [
-          29,
+          30,
           32,
           "2. Transparència en l’ús de la IA",
-          "D29-D32",
+          "D30-D32",
           "#48675F"
         ],
         [
@@ -2061,6 +2167,7 @@ const modulsFIC = {
         "p10",
         "p11",
         "p12",
+        "fic30_M11_13",
         "p13",
         "p14",
         "p19",
@@ -2076,7 +2183,6 @@ const modulsFIC = {
         "p33",
         "p34",
         "p35",
-        "p36",
         "p37",
         "p38",
         "p39",
@@ -2130,9 +2236,9 @@ const modulsFIC = {
       "n": 4,
       "icones": [
         7,
-        20,
-        22,
-        26,
+        21,
+        23,
+        27,
         35,
         42,
         43,
@@ -2154,7 +2260,21 @@ const modulsFIC = {
         "llac de dades",
         "pantà de dades"
       ],
-      "fitxa": "M11 - Fitxes de diagnosi i de formulació dels criteris de centre 4.14"
+      "fitxa": "M11 - Fitxes de diagnosi i de formulació dels criteris de centre 4.14",
+      "series": {
+        "7": 7,
+        "21": 20,
+        "23": 22,
+        "27": 26,
+        "35": 35,
+        "42": 42,
+        "43": 43,
+        "46": 46,
+        "56": 56,
+        "63": 63,
+        "66": 66,
+        "68": 68
+      }
     }
   },
   "files": {

@@ -43,6 +43,13 @@
   menu.addEventListener('focusout', e => {
     if (e.relatedTarget && !menu.contains(e.relatedTarget)) menu.open = false;
   });
+  const block = Array.from(nav.querySelectorAll('.fic-map strong')).find(e=>e.textContent==='Presentacions');
+  if(block&&!block.parentElement.querySelector('[data-path="presentacions.html"]')){
+    const gallery=document.createElement('a');
+    gallery.dataset.path='presentacions.html';
+    gallery.textContent='Galeries de diapositives';
+    block.after(gallery);
+  }
   const links = [...nav.querySelectorAll('[data-path]'),end.lastChild];
   function update() {
     const hash = location.hash.slice(1).split('?')[0];

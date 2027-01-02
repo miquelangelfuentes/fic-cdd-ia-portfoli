@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="168" viewBox="0 0 790 168" fill="none" stroke="#065F46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><title>M9B D6</title><g transform="translate(24 18) scale(2)"><path d="M12 21v-6" />
+  <path d="M12 9V3" />
+  <path d="M3 15h18" />
+  <path d="M3 9h18" />
+  <rect width="18" height="18" x="3" y="3" rx="2" /></g><text x="96" y="50" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="600" stroke="none" fill="#222222">Modificar les dades</text><g transform="translate(24 102) scale(2)"><path d="M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.5C2 7 4 5 6.5 5H18c2.2 0 4 1.8 4 4v8Z"/><polyline points="15,9 18,9 18,11"/><path d="M6.5 5C9 5 11 7 11 9.5V17a2 2 0 0 1-2 2"/><line x1="6" x2="7" y1="10" y2="10"/></g><text x="96" y="134" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="600" stroke="none" fill="#222222">Rebre una proposta</text></svg>

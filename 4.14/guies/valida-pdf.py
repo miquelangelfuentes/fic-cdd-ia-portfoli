@@ -2,7 +2,7 @@
 """Comprova la paginació de les guies docents 4.14 en PDF amb text extraïble.
 
 L'eina busca pàgines sense text, desbordaments i possibles files partides.
-Comprova que els 8 segments cobreixin rangs consecutius, que el cos de cada
+Comprova que els 8 segments (9 al M11) cobreixin rangs consecutius, que el cos de cada
 segment ocupi de 7 a 9 línies i que la sessió sumi 120 minuts.
 
 Instal·leu la dependència amb Python 3.10 o posterior.
@@ -137,8 +137,9 @@ def comprova(ruta):
                 pagines.append(llegeix_pagina(pagina, i + 1, avisos))
     segments = revisa_taula(pagines, avisos)
     minuts = sum(s["minuts"] for s in segments)
-    if len(segments) != 8:
-        avisos.append(f"Calen 8 segments. El recompte actual és de {len(segments)}.")
+    previstos = 9 if pagines and pagines[0] and re.match(r"Mòdul 11\b", pagines[0][0]) else 8
+    if len(segments) != previstos:
+        avisos.append(f"Calen {previstos} segments. El recompte actual és de {len(segments)}.")
     if minuts != 120:
         avisos.append(f"La sessió ha de sumar 120 minuts. La durada calculada és de {minuts} min.")
     return {"fitxer": ruta.name, "pagines": len(pagines), "segments": segments,

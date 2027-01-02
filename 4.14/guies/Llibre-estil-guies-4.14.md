@@ -67,6 +67,12 @@ Al M2C, la tercera pràctica inclou la creació d’un fitxer HTML i proves de f
 
 ## 4. Sessió guiada (2 hores)
 
+### Com s’incorporen les indicacions de la presentació
+
+Les 15 presentacions de la versió 4.14 han de quedar sense notes d’orador. La guia recull les orientacions per conduir la sessió. A la primera menció del ZIP, enllaceu el paquet del mòdul. Expliqueu què cal repartir i quins materials s’han de reservar per al retorn. Si hi ha alternatives, distingiu-les de l’activitat prevista.
+
+Comproveu el número de cada diapositiva a la presentació vigent. Al desenvolupament, indiqueu quan s’obre el recurs i com es contrasten els resultats. A les pràctiques, preciseu la pàgina de la plantilla i conserveu les indicacions que cal copiar. Integreu una sola vegada la informació repetida. Abans de buidar les notes, verifiqueu que es mantenen els enllaços i que no es perd cap condició de la prova.
+
 ### Preparació per a les persones formadores
 
 És obligatori situar la finalitat abans de demanar un material. Escriviu la preparació de manera que s’entengui si s’obre la guia directament en aquest punt. Identifiqueu primer què es vol observar o comprovar. Introduïu després l’objecte concret i expliqueu per a què es necessita, què cal tenir a punt i quines condicions d’ús s’han de respectar. Esmentar el nom d’un recurs a la llista de materials no substitueix aquesta explicació.
@@ -102,6 +108,8 @@ Conserveu els títols i les opcions de la presentació. Identifiqueu què ha de 
 Conserveu l’ordre, la grafia, la definició i l’enllaç del TERMCAT de cada terme. Manteniu quatre columnes amb el terme, la sigla, l’àmbit i la definició. Deixeu la sigla en blanc si no n’hi ha. Cada terme té una guia de referència. Quan un altre mòdul el necessiti, recupereu-ne l’aplicació al nou cas sense duplicar-ne la fitxa.
 
 ## Coherència lingüística i visual
+
+Escriviu **l’equip autor** per identificar qui elabora un material i justifica les decisions sobre les aportacions de la IA. Escriviu **drets d’autoria** quan parleu dels drets sobre una obra. Si el cas tracta d’un article o d’un escrit individual, identifiqueu el text o la persona que l’ha escrit. Mantingueu les citacions i les atribucions originals.
 
 Abans de donar una guia per tancada, contrasteu el document natiu amb el patró de la versió. Executeu `node valida-guies-414.mjs M1 document.json` des de la carpeta de la guia, amb el codi corresponent i el JSON complet de Google Docs. La comprovació de només lectura utilitza `Patro-guies-4.14.json`. Completeu-la amb una lectura independent dels antecedents i la revisió del PDF exportat, especialment els salts de pàgina i les línies de cada segment.
 

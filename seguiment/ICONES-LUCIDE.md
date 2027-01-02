@@ -1,6 +1,6 @@
 # Inventari d’icones Lucide de la versió 4.14
 
-Les 15 presentacions contenen **591 icones de contingut diferents en 195 diapositives**. Cada icona de contingut apareix una sola vegada. El [registre en CSV](ICONES-LUCIDE.csv) recull el rètol, el text alternatiu, el color i la posició de cada icona a la diapositiva.
+Les 15 presentacions contenen **593 icones de contingut diferents en 196 diapositives**. Cada icona de contingut apareix una sola vegada. El [registre en CSV](ICONES-LUCIDE.csv) recull el rètol, el text alternatiu, el color i la posició de cada icona a la diapositiva.
 
 [Obre la galeria de Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html)
 
@@ -11,6 +11,8 @@ L’[apartat 25 del llibre d’estil](../llibre_d_estil_formacio_modular_cdd_ia_
 Abans d’incorporar una icona, comproveu si el nom o el dibuix ja apareix a l’inventari o al [registre d’icones retirades](ICONES-LUCIDE-RETIRADES.csv). Un canvi de color, mida o orientació no converteix el dibuix en una altra icona. Comproveu també les formes agrupades a la presentació.
 
 ## Què ha canviat
+
+La setena revisió ha afegit dues icones al M4B D27 per distingir amb quina freqüència apareix cada perfil i quin paper se li atribueix.
 
 La sisena revisió ha afegit tres icones al M9A D19 per distingir les etapes educatives.
 
@@ -98,6 +100,7 @@ Cada fila enllaça amb la diapositiva i amb una làmina que presenta les icones 
 | [M4B D18](https://docs.google.com/presentation/d/1UiexCmraN1Uv-UjbKFgPe6O5amdZZto9m2WgCzcLt9g/edit#slide=id.p17) | [Veure la sèrie](lucide/4.14/M4B/M4B-D18.svg) | [message-square-dot](lucide/4.14/M4B/M4B-D18-message-square-dot.svg), [book-marked](lucide/4.14/M4B/M4B-D18-book-marked.svg) | #A21CAF |
 | [M4B D21](https://docs.google.com/presentation/d/1UiexCmraN1Uv-UjbKFgPe6O5amdZZto9m2WgCzcLt9g/edit#slide=id.p20) | [Veure la sèrie](lucide/4.14/M4B/M4B-D21.svg) | [chart-column-decreasing](lucide/4.14/M4B/M4B-D21-chart-column-decreasing.svg), [database-backup](lucide/4.14/M4B/M4B-D21-database-backup.svg), [cog](lucide/4.14/M4B/M4B-D21-cog.svg) | #7E22CE |
 | [M4B D26](https://docs.google.com/presentation/d/1UiexCmraN1Uv-UjbKFgPe6O5amdZZto9m2WgCzcLt9g/edit#slide=id.p31) | [Veure la sèrie](lucide/4.14/M4B/M4B-D026.svg) | [sticker](lucide/4.14/M4B/M4B-D026-sticker.svg), [vector-square](lucide/4.14/M4B/M4B-D026-vector-square.svg), [layout-dashboard](lucide/4.14/M4B/M4B-D026-layout-dashboard.svg) | #581C87 |
+| [M4B D27](https://docs.google.com/presentation/d/1UiexCmraN1Uv-UjbKFgPe6O5amdZZto9m2WgCzcLt9g/edit#slide=id.p25) | [Veure la sèrie](lucide/4.14/M4B/M4B-D27.svg) | [tally-5](lucide/4.14/M4B/M4B-D27-tally-5.svg), [drama](lucide/4.14/M4B/M4B-D27-drama.svg) | #581C87 |
 | [M4B D33](https://docs.google.com/presentation/d/1UiexCmraN1Uv-UjbKFgPe6O5amdZZto9m2WgCzcLt9g/edit#slide=id.p30) | [Veure la sèrie](lucide/4.14/M4B/M4B-D32.svg) | [text-initial](lucide/4.14/M4B/M4B-D32-text-initial.svg), [map-pin-check](lucide/4.14/M4B/M4B-D32-map-pin-check.svg), [text-quote](lucide/4.14/M4B/M4B-D32-text-quote.svg), [git-compare-arrows](lucide/4.14/M4B/M4B-D32-git-compare-arrows.svg), [circle-check-big](lucide/4.14/M4B/M4B-D32-circle-check-big.svg) | #9D174D |
 | [M4B D41](https://docs.google.com/presentation/d/1UiexCmraN1Uv-UjbKFgPe6O5amdZZto9m2WgCzcLt9g/edit#slide=id.p32) | [Veure la sèrie](lucide/4.14/M4B/M4B-D40.svg) | [file-up](lucide/4.14/M4B/M4B-D40-file-up.svg), [clipboard-copy](lucide/4.14/M4B/M4B-D40-clipboard-copy.svg), [share-2](lucide/4.14/M4B/M4B-D40-share-2.svg) | #9D174D |
 | [M4B D44](https://docs.google.com/presentation/d/1UiexCmraN1Uv-UjbKFgPe6O5amdZZto9m2WgCzcLt9g/edit#slide=id.nova_Ori26_M4B) | [Veure la sèrie](lucide/4.14/M4B/M4B-D43.svg) | [book-dashed](lucide/4.14/M4B/M4B-D43-book-dashed.svg), [file-warning](lucide/4.14/M4B/M4B-D43-file-warning.svg), [file-sliders](lucide/4.14/M4B/M4B-D43-file-sliders.svg) | #9D174D |

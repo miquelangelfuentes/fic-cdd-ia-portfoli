@@ -1,6 +1,6 @@
 # Llibre d'estil detallat: Formació modular CDD-IA
 
-**Versió 4.14 del 31 de desembre de 2026**
+**Versió 4.14 actualitzada el 2 de gener de 2027**
 
 L’[apartat 25](#25-icones-de-contingut-i-numeració) estableix quines icones de contingut es poden utilitzar. L’[auditoria de Lucide](seguiment/ICONES-LUCIDE.md) identifica les que ja apareixen a les 15 presentacions. Podeu consultar la [versió 4.13 del llibre d’estil](llibre_d_estil_formacio_modular_cdd_ia_v4_13.md).
 
@@ -12,6 +12,7 @@ En la redacció pròpia, escriviu "utilitzar" o "fer servir" i manteniu aquest c
 
 Aquests acords prevalen sobre les instruccions de les edicions anteriors quan hi ha diferències.
 
+- Apliqueu l’[apartat 30](#30-com-es-presenta-la-idea-principal-de-cada-explicació) a les explicacions, els exemples, les comparacions i els tancaments. En les activitats de descoberta, preserveu el moment en què el grup pren una decisió abans de conèixer la resposta.
 - Redacteu els títols de contingut com a explicacions breus. Reserveu les preguntes per als casos en què el grup hagi d’observar, contrastar o justificar una decisió. Manteniu literals els títols oficials de les portades.
 - Expliciteu amb un verb la relació entre idees. Eviteu les estructures nominals bimembres. Presenteu el context la primera vegada que esmenteu un cas, també als textos alternatius. Feu servir cometes rectes dobles i guionets curts. El punt volat es conserva a la ela geminada.
 - Identifiqueu el problema didàctic de cada diapositiva abans de dibuixar. Dissenyeu cada il·lustració individualment, sense generar sèries a partir de plantilles. Reviseu les propostes SVG i traslladeu els elements aprovats a formes natives editables. Manteniu "Per saber-ne més" en horitzontal.
@@ -1504,3 +1505,40 @@ Per als 15 vídeos amb locució, apliqueu el [llibre d’estil dels vídeos](4.1
 Feu servir tota la imatge de 16:9. Al visor, els subtítols apareixen sota el llenç i es poden amagar sense alterar la composició. Quan acaba l’últim subtítol, el logotip del Departament d’Educació i Formació Professional apareix amb una fosa d’1,4 s i es manté centrat sobre blanc fins al final. El llibre específic recull els temps dels quinze mòduls.
 
 Consulteu l’[auditoria d’imatges](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/imatges-videos.html) i l’[auditoria d’icones Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones-videos.html) abans de triar recursos per als vídeos. Cada imatge i cada icona només es poden utilitzar una vegada en tota la sèrie. Els vídeos no admeten estrelles ni espurnes en cap mòdul. Aquesta prohibició també inclou `user-star` al vídeo del M9A. El logotip institucional es manté al tancament de tots els vídeos.
+
+## 30. Com es presenta la idea principal de cada explicació
+
+Abans de redactar o il·lustrar una diapositiva, concreteu què ha d’entendre, observar o decidir el docent. Llegiu també la diapositiva anterior i la següent. Al final del bloc, el docent ha de poder explicar què faria en una altra situació i amb quin criteri.
+
+### 30.1. Com s’articula l’explicació
+
+1. **Obriu l’explicació amb la idea principal.** Situeu el concepte, el fenomen o la decisió que cal entendre. Si el grup ha de descobrir una diferència, presenteu primer la pregunta i les evidències. Reserveu la interpretació per a la posada en comú.
+2. **Reduïu el relat al context necessari.** A la primera menció d’un cas, identifiqueu la situació i la qüestió que s’hi examina. Eviteu encadenar històries fictícies. Conserveu qui actua, les dades i les circumstàncies que condicionen la decisió. Si canviar el nom del personatge o el lloc no afecta el raonament, valoreu si cal esmentar-los.
+3. **Concreteu què permet comprovar cada exemple.** Identifiqueu la diferència que fa visible, l’error que permet detectar o la decisió que ajuda a justificar. Mantingueu dos casos si permeten contrastar condicions o posar a prova una conclusió. Si el segon repeteix el primer, reviseu què aporta.
+4. **Feu que els títols orientin la lectura.** Llegiu seguits els títols del bloc. Comproveu si s’entén com avança l’explicació i si el primer paràgraf de cada diapositiva hi afegeix informació. Conserveu les preguntes que guien una observació o una decisió, les que permeten comparar casos i els títols oficials de portada. Mantingueu sense títol les idees clau que s’entenen soles.
+5. **Distingiu l’encàrrec del resultat.** Indiqueu què s’ha demanat, què s’ha observat i què queda per verificar. En un avís a les famílies, la IA ha canviat les 17 h per les 16 h. La nova indicació demana conservar el termini. Per saber si l’ha respectat, cal llegir la nova resposta i comparar-la amb l’original.
+6. **Tanqueu amb un criteri que es pugui aplicar en una altra situació.** Llegiu la idea clau fora del bloc. Retireu els noms, les xifres circumstancials i les referències que obliguen a recordar el cas. Preserveu l’abast de l’afirmació, el grau de certesa, la persona responsable i les condicions que poden canviar la decisió. En l’exemple de l’avís, el docent pot aplicar aquest criteri a qualsevol text reformulat amb IA. Abans de difondre’l, cal contrastar amb l’original les dades que s’havien de conservar. Mantingueu la vinculació amb les Orientacions de l’apartat 28.
+
+### 30.2. Com es guia l’observació
+
+7. **Decidiu què ha de destacar.** Doneu prioritat visual a la idea, la pregunta o l’acció principal. A les diapositives amb fotografia, reserveu com a màxim una icona de contingut per a aquest èmfasi. Si diverses opcions tenen el mateix pes, eviteu destacar-ne una arbitràriament. Respecteu les icones funcionals i els apartats comuns protegits.
+8. **Destaqueu les evidències.** Marqueu les paraules, les xifres o els fragments que permeten comprovar l’explicació. En una comparació, destaqueu les dues dades alhora amb el mateix tractament. Si localitzar-les forma part de la tasca, espereu fins al retorn. Assegureu que la posició, el text i la descripció accessible permeten seguir el contrast sense distingir els colors.
+9. **Dibuixeu els detalls que expliquen el fenomen.** Comproveu les escales, les graduacions, els recomptes, les proporcions i les posicions que intervenen en la interpretació. Verifiqueu que coincideixen amb les dades escrites. Si la discrepància és deliberada, conserveu-la i expliqueu a la guia com treballar-la sense anticipar la resposta.
+10. **Mantingueu estables les referències visuals.** En comparar dues versions successives, conserveu la posició, l’escala, l’ordre i els rètols dels elements comuns. Alineeu els fragments que canvien. Reviseu les dues diapositives seguides a mida de projecció i en miniatura.
+
+### 30.3. Com es revisa la seqüència amb la guia docent
+
+Fusioneu dues diapositives si responen a la mateixa qüestió i es poden llegir juntes sense reduir la lletra ni perdre una evidència. Mantingueu-les separades si el grup ha de prendre una decisió abans de veure el resultat, si canvia qui intervé o si una activitat és optativa. Afegiu una diapositiva si falta una observació, una decisió o un retorn que requereix un moment propi. Comproveu primer si es pot resoldre el problema reordenant el contingut existent.
+
+Abans de canviar la seqüència, anoteu els identificadors natius i el tram de la guia. Després de qualsevol canvi aprovat, reviseu la preparació, les consignes, els materials, els rangs, els temps de la guia, l’índex, els enllaços i les referències creuades. Conserveu les citacions i els exemples que cal copiar. Verifiqueu el text visible i l’accessible en paral·lel, incloses les formes agrupades. Contrasteu la versió nativa amb l’exportació.
+
+### 30.4. Comprovació final
+
+- [ ] Es pot explicar en una frase què aporta cada diapositiva?
+- [ ] Els títols permeten seguir el raonament del bloc?
+- [ ] Cada exemple ajuda a observar o comprovar alguna cosa concreta?
+- [ ] Es pot retirar algun detall del relat sense perdre informació rellevant?
+- [ ] La il·lustració permet identificar les evidències i seguir els canvis?
+- [ ] Queda clar què s’ha comprovat i què encara cal verificar?
+- [ ] La idea clau continua sent útil si es canvia l’exemple?
+- [ ] La guia permet conduir l’activitat en el mateix ordre en què el grup veu les evidències i en discuteix el resultat?

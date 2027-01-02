@@ -556,6 +556,8 @@ const modulsFIC = {
       ],
       "n": 7,
       "icones": [
+        41,
+        42,
         43
       ],
       "termes": [
@@ -571,7 +573,9 @@ const modulsFIC = {
         "model de difusió"
       ],
       "series": {
-        "43": 41
+        "43": 41,
+        "41": "041",
+        "42": 42
       }
     },
     "M3": {
@@ -713,6 +717,7 @@ const modulsFIC = {
       "n": 6,
       "icones": [
         7,
+        8,
         12,
         25,
         26,
@@ -745,7 +750,8 @@ const modulsFIC = {
         "40": 40,
         "46": 46,
         "54": 54,
-        "66": 66
+        "66": 66,
+        "8": 8
       }
     },
     "M4A": {
@@ -993,6 +999,7 @@ const modulsFIC = {
       "n": 6,
       "icones": [
         18,
+        21,
         33,
         41,
         44
@@ -1013,12 +1020,13 @@ const modulsFIC = {
         "18": 18,
         "33": 32,
         "41": 40,
-        "44": 43
+        "44": 43,
+        "21": 21
       }
     },
     "M5": {
       "titol": "Com es poden crear i compartir materials amb IA de manera ètica, sostenible i respectuosa amb els drets d’autoria?",
-      "diapositives": 46,
+      "diapositives": 47,
       "presentacio": "https://docs.google.com/presentation/d/1f7aLmDePKo2BrgsjUdCGiSA0hfgDEQhZvETwRXZS-hg/edit",
       "guia": "M5 - Guia docent 4.14 - Com es poden crear i compartir materials amb IA de manera ètica, sostenible i respectuosa amb els drets d’autoria?",
       "zip": "M5 - Materials de la sessió 4.14.zip",
@@ -1032,51 +1040,51 @@ const modulsFIC = {
         ],
         [
           8,
-          14,
-          "1. Impacte ambiental de la IA",
-          "D8-D14",
-          "#C026D3"
-        ],
-        [
           15,
-          20,
           "1. Impacte ambiental de la IA",
-          "D15-D20",
+          "D8-D15",
           "#C026D3"
         ],
         [
+          16,
           21,
-          25,
+          "1. Impacte ambiental de la IA",
+          "D16-D21",
+          "#C026D3"
+        ],
+        [
+          22,
+          26,
           "2. Implicacions socials de la IA",
-          "D21-D25",
+          "D22-D26",
           "#6D28D9"
         ],
         [
-          26,
-          33,
-          "3. Drets d’autoria",
-          "D26-D33",
-          "#881337"
-        ],
-        [
+          27,
           34,
-          39,
           "3. Drets d’autoria",
-          "D34-D39",
+          "D27-D34",
           "#881337"
         ],
         [
+          35,
           40,
-          42,
+          "3. Drets d’autoria",
+          "D35-D40",
+          "#881337"
+        ],
+        [
+          41,
+          43,
           "4. Pràctiques del mòdul",
-          "D40-D42",
+          "D41-D43",
           "#222222"
         ],
         [
-          43,
           44,
+          45,
           "Tancament",
-          "D43-D44",
+          "D44-D45",
           "#222222"
         ]
       ],
@@ -1090,6 +1098,7 @@ const modulsFIC = {
         "m5new_5b",
         "p6",
         "p7",
+        "fic31_M5_10",
         "p8",
         "p9",
         "p10",
@@ -1129,15 +1138,18 @@ const modulsFIC = {
         "p34"
       ],
       "material": [
-        "D6, D17-D19, D32-D38 i D41-D43",
+        "D6, D18-D20, D33-D39 i D42-D44",
         "El ZIP reuneix el formulari de votació, el dossier, els exemples per revisar els crèdits i les fitxes."
       ],
       "n": 7,
       "icones": [
         7,
-        17,
+        16,
         18,
-        36
+        19,
+        25,
+        37,
+        46
       ],
       "termes": [
         "centre de dades",
@@ -1153,9 +1165,12 @@ const modulsFIC = {
       ],
       "series": {
         "7": 7,
-        "17": 17,
-        "18": 18,
-        "36": 36
+        "18": 17,
+        "19": 18,
+        "37": 36,
+        "16": 16,
+        "25": 25,
+        "46": 46
       }
     },
     "M6": {
@@ -1279,7 +1294,8 @@ const modulsFIC = {
         30,
         31,
         34,
-        36
+        36,
+        42
       ],
       "termes": [
         "assistent d’intel·ligència artificial",
@@ -1299,7 +1315,8 @@ const modulsFIC = {
         "30": 31,
         "31": 32,
         "34": 35,
-        "36": 37
+        "36": 37,
+        "42": 42
       }
     },
     "M7": {
@@ -1735,6 +1752,7 @@ const modulsFIC = {
       "n": 2,
       "icones": [
         6,
+        18,
         20,
         23,
         25,
@@ -1769,7 +1787,8 @@ const modulsFIC = {
         "47": 47,
         "49": 49,
         "50": 50,
-        "51": 51
+        "51": 51,
+        "18": 18
       }
     },
     "M9B": {
@@ -1899,8 +1918,13 @@ const modulsFIC = {
       "n": 100,
       "icones": [
         6,
+        7,
+        12,
         13,
+        21,
         25,
+        26,
+        27,
         38,
         41
       ],
@@ -1921,7 +1945,12 @@ const modulsFIC = {
         "13": 13,
         "25": 25,
         "38": 37,
-        "41": 40
+        "41": 40,
+        "7": 7,
+        "12": 12,
+        "21": 21,
+        "26": 26,
+        "27": 27
       }
     },
     "M10": {
@@ -2048,15 +2077,17 @@ const modulsFIC = {
       ],
       "material": [
         "D13, D39 i D48-D49",
-        "La matriu i l’itinerari són opcionals. El dossier inclou exemples ficticis. Per decidir què es pot aplicar a l’aula cal partir d’un estudi contrastat."
+        "La matriu i l’itinerari són opcionals. Per decidir què es pot aplicar a l’aula cal partir d’un estudi contrastat."
       ],
       "n": 5,
       "icones": [
         7,
         18,
+        24,
         27,
         29,
         30,
+        31,
         34,
         45
       ],
@@ -2079,7 +2110,9 @@ const modulsFIC = {
         "29": 29,
         "30": 30,
         "34": 34,
-        "45": 45
+        "45": 45,
+        "24": 24,
+        "31": 31
       }
     },
     "M11": {

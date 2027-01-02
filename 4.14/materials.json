@@ -26,8 +26,8 @@
       "M2A-Indicacions.txt",
       "M2A-Ombres.pdf"
     ],
-    "bytes": 150183,
-    "sha256": "67e50dc11732e20ad105b853c2938b99d213376f5a8a2dd0da1269f68c147d56"
+    "bytes": 150177,
+    "sha256": "2f82a8fb11faf021234fcb2044897dddc67134b5b8513afa5c3d8bc323ce9a04"
   },
   "M2B": {
     "nom": "M2B - Materials de la sessió 4.14.zip",
@@ -49,8 +49,8 @@
       "Pla-lector/04-Rubrica.pdf",
       "Pla-lector/05-Acta.pdf"
     ],
-    "bytes": 869119,
-    "sha256": "6dca40b4fe0e4975c285dd3cc193f64b53ad8a3b75bc83c4416b5c403f20ceea"
+    "bytes": 869113,
+    "sha256": "a375e00dc854d9c434adc2fed08f152bf6ecf390fa167e473c22af15756c38e1"
   },
   "M2C": {
     "nom": "M2C - Materials de la sessió 4.14.zip",
@@ -80,8 +80,8 @@
       "Quadern.html",
       "Inici.txt"
     ],
-    "bytes": 709750,
-    "sha256": "f34f55964823d66254c896d9757c333142d9e0644da708f2b3a52f871dfc8980"
+    "bytes": 709634,
+    "sha256": "0ea7ca5f35e48bebfd2058a39dfb98472fb857597abca909db4ec693158210d5"
   },
   "M4A": {
     "nom": "M4A - Materials de la sessió 4.14.zip",
@@ -106,12 +106,12 @@
       "Series.html",
       "Inici.txt"
     ],
-    "bytes": 7061431,
-    "sha256": "9a595be014b9d23999291099a30fe07dd792419ef43d5a803f50fac9d38db920"
+    "bytes": 7061417,
+    "sha256": "7b2b2d4928e8c184e69b530828b5051e9cf5f09558acabb6affbd9a7affab0a6"
   },
   "M5": {
     "nom": "M5 - Materials de la sessió 4.14.zip",
-    "diapositives": "D6, D17-D19, D32-D38 i D41-D43",
+    "diapositives": "D6, D18-D20, D33-D39 i D42-D44",
     "ús": "El ZIP reuneix el formulari de votació, el dossier, els exemples per revisar els crèdits i les fitxes.",
     "fitxers": [
       "Inici.txt",
@@ -122,8 +122,8 @@
       "Dossier.html",
       "Fitxes.pdf"
     ],
-    "bytes": 214320,
-    "sha256": "6a6bb79f61714b99c4fe348d745948a5276812f50352ba6b7b8eadcb0702adfc"
+    "bytes": 214404,
+    "sha256": "b1372e5903e6c4558ffb5f3a864dd91821c1218f8106f83806d9add068c5ee3f"
   },
   "M6": {
     "nom": "M6 - Materials de la sessió 4.14.zip",
@@ -149,8 +149,8 @@
       "M7-Inicial.docx",
       "M7-Revisat.docx"
     ],
-    "bytes": 159343,
-    "sha256": "731b72c07a90cd561c82c27de9091290cf36280228a7c5b8609f3850f3404a3e"
+    "bytes": 159361,
+    "sha256": "cdab37986f4e62d69ab67a415a09d7ded02b453ed0063d2f02f5e871e41495e1"
   },
   "M8": {
     "nom": "M8 - Materials de la sessió 4.14.zip",
@@ -160,8 +160,8 @@
       "Taula.html",
       "Inici.txt"
     ],
-    "bytes": 2783,
-    "sha256": "b0bbdc963625aa248998b8f7ed5765dd383c899a00544478aeae09c4cba23e0a"
+    "bytes": 2778,
+    "sha256": "1d77e52f2fe149647585c4843bed1567f9a78a75b507307e6939ff7c860d88f3"
   },
   "M9A": {
     "nom": "M9A - Materials de la sessió 4.14.zip",
@@ -171,8 +171,8 @@
       "Enquesta.html",
       "Inici.txt"
     ],
-    "bytes": 5779,
-    "sha256": "09138a5483d2d57b3618f4d92f8ff51c4c8eb239829ed5fec2942b1389bacb11"
+    "bytes": 5733,
+    "sha256": "127fc8f8bd30d3ed393b07fc1b53ba200da6a33cdf0d58978c10a3f9e0929082"
   },
   "M9B": {
     "nom": "M9B - Materials de la sessió 4.14.zip",
@@ -280,13 +280,13 @@
       "03-Casos/H/Revisat.html",
       "Inici.txt"
     ],
-    "bytes": 4756923,
-    "sha256": "64d1e7a1078f6168b38283619fee5d95691c5e6fdaa59df4bb96af2bf72fbe79"
+    "bytes": 4756855,
+    "sha256": "45177b14557a15b1eee141271994adf4d7e469294c71b64a24aca7ff21671290"
   },
   "M10": {
     "nom": "M10 - Materials de la sessió 4.14.zip",
     "diapositives": "D13, D39 i D48-D49",
-    "ús": "La matriu i l’itinerari són opcionals. El dossier inclou exemples ficticis. Per decidir què es pot aplicar a l’aula cal partir d’un estudi contrastat.",
+    "ús": "La matriu i l’itinerari són opcionals. Per decidir què es pot aplicar a l’aula cal partir d’un estudi contrastat.",
     "fitxers": [
       "Inici.txt",
       "02-Dossier.pdf",
@@ -294,8 +294,8 @@
       "04-Matriu-i-mapa.pdf",
       "05-Indicacions.txt"
     ],
-    "bytes": 231456,
-    "sha256": "f81ba70c4d428315180f486d86fc8cb00f391a1b214ddd5d4b76edb8b482652a"
+    "bytes": 231445,
+    "sha256": "a7e279221c92d98ed3b0951c4cfc1a10e2d4539bc3d2b4afd19498e98128ef78"
   },
   "M11": {
     "nom": "M11 - Materials de la sessió 4.14.zip",
@@ -307,7 +307,7 @@
       "Fitxes.pdf",
       "Fitxes.docx"
     ],
-    "bytes": 69998,
-    "sha256": "bf41bf6009e24cf870ed84e6321cbf8463fa80b48188d0579647da56c137cc2c"
+    "bytes": 69988,
+    "sha256": "aa97d0069f02c79035ef6fdf66fac859f0248e7d7c3d52ebb30a4164dbe0214b"
   }
 }

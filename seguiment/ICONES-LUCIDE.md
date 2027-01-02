@@ -1,6 +1,6 @@
 # Inventari d’icones Lucide de la versió 4.14
 
-Les 15 presentacions contenen **588 icones de contingut diferents en 194 diapositives**. Cada icona de contingut apareix una sola vegada. El [registre en CSV](ICONES-LUCIDE.csv) recull el rètol, el text alternatiu, el color i la posició de cada icona a la diapositiva.
+Les 15 presentacions contenen **591 icones de contingut diferents en 195 diapositives**. Cada icona de contingut apareix una sola vegada. El [registre en CSV](ICONES-LUCIDE.csv) recull el rètol, el text alternatiu, el color i la posició de cada icona a la diapositiva.
 
 [Obre la galeria de Lucide](https://miquelangelfuentes.github.io/fic-cdd-ia-portfoli/icones.html)
 
@@ -11,6 +11,8 @@ L’[apartat 25 del llibre d’estil](../llibre_d_estil_formacio_modular_cdd_ia_
 Abans d’incorporar una icona, comproveu si el nom o el dibuix ja apareix a l’inventari o al [registre d’icones retirades](ICONES-LUCIDE-RETIRADES.csv). Un canvi de color, mida o orientació no converteix el dibuix en una altra icona. Comproveu també les formes agrupades a la presentació.
 
 ## Què ha canviat
+
+La sisena revisió ha afegit tres icones al M9A D19 per distingir les etapes educatives.
 
 La cinquena revisió ha afegit 17 icones i n’ha retirat set de les capçaleres. Al M8 D38 i al M11 D31 les icones distingeixen les decisions i les evidències.
 
@@ -155,6 +157,7 @@ Cada fila enllaça amb la diapositiva i amb una làmina que presenta les icones 
 | [M9A D11](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.p10) | [Veure la sèrie](lucide/4.14/M9A/M9A-D11.svg) | [land-plot](lucide/4.14/M9A/M9A-D11-land-plot.svg), [computer](lucide/4.14/M9A/M9A-D11-computer.svg) | #065F46 |
 | [M9A D13](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.m9a_page_13) | [Veure la sèrie](lucide/4.14/M9A/M9A-D13.svg) | [terminal](lucide/4.14/M9A/M9A-D13-terminal.svg), [cylinder](lucide/4.14/M9A/M9A-D13-cylinder.svg), [weight](lucide/4.14/M9A/M9A-D13-weight.svg), [heart-pulse](lucide/4.14/M9A/M9A-D13-heart-pulse.svg) | #065F46 |
 | [M9A D18](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.p15) | [Veure la sèrie](lucide/4.14/M9A/M9A-D18.svg) | [bookmark-plus](lucide/4.14/M9A/M9A-D18-bookmark-plus.svg), [book-down](lucide/4.14/M9A/M9A-D18-book-down.svg) | #1D4ED8 |
+| [M9A D19](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.p16) | [Veure la sèrie](lucide/4.14/M9A/M9A-D19.svg) | [rainbow](lucide/4.14/M9A/M9A-D19-rainbow.svg), [album](lucide/4.14/M9A/M9A-D19-album.svg), [triangle-right](lucide/4.14/M9A/M9A-D19-triangle-right.svg) | #1D4ED8 |
 | [M9A D20](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.p17) | [Veure la sèrie](lucide/4.14/M9A/M9A-D20.svg) | [check](lucide/4.14/M9A/M9A-D20-check.svg), [circle-x](lucide/4.14/M9A/M9A-D20-circle-x.svg) | #1D4ED8 |
 | [M9A D21](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.p18) | [Veure la sèrie](lucide/4.14/M9A/M9A-D21.svg) | [table-of-contents](lucide/4.14/M9A/M9A-D21-table-of-contents.svg), [ligature](lucide/4.14/M9A/M9A-D21-ligature.svg), [stretch-horizontal](lucide/4.14/M9A/M9A-D21-stretch-horizontal.svg) | #1D4ED8 |
 | [M9A D23](https://docs.google.com/presentation/d/1H_2G_ag-_biBKFpVaVwXkl8eMtroxttHZVxvboRG9-o/edit#slide=id.p23) | [Veure la sèrie](lucide/4.14/M9A/M9A-D23.svg) | [scroll](lucide/4.14/M9A/M9A-D23-scroll.svg), [replace-all](lucide/4.14/M9A/M9A-D23-replace-all.svg), [square-user-round](lucide/4.14/M9A/M9A-D23-square-user-round.svg) | #1D4ED8 |

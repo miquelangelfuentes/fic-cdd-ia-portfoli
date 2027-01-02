@@ -226,7 +226,7 @@ def page(records, icons):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} | Formació modular CDD-IA</title>
-<link rel="icon" href="./favicon.svg">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <link rel="stylesheet" href="./4.14/galeria.css">
 <link rel="stylesheet" href="./{BASE}/auditoria-videos.css">
 <script defer src="./{BASE}/auditoria-videos.js"></script>
